@@ -2258,6 +2258,1072 @@ html, body {
 </style>
 <!-- OAO-VIDEO-HIDE v1: empty video slots stay hidden; the manifest loader reveals a slot only when a ready video is placed in it -->
 <style>.video-ratio:not(.has-video){display:none !important;}</style>
+<link rel="stylesheet" href="assets/sparkle/rg-sparkle.css">
+<script type="application/json" id="rg-data">
+{
+ "lesson": "5.09.01",
+ "title": "Evidence Review: Grievances, Rights, and Perspectives",
+ "issue": 45,
+ "quiet": false,
+ "minWords": 25,
+ "keepCase": false,
+ "pWho": "weight",
+ "place": "the Editorial Board at The Republic Gazette",
+ "drawerSub": "<b>Evidence<\/b> is a detail that helps prove an idea. Today you are testing one question: <i>Is the case for colonial separation as simple as “Britain was wrong and the colonists were right” — or does the full evidence tell a more complicated story?<\/i> Use the 🖍 highlighter to save weights from the balance and lines from the reading. Your own notes land here too. On Go to Press, pick at least two and say what each proves.",
+ "connector": "Last issue: Patriots and Loyalists weighed the same evidence and chose differently. Today: weigh all the unit’s evidence and recommend — honestly.",
+ "storySoFar": "You’re a Junior Editor at The Republic Gazette, a paper that checks before it prints. The Hasty Herald prints fast and checks little.",
+ "stages": [
+  {
+   "tab": "dispatch",
+   "t": "Lock your verdict",
+   "k": "The Dispatch",
+   "why": "Read the Herald’s claim and lock your first verdict."
+  },
+  {
+   "tab": "desk",
+   "t": "Weigh the evidence",
+   "k": "The Desk",
+   "why": "Set each weight on the balance at the Editorial Board."
+  },
+  {
+   "tab": "factcheck",
+   "t": "Fact-check the claims",
+   "k": "Fact-Check",
+   "why": "Check three claims, then a harder one."
+  },
+  {
+   "tab": "press",
+   "t": "Write your recommendation",
+   "k": "Go to Press",
+   "why": "Plan, then write your Editorial Board Recommendation."
+  }
+ ],
+ "lens": "An honest editor weighs all the evidence before recommending — even when a simple answer would be easier to print.",
+ "recordFoot": "(The weights and the Herald’s bulletin were written for this lesson, from facts the unit taught. John Adams defending the soldiers is a real event from 1770.)",
+ "texts": {
+  "hello": "Good morning, Junior Editor. It’s Ms. Avery.",
+  "toast": "A bulletin from the Herald just came in. Tap my picture at the top.",
+  "opening": [
+   {
+    "t": "The Herald wants you to agree before you even look. Read its claim on tab 1."
+   },
+   {
+    "t": "Then lock your own verdict — simple, or not?",
+    "choice": "start"
+   }
+  ],
+  "choices": {
+   "start": {
+    "scene": "open",
+    "list": [
+     {
+      "t": "Simple, the Herald says?",
+      "reply": "That’s its claim. Weigh it yourself."
+     },
+     {
+      "t": "I’m ready.",
+      "end": true,
+      "reply": "Good."
+     }
+    ]
+   },
+   "evnudge1": {
+    "scene": "desk",
+    "list": [
+     {
+      "t": "Show me where.",
+      "reply": "Save a weight from the balance.",
+      "go": {
+       "tab": "desk",
+       "sel": "#rg-bs-sun"
+      }
+     },
+     {
+      "t": "I’ve got it.",
+      "end": true,
+      "reply": "Good."
+     }
+    ]
+   },
+   "evnudge2": {
+    "scene": "desk",
+    "list": [
+     {
+      "t": "Show me the other pan.",
+      "reply": "Save a weight from the “not simple” side.",
+      "go": {
+       "tab": "desk",
+       "sel": "#rg-bs-sun"
+      }
+     },
+     {
+      "t": "I’m okay.",
+      "end": true,
+      "reply": "All right."
+     }
+    ]
+   }
+  },
+  "beats": {
+   "spyLocked": [
+    {
+     "t": "Locked. Now go to the Desk tab (tab 2).",
+     "scene": "dispatch"
+    }
+   ],
+   "sunDone": [
+    {
+     "t": "Both pans are heavy — strong and complicated. Next: the Fact-Check tab (tab 3).",
+     "scene": "desk"
+    }
+   ],
+   "quizDone": [
+    {
+     "t": "Claims checked. Now go to the Go to Press tab (tab 4). Plan your page first, then write.",
+     "scene": "factcheck"
+    }
+   ],
+   "published": [
+    {
+     "t": "Printed! Issue 45 is in the Morgue.",
+     "scene": "press"
+    }
+   ],
+   "cantTell": [
+    {
+     "t": "Holding both sides is the honest answer.",
+     "scene": "desk",
+     "quiet": true
+    }
+   ],
+   "revisePrompt": [
+    {
+     "t": "I circled one big word. Can you prove it?",
+     "scene": "press",
+     "quiet": true
+    }
+   ]
+  }
+ },
+ "scene1": {
+  "type": "clip",
+  "title": "The Herald's clipping",
+  "head": "SIMPLE ANSWER: BRITAIN WRONG!",
+  "q": "The Herald printed fast and snipped out whatever didn't fit. Paste back the three pieces it cut.",
+  "lines": [
+   {
+    "h": "Everyone in the colonies agreed about breaking away",
+    "gap": "vote"
+   },
+   {
+    "h": "The Loyalists were simply traitors",
+    "gap": "loyal"
+   },
+   {
+    "h": "and the colonists never tried anything but war",
+    "gap": "petition"
+   }
+  ],
+  "snips": [
+   {
+    "id": "vote",
+    "t": "— really, only about 6 in 100 people could vote",
+    "say": "Yes. Most people had no say at all.",
+    "hint": "Which cut piece is about who could take part?"
+   },
+   {
+    "id": "loyal",
+    "t": "— ordinary farmers and shopkeepers who wanted reform",
+    "say": "Right. Many Loyalists just wanted to fix things from inside.",
+    "hint": "Which piece is about who the Loyalists were?"
+   },
+   {
+    "id": "petition",
+    "t": "— they sent petitions first, and the king refused them",
+    "say": "Yes. They tried a peaceful way before anything else.",
+    "hint": "Which piece is about trying peace first?"
+   }
+  ],
+  "floorT": "On the cutting-room floor",
+  "gapT": "something was cut here",
+  "floorDone": "The floor is clear. Every piece is back in the story.",
+  "seal": {
+   "q": "Now - is the Herald's “simple” still simple?",
+   "opts": [
+    "Simple. Britain was just wrong.",
+    "Strong, but not simple.",
+    "I'm not sure yet - I'll weigh it first."
+   ],
+   "reveal": [
+    "You guessed simple. After weighing the evidence, does that still hold?",
+    "You guessed it wasn't simple. The balance agreed.",
+    "Weighing first is exactly what an honest editor does."
+   ]
+  },
+  "sealed": "You'll see this verdict again at the Editorial Board.",
+  "close": "Three pieces the Herald cut. The Editorial Board weighs them all.",
+  "job": {
+   "why": "The Herald left out whatever made the story complicated. Put those pieces back, then lock your first verdict.",
+   "do": "1. Read the Herald's clipping. 2. Drag each cut piece into its gap. 3. Lock your verdict. 4. Keep it for the Desk.",
+   "use": "Your locked verdict opens again when you weigh the evidence.",
+   "words": [
+    [
+     "verdict",
+     "your decision after weighing something"
+    ],
+    [
+     "petition",
+     "a formal written request"
+    ]
+   ]
+  }
+ },
+ "explore": {
+  "reading": {
+   "type": "scale",
+   "title": "Weigh the evidence at the Editorial Board",
+   "pans": [
+    {
+     "k": "strong",
+     "side": "l",
+     "icon": "📜",
+     "t": "Strong case",
+     "d": "real reasons to separate"
+    },
+    {
+     "k": "complex",
+     "side": "r",
+     "icon": "⚖️",
+     "t": "But not simple",
+     "d": "reasons it was complicated"
+    }
+   ],
+   "times": [
+    "What the evidence says",
+    "Why it matters"
+   ],
+   "cols": [
+    {
+     "id": "tax",
+     "short": "Taxes with no vote",
+     "who": "Taxes with no vote",
+     "icon": "💰",
+     "pan": "strong",
+     "pref": true,
+     "lines": [
+      "Parliament — Britain’s lawmaking body — taxed the colonies, but the colonists had no one in Parliament to speak for them.",
+      "“No taxation without representation” was a real grievance (a serious complaint)."
+     ],
+     "say": "A strong, real reason. It sits on the Strong case pan.",
+     "hint": "Does this make the colonists’ case stronger, or does it complicate the simple story?"
+    },
+    {
+     "id": "rights",
+     "short": "Rights that can’t be taken",
+     "who": "Unalienable rights",
+     "icon": "📜",
+     "pan": "strong",
+     "lines": [
+      "The Declaration said people have unalienable rights — rights that can’t be taken away — and that a government has power only because the people agree (consent of the governed).",
+      "When a government breaks that deal, the people can change it. Powerful ideas."
+     ],
+     "say": "A strong idea. It belongs on the Strong case pan.",
+     "hint": "Is this a reason for the colonists’ case, or a complication?"
+    },
+    {
+     "id": "petition",
+     "short": "The king said no",
+     "who": "Petitions refused",
+     "icon": "✉️",
+     "pan": "strong",
+     "lines": [
+      "The colonists sent petitions — formal written requests — asking the king for change. He refused them.",
+      "They tried to fix things peacefully first. That counts in their favor."
+     ],
+     "say": "Yes. A real reason, on the Strong case pan.",
+     "hint": "Does trying peace first make the case stronger, or complicate it?"
+    },
+    {
+     "id": "loyal",
+     "short": "Loyalists disagreed",
+     "who": "Loyalists wanted reform",
+     "icon": "🤝",
+     "pan": "complex",
+     "lines": [
+      "Not everyone agreed. Many Loyalists were ordinary farmers and shopkeepers who wanted reform — fixing problems from inside — not a war.",
+      "Reasonable people looked at the same evidence and chose differently."
+     ],
+     "say": "Right. This makes it complicated — the “But not simple” pan.",
+     "hint": "Does disagreement make the story simpler, or more complicated?"
+    },
+    {
+     "id": "vote",
+     "short": "Only ~6% could vote",
+     "who": "Most had no say",
+     "icon": "🗳️",
+     "pan": "complex",
+     "lines": [
+      "In the founding era, only about 6 in 100 people could vote. Women, enslaved people, and Native Americans were mostly left out (excluded).",
+      "The people most affected often had no voice in the debate."
+     ],
+     "say": "A big complication. It sits on the “But not simple” pan.",
+     "hint": "Does leaving most people out make it simple, or complicated?"
+    },
+    {
+     "id": "ideals",
+     "short": "Ideals left many out",
+     "who": "Ideals and reality",
+     "icon": "⚖️",
+     "pan": "complex",
+     "lines": [
+      "“All are created equal” was a powerful ideal — but in 1776 it was not applied to everyone. The country only slowly widened who it included.",
+      "The gap between the ideal and real life was there from the start."
+     ],
+     "say": "Yes. Honest, and complicated. The “But not simple” pan.",
+     "hint": "Did the ideals reach everyone right away, or not?"
+    }
+   ],
+   "sortQ": "Where does this weight go? Tap it, then tap a pan.",
+   "deskEmpty": "Tap the button to read the first weight.",
+   "prefNote": "The Herald is right that this grievance was real.",
+   "readT": "On the Strong case: {l} · On “not simple”: {r}",
+   "tiltL": "The balance leans toward the strong case, for now.",
+   "tiltR": "The balance leans toward “not simple,” for now.",
+   "tiltE": "The balance is even — strong and complicated at once.",
+   "miniAfter": 4,
+   "myths": [
+    {
+     "after": 3,
+     "claim": "Loyalists were traitors who didn’t care about liberty.",
+     "fact": "Many Loyalists cared about liberty too. They thought the safest way to protect it was to reform the system from inside, not break away. A reasonable person could land there.",
+     "stop": "Hold the presses. A careful paper checks a claim before it prints it. Tap Fact-check it."
+    }
+   ],
+   "close": "The balance didn’t tip to one side. The Strong case pan is heavy — the colonists had real grievances and powerful ideas. But the “not simple” pan is heavy too. An honest editor holds both: strong, and complicated.",
+   "job": {
+    "why": "The Herald says it’s simple. Weigh the real evidence and see for yourself.",
+    "do": "1. Read each weight. 2. Drop it on the pan where it belongs. 3. Watch both pans fill. 4. Read what the balance shows.",
+    "use": "Each weight is evidence for your recommendation.",
+    "words": [
+     [
+      "evidence",
+      "a detail that helps prove an idea"
+     ],
+     [
+      "grievance",
+      "a serious complaint"
+     ],
+     [
+      "consent of the governed",
+      "a government has power only because the people agree"
+     ]
+    ]
+   }
+  }
+ },
+ "almanac": {
+  "mini": {
+   "title": "Did you know? A Patriot defended the other side",
+   "img": false,
+   "who": "John Adams and the 1770 trial",
+   "from": "Fact from the lesson",
+   "t": "John Adams wanted independence — he was a Patriot. He still defended the British soldiers in court after the Boston Massacre, because he believed every person deserves a fair trial. Honesty isn’t always the easy choice.",
+   "q": "How is defending the other side a kind of honesty?",
+   "tags": [
+    "adams",
+    "honesty",
+    "balance"
+   ]
+  }
+ },
+ "notes": {
+  "learned": [
+   "The colonists had real grievances: taxes with no vote, refused petitions, and more.",
+   "The Declaration said people have unalienable rights, and that a government’s power comes from the people’s consent.",
+   "Not everyone agreed. Many Loyalists wanted reform from inside, not a war.",
+   "Only about 6 in 100 people could vote. Women, enslaved people, and Native Americans were mostly left out.",
+   "John Adams was a Patriot and still defended the British soldiers, because he believed in a fair trial."
+  ],
+  "vocab": [
+   [
+    "grievance",
+    "a serious complaint"
+   ],
+   [
+    "unalienable rights",
+    "rights that can’t be taken away"
+   ],
+   [
+    "consent of the governed",
+    "a government has power only because the people agree"
+   ],
+   [
+    "perspective",
+    "a point of view"
+   ],
+   [
+    "reform",
+    "fixing problems from inside, not breaking away"
+   ],
+   [
+    "evidence",
+    "a detail that helps prove an idea"
+   ]
+  ]
+ },
+ "vocab": {
+  "type": "worddesk",
+  "title": "Crack the root: pend / pens means “weigh” or “hang”",
+  "why": {
+   "icon": "🔤",
+   "q": "Why backwards letters?",
+   "t": "Printers built each word out of small metal letters called type. The letters were made backwards, so they printed the right way on paper. Tap the root to turn each word around."
+  },
+  "job": {
+   "why": "An honest editor weighs the evidence. One root sits under that idea.",
+   "do": "1. Tap the part meaning “weigh.” 2. Use pending in a sentence.",
+   "use": "It can go on your recommendation.",
+   "words": [
+    [
+     "root",
+     "a word part that carries the main meaning"
+    ]
+   ]
+  },
+  "root": "pend",
+  "meaning": "weigh, hang",
+  "words": [
+   {
+    "parts": [
+     "pend",
+     "ing"
+    ],
+    "root": 0,
+    "m": "pending: still hanging, not decided yet"
+   },
+   {
+    "parts": [
+     "sus",
+     "pend"
+    ],
+    "root": 1,
+    "m": "suspend: to hang something below"
+   },
+   {
+    "parts": [
+     "pens",
+     "ive"
+    ],
+    "root": 0,
+    "m": "pensive: weighing your thoughts, thinking carefully"
+   }
+  ],
+  "factQ": "Discovery",
+  "fact": "Long ago, to weigh something you hung it from a balance. That is why to “ponder” an idea — from the same root — means to weigh it in your mind.",
+  "claim": {
+   "prompt": "Finish the sentence with evidence from today.",
+   "starter": "An honest editor keeps the verdict pending until…",
+   "min": 8,
+   "must": "pend",
+   "word": "pending"
+  }
+ },
+ "planner": {
+  "type": "layout",
+  "title": "Plan your Editorial Board Recommendation",
+  "why": {
+   "icon": "📰",
+   "q": "Why plan first?",
+   "t": "Before anything was printed, editors drew a quick plan of the page called a dummy. Your plan works the same way."
+  },
+  "head": {
+   "label": "Your angle: what will your recommendation argue?",
+   "own": "Or write your own:",
+   "choices": [
+    {
+     "t": "Strong but not simple",
+     "ok": true,
+     "tip": "The evidence is strong AND complicated.",
+     "fit": [
+      "scale",
+      "tax",
+      "rights",
+      "petition",
+      "loyal",
+      "vote",
+      "ideals",
+      "strong",
+      "complex",
+      "reading"
+     ],
+     "fitTip": "Any weight fits.",
+     "ideas": [
+      "Strong, but Not Simple",
+      "The Evidence Is Both"
+     ]
+    },
+    {
+     "t": "Real grievances, real disagreement",
+     "ok": true,
+     "tip": "Both the complaints and the disagreement were real.",
+     "fit": [
+      "scale",
+      "tax",
+      "petition",
+      "loyal",
+      "strong",
+      "complex"
+     ],
+     "fitTip": "Good fits: taxes, petitions, Loyalists.",
+     "ideas": [
+      "Real Grievances, Real Disagreement",
+      "Two Things Can Be True"
+     ]
+    },
+    {
+     "t": "Who was left out?",
+     "ok": true,
+     "tip": "The ideals didn’t reach everyone.",
+     "fit": [
+      "scale",
+      "vote",
+      "ideals",
+      "loyal",
+      "complex"
+     ],
+     "fitTip": "Good fits: the ~6%, ideals vs reality.",
+     "ideas": [
+      "Who Was Left Out?",
+      "Liberty for Whom?"
+     ]
+    },
+    {
+     "t": "The Herald Was Right — It’s Simple!",
+     "ok": false
+    }
+   ]
+  },
+  "p1Label": "Evidence 1",
+  "p2Label": "Evidence 2",
+  "cmpHd": "Your two pieces of evidence.",
+  "cmpQ": "What does the Herald leave out?",
+  "whyLabel": "What does the Herald leave out?",
+  "factors": [
+   "Real grievances",
+   "Loyalists who disagreed",
+   "Who was left out",
+   "The gap between ideals and reality"
+  ],
+  "close": "Now write your recommendation below.",
+  "job": {
+   "why": "Your angle is your main idea.",
+   "do": "1. Pick an angle. 2. Pick two pieces of evidence. 3. Pick what’s left out.",
+   "use": "The tray shows what fits."
+  }
+ },
+ "redpencil": {
+  "why": {
+   "icon": "✏️",
+   "q": "Why strike the Herald?",
+   "t": "Honest papers fix what was printed wrong."
+  },
+  "win": "Printed. Issue 45 is in the Morgue.",
+  "claim": "The evidence for separation is simple: Britain was wrong and the colonies were right."
+ },
+ "morgue": {
+  "realImg": "rg-boston-news-letter-1704.jpg",
+  "realCap": "The Boston News-Letter, April 24, 1704: the first newspaper printed regularly in the colonies. Public domain."
+ },
+ "camera": {
+  "missions": [
+   "Snap the balance with both pans full",
+   "Snap your headline before you print"
+  ],
+  "how": "Tap 🧰 Tools at the bottom right, then 📷 Snap, then drag a box around anything. You can put your photo in your evidence drawer.",
+  "onPage": false
+ },
+ "hlCoach": {
+  "title": "Highlight like an editor",
+  "tips": [
+   [
+    "🔑",
+    "Key words carry the idea.",
+    "Mark names, numbers, and the words that tell who, what, or why."
+   ],
+   [
+    "✂️",
+    "Skip the glue words.",
+    "Words like the, a, was, and, on, and of hold a sentence together. Leave them plain."
+   ],
+   [
+    "🟩",
+    "Save evidence.",
+    "Drag across a detail you could use on your front page, then tap ＋ Save as evidence. It turns green and goes into your evidence drawer."
+   ],
+   [
+    "🗂",
+    "Your own notes count too.",
+    "When you write a note on this page, like what a picture can’t show, it goes into your evidence drawer by itself."
+   ]
+  ],
+  "practice": {
+   "q": "Tap the key words in this sentence. Pick 3 to 6.",
+   "text": "Only about six in a hundred people could vote, so most colonists had no say.",
+   "key": [
+    "six",
+    "hundred",
+    "people",
+    "vote",
+    "most",
+    "colonists",
+    "no",
+    "say"
+   ],
+   "small": [
+    "only",
+    "about",
+    "in",
+    "a",
+    "could",
+    "so",
+    "had"
+   ],
+   "model": "Key words: six in a hundred, vote, most colonists, no say."
+  }
+ },
+ "props": [
+  {
+   "icon": "📌",
+   "name": "The spike",
+   "fact": "Editors stuck stories they turned down onto a sharp metal spike on the desk. That’s why a story that won’t be printed is still called “spiked.”"
+  },
+  {
+   "icon": "📏",
+   "name": "The pica ruler",
+   "fact": "Printers measured type and columns in picas. One pica is about one-sixth of an inch."
+  },
+  {
+   "icon": "✂️",
+   "name": "Scissors and paste",
+   "fact": "Editors cut stories apart with scissors and glued them in a new order with paste. That’s where “cut and paste” comes from."
+  },
+  {
+   "icon": "🔠",
+   "name": "The type case",
+   "fact": "Printers kept capital letters in the upper case, a tray above the small letters in the lower case. That’s why we say uppercase and lowercase."
+  },
+  {
+   "icon": "🖋️",
+   "name": "Ink balls",
+   "fact": "Colonial printers dabbed ink onto the type with two leather balls stuffed with wool. Then they pulled a big lever to press the paper down."
+  }
+ ],
+ "flags": {
+  "journal-q1": [
+   {
+    "t": "Your evidence",
+    "rx": "tax|represent|vote|petition|king|parliament|right|declaration|unalienable|liberty|grievance|complaint|law",
+    "n": 1
+   },
+   {
+    "t": "Why it matters",
+    "rx": "matter|because|strong|real|proves|shows|reason|support|fair|free",
+    "n": 1
+   }
+  ],
+  "journal-q2": [
+   {
+    "t": "A complication",
+    "rx": "loyalist|reform|disagree|vote|6|six|percent|exclud|left out|women|enslaved|native|ideal|not everyone|perspective",
+    "n": 1
+   },
+   {
+    "t": "Why it complicates",
+    "rx": "complicat|not simple|both|reasonable|still|however|but|though|other side|gap",
+    "n": 1
+   }
+  ],
+  "journal-q3": [
+   {
+    "t": "Your recommendation",
+    "rx": "honest|complicat|strong|both|not simple|weigh|recommend|print|should",
+    "n": 1
+   },
+   {
+    "t": "Your reason",
+    "rx": "because|trust|reader|fair|evidence|truth|both sides|complete|honest",
+    "n": 1
+   }
+  ]
+ },
+ "hints": {
+  "journal-q1": [
+   "Look at the Strong case pan.",
+   "Pick one weight, like taxes or rights.",
+   "Try: “One strong reason is ___, because ___.”"
+  ],
+  "journal-q2": [
+   "Look at the “not simple” pan.",
+   "Think about Loyalists, or who could vote.",
+   "Try: “It’s not that simple because ___.”"
+  ],
+  "journal-q3": [
+   "Would you print the Herald’s simple line?",
+   "Think about what an honest editor owes readers.",
+   "Try: “I recommend ___, because ___.”"
+  ]
+ },
+ "quizMiss": [
+  {
+   "A": "The grievances were real, but “wrong about everything / right about everything” is the Herald’s oversimplification.",
+   "C": "The colonists had very real complaints — taxes with no vote, refused petitions."
+  },
+  {
+   "B": "Longer isn’t the goal — honesty is.",
+   "C": "An honest editor weighs perspectives; agreeing with all of them equally isn’t honest."
+  },
+  {
+   "A": "The Patriots winning doesn’t make the other perspectives disappear.",
+   "B": "Readers deserve the honest, complete version, not just the easy one."
+  }
+ ],
+ "broadsheet": {
+  "tab": "desk",
+  "kicker": "Road to Revolution · Editorial Board",
+  "head": "Strong, but Not Simple",
+  "deck": "Is the case for colonial separation as simple as “Britain was wrong and the colonists were right” — or does the full evidence tell a more complicated story?",
+  "dateline": "Vol. I · No. 45 · Price: One Penny",
+  "ears": [
+   "Issue 45 · Editorial Board Edition",
+   "⚖️ Weigh the evidence"
+  ],
+  "fold": "Below the fold",
+  "steps": [
+   {
+    "key": "sun",
+    "t": "Weigh the evidence on the balance"
+   },
+   {
+    "key": "word",
+    "t": "Crack the word"
+   },
+   {
+    "key": "notebook",
+    "t": "Write in your notebook"
+   }
+  ],
+  "place": "THE EDITORIAL BOARD",
+  "lede": "Six weights, two pans, one honest answer.",
+  "evIntro": "Evidence is a detail that helps answer today’s question. Tap 🧰 Tools, then 🖍 Highlight, drag across a detail, then ＋ Save as evidence. Save 2."
+ },
+ "newsroom": {
+  "title": "Your Editorial Board Recommendation",
+  "todo": "Write each part in your own words. Attach evidence.",
+  "trayFoot": "“Fact from the lesson” means something the unit taught.",
+  "trayEmpty": "Nothing saved yet. On the Desk tab: 🧰 Tools, 🖍 Highlight, drag across a line, then <b>＋ Save as evidence<\/b>.",
+  "evMin": 2,
+  "whyMin": 6,
+  "corMin": 15,
+  "corAsk": "Rewrite the Herald’s simple claim so it is honest, in one or two sentences.",
+  "ideas": [
+   "Strong, but Not Simple",
+   "Who Was Left Out?"
+  ],
+  "paras": [
+   {
+    "k": "cmp",
+    "t": "Your recommendation and your evidence",
+    "short": "Your claim and evidence (at least 25 words)",
+    "kick": "The recommendation",
+    "ask": "What should the Gazette tell readers the evidence shows? Give at least two pieces of evidence from the unit.",
+    "ph": "Write your recommendation and your evidence in your own words.",
+    "rows": 5,
+    "min": 25,
+    "ev": true,
+    "notes": [
+     "journal1",
+     "cardnotes"
+    ],
+    "starters": [
+     "The evidence shows that",
+     "Two reasons that weigh a lot are"
+    ]
+   },
+   {
+    "k": "exp",
+    "t": "What complicates it",
+    "short": "The complicating perspective (at least 15 words)",
+    "kick": "But not simple",
+    "ask": "Name one perspective or fact that complicates the simple version — and why an honest editor includes it.",
+    "ph": "Write what complicates the simple story.",
+    "rows": 4,
+    "min": 15,
+    "ev": true,
+    "notes": [
+     "journal2",
+     "journal3",
+     "claims",
+     "cardnotes"
+    ],
+    "starters": [
+     "It’s not that simple, because",
+     "An honest editor includes this because"
+    ]
+   }
+  ],
+  "job": {
+   "why": "Beat the Herald with evidence.",
+   "do": "1. Write each part. 2. Tap ＋ Add evidence and say what it proves.",
+   "use": "Your evidence matters most."
+  }
+ },
+ "claimIntro": {
+  "title": "One harder claim",
+  "todo": "Make your call, pick a detail, and explain."
+ },
+ "claimChecks": [
+  {
+   "id": "simple",
+   "claim": "The Herald’s bulletin proves the colonists were right about everything.",
+   "verdicts": [
+    {
+     "k": "sup",
+     "t": "Supported (the evidence shows it’s true)",
+     "ok": false,
+     "say": "The grievances were real, but “right about everything” goes too far."
+    },
+    {
+     "k": "mis",
+     "t": "Misleading (it starts with something true but leads to a wrong idea)",
+     "ok": true,
+     "say": "Yes. The colonists had real grievances — but “about everything” hides the disagreement and who was left out."
+    },
+    {
+     "k": "nee",
+     "t": "Not enough evidence (we can’t tell yet)",
+     "ok": false,
+     "say": "We can say more: the balance showed real complications on the other pan."
+    }
+   ],
+   "details": [
+    {
+     "from": "Your balance:",
+     "t": "Loyalists looked at the same evidence and chose reform.",
+     "ok": true,
+     "say": "Yes. Reasonable people disagreed."
+    },
+    {
+     "from": "Your balance:",
+     "t": "Only about 6 in 100 people could vote.",
+     "ok": true,
+     "say": "Yes. Most people had no say."
+    },
+    {
+     "from": "The Herald:",
+     "t": "“It’s simple: Britain was wrong!”",
+     "ok": false,
+     "say": "That’s the Herald’s claim, not evidence."
+    }
+   ],
+   "whyQ": "How does it show that?"
+  }
+ ],
+ "selfIntro": "Tick a box only if it’s true.",
+ "selfCheck": [
+  "I made a clear recommendation about what the evidence shows.",
+  "I used at least two pieces of evidence from different parts of the unit.",
+  "I named one thing that complicates the simple version.",
+  "I wrote an honest Archive Line sentence."
+ ],
+ "steps": [
+  {
+   "t": "Pick your angle"
+  },
+  {
+   "t": "Write your recommendation"
+  },
+  {
+   "t": "Write your Archive Line"
+  },
+  {
+   "t": "Check, then print"
+  }
+ ],
+ "evHints": {
+  "nudges": [
+   {
+    "after": 240,
+    "below": 1,
+    "t": "{name,}your drawer is empty. Try a weight from the balance.",
+    "choice": "evnudge1"
+   },
+   {
+    "after": 540,
+    "below": 2,
+    "t": "{name,}still weighing? Try the “not simple” pan.",
+    "choice": "evnudge2"
+   }
+  ],
+  "check": {
+   "rx": "\\b(grievance\\w*|tax\\w*|represent\\w*|vote|voting|petition\\w*|king|parliament|right\\w*|unalienable|declaration|consent|govern\\w*|liberty|loyalist\\w*|patriot\\w*|reform|neutral|perspective\\w*|exclud\\w*|women|enslaved|native|ideal\\w*|equal\\w*|separat\\w*|independen\\w*|britain|british|colon\\w*|revolution|adams|evidence|source|fair|both|strong|simple|complicat\\w*|weigh\\w*|balance|pan)\\b",
+   "off": "Does this help answer today’s question? Try a weight on the balance.",
+   "herald": "That’s the Herald’s claim. A claim can’t be its own evidence.",
+   "direction": "Those are directions, not evidence."
+  },
+  "find": {
+   "cmp": {
+    "t": "Try a weight from the Strong case pan.",
+    "go": [
+     {
+      "l": "The balance",
+      "tab": "desk",
+      "sel": "#rg-bs-sun"
+     }
+    ]
+   },
+   "exp": {
+    "t": "Try a weight from the “not simple” pan, or the John Adams card.",
+    "go": [
+     {
+      "l": "The balance",
+      "tab": "desk",
+      "sel": "#rg-bs-sun"
+     }
+    ]
+   }
+  }
+ },
+ "readyGroups": [
+  {
+   "t": "Finish the Desk and Fact-Check",
+   "k": [
+    "notebook",
+    "fact"
+   ]
+  },
+  {
+   "t": "Write your recommendation",
+   "k": [
+    "head",
+    "by",
+    "cmp",
+    "exp",
+    "arch"
+   ]
+  },
+  {
+   "t": "Add evidence (at least 2, each with your reason)",
+   "k": [
+    "ev"
+   ]
+  },
+  {
+   "t": "Check your own work",
+   "k": [
+    "self"
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "at": "dispatch",
+   "slot": "v1",
+   "label": "The Herald’s clipping",
+   "script": "A fresh clipping from the Herald just landed on your desk. It says the whole story is simple: Britain was wrong, the colonies right, done. But it cut three pieces that didn’t fit. Paste them back, then lock your own verdict. Then we weigh it all at the Editorial Board."
+  },
+  {
+   "at": "desk",
+   "slot": "v2",
+   "label": "Weigh both pans",
+   "script": "Here is the Editorial Board, and here is the balance. Read each weight, then set it on the pan where it belongs. Watch what happens. Both pans get heavy. Strong, and complicated. That is the honest answer, and it is the one worth printing."
+  }
+ ],
+ "cues": {
+  "v1": [
+   {
+    "at": "^clipping",
+    "sel": "#panel-dispatch .rg-cl-paper",
+    "fx": "glow",
+    "scroll": true
+   },
+   {
+    "at": "^pieces",
+    "sel": "#panel-dispatch .rg-cl-floor",
+    "fx": "point"
+   },
+   {
+    "at": "^lock",
+    "sel": "#panel-dispatch .rg-ads-lock",
+    "fx": "point"
+   }
+  ],
+  "v2": [
+   {
+    "at": "^weight",
+    "sel": "#panel-desk .rg-link-desk",
+    "fx": "point",
+    "scroll": true
+   },
+   {
+    "at": "^pan",
+    "sel": "#panel-desk .rg-sc-pans",
+    "fx": "glow"
+   },
+   {
+    "at": "^Both",
+    "sel": "#panel-desk .rg-sc-scale",
+    "fx": "glow"
+   },
+   {
+    "at": "^honest",
+    "sel": "#panel-desk .rg-sun-close",
+    "fx": "glow"
+   }
+  ]
+ },
+ "cueWords": {
+  "v1": [
+   [
+    0.48,
+    0.72,
+    "clipping"
+   ],
+   [
+    9.6,
+    9.92,
+    "pieces"
+   ],
+   [
+    12.48,
+    12.64,
+    "lock"
+   ]
+  ],
+  "v2": [
+   [
+    3.92,
+    4.48,
+    "weight"
+   ],
+   [
+    5.36,
+    5.6,
+    "pan"
+   ],
+   [
+    8.24,
+    8.56,
+    "Both"
+   ],
+   [
+    13.08,
+    13.36,
+    "honest"
+   ]
+  ]
+ }
+}
+</script>
 </head>
 <body>
 
@@ -2489,11 +3555,6 @@ html, body {
   <span class="progress-pct" id="progressPct">0%</span>
 </div>
 
-<!-- ═══ HERO — NEWSPAPER MASTHEAD WITH STANDARD ILLUSTRATION ═══
-     ✏️ MASTHEAD: keep "The Republic Gazette" title and Honest Reporting tagline static.
-     ✏️ FLAGS: update Vol. (academic year), Issue # (count up across the year), and date.
-     HERO SVG: the "historian's desk" scene below is STANDARD across all G5 lessons.
-     Do NOT rebuild it. Only change the hero-headline-strip text (lesson title). -->
 <div class="hero-newspaper">
   <div class="masthead-overlay">
     <div class="masthead-flags">
@@ -2509,163 +3570,84 @@ html, body {
          Do NOT rebuild per lesson. The desk (letter, textbook, framed photo,
          magnifying glass, gazette pages, quill + inkwell) represents the
          Republic Gazette editorial workspace year-round. -->
-    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <linearGradient id="deskGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#A67B45"/>
-        </linearGradient>
-        <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FFE5A0" stop-opacity="0.7"/>
-          <stop offset="1" stop-color="#FFE5A0" stop-opacity="0"/>
-        </radialGradient>
-        <linearGradient id="paperGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#FAF0E0"/>
-          <stop offset="1" stop-color="#F0E0C0"/>
-        </linearGradient>
-        <linearGradient id="lensGrad" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stop-color="#B8E5FF" stop-opacity="0.45"/>
-          <stop offset="1" stop-color="#E5F4FF" stop-opacity="0.25"/>
-        </linearGradient>
-        <linearGradient id="bookGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#7B3A2A"/>
-          <stop offset="1" stop-color="#5C2818"/>
-        </linearGradient>
-        <linearGradient id="photoFrameGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#8B5A2E"/>
-        </linearGradient>
-        <pattern id="newsprint" patternUnits="userSpaceOnUse" width="60" height="6">
-          <rect width="60" height="1.5" fill="#1A2138" opacity="0.18"/>
-          <rect y="3" width="50" height="1.2" fill="#1A2138" opacity="0.15"/>
-        </pattern>
-      </defs>
+    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="A brass balance scale on a dark editor's desk. A small stack of papers rests on each of the two pans, and the pans settle level, so the balance is even.">
+  <defs>
+    <linearGradient id="wl9" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1b1d2b"/><stop offset="1" stop-color="#2a2535"/></linearGradient>
+    <linearGradient id="dk9" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6b4a2c"/><stop offset="1" stop-color="#3d2817"/></linearGradient>
+    <linearGradient id="br9" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e6c56a"/><stop offset="0.5" stop-color="#c79a3c"/><stop offset="1" stop-color="#8a6a24"/></linearGradient>
+    <linearGradient id="pp9" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f6ecd4"/><stop offset="1" stop-color="#dfd0ac"/></linearGradient>
+    <radialGradient id="gl9" cx="50%" cy="42%" r="55%"><stop offset="0" stop-color="#ffdf9e" stop-opacity="0.5"/><stop offset="0.6" stop-color="#ffcf7e" stop-opacity="0.14"/><stop offset="1" stop-color="#ffcf7e" stop-opacity="0"/></radialGradient>
+    <style>
+      @keyframes bnSway{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.4deg)}}
+      @keyframes bnPanL{0%,100%{transform:translateY(1.6px)}50%{transform:translateY(-1.6px)}}
+      @keyframes bnPanR{0%,100%{transform:translateY(-1.6px)}50%{transform:translateY(1.6px)}}
+      @keyframes bnGl{0%,100%{opacity:.85}45%{opacity:1}}
+      .bn-beam{transform-origin:460px 86px;animation:bnSway 6.5s ease-in-out infinite}
+      .bn-pl{animation:bnPanL 6.5s ease-in-out infinite}
+      .bn-pr{animation:bnPanR 6.5s ease-in-out infinite}
+      .bn-gl{animation:bnGl 5s ease-in-out infinite}
+      @media (prefers-reduced-motion: reduce){.bn-beam,.bn-pl,.bn-pr,.bn-gl{animation:none}}
+    </style>
+  </defs>
 
-      <!-- Desk surface -->
-      <rect x="0" y="160" width="920" height="100" fill="url(#deskGrad)"/>
-      <line x1="0" y1="180" x2="920" y2="180" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-      <line x1="0" y1="210" x2="920" y2="210" stroke="#8B5A2E" stroke-width="0.5" opacity="0.3"/>
-      <line x1="0" y1="240" x2="920" y2="240" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
+  <rect width="920" height="260" fill="url(#wl9)"/>
+  <!-- panelled wall -->
+  <g opacity="0.3" fill="none" stroke="#54506a" stroke-width="1.6">
+    <rect x="70" y="24" width="150" height="104" rx="4"/>
+    <rect x="700" y="24" width="150" height="104" rx="4"/>
+  </g>
+  <!-- soft glow behind the scale -->
+  <ellipse cx="460" cy="120" rx="300" ry="130" fill="url(#gl9)" class="bn-gl"/>
 
-      <!-- Wall behind desk -->
-      <rect x="0" y="0" width="920" height="160" fill="#F4ECD8"/>
+  <!-- desk -->
+  <path d="M0,196 H920 V260 H0 Z" fill="url(#dk9)"/>
+  <path d="M0,196 H920 V204 H0 Z" fill="#8a6038" opacity="0.65"/>
+  <g stroke="#2b1b0f" stroke-width="1" opacity="0.32">
+    <line x1="0" y1="226" x2="920" y2="226"/>
+  </g>
 
-      <!-- Lamp glow -->
-      <circle cx="180" cy="40" r="120" fill="url(#lampGlow)"/>
+  <!-- the scale stand -->
+  <ellipse cx="460" cy="196" rx="66" ry="12" fill="#1a1109" opacity="0.5"/>
+  <rect x="446" y="182" width="28" height="16" rx="3" fill="url(#br9)"/>
+  <rect x="455" y="96" width="10" height="92" rx="4" fill="url(#br9)"/>
+  <circle cx="460" cy="86" r="9" fill="url(#br9)"/>
+  <circle cx="460" cy="86" r="3.4" fill="#5c4518"/>
 
-      <!-- Floating Gazette newsprint pages -->
-      <g transform="translate(720, 30)">
-        <g style="animation: heroDrift1 7s ease-in-out infinite;">
-          <rect x="0" y="0" width="80" height="100" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(8)"/>
-          <rect x="6" y="10" width="68" height="3" fill="#1A2138" opacity="0.6" transform="rotate(8)"/>
-          <rect x="6" y="20" width="68" height="80" fill="url(#newsprint)" transform="rotate(8)"/>
-        </g>
+  <!-- beam + pans (sway gently, settle level) -->
+  <g class="bn-beam">
+    <rect x="190" y="82" width="540" height="8" rx="4" fill="url(#br9)"/>
+    <circle cx="200" cy="86" r="5" fill="#8a6a24"/>
+    <circle cx="720" cy="86" r="5" fill="#8a6a24"/>
+
+    <!-- left pan -->
+    <g class="bn-pl">
+      <line x1="200" y1="88" x2="168" y2="150" stroke="#b9892e" stroke-width="2"/>
+      <line x1="200" y1="88" x2="232" y2="150" stroke="#b9892e" stroke-width="2"/>
+      <path d="M150,150 H250 L236,172 Q200,184 164,172 Z" fill="url(#br9)" stroke="#7d5f1f" stroke-width="1.2"/>
+      <ellipse cx="200" cy="150" rx="50" ry="8" fill="#caa14a"/>
+      <!-- paper stack -->
+      <g transform="translate(200,142)">
+        <rect x="-32" y="-6" width="64" height="12" rx="2" fill="url(#pp9)" stroke="#b9a87e" stroke-width="1" transform="rotate(-3)"/>
+        <rect x="-30" y="-13" width="60" height="12" rx="2" fill="url(#pp9)" stroke="#b9a87e" stroke-width="1" transform="rotate(2)"/>
+        <rect x="-28" y="-20" width="56" height="12" rx="2" fill="url(#pp9)" stroke="#b9a87e" stroke-width="1" transform="rotate(-2)"/>
       </g>
-      <g transform="translate(800, 60)">
-        <g style="animation: heroDrift2 9s ease-in-out infinite 0.5s;">
-          <rect x="0" y="0" width="70" height="90" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(-6)"/>
-          <rect x="6" y="10" width="58" height="3" fill="#1A2138" opacity="0.6" transform="rotate(-6)"/>
-          <rect x="6" y="20" width="58" height="70" fill="url(#newsprint)" transform="rotate(-6)"/>
-        </g>
-      </g>
+    </g>
 
-      <!-- Quill + inkwell -->
-      <g transform="translate(50, 150)">
-        <ellipse cx="0" cy="40" rx="22" ry="6" fill="#5C2818" opacity="0.4"/>
-        <path d="M -18 36 L -22 5 L 22 5 L 18 36 Z" fill="#3D1F12"/>
-        <ellipse cx="0" cy="5" rx="22" ry="6" fill="#1A1F2E"/>
-        <ellipse cx="0" cy="5" rx="14" ry="3" fill="#0E1426"/>
-        <line x1="5" y1="0" x2="55" y2="-80" stroke="#8B5A2E" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 50 -75 Q 60 -82 65 -85 Q 70 -80 60 -70 Q 55 -65 48 -68 Z" fill="#FAF3E0" stroke="#D4C9A8" stroke-width="0.8"/>
-        <path d="M 52 -75 Q 58 -78 62 -80" stroke="#D4A574" stroke-width="0.6" fill="none"/>
+    <!-- right pan -->
+    <g class="bn-pr">
+      <line x1="720" y1="88" x2="688" y2="150" stroke="#b9892e" stroke-width="2"/>
+      <line x1="720" y1="88" x2="752" y2="150" stroke="#b9892e" stroke-width="2"/>
+      <path d="M670,150 H770 L756,172 Q720,184 684,172 Z" fill="url(#br9)" stroke="#7d5f1f" stroke-width="1.2"/>
+      <ellipse cx="720" cy="150" rx="50" ry="8" fill="#caa14a"/>
+      <!-- paper stack -->
+      <g transform="translate(720,142)">
+        <rect x="-32" y="-6" width="64" height="12" rx="2" fill="url(#pp9)" stroke="#b9a87e" stroke-width="1" transform="rotate(3)"/>
+        <rect x="-30" y="-13" width="60" height="12" rx="2" fill="url(#pp9)" stroke="#b9a87e" stroke-width="1" transform="rotate(-2)"/>
+        <rect x="-28" y="-20" width="56" height="12" rx="2" fill="url(#pp9)" stroke="#b9a87e" stroke-width="1" transform="rotate(2)"/>
       </g>
-
-      <!-- Source 1: Handwritten letter -->
-      <g transform="translate(180, 70) rotate(-4)">
-        <rect x="0" y="0" width="160" height="180" fill="url(#paperGrad)" stroke="#8B7355" stroke-width="1.5"/>
-        <line x1="12" y1="22" x2="148" y2="22" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="34" x2="135" y2="34" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="46" x2="142" y2="46" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="58" x2="120" y2="58" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="70" x2="145" y2="70" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="82" x2="128" y2="82" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="94" x2="140" y2="94" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="106" x2="115" y2="106" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="118" x2="138" y2="118" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="130" x2="100" y2="130" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <path d="M 90 155 Q 100 150 110 155 T 130 158" stroke="#5C3D24" stroke-width="1.4" fill="none"/>
-        <circle cx="135" cy="155" r="14" fill="none" stroke="#8B2D26" stroke-width="1.5" opacity="0.5"/>
-        <circle cx="135" cy="155" r="9" fill="none" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-        <path d="M 128 155 L 142 155 M 135 148 L 135 162" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-      </g>
-
-      <!-- Source 2: History textbook -->
-      <g transform="translate(360, 90) rotate(3)">
-        <rect x="0" y="0" width="140" height="170" fill="url(#bookGrad)" rx="3"/>
-        <rect x="0" y="0" width="6" height="170" fill="#4A1E10"/>
-        <rect x="20" y="20" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="28" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="35" y="50" width="70" height="50" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <circle cx="70" cy="75" r="14" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <path d="M 60 75 L 80 75 M 70 65 L 70 85" stroke="#D4A574" stroke-width="1" opacity="0.7"/>
-        <rect x="20" y="115" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="123" width="80" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="150" width="60" height="2" fill="#D4A574" opacity="0.5"/>
-      </g>
-
-      <!-- Source 3: Photograph in frame -->
-      <g transform="translate(520, 105) rotate(-2)">
-        <rect x="0" y="0" width="130" height="120" fill="url(#photoFrameGrad)"/>
-        <rect x="8" y="8" width="114" height="104" fill="#3D2A1C"/>
-        <rect x="14" y="14" width="102" height="92" fill="#E8C088"/>
-        <rect x="14" y="14" width="102" height="40" fill="#A8C4D4"/>
-        <circle cx="90" cy="30" r="8" fill="#FAE5A0"/>
-        <path d="M 14 54 L 30 38 L 50 50 L 75 32 L 100 48 L 116 42 L 116 54 Z" fill="#7B5C40"/>
-        <rect x="14" y="54" width="102" height="52" fill="#9D7A50"/>
-        <ellipse cx="30" cy="78" rx="10" ry="14" fill="#5C7A4A"/>
-        <ellipse cx="90" cy="82" rx="11" ry="15" fill="#4A6238"/>
-        <path d="M 0 0 L 18 0 L 0 18 Z" fill="#8B5A2E" opacity="0.4"/>
-      </g>
-
-      <!-- Magnifying lens (floating animation) -->
-      <g transform="translate(440, 60)" style="animation: heroLensFloat 4.5s ease-in-out infinite;">
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#8B5A2E" transform="rotate(35 55 60)"/>
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#5C3D24" opacity="0.5" transform="rotate(35 55 60)"/>
-        <circle cx="40" cy="40" r="38" fill="none" stroke="#B8923E" stroke-width="6"/>
-        <circle cx="40" cy="40" r="38" fill="url(#lensGrad)"/>
-        <ellipse cx="30" cy="30" rx="14" ry="8" fill="#FFFFFF" opacity="0.35"/>
-        <path d="M 12 38 Q 18 22 30 18" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.6"/>
-      </g>
-
-      <!-- Ink sparkles (pulsing animation) -->
-      <g transform="translate(55, 105)" style="animation: heroSparkle 2.5s ease-in-out infinite;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-      <g transform="translate(675, 95)" style="animation: heroSparkle 3.2s ease-in-out infinite 1s;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-
-      <style>
-        @keyframes heroLensFloat {
-          0%, 100% { transform: translate(440px, 60px) rotate(0deg); }
-          50% { transform: translate(445px, 55px) rotate(-3deg); }
-        }
-        @keyframes heroDrift1 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(-4px) rotate(2deg); }
-        }
-        @keyframes heroDrift2 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(3px) rotate(-2deg); }
-        }
-        @keyframes heroSparkle {
-          0%, 100% { opacity: 0.4; transform: scale(1); }
-          50% { opacity: 1; transform: scale(1.4); }
-        }
-      </style>
-    </svg>
+    </g>
+  </g>
+</svg>
   </div>
 
   <div class="hero-headline-strip serif">Evidence Review: Grievances, Rights, and Perspectives</div>
@@ -2677,7 +3659,6 @@ html, body {
     <div class="info-icon">📅</div>
     <div>
       <div class="info-label">Week</div>
-      <!-- ✏️ Week comes from planning table Week column. Q1=W1-8, Q2=W9-16, Q3=W17-24, Q4=W25+ -->
       <div class="info-value">Week 23 · Q3</div>
     </div>
   </div>
@@ -2692,7 +3673,6 @@ html, body {
     <div class="info-icon" style="background:#E8DCC0;">🌿</div>
     <div>
       <div class="info-label">Virtue Lens</div>
-      <!-- ✏️ Virtue rotates per lesson per planning table. Use the lesson's row's Virtue Lens column. -->
       <div class="info-value">Honesty</div>
     </div>
   </div>
@@ -2700,27 +3680,17 @@ html, body {
     <div class="info-icon" style="background:#F0E8FF;">📋</div>
     <div>
       <div class="info-label">Standards</div>
-      <!-- ✏️ Standards from planning table. Use the lesson's row's Standards Focus column. -->
       <div class="info-value" style="font-size:12px;">SS.5.A.5.1 · SS.5.A.5.2 · SS.5.A.5.3 · SS.5.A.5.4 · SS.5.CG.1.1 · SS.5.CG.2.1 · TEKS 23(A)–(B), 25(A)</div>
     </div>
   </div>
 </div>
 
-<!-- ═══ NEWSROOM STATUS BLOCK (Grade 5 — REQUIRED ON EVERY LESSON, default collapsed) ═══
-     Tracks the Gazette's growth across the year. Equivalent to G4's HQ Status.
-     Update Issue #, Circulation, Open Desks, and Rival Watch each lesson.
-     - Issue #: increments by 1 each lesson (Vol. 1 = academic year 1).
-     - Circulation: see SKILL.md "Newsroom Status Growth Ladder" for milestones.
-     - Open Desks: chips marked open vs locked. Source Desk opens 5.01.02,
-       Map Room opens U2 (5.02.01), Editorial Board opens U5 (5.05.01).
-     - Editor-in-Chief: Ms. Avery (consistent character all year).
-     - Rival Watch: The Hasty Herald is "Active" until escalation arc later. -->
 <div class="story-block newsroom-status collapsed" id="newsroomStatusBlock">
   <div class="story-block-bar" onclick="toggleStoryBlock('newsroomStatusBlock')">
     <span class="story-block-icon">🗞️</span>
     <span class="story-block-label">Newsroom Status</span>
     <span class="story-block-summary">
-      Vol. 1 · Issue 45 · Circulation ~3,700 · <em>The editorial board convenes to weigh the unit's evidence.</em>
+      Vol. 1 · Issue 45 · Readers: about 3,700 · <em>The editorial board convenes to weigh the unit's evidence.</em>
     </span>
     <span class="story-block-toggle">▼</span>
   </div>
@@ -2732,7 +3702,7 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Circulation</span>
+      <span class="ns-row-label">Readers</span>
       <span class="ns-row-value">
         <span class="circulation-meter">
           <span class="circulation-number">~3,700</span>
@@ -2744,8 +3714,6 @@ html, body {
     <div class="ns-row">
       <span class="ns-row-label">Open Desks</span>
       <span class="ns-row-value">
-        <!-- ✏️ Mark each desk as open (regular .desk-chip) or .desk-chip.locked.
-             Add "opens X.XX.XX" hint to locked desks for student anticipation. -->
         <span class="desk-chip">🗞️ Front Page Desk</span>
         <span class="desk-chip">🔍 Source Desk</span>
         <span class="desk-chip">🗺️ Map Room</span>
@@ -2759,20 +3727,15 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Rival Watch</span>
+      <span class="ns-row-label">Rival paper</span>
       <span class="ns-row-value">
-        <span class="threat-meter">📢 The Hasty Herald · Aggressive</span>
+        <span class="threat-meter">📢 The Hasty Herald · pushy</span>
         <span style="margin-left:8px;font-family:'Crimson Text',serif;font-size:14px;color:var(--ink-soft);font-style:italic;">— prints fast, checks little.</span>
       </span>
     </div>
   </div>
 </div>
 
-<!-- ═══ LAST EDITION BLOCK (Grade 5 — REQUIRED on every lesson EXCEPT year opener 5.01.01) ═══
-     ✏️ DELETE this entire block on lesson 5.01.01 ONLY.
-     ✏️ ON EVERY OTHER LESSON: keep this block and fill in the callback.
-     Story callback to the prior lesson. Default collapsed. Quote the prior
-     lesson's Archive Line when possible to stitch lessons together. -->
 <div class="story-block last-edition collapsed" id="lastEditionBlock">
   <div class="story-block-bar" onclick="toggleStoryBlock('lastEditionBlock')">
     <span class="story-block-icon">⏪</span>
@@ -2793,24 +3756,17 @@ html, body {
 <div class="intro-section" id="introSection">
   <div class="intro-collapsed-bar" onclick="toggleIntro()">
     <div class="intro-collapsed-icon">🗞️</div>
-    <div class="intro-collapsed-text">Today's Dispatch &amp; Beat</div>
+    <div class="intro-collapsed-text">Today's Dispatch &amp; Question</div>
     <div class="intro-collapsed-toggle">▼ Open</div>
   </div>
 
   <!-- The Dispatch (Tab 1 opener — every lesson) -->
   <div class="dispatch-card">
     <div class="dispatch-header">
-      <!-- ✏️ Dispatch label includes lesson code -->
       <span class="dispatch-label">▶ Dispatch · 5.09.01</span>
       <span class="dispatch-stamp">From the Editor's Desk</span>
     </div>
     <div class="dispatch-body">
-      <!-- ✏️ DISPATCH BODY — Use the planning table's Dispatch / Callback Prompt column.
-           Pattern: 2-3 short paragraphs.
-           Paragraph 1: callback to prior lesson (skip on 5.01.01).
-           Paragraph 2: today's file arrives at the [Desk]. Mention The Hasty Herald
-           has already rushed its own version into print.
-           Keep tone warm, fifth-grade reading level, evidence-first stance. -->
       <p>Last issue, the Gazette examined <em>Patriot or Loyalist Evidence Response</em> and proved that both sides of the independence debate had real arguments. Today, a new file marked <em>5.09.01 — Evidence Review: Grievances, Rights, and Perspectives</em> arrives on the Editorial Board. The Herald has already rushed to print a claim that the evidence is simple. The Gazette's editorial board will weigh it honestly.</p>
     </div>
   </div>
@@ -2821,14 +3777,11 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">📝</div>
         <div>
-          <div class="intro-card-head-label">Today's Beat</div>
+          <div class="intro-card-head-label">Today's Question</div>
           <div class="intro-card-head-title">Junior Editor's Question</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S BEAT — One open-ended question that frames the day's investigation.
-             5th-grade reading level. Connected to the lesson's content AND to the
-             Hasty Herald's incomplete claim. -->
         <p>Is the case for colonial separation as simple as 'Britain was wrong and the colonists were right' — or does the full evidence tell a more complicated story?</p>
       </div>
     </div>
@@ -2837,16 +3790,14 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">🎯</div>
         <div>
-          <div class="intro-card-head-label">Today's Coverage</div>
+          <div class="intro-card-head-label">Today's Goals</div>
           <div class="intro-card-head-title">What You'll Learn</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S COVERAGE — 2-3 student-facing objectives. Concrete verbs.
-             Aligned to standards in the info strip. -->
-        <div class="obj-line"><span class="obj-icon">▸</span> Review and synthesize evidence about grievances, rights, and perspectives from across the unit.</div>
-        <div class="obj-line"><span class="obj-icon">▸</span> Evaluate the Herald's claim that the evidence for separation is simple.</div>
-        <div class="obj-line"><span class="obj-icon">▸</span> Write an Editorial Board Recommendation supported by evidence from multiple lessons.</div>
+        <div class="obj-line"><span class="obj-icon">▸</span> Pull together the evidence about grievances, rights, and perspectives from across the unit.</div>
+        <div class="obj-line"><span class="obj-icon">▸</span> Test the Herald's claim that the evidence for separation is simple.</div>
+        <div class="obj-line"><span class="obj-icon">▸</span> Write an Editorial Board Recommendation — what you advise the paper to do — backed by evidence from several lessons.</div>
       </div>
     </div>
   </div>
@@ -2874,7 +3825,6 @@ html, body {
      ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel active" id="panel-dispatch">
 
-  <!-- ✏️ WELCOME VIDEO PLACEHOLDER -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-09-01-welcome -->
@@ -2893,24 +3843,19 @@ html, body {
     <div class="todays-path-title">🗺️ Today's Path</div>
     <div class="todays-path-steps">
       <!-- 📍 Review the evidence &amp; spotlight honesty — usually "Read the Hasty Herald's claim" or similar opening -->
-      <span class="todays-path-step"><span class="todays-path-step-num">1</span>✏️ Step 1</span>
+      <span class="todays-path-step"><span class="todays-path-step-num">1</span>🗳️ Lock your verdict on the Herald's claim</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 2 — varies by desk: "Work the Front Page Desk" / "Study the source" / "Read the map" / "Hear the perspectives" -->
       <span class="todays-path-step"><span class="todays-path-step-num">2</span>⚖️ Weigh the evidence at the Editorial Board</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 3 — varies by assignment type: "Publish your Front Page Brief" / "Print the Correction" / "File your Map Note" / "Send your Recommendation" -->
       <span class="todays-path-step"><span class="todays-path-step-num">3</span>📰 Publish your Editorial Board Recommendation</span>
     </div>
   </div>
 
   <!-- VIRTUE LENS — connects today's virtue to honest editorial practice -->
   <div class="virtue-lens">
-    <!-- ✏️ Replace "Honesty" with today's virtue from planning table (capitalized). -->
     <div class="virtue-lens-label">★ Editor's Lens · Honesty ★</div>
     <div class="virtue-lens-text">
-      <!-- ✏️ 1-2 sentences connecting the virtue to careful journalism / careful history.
-           Pattern: "A [virtue] editor [does what]... it's tempting to [shortcut], but [virtue] means [careful action]." -->
-      <strong>An honest editor weighs all the evidence before making a recommendation — even when a simple answer would be easier to print.</strong> Today, honesty means acknowledging both the strength and the complexity of the evidence.
+      <strong>An honest editor weighs all the evidence before making a recommendation, even when a simple answer would be easier to print.</strong> Today, honesty means admitting that the evidence is both strong and complicated.
     </div>
   </div>
 
@@ -2920,19 +3865,13 @@ html, body {
     <div class="herald-clipping">
       <div class="herald-masthead">The Hasty Herald</div>
       <div class="herald-tagline">Today's News · Yesterday · Maybe</div>
-      <!-- ✏️ HERALD HEADLINE — a snappy headline-style version of the Herald's claim.
-           Should sound exaggerated, certain, or oversimplified. -->
       <div class="herald-headline">Simple Answer: Britain Wrong!</div>
-      <!-- ✏️ HERALD CLAIM — EXACT quote from planning table's Hasty Herald Claim column.
-           Will be wrapped in quotation marks automatically by CSS. -->
       <p class="herald-claim">The evidence for separation is simple: Britain was wrong and the colonies were right.</p>
       <div class="herald-byline">— Filed by The Herald, minutes ago</div>
       <div class="herald-stamp">Rushed to Print!</div>
     </div>
     <div class="herald-task">
-      <!-- ✏️ TASK PROMPT — invite the student to figure out what's wrong with the claim.
-           Keep it short. Reference "junior editor" and the day's investigation. -->
-      <strong>Your job, junior editor:</strong> Today you'll review the evidence from across the unit at the Editorial Board — and show the Herald that the evidence is strong but not simple.
+      <strong>Your job, junior editor:</strong> Today you'll weigh the evidence from across the unit at the Editorial Board, and show the Herald that the evidence is strong but not simple.
     </div>
   </div>
 
@@ -2940,10 +3879,7 @@ html, body {
   <div class="role-callout">
     <div class="role-icon">✒️</div>
     <div class="role-text">
-      <!-- ✏️ ROLE TEXT — name the specific desk and what the team's been asked to do today.
-           Pattern: "You are a Junior Editor on the [Desk Name] at The Republic Gazette.
-           The Editor-in-Chief has asked the team to [verb] [today's topic]." -->
-      <strong>Your role today:</strong> You are a <strong>Junior Editor</strong> on the <strong>Editorial Board</strong> at The Republic Gazette. The Editor-in-Chief has asked the team to weigh the evidence about grievances, rights, and perspectives from across the unit — and publish an Editorial Board Recommendation that honestly represents what the evidence shows.
+      <strong>Your role today:</strong> You are a <strong>Junior Editor</strong> on the <strong>Editorial Board</strong> — the editors who decide what the paper will say. The team weighs the evidence about grievances, rights, and perspectives from across the unit, then publishes an Editorial Board Recommendation that honestly shows what the evidence says.
     </div>
   </div>
 
@@ -2954,19 +3890,11 @@ html, body {
       <span class="editors-desk-from">— from Ms. Avery, Editor-in-Chief</span>
     </div>
     <div class="editors-desk-body">
-      <!-- ✏️ Virtue tag matches the lesson's virtue from planning table. -->
       <span class="editors-desk-virtue-tag">Honesty</span>
       <div class="editors-desk-question">
-        <!-- ✏️ SOCRATIC QUESTION — pulled from planning table's Editor's Desk Prompt column,
-             specifically the "Socratic focus:" line embedded in it.
-             Examples: "Which event changed what came next — and how do we know?"
-                       "What does this source say, what can we infer, what must we still question?"
-                       "What does this map show, and what choice or pattern does it help us explain?" -->
-        "What does this source say, what can we infer, and what must we still question? Consider more than one perspective before forming your claim."
+        "What does the evidence say, what can we work out from it, and what must we still question? Weigh more than one perspective before you make your claim."
       </div>
       <div class="editors-desk-prompt">
-        <!-- ✏️ FOLLOW-UP — 1-2 sentences explaining how an editor practicing the day's virtue
-             should approach the question. Use phrases from planning table verbatim where helpful. -->
         Keep this question on your desk as you investigate. An honest editor doesn't pick the easy answer — they pick the one the evidence actually supports.
       </div>
     </div>
@@ -2977,18 +3905,8 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 2 — 🔍 THE DESK
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ DESK VARIANT — choose ONE based on the planning table's Planning Routine:
-       • Enter the Scene             → use `desk-header front-page`     (gold accent)
-       • Source Study                → use `desk-header source-desk`     (blue accent)
-       • Map Quest                   → use `desk-header map-room`        (green accent)
-       • Socratic Seminar + Notebook → use `desk-header editorial-board` (wood accent)
-     The desk identity in the header text changes accordingly. -->
 <div class="tab-panel" id="panel-desk">
 
-  <!-- ✏️ EXPLORE VIDEO PLACEHOLDER -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-09-01-explore-explainer -->
@@ -3002,19 +3920,11 @@ html, body {
   </div>
 </div>
 
-  <!-- DESK HEADER — ✏️ swap variant class + icon + title to match today's desk -->
   <div class="desk-header editorial-board">
-    <!-- ✏️ Icon options by desk: 🗞️ front-page · 🔍 source-desk · 🗺️ map-room · ⚖️ editorial-board -->
     <div class="desk-icon-wrap">⚖️</div>
     <div class="desk-meta">
-      <div class="desk-label">Today's Workstation</div>
-      <!-- ✏️ Title options: Front Page Desk · Source Desk · Map Room · Editorial Board -->
+      <div class="desk-label">Today's Desk</div>
       <div class="desk-title">Editorial Board</div>
-      <!-- ✏️ Subtitle reflects what the desk does:
-           Front Page Desk: "Where junior editors gather the facts and write the brief."
-           Source Desk:     "Where one source is examined for what it says — and leaves out."
-           Map Room:        "Where map evidence helps explain patterns and choices."
-           Editorial Board: "Where the team weighs perspectives before recommending." -->
       <div class="desk-subtitle">Where editors weigh the evidence and write the recommendation.</div>
     </div>
   </div>
@@ -3042,19 +3952,19 @@ html, body {
     <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:16px 0;">
       <div style="background:var(--surface); border:1px solid var(--border-soft); border-radius:10px; padding:14px; border-left:4px solid #8B2D26;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; font-size:14px; color:#8B2D26; margin-bottom:4px;">Grievances Against Britain</div>
-        <p style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; margin:0;">The colonists listed specific complaints: taxation without representation, quartering of soldiers, restriction of trade, and denial of trial by jury. Parliament passed laws the colonists had no voice in — and the King refused their petitions for change.</p>
+        <p style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; margin:0;">The colonists listed real grievances (serious complaints): taxes they had no vote on, being forced to house soldiers (quartering), limits on their trade, and being denied a fair trial by jury. Parliament — Britain's lawmaking body — passed laws the colonists had no voice in, and the King refused their petitions (formal written requests) for change.</p>
       </div>
       <div style="background:var(--surface); border:1px solid var(--border-soft); border-radius:10px; padding:14px; border-left:4px solid #2E6B4A;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; font-size:14px; color:#2E6B4A; margin-bottom:4px;">Rights and Ideas</div>
-        <p style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; margin:0;">The Declaration of Independence argued that people have unalienable rights — life, liberty, and the pursuit of happiness — and that government exists to protect those rights. When it fails, the people have the right to change it. These were Enlightenment ideas put into practice.</p>
+        <p style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; margin:0;">The Declaration of Independence argued that people have unalienable rights — rights that can't be taken away, like life, liberty, and the pursuit of happiness — and that a government's job is to protect them. A government has power only because the people agree to it (consent of the governed), so when it fails, the people can change it. These were Enlightenment ideas — ideas of that era about rights and fair government — put into practice.</p>
       </div>
       <div style="background:var(--surface); border:1px solid var(--border-soft); border-radius:10px; padding:14px; border-left:4px solid #4A6FB5;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; font-size:14px; color:#4A6FB5; margin-bottom:4px;">Multiple Perspectives</div>
-        <p style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; margin:0;">Not everyone agreed. Patriots argued for independence; Loyalists argued for reform within the British system. Women, enslaved people, and Native Americans had perspectives that were often excluded from the debate — even though they were directly affected by its outcome.</p>
+        <p style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; margin:0;">Not everyone agreed. Patriots argued for independence; Loyalists argued for reform (fixing problems from inside) within the British system. Women, enslaved people, and Native Americans had perspectives — points of view — that were often excluded (left out) from the debate, even though they were directly affected by how it turned out.</p>
       </div>
       <div style="background:var(--surface); border:1px solid var(--border-soft); border-radius:10px; padding:14px; border-left:4px solid #7A8398;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; font-size:14px; color:#7A8398; margin-bottom:4px;">Political Participation</div>
-        <p style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; margin:0;">In the founding era, only about 6% of the population could vote. The ideals of liberty and equality were not applied equally. Over time, Americans expanded participation through amendments and laws — but the gap between ideals and reality was real from the start.</p>
+        <p style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; margin:0;">In the founding era, only about 6 in 100 people could vote. The ideals of liberty and equality were not applied to everyone. Over time, Americans widened who could take part through amendments (official changes to the Constitution) and new laws — but the gap between the ideals and real life was there from the start.</p>
       </div>
     </div>
 
@@ -3118,15 +4028,23 @@ html, body {
 
 
   <div class="tab-next-btn-wrap">
+  <div class="content-section word-desk">
+    <h2>🔤 The Word Desk: <em>pend / pens</em> means &ldquo;weigh&rdquo; or &ldquo;hang&rdquo;</h2>
+    <p>Many English words come from the Latin <em>pendere</em>, &ldquo;to weigh&rdquo; or &ldquo;to hang.&rdquo; You can spot it as <strong>pend</strong> or <strong>pens</strong>.</p>
+    <ul>
+      <li><strong>pending</strong> (pend + ing): still hanging, not decided yet</li>
+      <li><strong>suspend</strong> (sus + pend): to hang something below</li>
+      <li><strong>pensive</strong> (pens + ive): weighing your thoughts, thinking carefully</li>
+    </ul>
+    <p><strong>Discovery:</strong> Long ago, to weigh something you hung it from a balance. That is why to <em>ponder</em> an idea &mdash; from the same root &mdash; means to weigh it in your mind.</p>
+    <p><em>Try it: use the word <strong>pending</strong> in a sentence about today&rsquo;s lesson.</em></p>
+  </div>
+
     <button class="tab-next-btn" onclick="switchTab('factcheck')">Continue to ✏️ Fact-Check →</button>
   </div>
 </div>
 
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 3 — ✏️ FACT-CHECK
-     "Before the Gazette goes to print, fact-check the claims"
-     ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel" id="panel-factcheck">
 
   <div class="factcheck-intro">
@@ -3135,14 +4053,6 @@ html, body {
     <div class="factcheck-intro-sub">Check each claim carefully. An honest paper publishes only what holds up.</div>
   </div>
 
-  <!-- ═══ 3 MULTIPLE-CHOICE QUESTIONS ═══
-       ✏️ Question structure: each MC has 3 options, exactly ONE correct.
-       Mark correctness with the second parameter of checkAnswer(qId, this, true|false).
-       Question types to vary:
-       Q1 — identification/categorization (apply definitions)
-       Q2 — application to a new example
-       Q3 — editor's-judgment question (often "what would an honest editor do?")
-  -->
 
   <!-- QUESTION 1 -->
   <div class="factcheck-q" id="fc-q1">
@@ -3153,15 +4063,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>The evidence is simple — Britain was wrong about everything and the colonies were right about everything.</span>
+        <span>The evidence is simple — Britain was wrong and the colonies were right about everything.</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
         <span class="factcheck-option-letter">B</span>
-        <span>The evidence is strong but complex — the colonists had real grievances and powerful ideas, but the debate involved multiple perspectives and the ideals were not applied to everyone.</span>
+        <span>The evidence is strong but complex — real grievances, but also real disagreement.</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>The evidence is weak — the colonists had no real complaints against Britain.</span>
+        <span>The evidence is weak — the colonists had no real complaints against Britain at all.</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q1"></div>
@@ -3174,13 +4084,13 @@ html, body {
       <span class="factcheck-q-text">Why is it important for an editorial board to consider multiple perspectives?</span>
     </div>
     <div class="factcheck-options">
-      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
-        <span class="factcheck-option-letter">A</span>
-        <span>Because it makes the article longer and more impressive.</span>
-      </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
+        <span class="factcheck-option-letter">A</span>
+        <span>Because honest reporting admits people disagreed, and some were left out.</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">B</span>
-        <span>Because honest reporting requires acknowledging that reasonable people disagreed, and that some voices were excluded from the debate entirely.</span>
+        <span>Because it makes the article longer and far more impressive to readers.</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">C</span>
@@ -3199,15 +4109,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>Only the Patriot perspective, because they won.</span>
-      </div>
-      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
-        <span class="factcheck-option-letter">B</span>
-        <span>Evidence from multiple lessons — grievances, rights, perspectives, and participation — with an honest acknowledgment of what the evidence shows and what it complicates.</span>
+        <span>Only the Patriot point of view, because the Patriots won the war and the winners always write the history books.</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
-        <span class="factcheck-option-letter">C</span>
+        <span class="factcheck-option-letter">B</span>
         <span>Only the Herald's simple version, because readers prefer easy answers.</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
+        <span class="factcheck-option-letter">C</span>
+        <span>Evidence from several lessons — grievances, rights, perspectives, participation — with an honest note on what it complicates.</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q3"></div>
@@ -3219,7 +4129,6 @@ html, body {
     <div class="factcheck-score-meta" id="factcheckScoreMeta"></div>
   </div>
 
-  <!-- ✏️ CONDITIONAL VIDEOS -->
   <div id="quizPerfectVideo" style="display:none;">
     <div class="video-placeholder">
       <span class="video-placeholder-icon">🎉</span>
@@ -3241,21 +4150,8 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 4 — 📰 GO TO PRESS
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ ASSIGNMENT ARTIFACT — choose ONE based on the planning table's routine:
-       • Enter the Scene    → Front Page Brief        (mini-masthead + headline + brief body)
-       • Source Study       → Gazette Correction      (mini-masthead + "CORRECTION NOTICE" + struck-through Herald wording + corrected text)
-       • Map Quest          → Gazette Map Note        (mini-masthead + "MAP NOTE" + map evidence callouts)
-       • Socratic Seminar   → Editorial Board Rec.    (mini-masthead + "EDITORIAL BOARD RECOMMENDATION" + perspectives + final rec)
-     The template below shows the Front Page Brief variant. Adapt the label and body
-     guidance per the routine. The structural shell (mini-masthead, headline input,
-     editable byline, body area, Archive Line, gathered answers, checklist, certificate)
-     is identical across all four. -->
 <div class="tab-panel" id="panel-press">
 
-  <!-- ✏️ ASSIGNMENT EXPLAINER VIDEO -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-09-01-assignment-explainer -->
@@ -3276,8 +4172,6 @@ html, body {
       <div class="gazette-masthead-mini">
         <div class="gazette-masthead-mini-flags">
           <span>Vol. 1 · Issue 45</span>
-          <!-- ✏️ Label varies by assignment type:
-               "Front Page Brief" / "Gazette Correction" / "Map Note" / "Editorial Board" -->
           <span>Editorial Board Recommendation</span>
         </div>
         <div class="gazette-masthead-mini-title">The Republic Gazette</div>
@@ -3285,16 +4179,12 @@ html, body {
       </div>
 
       <div class="gazette-article-area">
-        <!-- ✏️ Article label — match the artifact type -->
         <div class="gazette-article-label">★ Editorial Board Recommendation — Junior Editor's Submission ★</div>
 
         <input class="gazette-headline-input" id="brief-headline" data-label="Headline" placeholder="Write your headline here..." />
         <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="Type your name" /></div>
 
         <div class="gazette-body-guidance">
-          <!-- ✏️ Guidance content varies by assignment type. Use the planning table's
-               "Gazette Assignment Prompt" column for the exact wording.
-               General pattern: 3-part structure with numbered items. -->
           <strong>What goes in a Editorial Board Recommendation:</strong>
           <span>(1) A clear claim about what the evidence from the unit shows. (2) At least two pieces of evidence from different lessons. (3) One acknowledged perspective that complicates the simple version.</span>
         </div>
@@ -3310,9 +4200,6 @@ html, body {
     <div class="archive-line-label">★ For the Archive ★</div>
     <div class="archive-line-title">Today's Archive Line</div>
     <div class="archive-line-desc">
-      <!-- ✏️ Use planning table's Archive Line Prompt column. Pattern is consistent:
-           "Some sentences are too important to lose. In one careful sentence,
-           write what future citizens should remember about [today's topic]." -->
       Some sentences are too important to lose. In one careful sentence, write what <strong>future citizens</strong> should remember about evidence review: grievances, rights, and perspectives.
     </div>
     <textarea class="archive-line-input" id="archive-line" data-label="Archive Line" placeholder="Future citizens should remember..."></textarea>
@@ -3341,8 +4228,6 @@ html, body {
   <!-- TURN-IN CHECKLIST — above Next Issue. Certificate unlocks when ALL checked. -->
   <div class="checklist-card">
     <h3>✓ Before You Submit</h3>
-    <!-- ✏️ 5-6 checklist items. Adjust to match the lesson's actual deliverables.
-         Recommended pattern: Notebook → Fact-Check → Headline+Brief → Byline → Archive Line → Copy/Download -->
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Answered all 3 questions in the Editor's Notebook</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Completed the Fact-Check questions</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Wrote a headline and Editorial Board Recommendation</span></div>
@@ -3357,32 +4242,21 @@ html, body {
   <!-- CERTIFICATE — locked by default. Reveals + fires confetti when checklist complete. -->
   <div class="cert-card locked" id="certCard">
     <div class="cert-label">★ The Republic Gazette Certifies ★</div>
-    <!-- ✏️ Certificate headline can vary per lesson:
-         General: "Issue ✏️ Published"
-         Synthesis lessons: "Special Edition Published"
-         Unit closers: "Volume ✏️ Issue ✏️ — Closed and Archived" -->
     <div class="cert-headline">Issue 45 Published</div>
     <div class="cert-message">
-      <!-- ✏️ 2-sentence celebration. Reference the day's accomplishment and tie back to virtue/the Herald. -->
       <strong>Well done, Junior Editor.</strong> Today you weighed the unit's evidence with honesty — showing that the Road to Revolution is a strong but complex story that deserves more than a simple headline.
     </div>
   </div>
 
   <!-- NEXT ISSUE TEASER — points at the next lesson with a hook -->
   <div class="next-issue-teaser">
-    <!-- ✏️ Label includes the next lesson code. -->
     <div class="next-issue-label">★ In the Next Issue (5.09.02) ★</div>
-    <!-- ✏️ Title is the next lesson's exact title from the planning table. -->
     <div class="next-issue-title">Council Chamber: Should the Colonies Separate?</div>
     <div class="next-issue-tease">
-      <!-- ✏️ Pull from planning table's Next-Issue Cliffhanger column.
-           Pattern: name the desk where the dispatch will arrive, mention the Herald has
-           already rushed to print a related claim. -->
       The editor locks today's notes in the archive, but a new dispatch titled <em>Council Chamber: Should the Colonies Separate?</em> arrives at the <em>Editorial Board</em> — and <strong>The Hasty Herald has already rushed to print</strong> a claim that anger is enough reason to break away. Editors, sharpen your pencils.
     </div>
   </div>
 
-  <!-- ✏️ CLOSING VIDEO -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-09-01-closing -->
@@ -3657,7 +4531,7 @@ function checklistCheck() {
   } else {
     cert.classList.add('locked');
     cert.classList.remove('unlocked');
-    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 1 and certify the edition. (' + checked + ' of ' + rows.length + ')';
+    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 45 and certify the edition. (' + checked + ' of ' + rows.length + ')';
     hint.style.borderLeftColor = 'var(--gazette-gold)';
     hint.style.background = 'var(--paper-cream)';
     confettiFired = false; // allow re-fire if user unchecks and re-completes
@@ -4014,5 +4888,6 @@ window.addEventListener('load',function(){run();setTimeout(run,800);setTimeout(r
 })();
 </script>
 <!-- /OAO-STD-TIPS -->
+<script src="assets/sparkle/rg-sparkle.js" defer></script>
 </body>
 </html>
