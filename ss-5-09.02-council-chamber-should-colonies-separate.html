@@ -2258,6 +2258,1045 @@ html, body {
 </style>
 <!-- OAO-VIDEO-HIDE v1: empty video slots stay hidden; the manifest loader reveals a slot only when a ready video is placed in it -->
 <style>.video-ratio:not(.has-video){display:none !important;}</style>
+<link rel="stylesheet" href="assets/sparkle/rg-sparkle.css">
+<script type="application/json" id="rg-data">
+{
+ "lesson": "5.09.02",
+ "title": "Council Chamber: Should the Colonies Separate?",
+ "issue": 46,
+ "quiet": false,
+ "minWords": 25,
+ "keepCase": false,
+ "pWho": "voice",
+ "place": "the Editorial Board at The Republic Gazette",
+ "drawerSub": "<b>Evidence<\/b> is a detail that helps prove an idea. Today you are deciding one question: <i>Was anger at Britain enough reason for the colonies to separate — or does a strong claim for independence need more than frustration to stand on?<\/i> Use the 🖍 highlighter to save a delegate's reason or cost from the chamber, and lines from the reading. Your own notes land here too. On Go to Press, pick at least two and say what each proves.",
+ "connector": "Last issue: the board showed the case for separation was strong but not simple. Today: hear every voice in the chamber, then make your own honest recommendation.",
+ "storySoFar": "You’re a Junior Editor at The Republic Gazette, a paper that checks before it prints. The Hasty Herald prints fast and checks little.",
+ "stages": [
+  {
+   "tab": "dispatch",
+   "t": "Make your gut call",
+   "k": "The Dispatch",
+   "why": "Read the Herald’s claim and make your first gut call."
+  },
+  {
+   "tab": "desk",
+   "t": "Hear every voice",
+   "k": "The Desk",
+   "why": "Hear each delegate’s reason and cost in the council chamber."
+  },
+  {
+   "tab": "factcheck",
+   "t": "Fact-check the claims",
+   "k": "Fact-Check",
+   "why": "Check three claims, then a harder one."
+  },
+  {
+   "tab": "press",
+   "t": "Write your recommendation",
+   "k": "Go to Press",
+   "why": "Plan, then write your Editorial Board Recommendation."
+  }
+ ],
+ "lens": "A persevering editor stays with the evidence until the recommendation is honest and complete — not just until the first strong feeling.",
+ "recordFoot": "(The delegates and the Herald’s bulletin were written for this lesson, from facts the unit taught. The Olive Branch Petition of 1775 and the Continental Congress’s vote in July 1776 are real events.)",
+ "texts": {
+  "hello": "Good morning, Junior Editor. It’s Ms. Avery.",
+  "toast": "A bulletin from the Herald just came in. Tap my picture at the top.",
+  "opening": [
+   {
+    "t": "The Herald says anger is reason enough to break away. Read its claim on tab 1."
+   },
+   {
+    "t": "Then make your gut call at the chamber doors — we’ll come back to it.",
+    "choice": "start"
+   }
+  ],
+  "choices": {
+   "start": {
+    "scene": "open",
+    "list": [
+     {
+      "t": "Is anger really enough?",
+      "reply": "That’s the Herald’s shortcut. Hear the chamber first."
+     },
+     {
+      "t": "I’m ready.",
+      "end": true,
+      "reply": "Good. Make your gut call, then listen."
+     }
+    ]
+   },
+   "evnudge1": {
+    "scene": "desk",
+    "list": [
+     {
+      "t": "Show me where.",
+      "reply": "Highlight a delegate’s reason in the chamber.",
+      "go": {
+       "tab": "desk",
+       "sel": "#rg-bs-sun"
+      }
+     },
+     {
+      "t": "I’ve got it.",
+      "end": true,
+      "reply": "Good."
+     }
+    ]
+   },
+   "evnudge2": {
+    "scene": "desk",
+    "list": [
+     {
+      "t": "Show me a cost.",
+      "reply": "Highlight the cost a delegate names — both sides had one.",
+      "go": {
+       "tab": "desk",
+       "sel": "#rg-bs-sun"
+      }
+     },
+     {
+      "t": "I’m okay.",
+      "end": true,
+      "reply": "All right."
+     }
+    ]
+   }
+  },
+  "beats": {
+   "spyLocked": [
+    {
+     "t": "Locked. Now go to the Desk tab (tab 2).",
+     "scene": "dispatch"
+    }
+   ],
+   "sunDone": [
+    {
+     "t": "Every voice heard — reasons and costs on all sides. Next: the Fact-Check tab (tab 3).",
+     "scene": "desk"
+    }
+   ],
+   "quizDone": [
+    {
+     "t": "Claims checked. Now go to the Go to Press tab (tab 4). Plan your page first, then write.",
+     "scene": "factcheck"
+    }
+   ],
+   "published": [
+    {
+     "t": "Printed! Issue 46 is in the Morgue.",
+     "scene": "press"
+    }
+   ],
+   "cantTell": [
+    {
+     "t": "Unsure after hearing every side is an honest place to start.",
+     "scene": "desk",
+     "quiet": true
+    }
+   ],
+   "revisePrompt": [
+    {
+     "t": "I circled one big word. Can you prove it?",
+     "scene": "press",
+     "quiet": true
+    }
+   ]
+  }
+ },
+ "scene1": {
+  "type": "door",
+  "title": "Your gut call at the chamber doors",
+  "when": "The council chamber, 1776",
+  "cardFrom": "Your first call — we’ll revisit it",
+  "lines": [
+   "Before you hear a single delegate, the chamber asks for your gut call. You can change it later."
+  ],
+  "knockT": "Step up to the doors",
+  "openedT": "The chamber is open",
+  "todoT": "Tap Step up to the doors.",
+  "q": "Your gut call, before the evidence — should the colonies separate?",
+  "opts": [
+   {
+    "t": "Separate now",
+    "out": "Acting on a strong feeling alone can lead to a choice you can’t take back."
+   },
+   {
+    "t": "Stay and reform first",
+    "out": "Waiting too long can let real wrongs go unanswered."
+   },
+   {
+    "t": "Not sure — I’ll weigh it first",
+    "out": "Weighing the evidence before you decide is exactly what a careful editor does."
+   }
+  ],
+  "outsT": "Every call has a cost:",
+  "close": "Keep your gut call. After you hear every delegate, you’ll see if the evidence moved you.",
+  "sealed": "Your delegates will bring this back up at the end.",
+  "job": {
+   "why": "Noticing your first feeling helps you tell it apart from the evidence later.",
+   "do": "1. Read the Herald’s claim. 2. Tap Step up to the doors. 3. Pick your gut call. 4. Lock it.",
+   "use": "The chamber reopens your gut call after you’ve heard every voice.",
+   "words": [
+    [
+     "deliberate",
+     "to talk it through carefully before deciding"
+    ]
+   ]
+  }
+ },
+ "explore": {
+  "reading": {
+   "type": "street",
+   "title": "The council chamber: hear every voice",
+   "signs": [
+    {
+     "k": "sep",
+     "t": "For separating",
+     "icon": "🔥"
+    },
+    {
+     "k": "stay",
+     "t": "Stay & reform",
+     "icon": "🤝"
+    },
+    {
+     "k": "wait",
+     "t": "Weigh it first",
+     "icon": "⏳"
+    },
+    {
+     "k": "left",
+     "t": "Left out of the vote",
+     "icon": "🚫"
+    }
+   ],
+   "rowL": "The delegates in the chamber",
+   "pickT": "Tap a seat to hear who speaks there.",
+   "askT": "What label fits this voice?",
+   "noSignT": "No label yet",
+   "reasonL": "Their reason",
+   "costL": "The cost they name",
+   "sayL": "Note",
+   "nextT": "Next voice →",
+   "people": [
+    {
+     "id": "soldier",
+     "icon": "⚔️",
+     "who": "A Continental soldier",
+     "short": "The soldier",
+     "where": "Massachusetts",
+     "yr": "1776",
+     "reason": "Britain taxed us with no vote and refused our petitions. We tried peace first — separation is the last door left.",
+     "cost": "War means people my age die, and homes burn.",
+     "ok": [
+      "sep"
+     ],
+     "no": "Listen again — this soldier wants to break away. That’s the “for separating” label.",
+     "say": "A Patriot voice — and honest about the price."
+    },
+    {
+     "id": "merchant",
+     "icon": "⚖️",
+     "who": "A cautious merchant",
+     "short": "The merchant",
+     "where": "New York",
+     "yr": "1776",
+     "reason": "Britain’s navy guards our trade and keeps order. Reform — fixing the system from inside — might still work.",
+     "cost": "If we break away and lose, we lose everything — and at the time, many thought we would lose.",
+     "ok": [
+      "stay",
+      "wait"
+     ],
+     "no": "Read again — she’s urging caution, not separation.",
+     "say": "Caution, not cowardice. The outcome was not guaranteed."
+    },
+    {
+     "id": "loyalist",
+     "icon": "🏡",
+     "who": "A Loyalist farmer",
+     "short": "The farmer",
+     "where": "the Carolinas",
+     "yr": "1776",
+     "reason": "I’m loyal to the King. A Loyalist is a colonist who wants to stay British, and I trust Britain more than an untested new government.",
+     "cost": "If the colonies separate, families like mine may be driven from their homes.",
+     "ok": [
+      "stay"
+     ],
+     "no": "He wants to stay British — that’s the “Stay & reform” label.",
+     "say": "Tens of thousands of Loyalists were later forced into exile. A real person, a real cost."
+    },
+    {
+     "id": "printer",
+     "icon": "🗞️",
+     "who": "A printer who raises funds",
+     "short": "The printer",
+     "where": "Philadelphia",
+     "yr": "1776",
+     "reason": "This isn’t a few hotheads. A wide coalition — a group who join for one goal — already backs the cause: soldiers, printers, and women raising money.",
+     "cost": "Paying for a war is costly, and a printer who prints the call could be punished for it.",
+     "ok": [
+      "sep"
+     ],
+     "no": "This voice is for separation — the “for separating” label.",
+     "say": "The cause was bigger than a crowd — but still a gamble."
+    },
+    {
+     "id": "excluded",
+     "icon": "🚫",
+     "who": "An enslaved man at the edge of the room",
+     "short": "Left out",
+     "where": "Virginia",
+     "yr": "1776",
+     "reason": "The paper says “all are created equal.” I am standing right here — and no one will let me vote on it.",
+     "cost": "A new nation that still keeps me enslaved. The promise is not mine yet.",
+     "ok": [
+      "left"
+     ],
+     "no": "He isn’t for either side — he is shut out of the vote entirely.",
+     "say": "Liberty was not extended to all. Honest history holds this steadily."
+    },
+    {
+     "id": "delegate",
+     "icon": "🏛️",
+     "who": "A delegate at the Congress",
+     "short": "The delegate",
+     "where": "the Continental Congress",
+     "yr": "1776",
+     "reason": "Good people here disagree. I won’t decide on anger — I’ll weigh the evidence, then vote.",
+     "cost": "Weighing takes time, and a rushed vote could be wrong either way.",
+     "ok": [
+      "wait"
+     ],
+     "no": "She isn’t taking a side yet — she wants to weigh it first.",
+     "say": "This is civil discourse: disagreeing respectfully, then deciding together."
+    }
+   ],
+   "close": "Six voices, four labels. The chamber wasn’t one angry crowd — it was reasons and costs on every side. Anger alone never had to carry the decision. That is what a real editorial board weighs.",
+   "reveal": [
+    "You walked in ready to separate. After hearing the costs — war, exile, a promise not kept for everyone — are you still as sure? Being sure for good reasons is different from being sure from anger.",
+    "You walked in wanting to stay and reform. After hearing the soldier’s grievances and the refused petitions, does separation look more reasonable than it did?",
+    "You walked in unsure — and you’ve now heard every reason and every cost. Deciding after you weigh is exactly what the chamber is for."
+   ],
+   "srcLabel": "Written for this lesson from facts the unit taught",
+   "readWho": "The delegates",
+   "job": {
+    "why": "Every side had real reasons and real costs. Hearing them is how you decide with evidence instead of anger.",
+    "do": "1. Tap each seat. 2. Read the reason and the cost. 3. Hang the label that fits. 4. Hear all six.",
+    "use": "Each reason or cost is evidence for your recommendation.",
+    "words": [
+     [
+      "coalition",
+      "a group who join for one goal"
+     ],
+     [
+      "counterargument",
+      "a reason someone could use against your claim"
+     ]
+    ]
+   }
+  }
+ },
+ "almanac": {
+  "mini": {
+   "title": "Did you know? They tried peace first",
+   "img": false,
+   "who": "The Olive Branch Petition, 1775",
+   "from": "Fact from the lesson",
+   "t": "In 1775, a year before declaring independence, Congress sent King George III one last peace offer — the Olive Branch Petition. He refused to even receive it. Only then did separation become the last door left.",
+   "q": "Why does trying peace first make the colonists’ case stronger?",
+   "tags": [
+    "olive branch",
+    "petition",
+    "peace"
+   ]
+  }
+ },
+ "notes": {
+  "learned": [
+   "Every side in 1776 had real reasons and real costs — it was not one angry crowd.",
+   "The colonists tried peace first: the Olive Branch Petition of 1775 was refused before they declared independence.",
+   "Loyalists had real arguments, and tens of thousands were later driven into exile.",
+   "Liberty was not extended to all — enslaved people, women, and Native Americans were left out of the vote.",
+   "At the time, the outcome was not guaranteed; many believed the colonies could not win."
+  ],
+  "vocab": [
+   [
+    "deliberate",
+    "to talk it through carefully before deciding"
+   ],
+   [
+    "counterargument",
+    "a reason someone could use against your claim"
+   ],
+   [
+    "coalition",
+    "a group who join for one goal"
+   ],
+   [
+    "Loyalists",
+    "colonists who wanted to stay British"
+   ],
+   [
+    "civil discourse",
+    "disagreeing respectfully"
+   ],
+   [
+    "reform",
+    "fixing a system from inside instead of replacing it"
+   ]
+  ]
+ },
+ "vocab": {
+  "type": "worddesk",
+  "title": "Crack the root: sol / solv means “loosen” or “set free”",
+  "why": {
+   "icon": "🔤",
+   "q": "Why backwards letters?",
+   "t": "Printers built each word out of small metal letters called type. The letters were made backwards, so they printed the right way on paper. Tap the root to turn each word around."
+  },
+  "job": {
+   "why": "To separate is to loosen a tie. One root sits under that idea.",
+   "do": "1. Tap the part meaning “loosen.” 2. Use resolve in a sentence.",
+   "use": "It can go on your recommendation.",
+   "words": [
+    [
+     "root",
+     "a word part that carries the main meaning"
+    ]
+   ]
+  },
+  "root": "sol / solv",
+  "meaning": "loosen, set free",
+  "words": [
+   {
+    "parts": [
+     "dis",
+     "solve"
+    ],
+    "root": 1,
+    "m": "dissolve: to loosen a bond apart"
+   },
+   {
+    "parts": [
+     "re",
+     "solve"
+    ],
+    "root": 1,
+    "m": "resolve: to settle a hard question firmly"
+   },
+   {
+    "parts": [
+     "solu",
+     "tion"
+    ],
+    "root": 0,
+    "m": "solution: the answer that loosens a hard problem"
+   }
+  ],
+  "factQ": "Discovery",
+  "fact": "The Declaration said the colonies had to “dissolve the political bands” — to loosen the ties — with Britain. The vote to separate was even called the “Lee Resolution.” Same root, sol / solv: to loosen or set free.",
+  "claim": {
+   "prompt": "Finish the sentence with evidence from today.",
+   "starter": "The chamber had to resolve whether to…",
+   "min": 8,
+   "must": "solv",
+   "word": "resolve"
+  }
+ },
+ "planner": {
+  "type": "layout",
+  "title": "Plan your Editorial Board Recommendation",
+  "why": {
+   "icon": "📰",
+   "q": "Why plan first?",
+   "t": "Before anything was printed, editors drew a quick plan of the page called a dummy. Your plan works the same way."
+  },
+  "head": {
+   "label": "Your angle: what will your recommendation argue?",
+   "own": "Or write your own:",
+   "choices": [
+    {
+     "t": "Separate — the evidence demands it",
+     "ok": true,
+     "tip": "The grievances and refused petitions outweigh the costs.",
+     "fit": [
+      "street",
+      "reading",
+      "soldier",
+      "printer",
+      "sep"
+     ],
+     "fitTip": "Good fits: the soldier, the printer, trying peace first.",
+     "ideas": [
+      "The Evidence Demands It",
+      "Not Anger — Evidence"
+     ]
+    },
+    {
+     "t": "Reform first — it was too soon",
+     "ok": true,
+     "tip": "The costs and the unsure outcome call for caution.",
+     "fit": [
+      "street",
+      "reading",
+      "merchant",
+      "loyalist",
+      "stay",
+      "wait"
+     ],
+     "fitTip": "Good fits: the merchant, the Loyalist farmer.",
+     "ideas": [
+      "Too Soon to Break",
+      "Reform Before Revolution"
+     ]
+    },
+    {
+     "t": "Separate, but count the cost",
+     "ok": true,
+     "tip": "Back separation and be honest about who paid for it.",
+     "fit": [
+      "street",
+      "reading",
+      "soldier",
+      "loyalist",
+      "excluded",
+      "sep",
+      "left"
+     ],
+     "fitTip": "Good fits: the soldier plus the exile and who was left out.",
+     "ideas": [
+      "Separate, Eyes Open",
+      "Worth It, and Not Free"
+     ]
+    },
+    {
+     "t": "The Herald Was Right — Anger Is Enough!",
+     "ok": false
+    }
+   ]
+  },
+  "p1Label": "Evidence 1",
+  "p2Label": "Evidence 2",
+  "cmpHd": "Your two pieces of evidence.",
+  "cmpQ": "What does the Herald leave out?",
+  "whyLabel": "What does the Herald leave out?",
+  "factors": [
+   "Real grievances",
+   "The cost of war",
+   "Who was left out",
+   "The outcome wasn’t sure"
+  ],
+  "close": "Now write your recommendation below.",
+  "job": {
+   "why": "Your angle is your main idea.",
+   "do": "1. Pick an angle. 2. Pick two pieces of evidence. 3. Pick what’s left out.",
+   "use": "The tray shows what fits."
+  }
+ },
+ "redpencil": {
+  "why": {
+   "icon": "✏️",
+   "q": "Why strike the Herald?",
+   "t": "Honest papers fix what was printed wrong."
+  },
+  "win": "Printed. Issue 46 is in the Morgue.",
+  "claim": "The colonies should separate because anger is enough reason to break away."
+ },
+ "morgue": {
+  "realImg": "rg-boston-news-letter-1704.jpg",
+  "realCap": "The Boston News-Letter, April 24, 1704: the first newspaper printed regularly in the colonies. Public domain."
+ },
+ "camera": {
+  "missions": [
+   "Snap the chamber with every voice heard",
+   "Snap your headline before you print"
+  ],
+  "how": "Tap 🧰 Tools at the bottom right, then 📷 Snap, then drag a box around anything. You can put your photo in your evidence drawer.",
+  "onPage": false
+ },
+ "hlCoach": {
+  "title": "Highlight like an editor",
+  "tips": [
+   [
+    "🔑",
+    "Key words carry the idea.",
+    "Mark names, numbers, and the words that tell who, what, or why."
+   ],
+   [
+    "✂️",
+    "Skip the glue words.",
+    "Words like the, a, was, and, on, and of hold a sentence together. Leave them plain."
+   ],
+   [
+    "🟩",
+    "Save evidence.",
+    "Drag across a reason or a cost you could use on your front page, then tap ＋ Save as evidence. It turns green and goes into your evidence drawer."
+   ],
+   [
+    "🗂",
+    "Your own notes count too.",
+    "When you write a note on this page, like which voice moved you, it goes into your evidence drawer by itself."
+   ]
+  ],
+  "practice": {
+   "q": "Tap the key words in this sentence. Pick 3 to 6.",
+   "text": "The colonists sent one last peace offer, and the King refused to even read it.",
+   "key": [
+    "colonists",
+    "sent",
+    "peace",
+    "offer",
+    "King",
+    "refused",
+    "read"
+   ],
+   "small": [
+    "the",
+    "one",
+    "last",
+    "and",
+    "to",
+    "even",
+    "it"
+   ],
+   "model": "Key words: colonists, peace offer, King refused, read."
+  }
+ },
+ "props": [
+  {
+   "icon": "📌",
+   "name": "The spike",
+   "fact": "Editors stuck stories they turned down onto a sharp metal spike on the desk. That’s why a story that won’t be printed is still called “spiked.”"
+  },
+  {
+   "icon": "📏",
+   "name": "The pica ruler",
+   "fact": "Printers measured type and columns in picas. One pica is about one-sixth of an inch."
+  },
+  {
+   "icon": "✂️",
+   "name": "Scissors and paste",
+   "fact": "Editors cut stories apart with scissors and glued them in a new order with paste. That’s where “cut and paste” comes from."
+  },
+  {
+   "icon": "🔠",
+   "name": "The type case",
+   "fact": "Printers kept capital letters in the upper case, a tray above the small letters in the lower case. That’s why we say uppercase and lowercase."
+  },
+  {
+   "icon": "🖋️",
+   "name": "Ink balls",
+   "fact": "Colonial printers dabbed ink onto the type with two leather balls stuffed with wool. Then they pulled a big lever to press the paper down."
+  }
+ ],
+ "flags": {
+  "journal-q1": [
+   {
+    "t": "Your position",
+    "rx": "separate|independen|stay|reform|break away|should|should not|shouldn|yes|no",
+    "n": 1
+   },
+   {
+    "t": "A clear claim",
+    "rx": "because|evidence|reason|believe|think|the colonies",
+    "n": 1
+   }
+  ],
+  "journal-q2": [
+   {
+    "t": "Evidence one",
+    "rx": "tax|represent|vote|petition|olive branch|king|parliament|right|grievance|soldier|coalition|navy|trade|reform|loyalist|exile|enslaved|left out|peace",
+    "n": 1
+   },
+   {
+    "t": "Name the lesson",
+    "rx": "lesson|unit|grievance|rights|perspective|participation|declaration|review|earlier|we learned",
+    "n": 1
+   }
+  ],
+  "journal-q3": [
+   {
+    "t": "A counterargument",
+    "rx": "loyalist|reform|cost|war|exile|lose|unsure|not guaranteed|left out|enslaved|women|native|disagree|other side|however|but",
+    "n": 1
+   },
+   {
+    "t": "Why it matters",
+    "rx": "because|honest|fair|trust|real|reasonable|still|acknowledge|respect|complicat",
+    "n": 1
+   }
+  ]
+ },
+ "hints": {
+  "journal-q1": [
+   "Would you tell readers to separate, or not?",
+   "Say it in one clear sentence.",
+   "Try: “The colonies should ___ because ___.”"
+  ],
+  "journal-q2": [
+   "Look back at a delegate’s reason in the chamber.",
+   "Name where you learned it — a lesson or topic.",
+   "Try: “One piece of evidence is ___, from ___.”"
+  ],
+  "journal-q3": [
+   "Pick the voice that argues against you.",
+   "Say why an honest editor still includes it.",
+   "Try: “One argument against me is ___. It matters because ___.”"
+  ]
+ },
+ "quizMiss": [
+  {
+   "A": "The Herald isn’t calling for peace talks — it says the feeling itself is reason enough.",
+   "B": "The Herald isn’t asking to wait and gather evidence — that’s the opposite of its rush."
+  },
+  {
+   "A": "Britain did not offer full representation — it refused the colonists’ petitions.",
+   "C": "Not all colonists agreed — many Loyalists wanted to stay British."
+  },
+  {
+   "B": "Emotion alone is exactly what the Herald does; an honest board does more.",
+   "C": "A recommendation needs a position — just summarizing others isn’t taking one."
+  }
+ ],
+ "broadsheet": {
+  "tab": "desk",
+  "kicker": "Road to Revolution · Editorial Board",
+  "head": "Should the Colonies Separate?",
+  "deck": "Was anger at Britain enough reason to separate — or does a strong claim for independence need more than frustration to stand on?",
+  "dateline": "Vol. I · No. 46 · Price: One Penny",
+  "ears": [
+   "Issue 46 · Council Chamber Edition",
+   "⚖️ Hear every voice"
+  ],
+  "fold": "Below the fold",
+  "steps": [
+   {
+    "key": "sun",
+    "t": "Hear every voice in the chamber"
+   },
+   {
+    "key": "word",
+    "t": "Crack the word"
+   },
+   {
+    "key": "notebook",
+    "t": "Write in your notebook"
+   }
+  ],
+  "place": "THE EDITORIAL BOARD",
+  "lede": "Six delegates, every reason, every cost, one honest recommendation.",
+  "evIntro": "Evidence is a detail that helps answer today’s question. Tap 🧰 Tools, then 🖍 Highlight, drag across a reason or cost, then ＋ Save as evidence. Save 2."
+ },
+ "newsroom": {
+  "title": "Your Editorial Board Recommendation",
+  "todo": "Write each part in your own words. Attach evidence.",
+  "trayFoot": "A delegate’s reason or cost is evidence you can use.",
+  "trayEmpty": "Nothing saved yet. On the Desk tab: 🧰 Tools, 🖍 Highlight, drag across a reason or cost, then <b>＋ Save as evidence<\/b>.",
+  "evMin": 2,
+  "whyMin": 6,
+  "corMin": 15,
+  "corAsk": "Rewrite the Herald’s “anger is enough” claim so it is honest, in one or two sentences.",
+  "ideas": [
+   "The Evidence Demands It",
+   "Separate, Eyes Open"
+  ],
+  "paras": [
+   {
+    "k": "cmp",
+    "t": "Your position and your evidence",
+    "short": "Your position and evidence (at least 25 words)",
+    "kick": "The recommendation",
+    "ask": "Should the Gazette recommend that the colonies separate? State your position, then give at least two pieces of evidence from the unit.",
+    "ph": "Write your position and your evidence in your own words.",
+    "rows": 5,
+    "min": 25,
+    "ev": true,
+    "notes": [
+     "journal1",
+     "cardnotes"
+    ],
+    "starters": [
+     "I recommend that the colonies",
+     "Two pieces of evidence that weigh a lot are"
+    ]
+   },
+   {
+    "k": "exp",
+    "t": "A counterargument you acknowledge",
+    "short": "One counterargument (at least 15 words)",
+    "kick": "The other side",
+    "ask": "Name one voice or fact that argues against your position — and why an honest editor includes it.",
+    "ph": "Write the strongest argument against you, and why it matters.",
+    "rows": 4,
+    "min": 15,
+    "ev": true,
+    "notes": [
+     "journal2",
+     "journal3",
+     "claims",
+     "cardnotes"
+    ],
+    "starters": [
+     "One argument against my position is",
+     "An honest editor includes this because"
+    ]
+   }
+  ],
+  "job": {
+   "why": "Beat the Herald with evidence, not anger.",
+   "do": "1. Write each part. 2. Tap ＋ Add evidence and say what it proves.",
+   "use": "Your evidence matters most."
+  }
+ },
+ "claimIntro": {
+  "title": "One harder claim",
+  "todo": "Make your call, pick a detail, and explain."
+ },
+ "claimChecks": [
+  {
+   "id": "anger",
+   "claim": "The Herald’s bulletin proves the colonists were right to break away purely out of anger.",
+   "verdicts": [
+    {
+     "k": "sup",
+     "t": "Supported (the evidence shows it’s true)",
+     "ok": false,
+     "say": "The grievances were real, but “purely out of anger” ignores the evidence they gathered first."
+    },
+    {
+     "k": "mis",
+     "t": "Misleading (it starts with something true but leads to a wrong idea)",
+     "ok": true,
+     "say": "Yes. The anger was real — but the colonists tried peace first and weighed real reasons. “Purely out of anger” hides that."
+    },
+    {
+     "k": "nee",
+     "t": "Not enough evidence (we can’t tell yet)",
+     "ok": false,
+     "say": "We can say more: the chamber showed reasons and costs the Herald left out."
+    }
+   ],
+   "details": [
+    {
+     "from": "The chamber:",
+     "t": "The colonists sent the Olive Branch Petition first, and the King refused it.",
+     "ok": true,
+     "say": "Yes. They tried peace before war."
+    },
+    {
+     "from": "The chamber:",
+     "t": "A wide coalition backed the cause, not just angry crowds.",
+     "ok": true,
+     "say": "Yes. The support was broad and organized."
+    },
+    {
+     "from": "The Herald:",
+     "t": "“Anger is enough reason to break away!”",
+     "ok": false,
+     "say": "That’s the Herald’s claim, not evidence."
+    }
+   ],
+   "whyQ": "How does it show that?"
+  }
+ ],
+ "selfIntro": "Tick a box only if it’s true.",
+ "selfCheck": [
+  "I stated a clear position on whether the colonies should separate.",
+  "I used at least two pieces of evidence from the unit.",
+  "I named one argument that challenges my position.",
+  "I wrote an honest Archive Line sentence."
+ ],
+ "steps": [
+  {
+   "t": "Pick your angle"
+  },
+  {
+   "t": "Write your recommendation"
+  },
+  {
+   "t": "Write your Archive Line"
+  },
+  {
+   "t": "Check, then print"
+  }
+ ],
+ "evHints": {
+  "nudges": [
+   {
+    "after": 240,
+    "below": 1,
+    "t": "{name,}your drawer is empty. Try a delegate’s reason from the chamber.",
+    "choice": "evnudge1"
+   },
+   {
+    "after": 540,
+    "below": 2,
+    "t": "{name,}still deciding? Save a cost a delegate names — both sides had one.",
+    "choice": "evnudge2"
+   }
+  ],
+  "check": {
+   "rx": "\\b(grievance\\w*|tax\\w*|represent\\w*|vote|voting|petition\\w*|olive\\s*branch|king|parliament|right\\w*|declaration|consent|govern\\w*|liberty|loyalist\\w*|patriot\\w*|reform|neutral|perspective\\w*|exclud\\w*|exile\\w*|women|enslaved|native|coalition|soldier|merchant|printer|navy|trade|cost|war|separat\\w*|independen\\w*|britain|british|colon\\w*|revolution|evidence|source|fair|both|reason\\w*|anger|deliberate|weigh\\w*|congress)\\b",
+   "off": "Does this help answer today’s question? Try a delegate’s reason or cost.",
+   "herald": "That’s the Herald’s claim. A claim can’t be its own evidence.",
+   "direction": "Those are directions, not evidence."
+  },
+  "find": {
+   "cmp": {
+    "t": "Try a reason from a delegate who argues your way.",
+    "go": [
+     {
+      "l": "The chamber",
+      "tab": "desk",
+      "sel": "#rg-bs-sun"
+     }
+    ]
+   },
+   "exp": {
+    "t": "Try a cost, or a delegate who argues the other way.",
+    "go": [
+     {
+      "l": "The chamber",
+      "tab": "desk",
+      "sel": "#rg-bs-sun"
+     }
+    ]
+   }
+  }
+ },
+ "readyGroups": [
+  {
+   "t": "Finish the Desk and Fact-Check",
+   "k": [
+    "notebook",
+    "fact"
+   ]
+  },
+  {
+   "t": "Write your recommendation",
+   "k": [
+    "head",
+    "by",
+    "cmp",
+    "exp",
+    "arch"
+   ]
+  },
+  {
+   "t": "Add evidence (at least 2, each with your reason)",
+   "k": [
+    "ev"
+   ]
+  },
+  {
+   "t": "Check your own work",
+   "k": [
+    "self"
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "at": "desk",
+   "slot": "v1",
+   "label": "How the chamber works",
+   "script": "Here is the council chamber. Tap each delegate and hear two things: the reason they give, and the cost they name. Every side has both. Hang the label that fits each voice. When you have heard all six, you decide with evidence, not anger. That is what the chamber is for."
+  },
+  {
+   "at": "press",
+   "slot": "v2",
+   "label": "An honest recommendation",
+   "script": "Now write your recommendation. Three parts make it strong. State your position in one clear sentence. Back it with at least two pieces of evidence from the chamber. Then name one argument against you, honestly. A recommendation that admits the other side is the one readers trust."
+  }
+ ],
+ "cues": {
+  "v1": [
+   {
+    "at": "^delegate",
+    "sel": "#panel-desk .rg-st-row",
+    "fx": "point",
+    "scroll": true
+   },
+   {
+    "at": "^reason",
+    "sel": "#panel-desk .rg-st-card",
+    "fx": "glow"
+   },
+   {
+    "at": "^label",
+    "sel": "#panel-desk .rg-st-signs",
+    "fx": "point"
+   },
+   {
+    "at": "^decide",
+    "sel": "#panel-desk .rg-sun-close",
+    "fx": "glow"
+   }
+  ],
+  "v2": [
+   {
+    "at": "^position",
+    "sel": "#panel-press .rg-press-row",
+    "fx": "glow",
+    "scroll": true
+   },
+   {
+    "at": "^evidence",
+    "sel": "#panel-press .rg-press-row",
+    "fx": "glow"
+   },
+   {
+    "at": "^argument",
+    "sel": "#panel-press .rg-press-row",
+    "fx": "point"
+   }
+  ]
+ },
+ "cueWords": {
+  "v1": [
+   [
+    2.48,
+    2.96,
+    "delegate"
+   ],
+   [
+    4.64,
+    4.96,
+    "reason"
+   ],
+   [
+    9.8,
+    9.92,
+    "label"
+   ],
+   [
+    13.52,
+    13.84,
+    "decide"
+   ]
+  ],
+  "v2": [
+   [
+    4.4,
+    4.88,
+    "position"
+   ],
+   [
+    8.56,
+    8.88,
+    "evidence"
+   ],
+   [
+    11.36,
+    11.76,
+    "argument"
+   ]
+  ]
+ }
+}
+</script>
 </head>
 <body>
 
@@ -2489,11 +3528,6 @@ html, body {
   <span class="progress-pct" id="progressPct">0%</span>
 </div>
 
-<!-- ═══ HERO — NEWSPAPER MASTHEAD WITH STANDARD ILLUSTRATION ═══
-     ✏️ MASTHEAD: keep "The Republic Gazette" title and Honest Reporting tagline static.
-     ✏️ FLAGS: update Vol. (academic year), Issue # (count up across the year), and date.
-     HERO SVG: the "historian's desk" scene below is STANDARD across all G5 lessons.
-     Do NOT rebuild it. Only change the hero-headline-strip text (lesson title). -->
 <div class="hero-newspaper">
   <div class="masthead-overlay">
     <div class="masthead-flags">
@@ -2677,7 +3711,6 @@ html, body {
     <div class="info-icon">📅</div>
     <div>
       <div class="info-label">Week</div>
-      <!-- ✏️ Week comes from planning table Week column. Q1=W1-8, Q2=W9-16, Q3=W17-24, Q4=W25+ -->
       <div class="info-value">Week 23 · Q3</div>
     </div>
   </div>
@@ -2692,7 +3725,6 @@ html, body {
     <div class="info-icon" style="background:#E8DCC0;">🌿</div>
     <div>
       <div class="info-label">Virtue Lens</div>
-      <!-- ✏️ Virtue rotates per lesson per planning table. Use the lesson's row's Virtue Lens column. -->
       <div class="info-value">Perseverance</div>
     </div>
   </div>
@@ -2700,27 +3732,17 @@ html, body {
     <div class="info-icon" style="background:#F0E8FF;">📋</div>
     <div>
       <div class="info-label">Standards</div>
-      <!-- ✏️ Standards from planning table. Use the lesson's row's Standards Focus column. -->
       <div class="info-value" style="font-size:12px;">SS.5.A.5.1 · SS.5.A.5.2 · SS.5.A.5.3 · SS.5.A.5.4 · SS.5.CG.1.1 · SS.5.CG.2.1 · TEKS 25(A), 26(A)–(B)</div>
     </div>
   </div>
 </div>
 
-<!-- ═══ NEWSROOM STATUS BLOCK (Grade 5 — REQUIRED ON EVERY LESSON, default collapsed) ═══
-     Tracks the Gazette's growth across the year. Equivalent to G4's HQ Status.
-     Update Issue #, Circulation, Open Desks, and Rival Watch each lesson.
-     - Issue #: increments by 1 each lesson (Vol. 1 = academic year 1).
-     - Circulation: see SKILL.md "Newsroom Status Growth Ladder" for milestones.
-     - Open Desks: chips marked open vs locked. Source Desk opens 5.01.02,
-       Map Room opens U2 (5.02.01), Editorial Board opens U5 (5.05.01).
-     - Editor-in-Chief: Ms. Avery (consistent character all year).
-     - Rival Watch: The Hasty Herald is "Active" until escalation arc later. -->
 <div class="story-block newsroom-status collapsed" id="newsroomStatusBlock">
   <div class="story-block-bar" onclick="toggleStoryBlock('newsroomStatusBlock')">
     <span class="story-block-icon">🗞️</span>
     <span class="story-block-label">Newsroom Status</span>
     <span class="story-block-summary">
-      Vol. 1 · Issue 46 · Circulation ~3,750 · <em>The council chamber is open — make your case.</em>
+      Vol. 1 · Issue 46 · Readers: about 3,750 · <em>The council chamber is open — make your case.</em>
     </span>
     <span class="story-block-toggle">▼</span>
   </div>
@@ -2732,7 +3754,7 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Circulation</span>
+      <span class="ns-row-label">Readers</span>
       <span class="ns-row-value">
         <span class="circulation-meter">
           <span class="circulation-number">~3,750</span>
@@ -2744,8 +3766,6 @@ html, body {
     <div class="ns-row">
       <span class="ns-row-label">Open Desks</span>
       <span class="ns-row-value">
-        <!-- ✏️ Mark each desk as open (regular .desk-chip) or .desk-chip.locked.
-             Add "opens X.XX.XX" hint to locked desks for student anticipation. -->
         <span class="desk-chip">🗞️ Front Page Desk</span>
         <span class="desk-chip">🔍 Source Desk</span>
         <span class="desk-chip">🗺️ Map Room</span>
@@ -2759,20 +3779,15 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Rival Watch</span>
+      <span class="ns-row-label">Rival paper</span>
       <span class="ns-row-value">
-        <span class="threat-meter">📢 The Hasty Herald · Aggressive</span>
+        <span class="threat-meter">📢 The Hasty Herald · pushy</span>
         <span style="margin-left:8px;font-family:'Crimson Text',serif;font-size:14px;color:var(--ink-soft);font-style:italic;">— prints fast, checks little.</span>
       </span>
     </div>
   </div>
 </div>
 
-<!-- ═══ LAST EDITION BLOCK (Grade 5 — REQUIRED on every lesson EXCEPT year opener 5.01.01) ═══
-     ✏️ DELETE this entire block on lesson 5.01.01 ONLY.
-     ✏️ ON EVERY OTHER LESSON: keep this block and fill in the callback.
-     Story callback to the prior lesson. Default collapsed. Quote the prior
-     lesson's Archive Line when possible to stitch lessons together. -->
 <div class="story-block last-edition collapsed" id="lastEditionBlock">
   <div class="story-block-bar" onclick="toggleStoryBlock('lastEditionBlock')">
     <span class="story-block-icon">⏪</span>
@@ -2793,24 +3808,17 @@ html, body {
 <div class="intro-section" id="introSection">
   <div class="intro-collapsed-bar" onclick="toggleIntro()">
     <div class="intro-collapsed-icon">🗞️</div>
-    <div class="intro-collapsed-text">Today's Dispatch &amp; Beat</div>
+    <div class="intro-collapsed-text">Today's Dispatch &amp; Question</div>
     <div class="intro-collapsed-toggle">▼ Open</div>
   </div>
 
   <!-- The Dispatch (Tab 1 opener — every lesson) -->
   <div class="dispatch-card">
     <div class="dispatch-header">
-      <!-- ✏️ Dispatch label includes lesson code -->
       <span class="dispatch-label">▶ Dispatch · 5.09.02</span>
       <span class="dispatch-stamp">From the Editor's Desk</span>
     </div>
     <div class="dispatch-body">
-      <!-- ✏️ DISPATCH BODY — Use the planning table's Dispatch / Callback Prompt column.
-           Pattern: 2-3 short paragraphs.
-           Paragraph 1: callback to prior lesson (skip on 5.01.01).
-           Paragraph 2: today's file arrives at the [Desk]. Mention The Hasty Herald
-           has already rushed its own version into print.
-           Keep tone warm, fifth-grade reading level, evidence-first stance. -->
       <p>Last issue, the Gazette's editorial board examined <em>Evidence Review: Grievances, Rights, and Perspectives</em> and showed that the evidence is strong but complex. Today, a new file marked <em>5.09.02 — Council Chamber: Should the Colonies Separate?</em> arrives on the Editorial Board. The Herald has already rushed to print a claim that anger is enough reason to break away. The council chamber is open.</p>
     </div>
   </div>
@@ -2821,14 +3829,11 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">📝</div>
         <div>
-          <div class="intro-card-head-label">Today's Beat</div>
+          <div class="intro-card-head-label">Today's Question</div>
           <div class="intro-card-head-title">Junior Editor's Question</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S BEAT — One open-ended question that frames the day's investigation.
-             5th-grade reading level. Connected to the lesson's content AND to the
-             Hasty Herald's incomplete claim. -->
         <p>Was anger at Britain enough reason for the colonies to separate — or does a strong claim for independence need more than frustration to stand on?</p>
       </div>
     </div>
@@ -2837,16 +3842,14 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">🎯</div>
         <div>
-          <div class="intro-card-head-label">Today's Coverage</div>
+          <div class="intro-card-head-label">Today's Goals</div>
           <div class="intro-card-head-title">What You'll Learn</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S COVERAGE — 2-3 student-facing objectives. Concrete verbs.
-             Aligned to standards in the info strip. -->
         <div class="obj-line"><span class="obj-icon">▸</span> State a clear position on whether the colonies should have separated from Britain.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> Support your position with at least two pieces of evidence from the unit.</div>
-        <div class="obj-line"><span class="obj-icon">▸</span> Write an Editorial Board Recommendation that acknowledges at least one counterargument.</div>
+        <div class="obj-line"><span class="obj-icon">▸</span> Write an Editorial Board Recommendation that acknowledges at least one counterargument (a reason someone could use against your claim).</div>
       </div>
     </div>
   </div>
@@ -2874,7 +3877,6 @@ html, body {
      ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel active" id="panel-dispatch">
 
-  <!-- ✏️ WELCOME VIDEO PLACEHOLDER -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-09-02-welcome -->
@@ -2893,23 +3895,18 @@ html, body {
     <div class="todays-path-title">🗺️ Today's Path</div>
     <div class="todays-path-steps">
       <!-- 📍 Weigh both sides &amp; spotlight perseverance — usually "Read the Hasty Herald's claim" or similar opening -->
-      <span class="todays-path-step"><span class="todays-path-step-num">1</span>✏️ Step 1</span>
+      <span class="todays-path-step"><span class="todays-path-step-num">1</span>🚪 Make your gut call at the chamber doors</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 2 — varies by desk: "Work the Front Page Desk" / "Study the source" / "Read the map" / "Hear the perspectives" -->
       <span class="todays-path-step"><span class="todays-path-step-num">2</span>⚖️ Deliberate at the Editorial Board</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 3 — varies by assignment type: "Publish your Front Page Brief" / "Print the Correction" / "File your Map Note" / "Send your Recommendation" -->
       <span class="todays-path-step"><span class="todays-path-step-num">3</span>📰 Publish your Editorial Board Recommendation</span>
     </div>
   </div>
 
   <!-- VIRTUE LENS — connects today's virtue to honest editorial practice -->
   <div class="virtue-lens">
-    <!-- ✏️ Replace "Honesty" with today's virtue from planning table (capitalized). -->
     <div class="virtue-lens-label">★ Editor's Lens · Perseverance ★</div>
     <div class="virtue-lens-text">
-      <!-- ✏️ 1-2 sentences connecting the virtue to careful journalism / careful history.
-           Pattern: "A [virtue] editor [does what]... it's tempting to [shortcut], but [virtue] means [careful action]." -->
       <strong>A persevering editor stays with the evidence until the recommendation is honest and complete — not just until the first strong feeling.</strong> Today, perseverance means pushing past the easy answer to make the strongest possible case.
     </div>
   </div>
@@ -2920,18 +3917,12 @@ html, body {
     <div class="herald-clipping">
       <div class="herald-masthead">The Hasty Herald</div>
       <div class="herald-tagline">Today's News · Yesterday · Maybe</div>
-      <!-- ✏️ HERALD HEADLINE — a snappy headline-style version of the Herald's claim.
-           Should sound exaggerated, certain, or oversimplified. -->
       <div class="herald-headline">Anger Says: Break Away!</div>
-      <!-- ✏️ HERALD CLAIM — EXACT quote from planning table's Hasty Herald Claim column.
-           Will be wrapped in quotation marks automatically by CSS. -->
       <p class="herald-claim">The colonies should separate because anger is enough reason to break away.</p>
       <div class="herald-byline">— Filed by The Herald, minutes ago</div>
       <div class="herald-stamp">Rushed to Print!</div>
     </div>
     <div class="herald-task">
-      <!-- ✏️ TASK PROMPT — invite the student to figure out what's wrong with the claim.
-           Keep it short. Reference "junior editor" and the day's investigation. -->
       <strong>Your job, junior editor:</strong> Today you'll deliberate the central question at the Editorial Board — and show the Herald that a real recommendation requires evidence, not just emotion.
     </div>
   </div>
@@ -2940,10 +3931,7 @@ html, body {
   <div class="role-callout">
     <div class="role-icon">✒️</div>
     <div class="role-text">
-      <!-- ✏️ ROLE TEXT — name the specific desk and what the team's been asked to do today.
-           Pattern: "You are a Junior Editor on the [Desk Name] at The Republic Gazette.
-           The Editor-in-Chief has asked the team to [verb] [today's topic]." -->
-      <strong>Your role today:</strong> You are a <strong>Junior Editor</strong> on the <strong>Editorial Board</strong> at The Republic Gazette. The Editor-in-Chief has asked the team to deliberate whether the colonies should have separated from Britain using evidence from the unit — and publish an Editorial Board Recommendation with a clear position, evidence, and an acknowledged counterargument.
+      <strong>Your role today:</strong> You are a <strong>Junior Editor</strong> on the <strong>Editorial Board</strong> — the editors who decide what the paper says — at The Republic Gazette. The Editor-in-Chief has asked the team to deliberate (talk it through carefully before deciding) whether the colonies should have separated from Britain, using evidence from the unit, and publish an Editorial Board Recommendation with a clear position, evidence, and one acknowledged counterargument (a reason someone could use against your claim).
     </div>
   </div>
 
@@ -2954,19 +3942,11 @@ html, body {
       <span class="editors-desk-from">— from Ms. Avery, Editor-in-Chief</span>
     </div>
     <div class="editors-desk-body">
-      <!-- ✏️ Virtue tag matches the lesson's virtue from planning table. -->
       <span class="editors-desk-virtue-tag">Perseverance</span>
       <div class="editors-desk-question">
-        <!-- ✏️ SOCRATIC QUESTION — pulled from planning table's Editor's Desk Prompt column,
-             specifically the "Socratic focus:" line embedded in it.
-             Examples: "Which event changed what came next — and how do we know?"
-                       "What does this source say, what can we infer, what must we still question?"
-                       "What does this map show, and what choice or pattern does it help us explain?" -->
         "What is the strongest claim we can make from the evidence we have gathered? Consider more than one perspective before forming your claim."
       </div>
       <div class="editors-desk-prompt">
-        <!-- ✏️ FOLLOW-UP — 1-2 sentences explaining how an editor practicing the day's virtue
-             should approach the question. Use phrases from planning table verbatim where helpful. -->
         Keep this question on your desk as you investigate. A persevering editor doesn't stop at the first strong feeling — they push through to the evidence and make a case that holds up.
       </div>
     </div>
@@ -2977,18 +3957,8 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 2 — 🔍 THE DESK
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ DESK VARIANT — choose ONE based on the planning table's Planning Routine:
-       • Enter the Scene             → use `desk-header front-page`     (gold accent)
-       • Source Study                → use `desk-header source-desk`     (blue accent)
-       • Map Quest                   → use `desk-header map-room`        (green accent)
-       • Socratic Seminar + Notebook → use `desk-header editorial-board` (wood accent)
-     The desk identity in the header text changes accordingly. -->
 <div class="tab-panel" id="panel-desk">
 
-  <!-- ✏️ EXPLORE VIDEO PLACEHOLDER -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-09-02-explore-explainer -->
@@ -3002,19 +3972,11 @@ html, body {
   </div>
 </div>
 
-  <!-- DESK HEADER — ✏️ swap variant class + icon + title to match today's desk -->
   <div class="desk-header editorial-board">
-    <!-- ✏️ Icon options by desk: 🗞️ front-page · 🔍 source-desk · 🗺️ map-room · ⚖️ editorial-board -->
     <div class="desk-icon-wrap">⚖️</div>
     <div class="desk-meta">
-      <div class="desk-label">Today's Workstation</div>
-      <!-- ✏️ Title options: Front Page Desk · Source Desk · Map Room · Editorial Board -->
+      <div class="desk-label">Today's Desk</div>
       <div class="desk-title">Editorial Board</div>
-      <!-- ✏️ Subtitle reflects what the desk does:
-           Front Page Desk: "Where junior editors gather the facts and write the brief."
-           Source Desk:     "Where one source is examined for what it says — and leaves out."
-           Map Room:        "Where map evidence helps explain patterns and choices."
-           Editorial Board: "Where the team weighs perspectives before recommending." -->
       <div class="desk-subtitle">Where editors weigh the evidence and write the recommendation.</div>
     </div>
   </div>
@@ -3041,20 +4003,14 @@ html, body {
     <h3>🏛️ The Case for Separation</h3>
     <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; margin:12px 0; border-left:4px solid #2E6B4A;">
       <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-        <p style="margin:0 0 8px;"><strong>Grievances were real:</strong> Britain taxed the colonies without representation, quartered soldiers in homes, restricted trade, and refused petitions for change.</p>
-        <p style="margin:0 0 8px;"><strong>Rights were violated:</strong> The Declaration argued that governments exist to protect natural rights — and when they fail, the people may change them.</p>
-        <p style="margin:0 0 8px;"><strong>Peaceful options failed:</strong> The colonists tried petitions, boycotts, and appeals to Parliament before turning to independence.</p>
-        <p style="margin:0;"><strong>A wide coalition supported it:</strong> Soldiers, financiers, diplomats, spies, women, and ordinary citizens all contributed to the cause.</p>
+        <p style="margin:0;">Real grievances, violated rights, and refused peace petitions — and a wide <strong>coalition</strong> (a group who join for one goal) backing the cause. You'll hear each of these reasons, and what it cost, from the delegates in the chamber below.</p>
       </div>
     </div>
 
     <h3>🏛️ The Case Against (or for Caution)</h3>
     <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; margin:12px 0; border-left:4px solid #8B2D26;">
       <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-        <p style="margin:0 0 8px;"><strong>Loyalists had real arguments:</strong> Britain provided military protection, trade networks, and stability. Reform — not revolution — might have been possible.</p>
-        <p style="margin:0 0 8px;"><strong>Revolution brought real costs:</strong> War, displacement, destruction of property, and the exile of tens of thousands of Loyalists.</p>
-        <p style="margin:0 0 8px;"><strong>Liberty was not extended to all:</strong> Women, enslaved people, and Native Americans were excluded from the new nation's political rights. The Revolution's ideals were not fully realized.</p>
-        <p style="margin:0;"><strong>The outcome was not guaranteed:</strong> At the time, many believed the colonies could not survive without British support.</p>
+        <p style="margin:0;"><strong>Loyalists</strong> (colonists who wanted to stay British) had real arguments; war brought heavy costs, including the exile of tens of thousands of Loyalists; liberty was not extended to everyone; and the outcome was far from guaranteed. The delegates below give these voices too.</p>
       </div>
     </div>
 
@@ -3123,15 +4079,23 @@ html, body {
 
 
   <div class="tab-next-btn-wrap">
+  <div class="content-section word-desk">
+    <h2>🔤 The Word Desk: <em>sol / solv</em> means &ldquo;loosen&rdquo; or &ldquo;set free&rdquo;</h2>
+    <p>Many English words come from the Latin <em>solvere</em>, &ldquo;to loosen&rdquo; or &ldquo;to set free.&rdquo; You can spot it as <strong>sol</strong> or <strong>solv</strong>.</p>
+    <ul>
+      <li><strong>dissolve</strong> (dis + solve): to loosen a bond apart</li>
+      <li><strong>resolve</strong> (re + solve): to settle a hard question firmly</li>
+      <li><strong>solution</strong> (solu + tion): the answer that loosens a hard problem</li>
+    </ul>
+    <p><strong>Discovery:</strong> The Declaration said the colonies had to &ldquo;dissolve the political bands&rdquo; &mdash; to loosen the ties &mdash; with Britain. The vote to separate was even called the &ldquo;Lee Resolution.&rdquo; Same root, <em>sol / solv</em>.</p>
+    <p><em>Try it: use the word <strong>resolve</strong> in a sentence about today&rsquo;s lesson.</em></p>
+  </div>
+
     <button class="tab-next-btn" onclick="switchTab('factcheck')">Continue to ✏️ Fact-Check →</button>
   </div>
 </div>
 
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 3 — ✏️ FACT-CHECK
-     "Before the Gazette goes to print, fact-check the claims"
-     ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel" id="panel-factcheck">
 
   <div class="factcheck-intro">
@@ -3140,14 +4104,6 @@ html, body {
     <div class="factcheck-intro-sub">Check each claim carefully. An honest paper publishes only what holds up.</div>
   </div>
 
-  <!-- ═══ 3 MULTIPLE-CHOICE QUESTIONS ═══
-       ✏️ Question structure: each MC has 3 options, exactly ONE correct.
-       Mark correctness with the second parameter of checkAnswer(qId, this, true|false).
-       Question types to vary:
-       Q1 — identification/categorization (apply definitions)
-       Q2 — application to a new example
-       Q3 — editor's-judgment question (often "what would an honest editor do?")
-  -->
 
   <!-- QUESTION 1 -->
   <div class="factcheck-q" id="fc-q1">
@@ -3158,15 +4114,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>The Herald believes the colonies should negotiate peacefully with Britain.</span>
-      </div>
-      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
-        <span class="factcheck-option-letter">B</span>
-        <span>The Herald is saying strong feelings alone justify separation — but a good editorial board requires evidence, not just emotion.</span>
+        <span>It means the colonies should keep negotiating peacefully with Britain instead of separating.</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
+        <span class="factcheck-option-letter">B</span>
+        <span>It means we should wait and gather much more evidence before we decide.</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
         <span class="factcheck-option-letter">C</span>
-        <span>The Herald is asking for more time to gather evidence before deciding.</span>
+        <span>It means strong feelings alone are reason enough to separate.</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q1"></div>
@@ -3181,15 +4137,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>Britain offered to lower all taxes and grant full representation.</span>
+        <span>Britain had already offered to lower all of the taxes and grant full representation.</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
         <span class="factcheck-option-letter">B</span>
-        <span>The colonists had specific grievances — taxation without representation, quartering of soldiers, and denial of trial by jury — and peaceful petitions had been refused.</span>
+        <span>The colonists had real grievances, and their peaceful petitions were refused.</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>All colonists unanimously agreed that separation was the only option.</span>
+        <span>Every single colonist unanimously agreed that separation was the one option left.</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q2"></div>
@@ -3202,17 +4158,17 @@ html, body {
       <span class="factcheck-q-text">What would a persevering editor include in a final recommendation on this question?</span>
     </div>
     <div class="factcheck-options">
-      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
-        <span class="factcheck-option-letter">A</span>
-        <span>Only the emotional arguments, because they are the most persuasive.</span>
-      </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
+        <span class="factcheck-option-letter">A</span>
+        <span>A position, two pieces of evidence, and one honest counterargument.</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">B</span>
-        <span>A clear position supported by at least two pieces of evidence, plus an honest acknowledgment of at least one counterargument or complication.</span>
+        <span>Only the most emotional arguments, because those are the most persuasive to readers.</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>No position at all — just a summary of what other people think.</span>
+        <span>No position at all, just a long summary of what everyone else thinks.</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q3"></div>
@@ -3224,7 +4180,6 @@ html, body {
     <div class="factcheck-score-meta" id="factcheckScoreMeta"></div>
   </div>
 
-  <!-- ✏️ CONDITIONAL VIDEOS -->
   <div id="quizPerfectVideo" style="display:none;">
     <div class="video-placeholder">
       <span class="video-placeholder-icon">🎉</span>
@@ -3246,21 +4201,8 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 4 — 📰 GO TO PRESS
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ ASSIGNMENT ARTIFACT — choose ONE based on the planning table's routine:
-       • Enter the Scene    → Front Page Brief        (mini-masthead + headline + brief body)
-       • Source Study       → Gazette Correction      (mini-masthead + "CORRECTION NOTICE" + struck-through Herald wording + corrected text)
-       • Map Quest          → Gazette Map Note        (mini-masthead + "MAP NOTE" + map evidence callouts)
-       • Socratic Seminar   → Editorial Board Rec.    (mini-masthead + "EDITORIAL BOARD RECOMMENDATION" + perspectives + final rec)
-     The template below shows the Front Page Brief variant. Adapt the label and body
-     guidance per the routine. The structural shell (mini-masthead, headline input,
-     editable byline, body area, Archive Line, gathered answers, checklist, certificate)
-     is identical across all four. -->
 <div class="tab-panel" id="panel-press">
 
-  <!-- ✏️ ASSIGNMENT EXPLAINER VIDEO -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-09-02-assignment-explainer -->
@@ -3281,8 +4223,6 @@ html, body {
       <div class="gazette-masthead-mini">
         <div class="gazette-masthead-mini-flags">
           <span>Vol. 1 · Issue 46</span>
-          <!-- ✏️ Label varies by assignment type:
-               "Front Page Brief" / "Gazette Correction" / "Map Note" / "Editorial Board" -->
           <span>Editorial Board Recommendation</span>
         </div>
         <div class="gazette-masthead-mini-title">The Republic Gazette</div>
@@ -3290,16 +4230,12 @@ html, body {
       </div>
 
       <div class="gazette-article-area">
-        <!-- ✏️ Article label — match the artifact type -->
         <div class="gazette-article-label">★ Editorial Board Recommendation — Junior Editor's Submission ★</div>
 
         <input class="gazette-headline-input" id="brief-headline" data-label="Headline" placeholder="Write your headline here..." />
         <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="Type your name" /></div>
 
         <div class="gazette-body-guidance">
-          <!-- ✏️ Guidance content varies by assignment type. Use the planning table's
-               "Gazette Assignment Prompt" column for the exact wording.
-               General pattern: 3-part structure with numbered items. -->
           <strong>What goes in a Editorial Board Recommendation:</strong>
           <span>(1) A clear position: should the colonies have separated? (2) At least two pieces of evidence from the unit that support your position. (3) One acknowledged counterargument or complication.</span>
         </div>
@@ -3315,10 +4251,7 @@ html, body {
     <div class="archive-line-label">★ For the Archive ★</div>
     <div class="archive-line-title">Today's Archive Line</div>
     <div class="archive-line-desc">
-      <!-- ✏️ Use planning table's Archive Line Prompt column. Pattern is consistent:
-           "Some sentences are too important to lose. In one careful sentence,
-           write what future citizens should remember about [today's topic]." -->
-      Some sentences are too important to lose. In one careful sentence, write what <strong>future citizens</strong> should remember about council chamber: should the colonies separate?.
+      Some sentences are too important to lose. In one careful sentence, write what <strong>future citizens</strong> should remember about the Council Chamber question: should the colonies have separated?
     </div>
     <textarea class="archive-line-input" id="archive-line" data-label="Archive Line" placeholder="Future citizens should remember..."></textarea>
   </div>
@@ -3346,8 +4279,6 @@ html, body {
   <!-- TURN-IN CHECKLIST — above Next Issue. Certificate unlocks when ALL checked. -->
   <div class="checklist-card">
     <h3>✓ Before You Submit</h3>
-    <!-- ✏️ 5-6 checklist items. Adjust to match the lesson's actual deliverables.
-         Recommended pattern: Notebook → Fact-Check → Headline+Brief → Byline → Archive Line → Copy/Download -->
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Answered all 3 questions in the Editor's Notebook</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Completed the Fact-Check questions</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Wrote a headline and Editorial Board Recommendation</span></div>
@@ -3362,32 +4293,21 @@ html, body {
   <!-- CERTIFICATE — locked by default. Reveals + fires confetti when checklist complete. -->
   <div class="cert-card locked" id="certCard">
     <div class="cert-label">★ The Republic Gazette Certifies ★</div>
-    <!-- ✏️ Certificate headline can vary per lesson:
-         General: "Issue ✏️ Published"
-         Synthesis lessons: "Special Edition Published"
-         Unit closers: "Volume ✏️ Issue ✏️ — Closed and Archived" -->
     <div class="cert-headline">Issue 46 Published</div>
     <div class="cert-message">
-      <!-- ✏️ 2-sentence celebration. Reference the day's accomplishment and tie back to virtue/the Herald. -->
       <strong>Well done, Junior Editor.</strong> Today you deliberated the central question with perseverance — making a case supported by evidence and honest about what complicates it. The Gazette is stronger for your work.
     </div>
   </div>
 
   <!-- NEXT ISSUE TEASER — points at the next lesson with a hook -->
   <div class="next-issue-teaser">
-    <!-- ✏️ Label includes the next lesson code. -->
     <div class="next-issue-label">★ In the Next Issue (5.10.01) ★</div>
-    <!-- ✏️ Title is the next lesson's exact title from the planning table. -->
     <div class="next-issue-title">Major Battles and Military Campaigns</div>
     <div class="next-issue-tease">
-      <!-- ✏️ Pull from planning table's Next-Issue Cliffhanger column.
-           Pattern: name the desk where the dispatch will arrive, mention the Herald has
-           already rushed to print a related claim. -->
       The editor locks today's notes in the archive, but a new dispatch titled <em>Major Battles and Military Campaigns</em> arrives at the <em>Front Page Desk</em> — and <strong>The Hasty Herald has already rushed to print</strong> a claim about how the war was won. Editors, sharpen your pencils.
     </div>
   </div>
 
-  <!-- ✏️ CLOSING VIDEO -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-09-02-closing -->
@@ -3651,7 +4571,7 @@ function checklistCheck() {
     if (cert.classList.contains('locked')) {
       cert.classList.remove('locked');
       cert.classList.add('unlocked');
-      hint.innerHTML = '<strong>🎉 Issue 46 certified!</strong> Your Front Page Brief is filed. The Gazette grows by one issue.';
+      hint.innerHTML = '<strong>🎉 Issue 46 certified!</strong> Your Editorial Board Recommendation is filed. The Gazette grows by one issue.';
       hint.style.borderLeftColor = 'var(--editor-stamp)';
       hint.style.background = 'rgba(92, 122, 74, 0.12)';
       if (!confettiFired) {
@@ -3662,7 +4582,7 @@ function checklistCheck() {
   } else {
     cert.classList.add('locked');
     cert.classList.remove('unlocked');
-    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 1 and certify the edition. (' + checked + ' of ' + rows.length + ')';
+    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 46 and certify the edition. (' + checked + ' of ' + rows.length + ')';
     hint.style.borderLeftColor = 'var(--gazette-gold)';
     hint.style.background = 'var(--paper-cream)';
     confettiFired = false; // allow re-fire if user unchecks and re-completes
@@ -4019,5 +4939,6 @@ window.addEventListener('load',function(){run();setTimeout(run,800);setTimeout(r
 })();
 </script>
 <!-- /OAO-STD-TIPS -->
+<script src="assets/sparkle/rg-sparkle.js" defer></script>
 </body>
 </html>
