@@ -2258,6 +2258,7 @@ html, body {
 </style>
 <!-- OAO-VIDEO-HIDE v1: empty video slots stay hidden; the manifest loader reveals a slot only when a ready video is placed in it -->
 <style>.video-ratio:not(.has-video){display:none !important;}</style>
+<link rel="stylesheet" href="assets/sparkle/rg-sparkle.css">
 </head>
 <body>
 
@@ -2489,11 +2490,6 @@ html, body {
   <span class="progress-pct" id="progressPct">0%</span>
 </div>
 
-<!-- ═══ HERO — NEWSPAPER MASTHEAD WITH STANDARD ILLUSTRATION ═══
-     ✏️ MASTHEAD: keep "The Republic Gazette" title and Honest Reporting tagline static.
-     ✏️ FLAGS: update Vol. (academic year), Issue # (count up across the year), and date.
-     HERO SVG: the "historian's desk" scene below is STANDARD across all G5 lessons.
-     Do NOT rebuild it. Only change the hero-headline-strip text (lesson title). -->
 <div class="hero-newspaper">
   <div class="masthead-overlay">
     <div class="masthead-flags">
@@ -2505,167 +2501,278 @@ html, body {
   </div>
 
   <div class="hero-illustration-wrap">
-    <!-- STANDARD G5 HERO — Historian's Desk scene. Same on every G5 lesson.
-         Do NOT rebuild per lesson. The desk (letter, textbook, framed photo,
-         magnifying glass, gazette pages, quill + inkwell) represents the
-         Republic Gazette editorial workspace year-round. -->
-    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <linearGradient id="deskGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#A67B45"/>
-        </linearGradient>
-        <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FFE5A0" stop-opacity="0.7"/>
-          <stop offset="1" stop-color="#FFE5A0" stop-opacity="0"/>
-        </radialGradient>
-        <linearGradient id="paperGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#FAF0E0"/>
-          <stop offset="1" stop-color="#F0E0C0"/>
-        </linearGradient>
-        <linearGradient id="lensGrad" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stop-color="#B8E5FF" stop-opacity="0.45"/>
-          <stop offset="1" stop-color="#E5F4FF" stop-opacity="0.25"/>
-        </linearGradient>
-        <linearGradient id="bookGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#7B3A2A"/>
-          <stop offset="1" stop-color="#5C2818"/>
-        </linearGradient>
-        <linearGradient id="photoFrameGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#8B5A2E"/>
-        </linearGradient>
-        <pattern id="newsprint" patternUnits="userSpaceOnUse" width="60" height="6">
-          <rect width="60" height="1.5" fill="#1A2138" opacity="0.18"/>
-          <rect y="3" width="50" height="1.2" fill="#1A2138" opacity="0.15"/>
-        </pattern>
-      </defs>
-
-      <!-- Desk surface -->
-      <rect x="0" y="160" width="920" height="100" fill="url(#deskGrad)"/>
-      <line x1="0" y1="180" x2="920" y2="180" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-      <line x1="0" y1="210" x2="920" y2="210" stroke="#8B5A2E" stroke-width="0.5" opacity="0.3"/>
-      <line x1="0" y1="240" x2="920" y2="240" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-
-      <!-- Wall behind desk -->
-      <rect x="0" y="0" width="920" height="160" fill="#F4ECD8"/>
-
-      <!-- Lamp glow -->
-      <circle cx="180" cy="40" r="120" fill="url(#lampGlow)"/>
-
-      <!-- Floating Gazette newsprint pages -->
-      <g transform="translate(720, 30)">
-        <g style="animation: heroDrift1 7s ease-in-out infinite;">
-          <rect x="0" y="0" width="80" height="100" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(8)"/>
-          <rect x="6" y="10" width="68" height="3" fill="#1A2138" opacity="0.6" transform="rotate(8)"/>
-          <rect x="6" y="20" width="68" height="80" fill="url(#newsprint)" transform="rotate(8)"/>
-        </g>
-      </g>
-      <g transform="translate(800, 60)">
-        <g style="animation: heroDrift2 9s ease-in-out infinite 0.5s;">
-          <rect x="0" y="0" width="70" height="90" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(-6)"/>
-          <rect x="6" y="10" width="58" height="3" fill="#1A2138" opacity="0.6" transform="rotate(-6)"/>
-          <rect x="6" y="20" width="58" height="70" fill="url(#newsprint)" transform="rotate(-6)"/>
-        </g>
-      </g>
-
-      <!-- Quill + inkwell -->
-      <g transform="translate(50, 150)">
-        <ellipse cx="0" cy="40" rx="22" ry="6" fill="#5C2818" opacity="0.4"/>
-        <path d="M -18 36 L -22 5 L 22 5 L 18 36 Z" fill="#3D1F12"/>
-        <ellipse cx="0" cy="5" rx="22" ry="6" fill="#1A1F2E"/>
-        <ellipse cx="0" cy="5" rx="14" ry="3" fill="#0E1426"/>
-        <line x1="5" y1="0" x2="55" y2="-80" stroke="#8B5A2E" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 50 -75 Q 60 -82 65 -85 Q 70 -80 60 -70 Q 55 -65 48 -68 Z" fill="#FAF3E0" stroke="#D4C9A8" stroke-width="0.8"/>
-        <path d="M 52 -75 Q 58 -78 62 -80" stroke="#D4A574" stroke-width="0.6" fill="none"/>
-      </g>
-
-      <!-- Source 1: Handwritten letter -->
-      <g transform="translate(180, 70) rotate(-4)">
-        <rect x="0" y="0" width="160" height="180" fill="url(#paperGrad)" stroke="#8B7355" stroke-width="1.5"/>
-        <line x1="12" y1="22" x2="148" y2="22" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="34" x2="135" y2="34" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="46" x2="142" y2="46" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="58" x2="120" y2="58" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="70" x2="145" y2="70" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="82" x2="128" y2="82" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="94" x2="140" y2="94" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="106" x2="115" y2="106" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="118" x2="138" y2="118" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="130" x2="100" y2="130" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <path d="M 90 155 Q 100 150 110 155 T 130 158" stroke="#5C3D24" stroke-width="1.4" fill="none"/>
-        <circle cx="135" cy="155" r="14" fill="none" stroke="#8B2D26" stroke-width="1.5" opacity="0.5"/>
-        <circle cx="135" cy="155" r="9" fill="none" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-        <path d="M 128 155 L 142 155 M 135 148 L 135 162" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-      </g>
-
-      <!-- Source 2: History textbook -->
-      <g transform="translate(360, 90) rotate(3)">
-        <rect x="0" y="0" width="140" height="170" fill="url(#bookGrad)" rx="3"/>
-        <rect x="0" y="0" width="6" height="170" fill="#4A1E10"/>
-        <rect x="20" y="20" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="28" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="35" y="50" width="70" height="50" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <circle cx="70" cy="75" r="14" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <path d="M 60 75 L 80 75 M 70 65 L 70 85" stroke="#D4A574" stroke-width="1" opacity="0.7"/>
-        <rect x="20" y="115" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="123" width="80" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="150" width="60" height="2" fill="#D4A574" opacity="0.5"/>
-      </g>
-
-      <!-- Source 3: Photograph in frame -->
-      <g transform="translate(520, 105) rotate(-2)">
-        <rect x="0" y="0" width="130" height="120" fill="url(#photoFrameGrad)"/>
-        <rect x="8" y="8" width="114" height="104" fill="#3D2A1C"/>
-        <rect x="14" y="14" width="102" height="92" fill="#E8C088"/>
-        <rect x="14" y="14" width="102" height="40" fill="#A8C4D4"/>
-        <circle cx="90" cy="30" r="8" fill="#FAE5A0"/>
-        <path d="M 14 54 L 30 38 L 50 50 L 75 32 L 100 48 L 116 42 L 116 54 Z" fill="#7B5C40"/>
-        <rect x="14" y="54" width="102" height="52" fill="#9D7A50"/>
-        <ellipse cx="30" cy="78" rx="10" ry="14" fill="#5C7A4A"/>
-        <ellipse cx="90" cy="82" rx="11" ry="15" fill="#4A6238"/>
-        <path d="M 0 0 L 18 0 L 0 18 Z" fill="#8B5A2E" opacity="0.4"/>
-      </g>
-
-      <!-- Magnifying lens (floating animation) -->
-      <g transform="translate(440, 60)" style="animation: heroLensFloat 4.5s ease-in-out infinite;">
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#8B5A2E" transform="rotate(35 55 60)"/>
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#5C3D24" opacity="0.5" transform="rotate(35 55 60)"/>
-        <circle cx="40" cy="40" r="38" fill="none" stroke="#B8923E" stroke-width="6"/>
-        <circle cx="40" cy="40" r="38" fill="url(#lensGrad)"/>
-        <ellipse cx="30" cy="30" rx="14" ry="8" fill="#FFFFFF" opacity="0.35"/>
-        <path d="M 12 38 Q 18 22 30 18" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.6"/>
-      </g>
-
-      <!-- Ink sparkles (pulsing animation) -->
-      <g transform="translate(55, 105)" style="animation: heroSparkle 2.5s ease-in-out infinite;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-      <g transform="translate(675, 95)" style="animation: heroSparkle 3.2s ease-in-out infinite 1s;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-
-      <style>
-        @keyframes heroLensFloat {
-          0%, 100% { transform: translate(440px, 60px) rotate(0deg); }
-          50% { transform: translate(445px, 55px) rotate(-3deg); }
-        }
-        @keyframes heroDrift1 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(-4px) rotate(2deg); }
-        }
-        @keyframes heroDrift2 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(3px) rotate(-2deg); }
-        }
-        @keyframes heroSparkle {
-          0%, 100% { opacity: 0.4; transform: scale(1); }
-          50% { opacity: 1; transform: scale(1.4); }
-        }
-      </style>
-    </svg>
+<svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Dawn over a river bend and standing forest, with pale survey lines drawn across it and a surveyor's chain and compass resting on the near bank.">
+  <defs>
+    <linearGradient id="nw-sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#2E3A5C"/><stop offset=".45" stop-color="#7E6B7A"/>
+      <stop offset=".82" stop-color="#D9A878"/><stop offset="1" stop-color="#EFD2A4"/>
+    </linearGradient>
+    <linearGradient id="nw-water" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#C2AA87"/><stop offset=".5" stop-color="#8A9692"/><stop offset="1" stop-color="#5A6A6E"/>
+    </linearGradient>
+    <linearGradient id="nw-near" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#3E5136"/><stop offset="1" stop-color="#1F2A1C"/>
+    </linearGradient>
+    <linearGradient id="nw-far" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#5A6B62"/><stop offset="1" stop-color="#41524A"/>
+    </linearGradient>
+    <clipPath id="nw-clip"><rect x="0" y="0" width="920" height="260"/></clipPath>
+  </defs>
+  <g clip-path="url(#nw-clip)">
+  <rect width="920" height="260" fill="url(#nw-sky)"/>
+  <circle cx="712" cy="150" r="24" fill="#FFE9BE" opacity=".8"/>
+  <circle cx="712" cy="150" r="50" fill="#FFE1A8" opacity=".14"/>
+  <path d="M0,150 C 90,132 150,146 215,140 C 300,132 360,118 440,128 C 520,138 580,126 660,132 C 745,138 830,128 920,136 L920,172 L0,172 Z" fill="#6B7684" opacity=".5"/>
+  <path d="M-10.0,152.0 L-7.1,138.0 L-4.1,152.0 Z M-1.9,152.0 L1.5,135.9 L4.9,152.0 Z M7.6,152.0 L12.1,130.4 L16.7,152.0 Z M22.4,152.0 L25.7,136.7 L28.9,152.0 Z M36.6,152.0 L40.2,134.8 L43.8,152.0 Z M49.4,152.0 L53.6,131.8 L57.9,152.0 Z M60.5,152.0 L63.1,139.8 L65.6,152.0 Z M70.3,152.0 L74.3,133.0 L78.3,152.0 Z M78.9,152.0 L83.1,132.5 L87.2,152.0 Z M87.2,152.0 L91.3,132.4 L95.5,152.0 Z M95.2,152.0 L98.1,138.1 L101.0,152.0 Z M109.8,152.0 L113.7,133.0 L117.7,152.0 Z M118.7,152.0 L122.4,134.5 L126.1,152.0 Z M126.6,152.0 L131.1,130.4 L135.6,152.0 Z M135.4,152.0 L138.4,138.0 L141.3,152.0 Z M144.7,152.0 L149.3,129.9 L154.0,152.0 Z M152.4,152.0 L155.1,138.7 L157.9,152.0 Z M167.1,152.0 L172.1,128.2 L177.1,152.0 Z M179.1,152.0 L182.2,137.1 L185.4,152.0 Z M188.8,152.0 L191.7,137.9 L194.7,152.0 Z M198.7,152.0 L203.4,129.4 L208.2,152.0 Z M211.5,152.0 L215.5,132.9 L219.5,152.0 Z M222.8,152.0 L226.4,134.9 L230.0,152.0 Z M234.3,152.0 L237.6,136.3 L240.9,152.0 Z M245.0,152.0 L247.6,139.6 L250.2,152.0 Z M255.5,152.0 L258.7,136.7 L261.9,152.0 Z M266.1,152.0 L269.3,137.0 L272.4,152.0 Z M279.6,152.0 L282.2,139.3 L284.9,152.0 Z M292.6,152.0 L296.8,132.0 L301.0,152.0 Z M303.4,152.0 L308.0,130.2 L312.6,152.0 Z M315.4,152.0 L318.0,139.2 L320.7,152.0 Z M328.0,152.0 L332.4,131.0 L336.8,152.0 Z M341.8,152.0 L345.4,135.0 L348.9,152.0 Z M355.8,152.0 L360.3,130.5 L364.9,152.0 Z M366.9,152.0 L370.3,135.8 L373.7,152.0 Z M379.1,152.0 L381.8,139.4 L384.4,152.0 Z M391.5,152.0 L394.3,138.7 L397.1,152.0 Z M399.6,152.0 L404.6,128.1 L409.6,152.0 Z M410.4,152.0 L414.7,131.6 L419.0,152.0 Z M420.6,152.0 L423.2,139.6 L425.8,152.0 Z M432.4,152.0 L435.3,138.4 L438.1,152.0 Z M447.0,152.0 L451.4,131.2 L455.8,152.0 Z M461.3,152.0 L465.5,131.9 L469.8,152.0 Z M470.6,152.0 L475.4,129.0 L480.2,152.0 Z M482.3,152.0 L487.2,128.9 L492.0,152.0 Z M496.3,152.0 L500.4,132.3 L504.6,152.0 Z M510.9,152.0 L513.5,139.8 L516.1,152.0 Z M522.4,152.0 L525.8,135.8 L529.2,152.0 Z M534.8,152.0 L538.9,132.9 L542.9,152.0 Z M547.2,152.0 L550.4,136.4 L553.7,152.0 Z M560.7,152.0 L564.5,133.8 L568.3,152.0 Z M574.5,152.0 L577.1,139.5 L579.7,152.0 Z M584.8,152.0 L587.6,138.7 L590.4,152.0 Z M593.2,152.0 L597.7,130.4 L602.2,152.0 Z M606.6,152.0 L611.1,130.7 L615.5,152.0 Z M620.3,152.0 L623.9,134.7 L627.5,152.0 Z M634.1,152.0 L637.9,133.9 L641.7,152.0 Z M644.4,152.0 L647.5,137.4 L650.6,152.0 Z M655.1,152.0 L659.0,133.5 L662.9,152.0 Z M668.2,152.0 L672.7,130.6 L677.2,152.0 Z M675.9,152.0 L680.8,128.4 L685.8,152.0 Z M686.2,152.0 L689.2,138.0 L692.1,152.0 Z M696.7,152.0 L700.8,132.3 L704.9,152.0 Z M708.6,152.0 L713.5,128.3 L718.5,152.0 Z M719.1,152.0 L722.9,134.1 L726.6,152.0 Z M733.9,152.0 L738.3,130.9 L742.8,152.0 Z M744.9,152.0 L749.5,129.7 L754.2,152.0 Z M753.7,152.0 L757.0,136.0 L760.4,152.0 Z M767.8,152.0 L771.5,134.4 L775.2,152.0 Z M781.8,152.0 L785.5,134.5 L789.1,152.0 Z M795.1,152.0 L799.1,132.7 L803.2,152.0 Z M808.3,152.0 L813.1,128.8 L818.0,152.0 Z M822.2,152.0 L826.5,131.4 L830.8,152.0 Z M830.0,152.0 L832.6,139.7 L835.2,152.0 Z M845.0,152.0 L849.1,132.3 L853.3,152.0 Z M852.5,152.0 L856.1,134.7 L859.8,152.0 Z M860.3,152.0 L864.2,133.2 L868.1,152.0 Z M873.1,152.0 L877.8,129.4 L882.6,152.0 Z M884.8,152.0 L889.5,130.0 L894.1,152.0 Z M899.5,152.0 L904.0,130.7 L908.5,152.0 Z M910.8,152.0 L913.5,139.2 L916.2,152.0 Z M918.1,152.0 L922.4,131.5 L926.7,152.0 Z M929.6,152.0 L934.5,128.7 L939.4,152.0 Z" fill="#55626C" opacity=".65"/>
+  <path d="M0,204 C 150,195 250,177 400,173 C 540,169 630,180 720,171 C 800,163 860,167 920,162 L920,194 C 860,200 800,197 720,204 C 630,212 540,204 400,208 C 250,212 150,224 0,232 Z" fill="url(#nw-water)" opacity=".95"/>
+  <path d="M70,220 h60" stroke="#EADDC2" stroke-width="1.1" stroke-linecap="round" opacity=".4"/>
+  <path d="M190,212 h48" stroke="#EADDC2" stroke-width="1.1" stroke-linecap="round" opacity=".4"/>
+  <path d="M330,201 h54" stroke="#EADDC2" stroke-width="1.1" stroke-linecap="round" opacity=".4"/>
+  <path d="M470,197 h44" stroke="#EADDC2" stroke-width="1.1" stroke-linecap="round" opacity=".4"/>
+  <path d="M600,195 h50" stroke="#EADDC2" stroke-width="1.1" stroke-linecap="round" opacity=".4"/>
+  <path d="M760,185 h46" stroke="#EADDC2" stroke-width="1.1" stroke-linecap="round" opacity=".4"/>
+  <path d="M860,181 h40" stroke="#EADDC2" stroke-width="1.1" stroke-linecap="round" opacity=".4"/>
+  <path d="M0,176 C 40,163 60,169 92,159 C 120,151 140,161 172,153 C 210,143 232,157 268,149 C 300,142 320,153 352,147 C 392,139 414,151 452,145 C 492,139 516,149 556,143 C 598,137 620,148 660,143 C 700,138 728,147 764,141 C 802,135 836,145 872,139 C 896,135 910,141 920,139 L920,180 L0,180 Z" fill="url(#nw-far)"/>
+  <ellipse cx="571.8" cy="161.7" rx="15.9" ry="12.7" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="728.6" cy="160.2" rx="17.5" ry="14.0" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="678.3" cy="160.4" rx="17.4" ry="13.9" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="31.4" cy="163.6" rx="13.7" ry="11.0" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="863.5" cy="162.3" rx="15.2" ry="12.2" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="824.8" cy="166.2" rx="10.9" ry="8.7" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="431.9" cy="165.2" rx="12.0" ry="9.6" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="499.8" cy="162.9" rx="14.6" ry="11.7" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="16.9" cy="165.4" rx="11.7" ry="9.4" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="259.3" cy="160.4" rx="17.3" ry="13.9" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="701.8" cy="165.9" rx="11.3" ry="9.0" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="730.4" cy="166.0" rx="11.1" ry="8.9" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="566.9" cy="166.1" rx="11.0" ry="8.8" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="6.6" cy="160.7" rx="17.0" ry="13.6" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="195.6" cy="165.4" rx="11.7" ry="9.4" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="899.0" cy="160.7" rx="17.0" ry="13.6" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="268.3" cy="160.1" rx="17.7" ry="14.2" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="495.7" cy="162.1" rx="15.4" ry="12.3" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="191.3" cy="160.2" rx="17.5" ry="14.0" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="633.5" cy="160.0" rx="17.7" ry="14.2" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="818.3" cy="164.8" rx="12.4" ry="9.9" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="333.7" cy="165.8" rx="11.3" ry="9.1" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="137.6" cy="166.5" rx="10.5" ry="8.4" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="279.2" cy="162.7" rx="14.8" ry="11.9" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="8.1" cy="162.1" rx="15.4" ry="12.3" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="312.5" cy="164.8" rx="12.5" ry="10.0" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="749.9" cy="163.5" rx="13.8" ry="11.1" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="292.4" cy="163.5" rx="13.8" ry="11.1" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="646.2" cy="166.6" rx="10.5" ry="8.4" fill="#4C5D55" opacity=".9"/>
+  <ellipse cx="892.3" cy="166.8" rx="10.2" ry="8.1" fill="#4C5D55" opacity=".9"/>
+  <path d="M0,228 C 140,221 280,227 420,223 C 560,219 700,227 920,221 L920,260 L0,260 Z" fill="#26311F"/>
+  <path d="M-20.0,230 a28.6,22.9 0 0 1 57.2,0 Z M15.8,230 a27.9,22.4 0 0 1 55.9,0 Z M50.7,230 a31.5,25.2 0 0 1 63.1,0 Z M90.1,230 a30.6,24.5 0 0 1 61.2,0 Z M128.4,230 a38.8,31.0 0 0 1 77.6,0 Z M176.8,230 a41.7,33.4 0 0 1 83.4,0 Z M229.0,230 a30.4,24.3 0 0 1 60.8,0 Z M267.0,230 a40.3,32.2 0 0 1 80.6,0 Z M317.3,230 a33.0,26.4 0 0 1 66.0,0 Z M358.6,230 a37.5,30.0 0 0 1 75.0,0 Z M405.4,230 a36.9,29.5 0 0 1 73.8,0 Z M451.5,230 a34.0,27.2 0 0 1 67.9,0 Z M494.0,230 a26.3,21.0 0 0 1 52.6,0 Z M526.9,230 a31.3,25.0 0 0 1 62.6,0 Z M566.0,230 a35.4,28.3 0 0 1 70.7,0 Z M610.2,230 a29.0,23.2 0 0 1 58.0,0 Z M646.5,230 a36.1,28.9 0 0 1 72.1,0 Z M691.5,230 a28.2,22.6 0 0 1 56.5,0 Z M726.8,230 a36.1,28.9 0 0 1 72.2,0 Z M772.0,230 a27.6,22.1 0 0 1 55.2,0 Z M806.5,230 a28.5,22.8 0 0 1 57.0,0 Z M842.1,230 a41.1,32.9 0 0 1 82.1,0 Z M893.4,230 a35.3,28.3 0 0 1 70.7,0 Z M937.6,230 a29.6,23.7 0 0 1 59.2,0 Z" fill="#2C3A26" opacity=".95"/>
+  <rect x="483.0" y="209.4" width="4.6" height="18.0" fill="#222D1B"/>
+  <ellipse cx="485.3" cy="200.1" rx="18.1" ry="14.5" fill="url(#nw-near)"/>
+  <ellipse cx="479.5" cy="194.7" rx="9.1" ry="6.5" fill="#4A5C3D" opacity=".42"/>
+  <rect x="591.4" y="196.5" width="4.6" height="30.3" fill="#222D1B"/>
+  <ellipse cx="593.7" cy="187.2" rx="18.2" ry="14.6" fill="url(#nw-near)"/>
+  <ellipse cx="587.8" cy="181.7" rx="9.1" ry="6.6" fill="#4A5C3D" opacity=".42"/>
+  <rect x="666.2" y="208.2" width="4.6" height="18.2" fill="#222D1B"/>
+  <ellipse cx="668.5" cy="198.8" rx="18.3" ry="14.7" fill="url(#nw-near)"/>
+  <ellipse cx="662.6" cy="193.3" rx="9.2" ry="6.6" fill="#4A5C3D" opacity=".42"/>
+  <rect x="929.0" y="199.0" width="4.6" height="25.9" fill="#222D1B"/>
+  <ellipse cx="931.3" cy="189.5" rx="18.5" ry="14.8" fill="url(#nw-near)"/>
+  <ellipse cx="925.4" cy="184.0" rx="9.2" ry="6.7" fill="#4A5C3D" opacity=".42"/>
+  <rect x="704.1" y="198.2" width="4.6" height="28.0" fill="#222D1B"/>
+  <ellipse cx="706.4" cy="188.6" rx="18.7" ry="15.0" fill="url(#nw-near)"/>
+  <ellipse cx="700.4" cy="182.9" rx="9.4" ry="6.7" fill="#4A5C3D" opacity=".42"/>
+  <rect x="779.8" y="207.9" width="4.6" height="17.8" fill="#222D1B"/>
+  <ellipse cx="782.1" cy="197.9" rx="19.4" ry="15.5" fill="url(#nw-near)"/>
+  <ellipse cx="775.9" cy="192.1" rx="9.7" ry="7.0" fill="#4A5C3D" opacity=".42"/>
+  <rect x="22.2" y="207.3" width="4.6" height="22.6" fill="#222D1B"/>
+  <ellipse cx="24.5" cy="197.2" rx="19.4" ry="15.6" fill="url(#nw-near)"/>
+  <ellipse cx="18.2" cy="191.4" rx="9.7" ry="7.0" fill="#4A5C3D" opacity=".42"/>
+  <rect x="12.4" y="204.6" width="4.6" height="25.4" fill="#222D1B"/>
+  <ellipse cx="14.7" cy="194.3" rx="19.7" ry="15.8" fill="url(#nw-near)"/>
+  <ellipse cx="8.4" cy="188.4" rx="9.9" ry="7.1" fill="#4A5C3D" opacity=".42"/>
+  <rect x="901.8" y="202.4" width="4.6" height="22.7" fill="#222D1B"/>
+  <ellipse cx="904.1" cy="191.9" rx="20.2" ry="16.2" fill="url(#nw-near)"/>
+  <ellipse cx="897.6" cy="185.8" rx="10.1" ry="7.3" fill="#4A5C3D" opacity=".42"/>
+  <rect x="214.0" y="207.4" width="4.6" height="21.4" fill="#222D1B"/>
+  <ellipse cx="216.3" cy="196.8" rx="20.2" ry="16.2" fill="url(#nw-near)"/>
+  <ellipse cx="209.8" cy="190.8" rx="10.1" ry="7.3" fill="#4A5C3D" opacity=".42"/>
+  <rect x="185.1" y="209.6" width="4.6" height="19.4" fill="#222D1B"/>
+  <ellipse cx="187.4" cy="198.3" rx="21.5" ry="17.2" fill="url(#nw-near)"/>
+  <ellipse cx="180.5" cy="191.9" rx="10.7" ry="7.7" fill="#4A5C3D" opacity=".42"/>
+  <rect x="15.5" y="207.0" width="4.6" height="22.9" fill="#222D1B"/>
+  <ellipse cx="17.8" cy="195.7" rx="21.5" ry="17.2" fill="url(#nw-near)"/>
+  <ellipse cx="10.9" cy="189.2" rx="10.8" ry="7.7" fill="#4A5C3D" opacity=".42"/>
+  <rect x="931.2" y="198.1" width="4.6" height="26.8" fill="#222D1B"/>
+  <ellipse cx="933.5" cy="186.7" rx="21.7" ry="17.4" fill="url(#nw-near)"/>
+  <ellipse cx="926.5" cy="180.1" rx="10.9" ry="7.8" fill="#4A5C3D" opacity=".42"/>
+  <rect x="543.9" y="200.8" width="4.6" height="26.2" fill="#222D1B"/>
+  <ellipse cx="546.2" cy="189.3" rx="21.9" ry="17.5" fill="url(#nw-near)"/>
+  <ellipse cx="539.2" cy="182.7" rx="10.9" ry="7.9" fill="#4A5C3D" opacity=".42"/>
+  <rect x="797.4" y="205.7" width="4.6" height="19.9" fill="#222D1B"/>
+  <ellipse cx="799.7" cy="193.9" rx="22.3" ry="17.9" fill="url(#nw-near)"/>
+  <ellipse cx="792.6" cy="187.2" rx="11.2" ry="8.0" fill="#4A5C3D" opacity=".42"/>
+  <rect x="737.3" y="202.1" width="4.6" height="23.9" fill="#222D1B"/>
+  <ellipse cx="739.6" cy="190.1" rx="22.5" ry="18.0" fill="url(#nw-near)"/>
+  <ellipse cx="732.4" cy="183.4" rx="11.3" ry="8.1" fill="#4A5C3D" opacity=".42"/>
+  <rect x="421.8" y="200.9" width="4.6" height="26.8" fill="#222D1B"/>
+  <ellipse cx="424.1" cy="188.7" rx="22.9" ry="18.3" fill="url(#nw-near)"/>
+  <ellipse cx="416.7" cy="181.8" rx="11.5" ry="8.3" fill="#4A5C3D" opacity=".42"/>
+  <rect x="787.0" y="201.6" width="4.6" height="24.2" fill="#222D1B"/>
+  <ellipse cx="789.3" cy="189.1" rx="23.3" ry="18.6" fill="url(#nw-near)"/>
+  <ellipse cx="781.9" cy="182.1" rx="11.6" ry="8.4" fill="#4A5C3D" opacity=".42"/>
+  <rect x="19.6" y="206.2" width="4.6" height="23.7" fill="#222D1B"/>
+  <ellipse cx="21.9" cy="193.7" rx="23.4" ry="18.7" fill="url(#nw-near)"/>
+  <ellipse cx="14.4" cy="186.6" rx="11.7" ry="8.4" fill="#4A5C3D" opacity=".42"/>
+  <rect x="543.7" y="202.6" width="4.6" height="24.4" fill="#222D1B"/>
+  <ellipse cx="546.0" cy="190.0" rx="23.5" ry="18.8" fill="url(#nw-near)"/>
+  <ellipse cx="538.4" cy="183.0" rx="11.8" ry="8.5" fill="#4A5C3D" opacity=".42"/>
+  <rect x="719.6" y="197.5" width="4.6" height="28.6" fill="#222D1B"/>
+  <ellipse cx="721.9" cy="184.8" rx="23.7" ry="19.0" fill="url(#nw-near)"/>
+  <ellipse cx="714.3" cy="177.7" rx="11.8" ry="8.5" fill="#4A5C3D" opacity=".42"/>
+  <rect x="506.7" y="205.9" width="4.6" height="21.3" fill="#222D1B"/>
+  <ellipse cx="509.0" cy="193.2" rx="23.8" ry="19.1" fill="url(#nw-near)"/>
+  <ellipse cx="501.3" cy="186.0" rx="11.9" ry="8.6" fill="#4A5C3D" opacity=".42"/>
+  <rect x="905.1" y="197.5" width="4.6" height="27.6" fill="#222D1B"/>
+  <ellipse cx="907.4" cy="184.5" rx="24.2" ry="19.4" fill="url(#nw-near)"/>
+  <ellipse cx="899.7" cy="177.2" rx="12.1" ry="8.7" fill="#4A5C3D" opacity=".42"/>
+  <rect x="904.5" y="202.0" width="4.6" height="23.0" fill="#222D1B"/>
+  <ellipse cx="906.8" cy="189.0" rx="24.3" ry="19.5" fill="url(#nw-near)"/>
+  <ellipse cx="899.0" cy="181.7" rx="12.2" ry="8.8" fill="#4A5C3D" opacity=".42"/>
+  <rect x="191.6" y="205.7" width="4.6" height="23.2" fill="#222D1B"/>
+  <ellipse cx="193.9" cy="192.2" rx="25.1" ry="20.0" fill="url(#nw-near)"/>
+  <ellipse cx="185.9" cy="184.7" rx="12.5" ry="9.0" fill="#4A5C3D" opacity=".42"/>
+  <rect x="402.6" y="209.8" width="4.6" height="18.0" fill="#222D1B"/>
+  <ellipse cx="404.9" cy="196.1" rx="25.3" ry="20.3" fill="url(#nw-near)"/>
+  <ellipse cx="396.8" cy="188.5" rx="12.7" ry="9.1" fill="#4A5C3D" opacity=".42"/>
+  <rect x="665.9" y="197.0" width="4.6" height="29.4" fill="#222D1B"/>
+  <ellipse cx="668.2" cy="183.1" rx="25.6" ry="20.5" fill="url(#nw-near)"/>
+  <ellipse cx="660.0" cy="175.4" rx="12.8" ry="9.2" fill="#4A5C3D" opacity=".42"/>
+  <rect x="377.7" y="202.0" width="4.6" height="25.9" fill="#222D1B"/>
+  <ellipse cx="380.0" cy="188.0" rx="25.8" ry="20.7" fill="url(#nw-near)"/>
+  <ellipse cx="371.8" cy="180.2" rx="12.9" ry="9.3" fill="#4A5C3D" opacity=".42"/>
+  <rect x="420.0" y="199.2" width="4.6" height="28.5" fill="#222D1B"/>
+  <ellipse cx="422.3" cy="185.2" rx="25.9" ry="20.7" fill="url(#nw-near)"/>
+  <ellipse cx="414.0" cy="177.4" rx="12.9" ry="9.3" fill="#4A5C3D" opacity=".42"/>
+  <rect x="415.3" y="199.8" width="4.6" height="27.9" fill="#222D1B"/>
+  <ellipse cx="417.6" cy="185.7" rx="25.9" ry="20.7" fill="url(#nw-near)"/>
+  <ellipse cx="409.3" cy="177.9" rx="13.0" ry="9.3" fill="#4A5C3D" opacity=".42"/>
+  <rect x="900.2" y="194.3" width="4.6" height="30.8" fill="#222D1B"/>
+  <ellipse cx="902.5" cy="180.1" rx="26.0" ry="20.8" fill="url(#nw-near)"/>
+  <ellipse cx="894.2" cy="172.3" rx="13.0" ry="9.4" fill="#4A5C3D" opacity=".42"/>
+  <rect x="600.8" y="209.0" width="4.6" height="17.7" fill="#222D1B"/>
+  <ellipse cx="603.1" cy="194.6" rx="26.5" ry="21.2" fill="url(#nw-near)"/>
+  <ellipse cx="594.6" cy="186.6" rx="13.3" ry="9.6" fill="#4A5C3D" opacity=".42"/>
+  <rect x="40.0" y="202.2" width="4.6" height="27.6" fill="#222D1B"/>
+  <ellipse cx="42.3" cy="187.7" rx="26.6" ry="21.3" fill="url(#nw-near)"/>
+  <ellipse cx="33.8" cy="179.7" rx="13.3" ry="9.6" fill="#4A5C3D" opacity=".42"/>
+  <rect x="505.6" y="205.3" width="4.6" height="22.0" fill="#222D1B"/>
+  <ellipse cx="507.9" cy="190.7" rx="26.7" ry="21.4" fill="url(#nw-near)"/>
+  <ellipse cx="499.4" cy="182.7" rx="13.4" ry="9.6" fill="#4A5C3D" opacity=".42"/>
+  <rect x="315.2" y="198.9" width="4.6" height="29.4" fill="#222D1B"/>
+  <ellipse cx="317.5" cy="184.0" rx="27.3" ry="21.8" fill="url(#nw-near)"/>
+  <ellipse cx="308.7" cy="175.8" rx="13.6" ry="9.8" fill="#4A5C3D" opacity=".42"/>
+  <rect x="48.1" y="203.0" width="4.6" height="26.7" fill="#222D1B"/>
+  <ellipse cx="50.4" cy="187.8" rx="27.7" ry="22.2" fill="url(#nw-near)"/>
+  <ellipse cx="41.5" cy="179.5" rx="13.9" ry="10.0" fill="#4A5C3D" opacity=".42"/>
+  <rect x="777.0" y="195.3" width="4.6" height="30.4" fill="#222D1B"/>
+  <ellipse cx="779.3" cy="179.9" rx="28.1" ry="22.5" fill="url(#nw-near)"/>
+  <ellipse cx="770.3" cy="171.5" rx="14.1" ry="10.1" fill="#4A5C3D" opacity=".42"/>
+  <rect x="403.2" y="207.3" width="4.6" height="20.5" fill="#222D1B"/>
+  <ellipse cx="405.5" cy="191.7" rx="28.4" ry="22.7" fill="url(#nw-near)"/>
+  <ellipse cx="396.5" cy="183.2" rx="14.2" ry="10.2" fill="#4A5C3D" opacity=".42"/>
+  <rect x="418.4" y="209.6" width="4.6" height="18.1" fill="#222D1B"/>
+  <ellipse cx="420.7" cy="194.0" rx="28.4" ry="22.7" fill="url(#nw-near)"/>
+  <ellipse cx="411.6" cy="185.5" rx="14.2" ry="10.2" fill="#4A5C3D" opacity=".42"/>
+  <rect x="56.4" y="203.5" width="4.6" height="26.2" fill="#222D1B"/>
+  <ellipse cx="58.7" cy="187.9" rx="28.4" ry="22.7" fill="url(#nw-near)"/>
+  <ellipse cx="49.6" cy="179.4" rx="14.2" ry="10.2" fill="#4A5C3D" opacity=".42"/>
+  <rect x="128.6" y="201.1" width="4.6" height="28.2" fill="#222D1B"/>
+  <ellipse cx="130.9" cy="185.5" rx="28.4" ry="22.7" fill="url(#nw-near)"/>
+  <ellipse cx="121.8" cy="177.0" rx="14.2" ry="10.2" fill="#4A5C3D" opacity=".42"/>
+  <rect x="748.1" y="201.7" width="4.6" height="24.2" fill="#222D1B"/>
+  <ellipse cx="750.4" cy="185.7" rx="29.0" ry="23.2" fill="url(#nw-near)"/>
+  <ellipse cx="741.1" cy="177.0" rx="14.5" ry="10.4" fill="#4A5C3D" opacity=".42"/>
+  <rect x="710.8" y="196.1" width="4.6" height="30.1" fill="#222D1B"/>
+  <ellipse cx="713.1" cy="180.0" rx="29.1" ry="23.3" fill="url(#nw-near)"/>
+  <ellipse cx="703.8" cy="171.2" rx="14.6" ry="10.5" fill="#4A5C3D" opacity=".42"/>
+  <rect x="490.7" y="208.9" width="4.6" height="18.4" fill="#222D1B"/>
+  <ellipse cx="493.0" cy="192.8" rx="29.1" ry="23.3" fill="url(#nw-near)"/>
+  <ellipse cx="483.7" cy="184.1" rx="14.6" ry="10.5" fill="#4A5C3D" opacity=".42"/>
+  <rect x="539.0" y="197.2" width="4.6" height="29.9" fill="#222D1B"/>
+  <ellipse cx="541.3" cy="181.0" rx="29.3" ry="23.4" fill="url(#nw-near)"/>
+  <ellipse cx="531.9" cy="172.2" rx="14.6" ry="10.5" fill="#4A5C3D" opacity=".42"/>
+  <rect x="789.3" y="202.8" width="4.6" height="22.8" fill="#222D1B"/>
+  <ellipse cx="791.6" cy="186.6" rx="29.4" ry="23.5" fill="url(#nw-near)"/>
+  <ellipse cx="782.2" cy="177.8" rx="14.7" ry="10.6" fill="#4A5C3D" opacity=".42"/>
+  <rect x="818.6" y="201.9" width="4.6" height="23.6" fill="#222D1B"/>
+  <ellipse cx="820.9" cy="185.7" rx="29.4" ry="23.5" fill="url(#nw-near)"/>
+  <ellipse cx="811.5" cy="176.9" rx="14.7" ry="10.6" fill="#4A5C3D" opacity=".42"/>
+  <rect x="309.8" y="204.7" width="4.6" height="23.6" fill="#222D1B"/>
+  <ellipse cx="312.1" cy="188.5" rx="29.4" ry="23.5" fill="url(#nw-near)"/>
+  <ellipse cx="302.7" cy="179.6" rx="14.7" ry="10.6" fill="#4A5C3D" opacity=".42"/>
+  <rect x="882.7" y="197.9" width="4.6" height="27.3" fill="#222D1B"/>
+  <ellipse cx="885.0" cy="181.4" rx="29.8" ry="23.9" fill="url(#nw-near)"/>
+  <ellipse cx="875.5" cy="172.5" rx="14.9" ry="10.7" fill="#4A5C3D" opacity=".42"/>
+  <rect x="623.7" y="205.9" width="4.6" height="20.7" fill="#222D1B"/>
+  <ellipse cx="626.0" cy="189.3" rx="29.9" ry="24.0" fill="url(#nw-near)"/>
+  <ellipse cx="616.4" cy="180.3" rx="15.0" ry="10.8" fill="#4A5C3D" opacity=".42"/>
+  <rect x="652.7" y="201.7" width="4.6" height="24.7" fill="#222D1B"/>
+  <ellipse cx="655.0" cy="185.0" rx="30.2" ry="24.2" fill="url(#nw-near)"/>
+  <ellipse cx="645.4" cy="176.0" rx="15.1" ry="10.9" fill="#4A5C3D" opacity=".42"/>
+  <rect x="90.3" y="210.8" width="4.6" height="18.7" fill="#222D1B"/>
+  <ellipse cx="92.6" cy="193.7" rx="30.9" ry="24.7" fill="url(#nw-near)"/>
+  <ellipse cx="82.7" cy="184.4" rx="15.5" ry="11.1" fill="#4A5C3D" opacity=".42"/>
+  <path d="M426.0,231.7 q1.7,-5 3.4,0 M127.5,241.2 q1.7,-5 3.4,0 M5.9,236.0 q1.7,-5 3.4,0 M826.4,224.8 q1.7,-5 3.4,0 M509.9,235.1 q1.7,-5 3.4,0 M37.6,233.9 q1.7,-5 3.4,0 M647.2,231.7 q1.7,-5 3.4,0 M667.1,226.9 q1.7,-5 3.4,0 M219.0,228.6 q1.7,-5 3.4,0 M465.8,240.2 q1.7,-5 3.4,0 M543.2,237.4 q1.7,-5 3.4,0 M353.0,238.0 q1.7,-5 3.4,0 M93.5,232.2 q1.7,-5 3.4,0 M620.3,236.2 q1.7,-5 3.4,0 M388.0,227.3 q1.7,-5 3.4,0 M245.4,230.0 q1.7,-5 3.4,0 M258.7,239.5 q1.7,-5 3.4,0 M183.5,241.2 q1.7,-5 3.4,0 M809.0,224.5 q1.7,-5 3.4,0 M348.5,234.0 q1.7,-5 3.4,0 M21.6,234.7 q1.7,-5 3.4,0 M833.9,225.3 q1.7,-5 3.4,0 M549.1,227.0 q1.7,-5 3.4,0 M532.4,239.4 q1.7,-5 3.4,0 M186.8,227.1 q1.7,-5 3.4,0 M76.8,236.2 q1.7,-5 3.4,0 M16.1,229.3 q1.7,-5 3.4,0 M457.0,240.3 q1.7,-5 3.4,0 M386.5,232.3 q1.7,-5 3.4,0 M587.6,226.3 q1.7,-5 3.4,0 M533.4,227.9 q1.7,-5 3.4,0 M560.2,240.3 q1.7,-5 3.4,0 M49.8,236.6 q1.7,-5 3.4,0 M557.9,227.4 q1.7,-5 3.4,0 M246.8,242.6 q1.7,-5 3.4,0 M918.1,225.0 q1.7,-5 3.4,0 M649.0,239.7 q1.7,-5 3.4,0 M217.8,236.6 q1.7,-5 3.4,0 M39.6,233.6 q1.7,-5 3.4,0 M620.2,234.1 q1.7,-5 3.4,0 M712.7,225.5 q1.7,-5 3.4,0 M319.4,240.1 q1.7,-5 3.4,0 M537.4,232.3 q1.7,-5 3.4,0 M370.0,241.8 q1.7,-5 3.4,0 M528.5,225.4 q1.7,-5 3.4,0 M735.4,229.3 q1.7,-5 3.4,0 M398.9,229.2 q1.7,-5 3.4,0 M408.5,231.0 q1.7,-5 3.4,0 M81.7,237.6 q1.7,-5 3.4,0 M94.8,240.0 q1.7,-5 3.4,0 M23.4,240.4 q1.7,-5 3.4,0 M742.9,231.9 q1.7,-5 3.4,0 M652.7,228.4 q1.7,-5 3.4,0 M678.6,231.1 q1.7,-5 3.4,0 M212.5,242.3 q1.7,-5 3.4,0 M368.8,232.0 q1.7,-5 3.4,0 M791.1,229.6 q1.7,-5 3.4,0 M614.1,227.4 q1.7,-5 3.4,0 M775.8,227.9 q1.7,-5 3.4,0 M46.5,243.4 q1.7,-5 3.4,0 M158.9,242.3 q1.7,-5 3.4,0 M907.3,232.8 q1.7,-5 3.4,0 M10.9,228.9 q1.7,-5 3.4,0 M191.9,233.2 q1.7,-5 3.4,0 M562.6,240.4 q1.7,-5 3.4,0 M326.2,228.5 q1.7,-5 3.4,0 M517.0,227.4 q1.7,-5 3.4,0 M79.7,236.5 q1.7,-5 3.4,0 M640.3,225.6 q1.7,-5 3.4,0 M415.3,237.0 q1.7,-5 3.4,0 M703.0,230.3 q1.7,-5 3.4,0 M816.2,226.3 q1.7,-5 3.4,0 M658.2,236.8 q1.7,-5 3.4,0 M809.8,231.5 q1.7,-5 3.4,0 M91.3,228.3 q1.7,-5 3.4,0 M486.5,228.1 q1.7,-5 3.4,0 M579.3,226.2 q1.7,-5 3.4,0 M717.7,227.7 q1.7,-5 3.4,0 M12.0,230.7 q1.7,-5 3.4,0 M420.2,234.7 q1.7,-5 3.4,0" stroke="#415633" stroke-width="1.3" fill="none" opacity=".55"/>
+  <g class="nw-grid" fill="none" stroke="#F6E8C4" stroke-width="1.2" opacity=".58">
+    <path d="M40,92 L10,252" stroke-dasharray="175" stroke-dashoffset="175" style="animation: nwInk 1.5s ease-out 0.25s forwards;"/>
+    <path d="M166,92 L144,252" stroke-dasharray="175" stroke-dashoffset="175" style="animation: nwInk 1.5s ease-out 0.38s forwards;"/>
+    <path d="M292,92 L278,252" stroke-dasharray="175" stroke-dashoffset="175" style="animation: nwInk 1.5s ease-out 0.51s forwards;"/>
+    <path d="M418,92 L412,252" stroke-dasharray="175" stroke-dashoffset="175" style="animation: nwInk 1.5s ease-out 0.64s forwards;"/>
+    <path d="M544,92 L546,252" stroke-dasharray="175" stroke-dashoffset="175" style="animation: nwInk 1.5s ease-out 0.77s forwards;"/>
+    <path d="M670,92 L680,252" stroke-dasharray="175" stroke-dashoffset="175" style="animation: nwInk 1.5s ease-out 0.90s forwards;"/>
+    <path d="M796,92 L814,252" stroke-dasharray="175" stroke-dashoffset="175" style="animation: nwInk 1.5s ease-out 1.03s forwards;"/>
+    <path d="M922,92 L948,252" stroke-dasharray="175" stroke-dashoffset="175" style="animation: nwInk 1.5s ease-out 1.16s forwards;"/>
+    <path d="M0,130 L920,130" stroke-dasharray="920" stroke-dashoffset="920" style="animation: nwInk 1.5s ease-out 1.29s forwards;"/>
+    <path d="M0,164 L920,164" stroke-dasharray="920" stroke-dashoffset="920" style="animation: nwInk 1.5s ease-out 1.42s forwards;"/>
+    <path d="M0,198 L920,198" stroke-dasharray="920" stroke-dashoffset="920" style="animation: nwInk 1.5s ease-out 1.55s forwards;"/>
+    <path d="M0,232 L920,232" stroke-dasharray="920" stroke-dashoffset="920" style="animation: nwInk 1.5s ease-out 1.68s forwards;"/>
+  </g>
+  <g class="nw-ticks nw-grid" stroke="#F6E8C4" stroke-width="1.7" opacity="0" fill="none" style="animation: nwFade 1.1s ease-out 1.9s forwards;">
+    <path d="M166,164 l0,-5 M166,164 l0,5 M166,164 l-5,0 M166,164 l5,0"/>
+    <path d="M292,164 l0,-5 M292,164 l0,5 M292,164 l-5,0 M292,164 l5,0"/>
+    <path d="M418,164 l0,-5 M418,164 l0,5 M418,164 l-5,0 M418,164 l5,0"/>
+    <path d="M544,164 l0,-5 M544,164 l0,5 M544,164 l-5,0 M544,164 l5,0"/>
+    <path d="M670,164 l0,-5 M670,164 l0,5 M670,164 l-5,0 M670,164 l5,0"/>
+    <path d="M292,198 l0,-5 M292,198 l0,5 M292,198 l-5,0 M292,198 l5,0"/>
+    <path d="M418,198 l0,-5 M418,198 l0,5 M418,198 l-5,0 M418,198 l5,0"/>
+    <path d="M544,198 l0,-5 M544,198 l0,5 M544,198 l-5,0 M544,198 l5,0"/>
+  </g>
+  <g transform="translate(26,228)">
+    <ellipse cx="62" cy="20" rx="78" ry="8" fill="#101609" opacity=".5"/>
+    <g stroke="#C9A24A" stroke-width="2.2" fill="none">
+      <path d="M2,14 q7,-7 14,0 q7,7 14,0 q7,-7 14,0 q7,7 14,0 q7,-7 14,0 q7,7 14,0 q7,-7 14,0"/>
+      <path d="M8,20 q7,-6 14,0 q7,6 14,0 q7,-6 14,0 q7,6 14,0" opacity=".6"/>
+    </g>
+    <g transform="translate(106,0)">
+      <circle cx="0" cy="12" r="16" fill="#171F12"/>
+      <circle cx="0" cy="12" r="13.5" fill="#EFE5CC" stroke="#C9A24A" stroke-width="1.7"/>
+      <circle cx="0" cy="12" r="9" fill="none" stroke="#9A917C" stroke-width=".7"/>
+      <path d="M0,3.5 L2.8,12 L0,20.5 L-2.8,12 Z" fill="#8B2D26"/>
+      <path d="M0,20.5 L2.8,12 L0,3.5" fill="#1A2138" opacity=".8"/>
+      <circle cx="0" cy="12" r="1.7" fill="#C9A24A"/>
+    </g>
+  </g>
+  </g>
+  <style>
+    @keyframes nwInk { to { stroke-dashoffset: 0; } }
+    @keyframes nwFade { to { opacity: .72; } }
+    @media (prefers-reduced-motion: reduce) {
+      .nw-grid, .nw-grid path { animation: none !important; stroke-dashoffset: 0 !important; }
+      .nw-grid { opacity: .58 !important; }
+      .nw-ticks { opacity: .72 !important; }
+    }
+  </style>
+</svg>
+  
   </div>
 
   <div class="hero-headline-strip serif">Northwest Ordinance of 1787</div>
@@ -2677,7 +2784,6 @@ html, body {
     <div class="info-icon">📅</div>
     <div>
       <div class="info-label">Week</div>
-      <!-- ✏️ Week comes from planning table Week column. Q1=W1-8, Q2=W9-16, Q3=W17-24, Q4=W25+ -->
       <div class="info-value">Week 26 · Q4</div>
     </div>
   </div>
@@ -2692,7 +2798,6 @@ html, body {
     <div class="info-icon" style="background:#E8DCC0;">🌿</div>
     <div>
       <div class="info-label">Virtue Lens</div>
-      <!-- ✏️ Virtue rotates per lesson per planning table. Use the lesson's row's Virtue Lens column. -->
       <div class="info-value">Courage</div>
     </div>
   </div>
@@ -2700,7 +2805,6 @@ html, body {
     <div class="info-icon" style="background:#F0E8FF;">📋</div>
     <div>
       <div class="info-label">Standards</div>
-      <!-- ✏️ Standards from planning table. Use the lesson's row's Standards Focus column. -->
       <div class="info-value" style="font-size:12px;">SS.5.A.5.5 · SS.5.A.5.9 · SS.5.A.5.10 · TEKS 4(D)</div>
     </div>
   </div>
@@ -2720,7 +2824,7 @@ html, body {
     <span class="story-block-icon">🗞️</span>
     <span class="story-block-label">Newsroom Status</span>
     <span class="story-block-summary">
-      Vol. 1 · Issue 51 · Circulation ~3,838 · <em>Today we investigate the Northwest Ordinance — and discover it was about much more than land.</em>
+      Vol. 1 · Issue 51 · Readers: about 3,838 · <em>Today we investigate the Northwest Ordinance — and discover it was about much more than land.</em>
     </span>
     <span class="story-block-toggle">▼</span>
   </div>
@@ -2732,10 +2836,10 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Circulation</span>
+      <span class="ns-row-label">Readers</span>
       <span class="ns-row-value">
         <span class="circulation-meter">
-          <span class="circulation-number">~3,838</span>
+          <span class="circulation-number">about 3,838</span>
           <span class="circulation-unit">readers</span>
         </span>
         — A landmark law — and the Gazette is on it.
@@ -2744,8 +2848,6 @@ html, body {
     <div class="ns-row">
       <span class="ns-row-label">Open Desks</span>
       <span class="ns-row-value">
-        <!-- ✏️ Mark each desk as open (regular .desk-chip) or .desk-chip.locked.
-             Add "opens X.XX.XX" hint to locked desks for student anticipation. -->
         <span class="desk-chip">🗞️ Front Page Desk</span>
         <span class="desk-chip">🔍 Source Desk</span>
         <span class="desk-chip">🗺️ Map Room</span>
@@ -2755,24 +2857,19 @@ html, body {
     <div class="ns-row">
       <span class="ns-row-label">Editor-in-Chief</span>
       <span class="ns-row-value">
-        <strong>Ms. Avery</strong> — today we investigate the Northwest Ordinance — it was about much more than adding land.
+        <strong>Ms. Avery</strong> — today we read the Northwest Ordinance — what it promised, and what actually happened.
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Rival Watch</span>
+      <span class="ns-row-label">Rival paper</span>
       <span class="ns-row-value">
-        <span class="threat-meter">📢 The Hasty Herald · Aggressive</span>
+        <span class="threat-meter">📢 The Hasty Herald · pushy</span>
         <span style="margin-left:8px;font-family:'Crimson Text',serif;font-size:14px;color:var(--ink-soft);font-style:italic;">— prints fast, checks little.</span>
       </span>
     </div>
   </div>
 </div>
 
-<!-- ═══ LAST EDITION BLOCK (Grade 5 — REQUIRED on every lesson EXCEPT year opener 5.01.01) ═══
-     ✏️ DELETE this entire block on lesson 5.01.01 ONLY.
-     ✏️ ON EVERY OTHER LESSON: keep this block and fill in the callback.
-     Story callback to the prior lesson. Default collapsed. Quote the prior
-     lesson's Archive Line when possible to stitch lessons together. -->
 <div class="story-block last-edition collapsed" id="lastEditionBlock">
   <div class="story-block-bar" onclick="toggleStoryBlock('lastEditionBlock')">
     <span class="story-block-icon">⏪</span>
@@ -2793,24 +2890,17 @@ html, body {
 <div class="intro-section" id="introSection">
   <div class="intro-collapsed-bar" onclick="toggleIntro()">
     <div class="intro-collapsed-icon">🗞️</div>
-    <div class="intro-collapsed-text">Today's Dispatch &amp; Beat</div>
+    <div class="intro-collapsed-text">Today's Dispatch &amp; Question</div>
     <div class="intro-collapsed-toggle">▼ Open</div>
   </div>
 
   <!-- The Dispatch (Tab 1 opener — every lesson) -->
   <div class="dispatch-card">
     <div class="dispatch-header">
-      <!-- ✏️ Dispatch label includes lesson code -->
       <span class="dispatch-label">▶ Dispatch · 5.10.05</span>
       <span class="dispatch-stamp">From the Editor's Desk</span>
     </div>
     <div class="dispatch-body">
-      <!-- ✏️ DISPATCH BODY — Use the planning table's Dispatch / Callback Prompt column.
-           Pattern: 2-3 short paragraphs.
-           Paragraph 1: callback to prior lesson (skip on 5.01.01).
-           Paragraph 2: today's file arrives at the [Desk]. Mention The Hasty Herald
-           has already rushed its own version into print.
-           Keep tone warm, fifth-grade reading level, evidence-first stance. -->
       <p>Last issue, the Gazette showed that the human cost is essential. Today, <em>5.10.05 — Northwest Ordinance of 1787</em> arrives at the Front Page Desk. But The Hasty Herald has already rushed to print a claim that the Ordinance was only about land.</p>
     </div>
   </div>
@@ -2821,14 +2911,11 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">📝</div>
         <div>
-          <div class="intro-card-head-label">Today's Beat</div>
+          <div class="intro-card-head-label">Today's Question</div>
           <div class="intro-card-head-title">Junior Editor's Question</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S BEAT — One open-ended question that frames the day's investigation.
-             5th-grade reading level. Connected to the lesson's content AND to the
-             Hasty Herald's incomplete claim. -->
         <p>What do we notice, what does it mean, and why does it matter?</p>
       </div>
     </div>
@@ -2837,13 +2924,11 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">🎯</div>
         <div>
-          <div class="intro-card-head-label">Today's Coverage</div>
+          <div class="intro-card-head-label">Today's Goals</div>
           <div class="intro-card-head-title">What You'll Learn</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S COVERAGE — 2-3 student-facing objectives. Concrete verbs.
-             Aligned to standards in the info strip. -->
         <div class="obj-line"><span class="obj-icon">▸</span> Explain the key provisions of the Northwest Ordinance of 1787.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> Describe how the Ordinance went beyond simply adding territory.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> Evaluate the significance of banning slavery in the Northwest Territory.</div>
@@ -2874,7 +2959,6 @@ html, body {
      ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel active" id="panel-dispatch">
 
-  <!-- ✏️ WELCOME VIDEO PLACEHOLDER -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-10-05-welcome -->
@@ -2892,24 +2976,18 @@ html, body {
   <div class="todays-path">
     <div class="todays-path-title">🗺️ Today's Path</div>
     <div class="todays-path-steps">
-      <!-- ✏️ Step 1 — usually "Read the Hasty Herald's claim" or similar opening -->
-      <span class="todays-path-step"><span class="todays-path-step-num">1</span>📍 Read the Dispatch and spot the Herald's oversimplification</span>
+      <span class="todays-path-step"><span class="todays-path-step-num">1</span>📍 Read the Dispatch and spot what the Herald left out</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 2 — varies by desk: "Work the Front Page Desk" / "Study the source" / "Read the map" / "Hear the perspectives" -->
-      <span class="todays-path-step"><span class="todays-path-step-num">2</span>🔍 Study the Ordinance's key provisions at the Front Page Desk</span>
+      <span class="todays-path-step"><span class="todays-path-step-num">2</span>🔍 Read what the law promised, and what happened</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 3 — varies by assignment type: "Publish your Front Page Brief" / "Print the Correction" / "File your Map Note" / "Send your Recommendation" -->
       <span class="todays-path-step"><span class="todays-path-step-num">3</span>📰 Fact-check the Herald and file your Front Page Brief</span>
     </div>
   </div>
 
   <!-- VIRTUE LENS — connects today's virtue to honest editorial practice -->
   <div class="virtue-lens">
-    <!-- ✏️ Replace "Honesty" with today's virtue from planning table (capitalized). -->
     <div class="virtue-lens-label">★ Editor's Lens · Courage ★</div>
     <div class="virtue-lens-text">
-      <!-- ✏️ 1-2 sentences connecting the virtue to careful journalism / careful history.
-           Pattern: "A [virtue] editor [does what]... it's tempting to [shortcut], but [virtue] means [careful action]." -->
       <strong>A courageous editor reads beyond the surface.</strong> The Northwest Ordinance wasn't just about land — it was about what kind of nation America would become.
     </div>
   </div>
@@ -2920,19 +2998,13 @@ html, body {
     <div class="herald-clipping">
       <div class="herald-masthead">The Hasty Herald</div>
       <div class="herald-tagline">Today's News · Yesterday · Maybe</div>
-      <!-- ✏️ HERALD HEADLINE — a snappy headline-style version of the Herald's claim.
-           Should sound exaggerated, certain, or oversimplified. -->
       <div class="herald-headline">Northwest Ordinance: Just a Land Grab!</div>
-      <!-- ✏️ HERALD CLAIM — EXACT quote from planning table's Hasty Herald Claim column.
-           Will be wrapped in quotation marks automatically by CSS. -->
       <p class="herald-claim">The Northwest Ordinance of 1787 was about one thing: adding more land to the United States. Land in, problem solved.</p>
       <div class="herald-byline">— Filed by The Herald, minutes ago</div>
       <div class="herald-stamp">Rushed to Print!</div>
     </div>
     <div class="herald-task">
-      <!-- ✏️ TASK PROMPT — invite the student to figure out what's wrong with the claim.
-           Keep it short. Reference "junior editor" and the day's investigation. -->
-      <strong>Your job, junior editor:</strong> Was the Northwest Ordinance really just about land? Or did it shape the nation's future in ways the Herald is missing?
+      <strong>Your job, junior editor:</strong> Was the Northwest Ordinance really just about land? Or did it decide things about the country's future that the Herald is leaving out?
     </div>
   </div>
 
@@ -2940,10 +3012,7 @@ html, body {
   <div class="role-callout">
     <div class="role-icon">✒️</div>
     <div class="role-text">
-      <!-- ✏️ ROLE TEXT — name the specific desk and what the team's been asked to do today.
-           Pattern: "You are a Junior Editor on the [Desk Name] at The Republic Gazette.
-           The Editor-in-Chief has asked the team to [verb] [today's topic]." -->
-      <strong>Your role today:</strong> You are a <strong>Junior Editor</strong> on the <strong>Front Page Desk</strong> at The Republic Gazette. The Editor-in-Chief has asked the team to investigate the key provisions of the Northwest Ordinance and explain why it mattered beyond land — and publish a Front Page Brief summarizing what the Ordinance really accomplished.
+      <strong>Your role today:</strong> You are a <strong>Junior Editor</strong> on the <strong>Front Page Desk</strong> at The Republic Gazette. The Editor-in-Chief has asked the team to work out what the Northwest Ordinance really did — a provision is one part of a law — and to publish a Front Page Brief saying what it accomplished beyond adding land.
     </div>
   </div>
 
@@ -2954,20 +3023,12 @@ html, body {
       <span class="editors-desk-from">— from Ms. Avery, Editor-in-Chief</span>
     </div>
     <div class="editors-desk-body">
-      <!-- ✏️ Virtue tag matches the lesson's virtue from planning table. -->
       <span class="editors-desk-virtue-tag">Courage</span>
       <div class="editors-desk-question">
-        <!-- ✏️ SOCRATIC QUESTION — pulled from planning table's Editor's Desk Prompt column,
-             specifically the "Socratic focus:" line embedded in it.
-             Examples: "Which event changed what came next — and how do we know?"
-                       "What does this source say, what can we infer, what must we still question?"
-                       "What does this map show, and what choice or pattern does it help us explain?" -->
         "What do we notice, what does it mean, and why does it matter?"
       </div>
       <div class="editors-desk-prompt">
-        <!-- ✏️ FOLLOW-UP — 1-2 sentences explaining how an editor practicing the day's virtue
-             should approach the question. Use phrases from planning table verbatim where helpful. -->
-        Keep this question on your desk as you investigate. A courageous editor looks at the Ordinance's promise to respect Native Americans' rights — and asks whether that promise was kept.
+        Keep this question on your desk as you investigate. A courageous editor reads the Ordinance's promise about Native Americans' land — and then asks whether that promise was kept.
       </div>
     </div>
   </div>
@@ -2977,18 +3038,8 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 2 — 🔍 THE DESK
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ DESK VARIANT — choose ONE based on the planning table's Planning Routine:
-       • Enter the Scene             → use `desk-header front-page`     (gold accent)
-       • Source Study                → use `desk-header source-desk`     (blue accent)
-       • Map Quest                   → use `desk-header map-room`        (green accent)
-       • Socratic Seminar + Notebook → use `desk-header editorial-board` (wood accent)
-     The desk identity in the header text changes accordingly. -->
 <div class="tab-panel" id="panel-desk">
 
-  <!-- ✏️ EXPLORE VIDEO PLACEHOLDER -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-10-05-explore-explainer -->
@@ -3002,19 +3053,11 @@ html, body {
   </div>
 </div>
 
-  <!-- DESK HEADER — ✏️ swap variant class + icon + title to match today's desk -->
   <div class="desk-header front-page">
-    <!-- ✏️ Icon options by desk: 🗞️ front-page · 🔍 source-desk · 🗺️ map-room · ⚖️ editorial-board -->
     <div class="desk-icon-wrap">🗞️</div>
     <div class="desk-meta">
-      <div class="desk-label">Today's Workstation</div>
-      <!-- ✏️ Title options: Front Page Desk · Source Desk · Map Room · Editorial Board -->
+      <div class="desk-label">Today's Desk</div>
       <div class="desk-title">Front Page Desk</div>
-      <!-- ✏️ Subtitle reflects what the desk does:
-           Front Page Desk: "Where junior editors gather the facts and write the brief."
-           Source Desk:     "Where one source is examined for what it says — and leaves out."
-           Map Room:        "Where map evidence helps explain patterns and choices."
-           Editorial Board: "Where the team weighs perspectives before recommending." -->
       <div class="desk-subtitle">Where junior editors gather the facts and write the brief.</div>
     </div>
   </div>
@@ -3028,32 +3071,32 @@ html, body {
   -->
     <div class="content-section">
     <h2>🗞️ The Northwest Ordinance of 1787</h2>
-    <p>The Hasty Herald says "The Northwest Ordinance was only about adding land." But this law did far more than expand territory. It set rules for how new states would join the Union, banned slavery in the Northwest Territory, and guaranteed rights like freedom of religion and trial by jury. Let's look at the evidence.</p>
+    <p>The Hasty Herald says "The Northwest Ordinance was only about adding land." But this law did far more than expand territory. It set rules for how new states would join the United States, banned slavery in the Northwest Territory, and promised rights such as freedom of religion and trial by jury. Let's look at the evidence.</p>
 
     <div class="callout callout-info" style="border-left-color: var(--gazette-gold);">
       <div class="callout-icon">🗞️</div>
       <div>
         <strong>More Than a Land Deal</strong>
-        <p>As you read, notice how the Northwest Ordinance shaped the future of the nation — not just its borders.</p>
+        <p>As you read, watch for what this law decided about the country's future — not just where its borders ran.</p>
       </div>
     </div>
 
     <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:16px 0;">
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:14px; border-top:4px solid #2E6B4A;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#2E6B4A; font-size:14px; margin-bottom:6px;">🗺️ What Was the Northwest Territory?</div>
-        <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; color:var(--ink);">The land north of the Ohio River and east of the Mississippi River — what would become Ohio, Indiana, Illinois, Michigan, Wisconsin, and part of Minnesota. After the Treaty of Paris (1783), this territory belonged to the new United States, but there were no rules for governing it.</div>
+        <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; color:var(--ink);">The land north of the Ohio River and east of the Mississippi River — what would become Ohio, Indiana, Illinois, Michigan, Wisconsin, and part of Minnesota. After the Treaty of Paris in 1783, Britain gave up its claim to this land. A territory is land the country owned that was not yet a state, and there were no rules yet for governing it. Native nations lived there and had not agreed to give it up.</div>
       </div>
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:14px; border-top:4px solid #2E6B4A;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#2E6B4A; font-size:14px; margin-bottom:6px;">📜 How New States Would Join</div>
-        <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; color:var(--ink);">The Ordinance created a clear process: a territory could apply for statehood once it reached 60,000 free inhabitants. New states would enter the Union as equals — not as colonies of the original thirteen. This was a radical idea: conquered land would not be ruled, but self-governed.</div>
+        <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; color:var(--ink);">The Ordinance created a clear process: a territory could ask to become a state once 60,000 free inhabitants — people living there who were not enslaved — had arrived. New states would join as equals, not as colonies of the original thirteen. That was a brand-new idea: this land would not be ruled from outside, it would govern itself.</div>
       </div>
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:14px; border-top:4px solid #8B2D26;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#8B2D26; font-size:14px; margin-bottom:6px;">🚫 Slavery Banned in the Territory</div>
-        <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; color:var(--ink);">Article 6 of the Ordinance banned slavery in the Northwest Territory — the first time the federal government prohibited slavery in any part of the country. This decision shaped the future divide between free and slave states and influenced debates for decades.</div>
+        <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; color:var(--ink);">Article 6 — a numbered part of the law — banned slavery in the Northwest Territory. It was the first time the national government banned slavery in any part of the country. That decision shaped the split between free states and slave states, and people argued about it for decades.</div>
       </div>
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:14px; border-top:4px solid #4A6FB5;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#4A6FB5; font-size:14px; margin-bottom:6px;">⚖️ Rights Guaranteed</div>
-        <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; color:var(--ink);">The Ordinance guaranteed freedom of religion, the right to trial by jury, and the importance of education. It also stated that Native Americans' land and rights should be respected — though this promise was frequently broken in practice.</div>
+        <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; color:var(--ink);">The Ordinance promised freedom of religion, the right to a trial by jury, and that schools would always be encouraged. It also promised that Native Americans' land would not be taken without their consent — and that promise was broken again and again.</div>
       </div>
     </div>
 
@@ -3061,31 +3104,37 @@ html, body {
       <div class="callout-icon">⚖️</div>
       <div>
         <strong>Cause — Choice — Consequence</strong>
-        <p><strong>Cause:</strong> The new nation needed a plan for governing the western territory it gained after the war.</p>
+        <p><strong>Cause:</strong> Congress owed its soldiers money it could not raise, and had no plan for governing the western land.</p>
         <p><strong>Choice:</strong> Congress chose to create a process for equal statehood, ban slavery in the territory, and guarantee rights.</p>
-        <p><strong>Consequence:</strong> The Northwest Ordinance became a model for American expansion — and planted seeds for future conflicts over slavery and Native American rights.</p>
+        <p><strong>Consequence:</strong> The Ordinance became the model for how the country grew — and it set up later fights over slavery, and a war against the Native nations whose land it promised to protect.</p>
       </div>
     </div>
 
     <div class="owl-buddy">
       <div class="owl-icon">🦉🗞️</div>
       <div class="owl-bubble">
-        The Northwest Ordinance said new states would be "on an equal footing" with the originals. No colonies, no second-class citizens. That's not just "adding land" — that's a statement about what kind of nation America would be.
+        The Ordinance said new states would join "on an equal footing" with the original thirteen — an equal footing means the same standing, the same vote. No colonies. That is not just "adding land." That is a decision about what kind of country this would be.
       </div>
     </div>
 
     <div style="background:#fdf9f2;border:1.5px solid #e0cfa0;border-radius:10px;padding:14px 16px;margin:18px 0;">
       <div style="font-weight:800;font-size:15px;color:#8B5A2E;margin-bottom:6px;">⚔️ How the United States Got This Land</div>
-      <p style="margin:0;font-size:14px;line-height:1.6;">During the war, George Rogers Clark led American soldiers who captured British forts in the West, including Vincennes in 1779. In the Treaty of Paris (1783), Britain gave the United States the land between the Appalachian Mountains and the Mississippi River. The Northwest Ordinance's promises, like trial by jury and freedom of religion, were ideas that later appeared in the <strong>Constitution</strong> and the Bill of Rights.</p>
+      <p style="margin:0;font-size:14px;line-height:1.6;">During the war, George Rogers Clark led American soldiers who captured British forts in the West, including Vincennes in 1779. In the Treaty of Paris in 1783, Britain gave up its claim to the land between the Appalachian Mountains and the Mississippi River. Britain did not ask the Native nations who lived there, and they had not agreed. The Northwest Ordinance's promises, like trial by jury and freedom of religion, were ideas that later appeared in the <strong>Constitution</strong> and the Bill of Rights.</p>
     </div>
 
     <div class="callout callout-tip">
       <div class="callout-icon">💡</div>
       <div>
         <strong>Key Concept</strong>
-        <p>The Northwest Ordinance of 1787 did far more than add land. It created a process for equal statehood, banned slavery in the territory, guaranteed fundamental rights, and set a model for how the nation would grow.</p>
+        <p>The Northwest Ordinance of 1787 did far more than add land. It set out steps to equal statehood, banned slavery in the territory, promised basic rights, and became the model for how the country would grow.</p>
       </div>
     </div>
+  </div>
+
+  <div class="word-desk">
+    <h3>🔎 The Word Desk: <em>ordin</em></h3>
+    <p><strong>ordin</strong> means <em>order</em>, or <em>to put in order</em>. An <strong>ordinance</strong> is a law that puts something in order. Something <strong>ordinary</strong> is in the normal order of things, and something <strong>extraordinary</strong> sits outside it. To <strong>coordinate</strong> is to put things in order together.</p>
+    <p>Write one sentence about the Northwest Ordinance using the word <strong>ordinance</strong> or <strong>extraordinary</strong>.</p>
   </div>
 
   <div class="reflection-block">
@@ -3129,10 +3178,6 @@ html, body {
 </div>
 
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 3 — ✏️ FACT-CHECK
-     "Before the Gazette goes to print, fact-check the claims"
-     ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel" id="panel-factcheck">
 
   <div class="factcheck-intro">
@@ -3141,14 +3186,6 @@ html, body {
     <div class="factcheck-intro-sub">Check each claim carefully. An honest paper publishes only what holds up.</div>
   </div>
 
-  <!-- ═══ 3 MULTIPLE-CHOICE QUESTIONS ═══
-       ✏️ Question structure: each MC has 3 options, exactly ONE correct.
-       Mark correctness with the second parameter of checkAnswer(qId, this, true|false).
-       Question types to vary:
-       Q1 — identification/categorization (apply definitions)
-       Q2 — application to a new example
-       Q3 — editor's-judgment question (often "what would an honest editor do?")
-  -->
 
   <!-- QUESTION 1 -->
   <div class="factcheck-q" id="fc-q1">
@@ -3159,15 +3196,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>Territories would remain under Congress's control permanently</span>
-      </div>
-      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
-        <span class="factcheck-option-letter">B</span>
-        <span>Territories could apply for statehood as equals once they reached 60,000 free inhabitants</span>
+        <span>Territories would stay under Congress's control forever</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
+        <span class="factcheck-option-letter">B</span>
+        <span>Territories would be governed by the original thirteen states as permanent colonies</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
         <span class="factcheck-option-letter">C</span>
-        <span>Territories would be governed by the original thirteen states</span>
+        <span>Territories could ask to become equal states at 60,000 free inhabitants</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q1"></div>
@@ -3207,13 +3244,13 @@ html, body {
         <span class="factcheck-option-letter">A</span>
         <span>The right to own enslaved people</span>
       </div>
-      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
-        <span class="factcheck-option-letter">B</span>
-        <span>Freedom of religion and the right to trial by jury</span>
-      </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
+        <span class="factcheck-option-letter">B</span>
+        <span>The right to leave the United States whenever you wished</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
         <span class="factcheck-option-letter">C</span>
-        <span>The right to leave the United States</span>
+        <span>Freedom of religion and trial by jury</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q3"></div>
@@ -3225,7 +3262,6 @@ html, body {
     <div class="factcheck-score-meta" id="factcheckScoreMeta"></div>
   </div>
 
-  <!-- ✏️ CONDITIONAL VIDEOS -->
   <div id="quizPerfectVideo" style="display:none;">
     <div class="video-placeholder">
       <span class="video-placeholder-icon">🎉</span>
@@ -3247,21 +3283,8 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 4 — 📰 GO TO PRESS
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ ASSIGNMENT ARTIFACT — choose ONE based on the planning table's routine:
-       • Enter the Scene    → Front Page Brief        (mini-masthead + headline + brief body)
-       • Source Study       → Gazette Correction      (mini-masthead + "CORRECTION NOTICE" + struck-through Herald wording + corrected text)
-       • Map Quest          → Gazette Map Note        (mini-masthead + "MAP NOTE" + map evidence callouts)
-       • Socratic Seminar   → Editorial Board Rec.    (mini-masthead + "EDITORIAL BOARD RECOMMENDATION" + perspectives + final rec)
-     The template below shows the Front Page Brief variant. Adapt the label and body
-     guidance per the routine. The structural shell (mini-masthead, headline input,
-     editable byline, body area, Archive Line, gathered answers, checklist, certificate)
-     is identical across all four. -->
 <div class="tab-panel" id="panel-press">
 
-  <!-- ✏️ ASSIGNMENT EXPLAINER VIDEO -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-10-05-assignment-explainer -->
@@ -3282,8 +3305,6 @@ html, body {
       <div class="gazette-masthead-mini">
         <div class="gazette-masthead-mini-flags">
           <span>Vol. 1 · Issue 51</span>
-          <!-- ✏️ Label varies by assignment type:
-               "Front Page Brief" / "Gazette Correction" / "Map Note" / "Editorial Board" -->
           <span>Front Page Brief</span>
         </div>
         <div class="gazette-masthead-mini-title">The Republic Gazette</div>
@@ -3291,18 +3312,14 @@ html, body {
       </div>
 
       <div class="gazette-article-area">
-        <!-- ✏️ Article label — match the artifact type -->
         <div class="gazette-article-label">★ Front Page Brief — Junior Editor's Submission ★</div>
 
         <input class="gazette-headline-input" id="brief-headline" data-label="Headline" placeholder="Write your headline here..." />
         <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="Type your name" /></div>
 
         <div class="gazette-body-guidance">
-          <!-- ✏️ Guidance content varies by assignment type. Use the planning table's
-               "Gazette Assignment Prompt" column for the exact wording.
-               General pattern: 3-part structure with numbered items. -->
           <strong>What goes in a Front Page Brief:</strong>
-          <span>(1) A claim about what the Ordinance really accomplished. (2) At least two provisions beyond 'adding land.' (3) Why the Herald's claim is too simple.</span>
+          <span>(1) A claim about what the Ordinance really did. (2) At least two of its promises, beyond "adding land." (3) Why the Herald's claim is too simple.</span>
         </div>
 
         <textarea class="gazette-body-input" id="brief-body" data-label="Front Page Brief" placeholder="Write your Front Page Brief here. The Northwest Ordinance of 1787 did far more than add land. It created..."></textarea>
@@ -3316,10 +3333,7 @@ html, body {
     <div class="archive-line-label">★ For the Archive ★</div>
     <div class="archive-line-title">Today's Archive Line</div>
     <div class="archive-line-desc">
-      <!-- ✏️ Use planning table's Archive Line Prompt column. Pattern is consistent:
-           "Some sentences are too important to lose. In one careful sentence,
-           write what future citizens should remember about [today's topic]." -->
-      Some sentences are too important to lose. In one careful sentence, write what <strong>future citizens</strong> should remember about northwest ordinance of 1787.
+      Some sentences are too important to lose. In one careful sentence, write what <strong>future citizens</strong> should remember about the Northwest Ordinance of 1787.
     </div>
     <textarea class="archive-line-input" id="archive-line" data-label="Archive Line" placeholder="Future citizens should remember..."></textarea>
   </div>
@@ -3347,8 +3361,6 @@ html, body {
   <!-- TURN-IN CHECKLIST — above Next Issue. Certificate unlocks when ALL checked. -->
   <div class="checklist-card">
     <h3>✓ Before You Submit</h3>
-    <!-- ✏️ 5-6 checklist items. Adjust to match the lesson's actual deliverables.
-         Recommended pattern: Notebook → Fact-Check → Headline+Brief → Byline → Archive Line → Copy/Download -->
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Answered all 3 questions in the Editor's Notebook</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Completed the Fact-Check questions</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Wrote a headline and Front Page Brief</span></div>
@@ -3363,32 +3375,21 @@ html, body {
   <!-- CERTIFICATE — locked by default. Reveals + fires confetti when checklist complete. -->
   <div class="cert-card locked" id="certCard">
     <div class="cert-label">★ The Republic Gazette Certifies ★</div>
-    <!-- ✏️ Certificate headline can vary per lesson:
-         General: "Issue ✏️ Published"
-         Synthesis lessons: "Special Edition Published"
-         Unit closers: "Volume ✏️ Issue ✏️ — Closed and Archived" -->
     <div class="cert-headline">Issue 51 Published</div>
     <div class="cert-message">
-      <!-- ✏️ 2-sentence celebration. Reference the day's accomplishment and tie back to virtue/the Herald. -->
-      <strong>Well done, Junior Editor.</strong> You investigated the Northwest Ordinance and showed it was about much more than land — it shaped statehood, banned slavery, and guaranteed fundamental rights.
+      <strong>Well done, Junior Editor.</strong> You read the Northwest Ordinance and showed it was about much more than land — it set out steps to equal statehood, banned slavery in the territory, and promised basic rights.
     </div>
   </div>
 
   <!-- NEXT ISSUE TEASER — points at the next lesson with a hook -->
   <div class="next-issue-teaser">
-    <!-- ✏️ Label includes the next lesson code. -->
     <div class="next-issue-label">★ In the Next Issue (5.10.06) ★</div>
-    <!-- ✏️ Title is the next lesson's exact title from the planning table. -->
     <div class="next-issue-title">Articles of Confederation and the Constitutional Convention</div>
     <div class="next-issue-tease">
-      <!-- ✏️ Pull from planning table's Next-Issue Cliffhanger column.
-           Pattern: name the desk where the dispatch will arrive, mention the Herald has
-           already rushed to print a related claim. -->
       A new dispatch arrives at the <em>Source Desk</em> — and <strong>The Hasty Herald has already rushed to print</strong> a claim that the Articles failed because the founders made careless mistakes. Editors, sharpen your pencils.
     </div>
   </div>
 
-  <!-- ✏️ CLOSING VIDEO -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-10-05-closing -->
@@ -3663,7 +3664,7 @@ function checklistCheck() {
   } else {
     cert.classList.add('locked');
     cert.classList.remove('unlocked');
-    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 1 and certify the edition. (' + checked + ' of ' + rows.length + ')';
+    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 51 and certify the edition. (' + checked + ' of ' + rows.length + ')';
     hint.style.borderLeftColor = 'var(--gazette-gold)';
     hint.style.background = 'var(--paper-cream)';
     confettiFired = false; // allow re-fire if user unchecks and re-completes
@@ -4020,5 +4021,7 @@ window.addEventListener('load',function(){run();setTimeout(run,800);setTimeout(r
 })();
 </script>
 <!-- /OAO-STD-TIPS -->
+<script type="application/json" id="rg-data">{"lesson":"5.10.05","title":"Northwest Ordinance of 1787","issue":51,"quiet":false,"minWords":25,"keepCase":false,"pWho":"voice","place":"the Front Page Desk at The Republic Gazette","drawerSub":"<b>Evidence</b> is a detail that helps answer today’s question: <i>was the Ordinance only about land, or was it a plan for what kind of country this would be?</i>","connector":"Last issue: what the war cost the people who lived through it. Today: the law Congress wrote for the land the war won — and the five promises inside it.","storySoFar":"You’re a Junior Editor at The Republic Gazette, a newspaper that checks before it prints. Our rival, The Hasty Herald, prints fast and checks little. Every issue you publish gets filed in the Morgue.","recordFoot":"(The land office ledger pages were written for this lesson from facts the unit teaches. The lines in quotation marks on the Desk cards are the Northwest Ordinance’s own words, passed 13 July 1787.)","lens":"A courageous editor prints what a law promised and what actually happened — even when the two do not match.","stages":[{"tab":"dispatch","t":"Rewrite the clerk’s ledger","k":"The Dispatch","why":"A land clerk wrote four true lines in business words. Say what each one really means, then make your gut call."},{"tab":"desk","t":"Flip all five cards","k":"The Front Page Desk","why":"Read what the law said, then flip the card to see what happened. Some promises held. One did not."},{"tab":"factcheck","t":"Check the claims","k":"The Fact-Check","why":"Test one claim at a time with evidence."},{"tab":"press","t":"File your Front Page Brief","k":"Go to Press","why":"Make one claim about what the Ordinance really did, and back it with evidence."}],"scene1":{"type":"ledger","title":"The land office ledger","q":"Every line in this book is true. Not one of them says plainly what happened.","srcLabel":"Fact from the lesson","clerkLabel":"The clerk wrote (an example written for this lesson):","clerkWho":"A land office ledger","clerkFrom":"Example written for this lesson (a land office ledger)","lockedT":"Pick the honest version to turn the page","pages":[{"id":"debt","icon":"💰","leg":"Page 1 of 4","place":"The war debt","short":"The debt","when":"1783–1787","clerk":"Obligations to the Continental line to be discharged by sale of western lands.","ask":"Which rewrite says what that really means?","opts":[{"t":"Congress gave western land to its soldiers to thank them for winning the war.","ok":false,"say":"Not a gift. The land was to be sold, and the money used to pay what was owed."},{"t":"Congress owed its soldiers money it did not have, so it sold land.","ok":true,"say":"Yes. Congress could not make the states pay taxes. Land was the one thing it could sell."},{"t":"The soldiers were paid in full as soon as the war ended.","ok":false,"say":"They were not. That unpaid debt is the reason this page exists."}],"fact":"Under the Articles of Confederation, Congress could ask the states for money but could not make them pay."},{"id":"survey","icon":"📐","leg":"Page 2 of 4","place":"The survey","short":"The survey","when":"1785","clerk":"Lands surveyed into townships six miles square, thirty-six sections each, section sixteen reserved.","ask":"Which rewrite says what that really means?","opts":[{"t":"Surveyors measured the land into squares and priced it before anyone agreed to sell.","ok":true,"say":"Yes. The measuring came first. The agreeing came later — or not at all."},{"t":"The land was already divided into squares, so the surveyors simply wrote down what was there.","ok":false,"say":"No. The squares were new. Rivers and hills do not run in straight lines."},{"t":"Every square was handed to a family for free.","ok":false,"say":"The squares were for sale. Only square sixteen was set aside, and that was to pay for a school."}],"fact":"One township was six miles on each side, cut into thirty-six squares of one mile. Square number sixteen was saved to pay for a school."},{"id":"sale","icon":"✒️","leg":"Page 3 of 4","place":"The sale","short":"The sale","when":"1787","clerk":"Contract for approximately one million five hundred thousand acres to the Ohio Company of Associates.","ask":"Which rewrite says what that really means?","opts":[{"t":"Ordinary farmers each bought a small plot of land at a fair and settled price.","ok":false,"say":"Not on this page. This one contract was for about a million and a half acres, to a single company."},{"t":"The Ohio Company was handed the land for nothing.","ok":false,"say":"They paid — but in certificates worth a small fraction of the number printed on them."},{"t":"Investors bought a huge tract cheaply, paying in near-worthless war paper.","ok":true,"say":"Yes. They paid with paper the government itself had let go nearly worthless."}],"fact":"Congress wanted buyers badly enough to take near-worthless war paper as payment. In the end the company received a smaller tract than this contract named."},{"id":"whose","icon":"🌲","leg":"Page 4 of 4","place":"Whose land it was","short":"Whose land","when":"1787","calm":true,"clerk":"Indian title extinguished.","ask":"Which rewrite says what that really means?","opts":[{"t":"The land was empty, so there was nobody left to ask about selling it.","ok":false,"say":"It was not empty. Towns, farms and hunting grounds had been there a very long time."},{"t":"Native nations had sold the land and moved away.","ok":false,"say":"Some treaties were signed under pressure, and many nations said they had never agreed at all."},{"t":"The Miami, Shawnee, Delaware and Wyandot lived here and had not agreed.","ok":true,"say":"Yes. Three business words stand in for a whole people’s home."}],"fact":"Three words in a ledger. The nations living north of the Ohio River did not consider the question settled, and the United States fought them over it from 1786 to 1795."}],"table":{"title":"Two ways to write it","leg":"Page","clerk":"The clerk wrote","honest":"The honest version","close":"Four pages. Every one true, and not one of them plain. Now you know why Congress needed a law about this land."},"seal":{"q":"Before you go to the Desk: why did Congress write a law about this land in 1787?","opts":["To pay its debts — it needed buyers, and buyers wanted rules.","To decide what kind of country the new land would become.","Both at once."],"reveal":["You are onto the money, and the money is real. Watch at the Desk for what else got written into the same law.","You are onto the big idea. Watch at the Desk for the money that made Congress write it at all.","Hold that. The Desk shows you both threads running through one law."]},"sealed":"You can change your mind at the Desk — that is what evidence is for.","job":{"do":"1. Read the clerk’s line. 2. Pick the honest version. 3. Turn the page. 4. Seal your answer at the end.","why":"Business words can be true and still hide what happened. An editor learns to hear that.","use":"Your sealed answer comes back at the Desk, so you can see whether the evidence changed your mind.","words":[["ledger","a book where a clerk writes down business, one line at a time"],["survey","to measure land and mark its edges"],["acre","a piece of land about the size of a football field"],["certificate","a paper that promises to pay money later"],["extinguish","to put out, or to wipe away"]]}},"broadsheet":{"tab":"desk","kicker":"Revolution and a New Nation · Front Page Desk","head":"What the Law Said — and What Happened","deck":"Five promises in one law. Read each one in the law’s own words, then turn the card over.","dateline":"Vol. I · No. 51 · Price: One Penny","ears":["Issue 51 · A Law for New Land","⚖️ Said, and done"],"fold":"Below the fold","place":"THE FRONT PAGE DESK","lede":"One law made five promises. Read each one, then flip the card to see how it turned out.","evIntro":"Evidence is a detail that helps answer today’s question: was the Ordinance only about land? Tap 🧰 Tools, then 🖍 Highlight, drag across a line on a card, then ＋ Save as evidence. Save 2.","steps":[{"key":"sun","t":"Flip the five cards"},{"key":"word","t":"Crack the word"},{"key":"notebook","t":"Write in your notebook"}]},"explore":{"reading":{"type":"flips","title":"The law said. People answered.","srcLabel":"Fact from the lesson","times":["The law said","What happened"],"flipT":"Flip the card: what actually happened?","lockedT":"Flip the card and answer its question to go on","mythT":"Fact-check the Herald below to go on","miniAfter":"rights","cols":[{"id":"equal","n":"1","icon":"⚖️","short":"Equal states","who":"Ohio, 1803","year":"1787","place":"Article 5","lawSrc":"Northwest Ordinance, Article 5","lines":["New states made here shall join the United States “on an equal footing with the original States in all respects whatever.”","Kept. Ohio became a state in 1803 with exactly the same vote in Congress as Virginia. No colonies, no junior states."],"fact":"This was new. Every empire the founders knew ruled its new land as colonies. This law said the new land would become equal partners instead.","ask":"What does this show about the Ordinance?","opts":[{"t":"It was only about drawing the borders of the new country.","ok":false,"say":"Borders do not decide who gets a vote in Congress. This did."},{"t":"It decided what kind of country this would be, not just its edges.","ok":true,"say":"Yes. “Equal footing” is a decision about power, not about acres."},{"t":"It made the new land a colony to be ruled by the original thirteen states.","ok":false,"say":"The opposite. “Equal footing” is the law refusing to do that."}]},{"id":"steps","n":"2","icon":"🪜","short":"The steps","who":"Five states by 1848","year":"1787","place":"Article 5","lawSrc":"Northwest Ordinance, Article 5 and Section 9","lines":["First a governor Congress picks. At five thousand free adult men, an elected legislature. At sixty thousand free inhabitants, apply to be a state.","Kept. Ohio in 1803, Indiana in 1816, Illinois in 1818, Michigan in 1837, Wisconsin in 1848 — every one of them walked these steps."],"fact":"To vote in the territory you had to own fifty acres of land. And “free inhabitants” did not count the people held in slavery who were already living there.","ask":"What did these steps promise someone who moved there?","opts":[{"t":"That the place would one day be a state, not a possession.","ok":true,"say":"Yes. And the word “free” in that count decided who it included."},{"t":"That the territory would be ruled from the east forever, with no vote.","ok":false,"say":"The whole point of the steps is that being ruled from outside comes to an end."},{"t":"That statehood would come right away, as soon as people arrived.","ok":false,"say":"Not right away. Ohio took sixteen years from this law."}]},{"id":"rights","n":"3","icon":"📖","short":"Rights and schools","who":"The Bill of Rights, 1791","year":"1787","place":"Articles 1, 2 and 3","lawSrc":"Northwest Ordinance, Articles 1, 2 and 3","lines":["Worship as you please. Trial by jury. No cruel or unusual punishments. “Schools and the means of education shall forever be encouraged.”","Kept, and copied. Two years later the same ideas — worship, juries, no cruel punishments — went into the Bill of Rights. Square sixteen paid for schools for generations."],"fact":"The Ordinance was written before the Constitution was finished. Some of its promises reached the whole country afterwards.","ask":"Why does this part matter to the Herald’s claim?","opts":[{"t":"It shows the law was really about borders and nothing more than that.","ok":false,"say":"Juries and worship are not borders."},{"t":"It proves that nobody’s rights were ever broken anywhere in this territory.","ok":false,"say":"Writing a right down is not the same as keeping it. Card five is about exactly that."},{"t":"A law that writes down rights is not only a land law.","ok":true,"say":"Exactly. Acres do not need a jury."}]},{"id":"slavery","n":"4","icon":"🚫","short":"No slavery here","who":"Indiana and Illinois","year":"1787","place":"Article 6","lawSrc":"Northwest Ordinance, Article 6","calm":true,"lines":["“There shall be neither slavery nor involuntary servitude in the said territory.” But the same article let a person who escaped into the territory be taken back.","Mostly kept, with holes. All five states came in free. Yet in Indiana and Illinois some people held enslaved workers anyway by writing them down as “indentured servants” bound for many years."],"fact":"Article 6 was the first time the national government banned slavery in any part of the country. It covered this one territory. Slavery stayed legal, and grew, everywhere else.","ask":"What is the honest way to report Article 6?","opts":[{"t":"It ended slavery in the United States.","ok":false,"say":"It covered one territory. Slavery was legal and growing in most of the country."},{"t":"It was a real first, and it had holes. Print both.","ok":true,"say":"Yes. That is what honest reporting looks like."},{"t":"It changed nothing at all, because slavery simply carried on everywhere else in the country.","ok":false,"say":"It changed a great deal. Five states entered free because of it."}]},{"id":"promise","n":"5","icon":"🌲","short":"The promise","who":"The nations north of the Ohio","year":"1787","place":"Article 3","lawSrc":"Northwest Ordinance, Article 3","calm":true,"lines":["“The utmost good faith shall always be observed towards the Indians; their lands and property shall never be taken from them without their consent.”","Broken. The United States fought these nations for the land from 1786 to 1795. After a defeat at Fallen Timbers, the Treaty of Greenville in 1795 took about two-thirds of what is now Ohio."],"fact":"The same law that promised equal statehood, rights and schools also promised this. The words are in the law. What happened is in the record. Both are facts, and the Gazette prints both.","ask":"What does a careful editor do with a promise a law did not keep?","opts":[{"t":"Print the promise and what happened, and let the reader see the gap.","ok":true,"say":"Yes. The gap is the story."},{"t":"Print only the promise, because that is what the law actually says.","ok":false,"say":"Then the reader would believe something that did not happen."},{"t":"Leave the law out of the story entirely, because the promise was broken anyway.","ok":false,"say":"Then the reader could not see that it was broken."}]}],"myths":[{"after":"steps","claim":"The Northwest Ordinance was part of the Constitution.","fact":"It was not. The Confederation Congress passed it in New York on 13 July 1787, while a different group of men met in Philadelphia to write the Constitution. Two meetings, one summer, about ninety miles apart."},{"after":"slavery","calm":true,"claim":"The Northwest Ordinance ended slavery in America.","fact":"It banned slavery in one territory. Slavery stayed legal in most of the country and grew for another seventy-eight years, until the Thirteenth Amendment ended it in 1865."}],"close":"Five promises. Three kept, one kept with holes, one broken. “Only about land” does not cover any of that.","job":{"do":"1. Read the law’s own words. 2. Flip the card. 3. Answer its question. 4. Fact-check the Herald when it prints.","why":"A law’s promise and what actually happened are two different facts. Today you learn to hold both.","use":"The cards you flip become evidence for your Front Page Brief.","words":[["ordinance","a law that puts something in order"],["territory","land the country owned that was not yet a state"],["article","a numbered part of a law"],["inhabitant","a person who lives in a place"],["indentured servant","someone bound by contract to work for another person for a set number of years"],["consent","saying yes to something; agreeing to it"],["treaty","a written agreement between nations"]]}}},"almanac":{"mini":{"img":false,"title":"Did you know?","t":"Every township was six miles on each side and cut into thirty-six squares. Square number sixteen was never for sale — the money it earned paid for a school. That is why towns across Ohio, Indiana and Illinois still have a road called School Section.","q":"Why would a law about selling land save one square for a school?","cap":"Fact from the lesson"}},"vocab":{"type":"worddesk","title":"The Word Desk: ordin","root":"ordin","meaning":"order; to put in order","words":[{"parts":["ordin","ance"],"root":0,"m":"a law that puts a rule in order"},{"parts":["ordin","ary"],"root":0,"m":"the usual kind; in the normal order of things"},{"parts":["extra","ordin","ary"],"root":1,"m":"outside the ordinary; very unusual"},{"parts":["co","ordin","ate"],"root":1,"m":"to put things in order together"}],"factQ":"Discovery:","fact":"ordin means order. An ordinance is a law that puts something in order — and this one put a whole territory in order: how it would be measured, governed and admitted. What it promised was extraordinary, which means outside the ordinary.","claim":{"prompt":"Use the word ordinance or extraordinary in a sentence about the Northwest Ordinance.","starter":"The Northwest Ordinance…","must":"ordin(ance|ary|ate)|extraordinar|coordinat","word":"ordinance or extraordinary","min":8},"job":{"do":"1. Tap the root ordin in each word. 2. Read what each word means. 3. Use ordinance or extraordinary in one sentence.","why":"Spotting ordin unlocks the lesson’s own title word, and a whole family of words about order.","use":"You can use the word in your Front Page Brief."}},"claimIntro":"The Herald printed two more claims. Check each one, one at a time: is it Supported, Misleading, or is there Not enough evidence?","claimChecks":[{"id":"onlyland","claim":"The Hasty Herald says: “The Ordinance was only about adding land to the United States.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"The same law set up equal statehood, wrote down rights and banned slavery in the territory. “Only” does not survive that."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. It is true the law was about land — Congress needed to sell some. The word “only” points at the wrong idea."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: five promises, read in the law’s own words at the Desk."}],"details":[{"from":"The Desk:","t":"New states would join “on an equal footing with the original States.”","ok":true,"say":"Yes — that is a decision about power, not acres."},{"from":"The Desk:","t":"Article 6 banned slavery in the territory.","ok":true,"say":"Yes — the first time the national government banned it anywhere."},{"from":"The Herald:","t":"“Land in, problem solved.”","ok":false,"say":"That is the claim you are checking, not evidence for it."}],"whyQ":"How does it show that?"},{"id":"consent","claim":"The Herald says: “The law promised Native nations their land would never be taken without their consent, so this land was taken fairly.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"A promise in a law is evidence of what was promised. It is not evidence of what happened."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. The promise is real and it is in the law. Using it to prove the land was taken fairly points at the wrong idea — the record shows a nine-year war and a treaty signed after a defeat."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: the Desk gave the war years and the 1795 treaty."}],"details":[{"from":"The Desk:","t":"The United States fought the nations north of the Ohio from 1786 to 1795.","ok":true,"say":"Yes — that is what happened after the promise."},{"from":"The Desk:","t":"The Treaty of Greenville in 1795 took about two-thirds of what is now Ohio.","ok":true,"say":"Yes — signed after a defeat, not freely."},{"from":"The Herald:","t":"“The law says so.”","ok":false,"say":"What a law promises and what happened are two different facts."}],"whyQ":"How does it show that?"}],"planner":{"type":"layout","title":"Plan your Front Page Brief","why":{"icon":"📰","q":"Why plan first?","t":"Before writing a brief, an editor decides what the claim is and which evidence carries it."},"todo":"1. Pick your angle. 2. Pick two promises. 3. Say what each one shows.","head":{"label":"Your angle: what will your brief argue?","own":"Or write your own:","choices":[{"t":"The Ordinance was a plan for a nation, not a land deal","ok":true,"tip":"Cards 1 and 3 carry this.","fit":["equal","rights"],"fitTip":"Good fits: Equal states and Rights and schools.","ideas":["More Than Land","A Plan for a Country"]},{"t":"It wrote promises down — and kept some, broke one","ok":true,"tip":"Cards 4 and 5 are where this lives.","fit":["slavery","promise"],"fitTip":"Good fits: No slavery here and The promise.","ideas":["Said and Done","Five Promises, One Broken"]},{"t":"A law Congress wrote to pay its debts ended up deciding who could be free","ok":true,"tip":"Start at the ledger, finish at Article 6.","fit":["steps","slavery"],"fitTip":"Good fits: The steps and No slavery here.","ideas":["From Debt to Freedom","The Money Law That Wasn’t"]},{"t":"The Ordinance proved the new nation treated everyone fairly","ok":false,"hint":"That is the tidy version. The law promised Native nations their land would not be taken without consent, and it was taken anyway. The Gazette cannot print “fairly” over that."}]},"p1Label":"Column 1: one promise","p2Label":"Column 2: a second promise","cmpHd":"Compare the two promises you picked. These are your notes from the Desk tab.","cmpQ":"What did each of these two promises actually lead to?","whyLabel":"Why this belongs on the front page","factors":["What the law said","What actually happened","Why it mattered to the country"],"close":"Good plan. Now write it in your own words in the newsroom below.","job":{"do":"1. Pick an angle. 2. Pick two promises. 3. Pick what you will compare. 4. Write one line on why it matters.","why":"A brief needs a point, not just more facts.","use":"Your plan fills the headline and comparison below."}},"newsroom":{"title":"Your Front Page Brief","todo":"Write each part in your own words. Attach evidence.","trayFoot":"A line from one of the five cards is evidence you can use.","trayEmpty":"Nothing saved yet. On the Desk tab: 🧰 Tools, 🖍 Highlight, then <b>＋ Save as evidence</b>.","evMin":2,"whyMin":6,"corMin":15,"corAsk":"The Herald printed “Land in, problem solved.” Write one or two sentences saying what is true instead.","ideas":["More Than Land","Five Promises, One Broken"],"paras":[{"k":"cmp","t":"Make your claim","short":"Your Front Page Brief (at least 25 words)","kick":"The brief","ask":"Say what the Ordinance really did, and use at least two of the five promises as evidence.","ph":"The Northwest Ordinance did far more than add land. It…","rows":5,"min":25,"ev":true,"notes":["journal1","cardnotes"],"starters":["The Northwest Ordinance did far more than add land, because","Two things it set up besides borders were"]},{"k":"exp","t":"Why “only land” does not hold","short":"Why the Herald is too simple (at least 15 words)","kick":"The reason","ask":"Explain what the Herald’s claim leaves out — and name one promise the law made and did not keep.","ph":"Calling it “only land” leaves out…","rows":4,"min":15,"ev":true,"notes":["journal2","journal3","claims","cardnotes"],"starters":["Calling it ‘only land’ leaves out","One promise the law made and did not keep was"]}],"job":{"do":"1. Write each part. 2. Tap ＋ Add evidence and say what it proves.","why":"A brief makes a claim and backs it, instead of just listing facts.","use":"Your brief prints on the front page when you go to press."}},"evHints":{"nudges":{"ev1":"evnudge1","ev2":"evnudge2"},"check":{"rx":"ordinance|territory|land|state|statehood|equal footing|equal|congress|slavery|slave|article|6|three|jury|worship|school|section|sixteen|16|township|survey|acre|60,000|sixty thousand|ohio|indiana|illinois|michigan|wisconsin|1787|1803|1795|native|indian|miami|shawnee|delaware|wyandot|consent|good faith|treaty|greenville|promise|debt|certificate|indenture|free","off":"This looks like directions, not evidence. Try a line from one of the five cards.","herald":"That’s the Herald’s own claim. Save a fact that answers it instead.","direction":"That’s a direction, not evidence. Highlight a line on a card."},"find":{"cmp":{"t":"Try a line from one of the two promises you picked — the law’s words, or what happened.","go":[{"l":"The five cards","tab":"desk","sel":"#rg-bs-sun"}]},"exp":{"t":"Try card 5 — the promise the law did not keep.","go":[{"l":"The five cards","tab":"desk","sel":"#rg-bs-sun"}]}}},"readyGroups":[{"t":"Finish the Desk and Fact-Check","k":["notebook","fact"]},{"t":"Write your Front Page Brief","k":["head","by","cmp","exp","cor","rev","arch"]},{"t":"Add evidence (at least 2, each with your reason)","k":["ev"]},{"t":"Check your own work","k":["self"]}],"selfIntro":"Before you print, check your own work.","selfCheck":["I said what the Ordinance did besides add land.","I used at least two of the five promises as evidence.","I named one promise the law did not keep.","I wrote an honest Archive Line sentence."],"hlCoach":{"title":"Highlight like an editor","tips":[["🟩","Save evidence first.","Drag across a line on a card, then tap ＋ Save as evidence. It turns green and goes in your drawer."],["🔑","Key words carry the idea.","Mark what the law promised, or what happened — a year, a state, a number."],["✂️","Skip the glue words.","Leave the, a, and, of plain — they don’t carry the idea."]],"practice":"Try it on the law’s own words on card 1."},"camera":{"missions":["Snap something near you with a straight edge that a person decided on — a street, a fence, a field, a property line"],"how":"Tap 🧰 Tools at the bottom right, then 📷 Snap, then drag a box around anything. You can put your photo in your evidence drawer.","onPage":false},"flags":{"journal-q1":[{"t":"Names something besides land","rx":"state|statehood|equal|slav|right|jury|worship|religio|school|educat|vote|govern|territor|law","n":1},{"t":"Says why it mattered","rx":"because|so that|meant|mattered|shaped|decided|led to|first|new|instead","n":1}],"journal-q2":[{"t":"Says what the ban did","rx":"first|banned|ban|free|no slavery|northwest|territor|five states|ohio|indiana|illinois|michigan|wisconsin","n":1},{"t":"Says what it led to","rx":"led|later|divide|free state|slave state|1865|thirteenth|13th|amendment|argu|debate|holes|indenture|escap","n":1}],"journal-q3":[{"t":"Answers whether it was kept","rx":"no|not kept|broken|broke|wasn.t|was not|failed","n":1},{"t":"Gives evidence","rx":"war|fought|1786|1795|greenville|fallen timbers|treaty|took|land|consent|good faith|miami|shawnee|delaware|wyandot","n":1}]},"hints":{"journal-q1":["Pick two of the five cards that are not about borders.","Say what each one promised, in your own words.","Try: “Besides land, the Ordinance ___. That mattered because ___.”"],"journal-q2":["What was the first thing the national government had ever done about slavery?","What happened to the five states that came out of this territory?","Try: “Banning slavery there mattered because ___.”"],"journal-q3":["Read card 5 again — the law’s words, then what happened.","Name one thing that happened after 1787 that shows your answer.","Try: “The promise was ___, because ___.”"]},"texts":{"hello":"Good morning, Junior Editor. It’s Ms. Avery.","toast":"A clipping from the Herald just came in. Tap my picture at the top.","opening":[{"t":"The Herald says the Northwest Ordinance was only about land. Read its clipping on tab 1."},{"t":"Then work the land office ledger. Four pages, four business lines. Say what each one really means.","choice":"start"}],"choices":{"start":{"scene":"open","list":[{"t":"Why write it in business words at all?","reply":"Because business words are short, and they are easy to sign. That is exactly why an editor reads them twice."},{"t":"I’m ready.","end":true,"reply":"Good. Four pages, then seal your answer at the end."}]},"evnudge1":{"scene":"desk","list":[{"t":"Show me where.","reply":"Highlight a line on any card you have flipped — the law’s words, or what happened.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’ve got it.","end":true,"reply":"Good."}]},"evnudge2":{"scene":"desk","list":[{"t":"Show me another.","reply":"Try a second card — one that was kept, and one that was not.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’m okay.","end":true,"reply":"All right."}]}},"beats":{"spyLocked":[{"t":"Sealed. Now go to the Desk tab (tab 2).","scene":"dispatch"}],"sunDone":[{"t":"Five cards, five promises. Next: the Fact-Check tab (tab 3).","scene":"desk"}],"quizDone":[{"t":"Claims checked. Now the Go to Press tab (tab 4). Plan your page first, then write.","scene":"factcheck"}]}},"voice":[{"at":"dispatch","slot":"v1","label":"Read the ledger twice","script":"The Herald isn't lying this morning. It just stopped reading early. The Ordinance was about land — Congress was broke and had to sell some. Find out what else Congress wrote into that law while it was at it."},{"at":"desk","slot":"v2","label":"Two facts on every card","script":"There are two facts on every card here, and they are not the same fact. What a law promised is one. What actually happened is the other. Four of these promises held. One did not. Print both, every time. That is the whole job."}],"cues":{"v1":[{"at":"^ledger","sel":"#panel-dispatch .rg-lg-page","fx":"glow","scroll":true},{"at":"^land","sel":"#panel-dispatch .rg-lg-clerk","fx":"point"},{"at":"^else","sel":"#panel-dispatch .rg-lg-tabs","fx":"glow"}],"v2":[{"at":"^card","sel":"#panel-desk .rg-fp-desk","fx":"glow","scroll":true},{"at":"^promised","sel":"#panel-desk .rg-fp-law","fx":"point"},{"at":"^happened","sel":"#panel-desk .rg-fp-ans","fx":"glow"}]},"cueWords":{}}</script>
+<script src="assets/sparkle/rg-sparkle.js"></script>
 </body>
 </html>
