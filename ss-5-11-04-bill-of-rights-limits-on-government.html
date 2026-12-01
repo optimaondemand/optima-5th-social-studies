@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>5.11.04: Bill of Does the Bill of Rights protect people by giving them rights — or by putting limits on what the government is allowed to do? on Government | The Republic Gazette (Grade 5)</title>
+<title>5.11.04: Bill of Rights and Limits on Government | The Republic Gazette (Grade 5)</title>
 
 <!-- Newspaper-themed Google Fonts (with system fallbacks if blocked) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2258,6 +2258,7 @@ html, body {
 </style>
 <!-- OAO-VIDEO-HIDE v1: empty video slots stay hidden; the manifest loader reveals a slot only when a ready video is placed in it -->
 <style>.video-ratio:not(.has-video){display:none !important;}</style>
+<link rel="stylesheet" href="assets/sparkle/rg-sparkle.css">
 </head>
 <body>
 
@@ -2489,11 +2490,6 @@ html, body {
   <span class="progress-pct" id="progressPct">0%</span>
 </div>
 
-<!-- ═══ HERO — NEWSPAPER MASTHEAD WITH STANDARD ILLUSTRATION ═══
-     ✏️ MASTHEAD: keep "The Republic Gazette" title and Honest Reporting tagline static.
-     ✏️ FLAGS: update Vol. (academic year), Issue # (count up across the year), and date.
-     HERO SVG: the "historian's desk" scene below is STANDARD across all G5 lessons.
-     Do NOT rebuild it. Only change the hero-headline-strip text (lesson title). -->
 <div class="hero-newspaper">
   <div class="masthead-overlay">
     <div class="masthead-flags">
@@ -2505,167 +2501,62 @@ html, body {
   </div>
 
   <div class="hero-illustration-wrap">
-    <!-- STANDARD G5 HERO — Historian's Desk scene. Same on every G5 lesson.
-         Do NOT rebuild per lesson. The desk (letter, textbook, framed photo,
-         magnifying glass, gazette pages, quill + inkwell) represents the
-         Republic Gazette editorial workspace year-round. -->
-    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <linearGradient id="deskGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#A67B45"/>
-        </linearGradient>
-        <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FFE5A0" stop-opacity="0.7"/>
-          <stop offset="1" stop-color="#FFE5A0" stop-opacity="0"/>
-        </radialGradient>
-        <linearGradient id="paperGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#FAF0E0"/>
-          <stop offset="1" stop-color="#F0E0C0"/>
-        </linearGradient>
-        <linearGradient id="lensGrad" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stop-color="#B8E5FF" stop-opacity="0.45"/>
-          <stop offset="1" stop-color="#E5F4FF" stop-opacity="0.25"/>
-        </linearGradient>
-        <linearGradient id="bookGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#7B3A2A"/>
-          <stop offset="1" stop-color="#5C2818"/>
-        </linearGradient>
-        <linearGradient id="photoFrameGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#8B5A2E"/>
-        </linearGradient>
-        <pattern id="newsprint" patternUnits="userSpaceOnUse" width="60" height="6">
-          <rect width="60" height="1.5" fill="#1A2138" opacity="0.18"/>
-          <rect y="3" width="50" height="1.2" fill="#1A2138" opacity="0.15"/>
-        </pattern>
-      </defs>
-
-      <!-- Desk surface -->
-      <rect x="0" y="160" width="920" height="100" fill="url(#deskGrad)"/>
-      <line x1="0" y1="180" x2="920" y2="180" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-      <line x1="0" y1="210" x2="920" y2="210" stroke="#8B5A2E" stroke-width="0.5" opacity="0.3"/>
-      <line x1="0" y1="240" x2="920" y2="240" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-
-      <!-- Wall behind desk -->
-      <rect x="0" y="0" width="920" height="160" fill="#F4ECD8"/>
-
-      <!-- Lamp glow -->
-      <circle cx="180" cy="40" r="120" fill="url(#lampGlow)"/>
-
-      <!-- Floating Gazette newsprint pages -->
-      <g transform="translate(720, 30)">
-        <g style="animation: heroDrift1 7s ease-in-out infinite;">
-          <rect x="0" y="0" width="80" height="100" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(8)"/>
-          <rect x="6" y="10" width="68" height="3" fill="#1A2138" opacity="0.6" transform="rotate(8)"/>
-          <rect x="6" y="20" width="68" height="80" fill="url(#newsprint)" transform="rotate(8)"/>
-        </g>
-      </g>
-      <g transform="translate(800, 60)">
-        <g style="animation: heroDrift2 9s ease-in-out infinite 0.5s;">
-          <rect x="0" y="0" width="70" height="90" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(-6)"/>
-          <rect x="6" y="10" width="58" height="3" fill="#1A2138" opacity="0.6" transform="rotate(-6)"/>
-          <rect x="6" y="20" width="58" height="70" fill="url(#newsprint)" transform="rotate(-6)"/>
-        </g>
-      </g>
-
-      <!-- Quill + inkwell -->
-      <g transform="translate(50, 150)">
-        <ellipse cx="0" cy="40" rx="22" ry="6" fill="#5C2818" opacity="0.4"/>
-        <path d="M -18 36 L -22 5 L 22 5 L 18 36 Z" fill="#3D1F12"/>
-        <ellipse cx="0" cy="5" rx="22" ry="6" fill="#1A1F2E"/>
-        <ellipse cx="0" cy="5" rx="14" ry="3" fill="#0E1426"/>
-        <line x1="5" y1="0" x2="55" y2="-80" stroke="#8B5A2E" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 50 -75 Q 60 -82 65 -85 Q 70 -80 60 -70 Q 55 -65 48 -68 Z" fill="#FAF3E0" stroke="#D4C9A8" stroke-width="0.8"/>
-        <path d="M 52 -75 Q 58 -78 62 -80" stroke="#D4A574" stroke-width="0.6" fill="none"/>
-      </g>
-
-      <!-- Source 1: Handwritten letter -->
-      <g transform="translate(180, 70) rotate(-4)">
-        <rect x="0" y="0" width="160" height="180" fill="url(#paperGrad)" stroke="#8B7355" stroke-width="1.5"/>
-        <line x1="12" y1="22" x2="148" y2="22" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="34" x2="135" y2="34" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="46" x2="142" y2="46" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="58" x2="120" y2="58" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="70" x2="145" y2="70" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="82" x2="128" y2="82" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="94" x2="140" y2="94" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="106" x2="115" y2="106" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="118" x2="138" y2="118" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="130" x2="100" y2="130" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <path d="M 90 155 Q 100 150 110 155 T 130 158" stroke="#5C3D24" stroke-width="1.4" fill="none"/>
-        <circle cx="135" cy="155" r="14" fill="none" stroke="#8B2D26" stroke-width="1.5" opacity="0.5"/>
-        <circle cx="135" cy="155" r="9" fill="none" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-        <path d="M 128 155 L 142 155 M 135 148 L 135 162" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-      </g>
-
-      <!-- Source 2: History textbook -->
-      <g transform="translate(360, 90) rotate(3)">
-        <rect x="0" y="0" width="140" height="170" fill="url(#bookGrad)" rx="3"/>
-        <rect x="0" y="0" width="6" height="170" fill="#4A1E10"/>
-        <rect x="20" y="20" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="28" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="35" y="50" width="70" height="50" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <circle cx="70" cy="75" r="14" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <path d="M 60 75 L 80 75 M 70 65 L 70 85" stroke="#D4A574" stroke-width="1" opacity="0.7"/>
-        <rect x="20" y="115" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="123" width="80" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="150" width="60" height="2" fill="#D4A574" opacity="0.5"/>
-      </g>
-
-      <!-- Source 3: Photograph in frame -->
-      <g transform="translate(520, 105) rotate(-2)">
-        <rect x="0" y="0" width="130" height="120" fill="url(#photoFrameGrad)"/>
-        <rect x="8" y="8" width="114" height="104" fill="#3D2A1C"/>
-        <rect x="14" y="14" width="102" height="92" fill="#E8C088"/>
-        <rect x="14" y="14" width="102" height="40" fill="#A8C4D4"/>
-        <circle cx="90" cy="30" r="8" fill="#FAE5A0"/>
-        <path d="M 14 54 L 30 38 L 50 50 L 75 32 L 100 48 L 116 42 L 116 54 Z" fill="#7B5C40"/>
-        <rect x="14" y="54" width="102" height="52" fill="#9D7A50"/>
-        <ellipse cx="30" cy="78" rx="10" ry="14" fill="#5C7A4A"/>
-        <ellipse cx="90" cy="82" rx="11" ry="15" fill="#4A6238"/>
-        <path d="M 0 0 L 18 0 L 0 18 Z" fill="#8B5A2E" opacity="0.4"/>
-      </g>
-
-      <!-- Magnifying lens (floating animation) -->
-      <g transform="translate(440, 60)" style="animation: heroLensFloat 4.5s ease-in-out infinite;">
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#8B5A2E" transform="rotate(35 55 60)"/>
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#5C3D24" opacity="0.5" transform="rotate(35 55 60)"/>
-        <circle cx="40" cy="40" r="38" fill="none" stroke="#B8923E" stroke-width="6"/>
-        <circle cx="40" cy="40" r="38" fill="url(#lensGrad)"/>
-        <ellipse cx="30" cy="30" rx="14" ry="8" fill="#FFFFFF" opacity="0.35"/>
-        <path d="M 12 38 Q 18 22 30 18" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.6"/>
-      </g>
-
-      <!-- Ink sparkles (pulsing animation) -->
-      <g transform="translate(55, 105)" style="animation: heroSparkle 2.5s ease-in-out infinite;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-      <g transform="translate(675, 95)" style="animation: heroSparkle 3.2s ease-in-out infinite 1s;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-
-      <style>
-        @keyframes heroLensFloat {
-          0%, 100% { transform: translate(440px, 60px) rotate(0deg); }
-          50% { transform: translate(445px, 55px) rotate(-3deg); }
-        }
-        @keyframes heroDrift1 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(-4px) rotate(2deg); }
-        }
-        @keyframes heroDrift2 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(3px) rotate(-2deg); }
-        }
-        @keyframes heroSparkle {
-          0%, 100% { opacity: 0.4; transform: scale(1); }
-          50% { opacity: 1; transform: scale(1.4); }
-        }
-      </style>
-    </svg>
+<svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="A long parchment lies unrolled on a wooden desk beside a quill and an inkwell. It has ten faint ruled lines with no writing and a red wax seal at the foot. Candlelight moves gently across it.">
+  <defs>
+    <linearGradient id="br-desk" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7A5A36"/><stop offset="1" stop-color="#4E3A24"/></linearGradient>
+    <linearGradient id="br-wall" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2E3A52"/><stop offset="1" stop-color="#1A2138"/></linearGradient>
+    <linearGradient id="br-parch" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#E9D6AA"/><stop offset=".5" stop-color="#F6EBCF"/><stop offset="1" stop-color="#E4CE9C"/></linearGradient>
+    <linearGradient id="br-roll" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F3E5C2"/><stop offset=".5" stop-color="#D9C08A"/><stop offset="1" stop-color="#B89A62"/></linearGradient>
+    <radialGradient id="br-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFD98A" stop-opacity=".55"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="br-wax" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#C8473A"/><stop offset="1" stop-color="#7E1F18"/></radialGradient>
+    <radialGradient id="br-vig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient>
+  </defs>
+  <style>
+    .br-glow{animation:brGlow 4.5s ease-in-out infinite;transform-origin:120px 70px}
+    .br-flame{animation:brFlame 1.6s ease-in-out infinite;transform-origin:120px 92px}
+    .br-quill{animation:brQuill 6s ease-in-out infinite;transform-origin:770px 196px}
+    .br-sheen{animation:brSheen 7s ease-in-out infinite}
+    @keyframes brGlow{0%,100%{opacity:.8}50%{opacity:1}}
+    @keyframes brFlame{0%,100%{transform:scale(1,1)}50%{transform:scale(.92,1.08)}}
+    @keyframes brQuill{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-2.5deg)}}
+    @keyframes brSheen{0%,100%{opacity:0}50%{opacity:.35}}
+    @media (prefers-reduced-motion: reduce){.br-glow,.br-flame,.br-quill,.br-sheen{animation:none}}
+  </style>
+  <rect width="920" height="260" fill="url(#br-wall)"/>
+  <rect y="150" width="920" height="110" fill="url(#br-desk)"/>
+  <rect y="150" width="920" height="4" fill="#9A7A4E" opacity=".6"/>
+  <!-- candle -->
+  <circle class="br-glow" cx="120" cy="80" r="110" fill="url(#br-glow)"/>
+  <rect x="104" y="100" width="32" height="70" rx="4" fill="#F3E9D2"/>
+  <ellipse cx="120" cy="172" rx="34" ry="8" fill="#B08A4A"/>
+  <path class="br-flame" d="M120 70 C130 84 128 96 120 100 C112 96 110 84 120 70 Z" fill="#FFC85A"/>
+  <line x1="120" y1="98" x2="120" y2="104" stroke="#3A2A1A" stroke-width="2"/>
+  <!-- parchment -->
+  <g>
+    <rect x="232" y="56" width="456" height="168" fill="url(#br-parch)" stroke="#BFA06A" stroke-width="1.5"/>
+    <rect x="218" y="48" width="18" height="184" rx="9" fill="url(#br-roll)"/>
+    <rect x="684" y="48" width="18" height="184" rx="9" fill="url(#br-roll)"/>
+    <g stroke="#B8975E" stroke-width="1.4" opacity=".55">
+      <line x1="262" y1="76" x2="658" y2="76"/><line x1="262" y1="90" x2="658" y2="90"/><line x1="262" y1="104" x2="658" y2="104"/><line x1="262" y1="118" x2="658" y2="118"/><line x1="262" y1="132" x2="658" y2="132"/>
+      <line x1="262" y1="146" x2="658" y2="146"/><line x1="262" y1="160" x2="658" y2="160"/><line x1="262" y1="174" x2="658" y2="174"/><line x1="262" y1="188" x2="658" y2="188"/><line x1="262" y1="202" x2="610" y2="202"/>
+    </g>
+    <rect class="br-sheen" x="232" y="56" width="456" height="168" fill="#FFF6DA"/>
+    <!-- wax seal at the foot -->
+    <path d="M628 214 l-8 30 l12 -8 l8 10 z" fill="#8B2D26"/><path d="M652 214 l8 30 l-12 -8 l-8 10 z" fill="#6E201A"/>
+    <circle cx="640" cy="210" r="17" fill="url(#br-wax)"/>
+    <circle cx="640" cy="210" r="10" fill="none" stroke="#5A1610" stroke-width="2" opacity=".6"/>
+  </g>
+  <!-- inkwell + quill -->
+  <ellipse cx="780" cy="212" rx="34" ry="8" fill="#2A1E12" opacity=".5"/>
+  <path d="M754 176 h52 l6 34 h-64 z" fill="#1E2A3A"/>
+  <rect x="764" y="168" width="32" height="10" rx="3" fill="#33445A"/>
+  <g class="br-quill">
+    <path d="M778 170 L842 30" stroke="#5B4A36" stroke-width="2.4"/>
+    <path d="M842 30 C862 44 860 84 822 112 C818 92 826 60 842 30 Z" fill="#F4EEE2" stroke="#CFC3AA" stroke-width="1"/>
+    <path d="M842 30 C830 52 824 80 822 112" stroke="#CFC3AA" stroke-width="1" fill="none"/>
+  </g>
+  <rect width="920" height="260" fill="url(#br-vig)"/>
+</svg>
   </div>
 
   <div class="hero-headline-strip serif">Bill of Rights and Limits on Government</div>
@@ -2677,7 +2568,6 @@ html, body {
     <div class="info-icon">📅</div>
     <div>
       <div class="info-label">Week</div>
-      <!-- ✏️ Week comes from planning table Week column. Q1=W1-8, Q2=W9-16, Q3=W17-24, Q4=W25+ -->
       <div class="info-value">Week 29 · Q4</div>
     </div>
   </div>
@@ -2692,7 +2582,6 @@ html, body {
     <div class="info-icon" style="background:#E8DCC0;">🌿</div>
     <div>
       <div class="info-label">Virtue Lens</div>
-      <!-- ✏️ Virtue rotates per lesson per planning table. Use the lesson's row's Virtue Lens column. -->
       <div class="info-value">Honesty</div>
     </div>
   </div>
@@ -2700,7 +2589,6 @@ html, body {
     <div class="info-icon" style="background:#F0E8FF;">📋</div>
     <div>
       <div class="info-label">Standards</div>
-      <!-- ✏️ Standards from planning table. Use the lesson's row's Standards Focus column. -->
       <div class="info-value" style="font-size:12px;">SS.5.CG.1.2 · SS.5.CG.1.3 · SS.5.CG.1.4 · SS.5.CG.2.3 · SS.5.CG.2.4 · SS.5.CG.2.5 · SS.5.CG.3.1 · SS.5.CG.3.2 · TEKS 14(B), 15(B)–(C), 19(A)</div>
     </div>
   </div>
@@ -2720,7 +2608,7 @@ html, body {
     <span class="story-block-icon">🗞️</span>
     <span class="story-block-label">Newsroom Status</span>
     <span class="story-block-summary">
-      Vol. 1 · Issue 58 · Circulation ~3,960 · <em>Investigating bill of rights and limits on government.</em>
+      Vol. 1 · Issue 58 · Readers about 3,980 · <em>Investigating bill of rights and limits on government.</em>
     </span>
     <span class="story-block-toggle">▼</span>
   </div>
@@ -2732,10 +2620,10 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Circulation</span>
+      <span class="ns-row-label">Readers</span>
       <span class="ns-row-value">
         <span class="circulation-meter">
-          <span class="circulation-number">~3,960</span>
+          <span class="circulation-number">about 3,980</span>
           <span class="circulation-unit">readers</span>
         </span>
         — Steady readership. Keep earning their trust with honest reporting.
@@ -2744,8 +2632,6 @@ html, body {
     <div class="ns-row">
       <span class="ns-row-label">Open Desks</span>
       <span class="ns-row-value">
-        <!-- ✏️ Mark each desk as open (regular .desk-chip) or .desk-chip.locked.
-             Add "opens X.XX.XX" hint to locked desks for student anticipation. -->
         <span class="desk-chip">🗞️ Front Page Desk</span>
         <span class="desk-chip">🔍 Source Desk</span>
         <span class="desk-chip">🗺️ Map Room</span>
@@ -2759,20 +2645,15 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Rival Watch</span>
+      <span class="ns-row-label">Rival paper</span>
       <span class="ns-row-value">
-        <span class="threat-meter">📢 The Hasty Herald · Aggressive</span>
+        <span class="threat-meter">📢 The Hasty Herald · pushy</span>
         <span style="margin-left:8px;font-family:'Crimson Text',serif;font-size:14px;color:var(--ink-soft);font-style:italic;">— prints fast, checks little.</span>
       </span>
     </div>
   </div>
 </div>
 
-<!-- ═══ LAST EDITION BLOCK (Grade 5 — REQUIRED on every lesson EXCEPT year opener 5.01.01) ═══
-     ✏️ DELETE this entire block on lesson 5.01.01 ONLY.
-     ✏️ ON EVERY OTHER LESSON: keep this block and fill in the callback.
-     Story callback to the prior lesson. Default collapsed. Quote the prior
-     lesson's Archive Line when possible to stitch lessons together. -->
 <div class="story-block last-edition collapsed" id="lastEditionBlock">
   <div class="story-block-bar" onclick="toggleStoryBlock('lastEditionBlock')">
     <span class="story-block-icon">⏪</span>
@@ -2784,7 +2665,7 @@ html, body {
   </div>
   <div class="story-block-body">
     <div style="font-family:'Crimson Text',Georgia,serif;font-size:15px;color:var(--ink);line-height:1.6;padding:4px 0;">
-      Last issue’s Archive Line read: <em>“Freedom without a framework is chaos — the Constitution was built not to limit liberty, but to protect it.”</em> We learned why the founders created the Constitution. Now we ask: what kind of government did they build?
+      Last issue split the government into three branches with three jobs. Now we ask what the Constitution promises the people themselves.
     </div>
   </div>
 </div>
@@ -2793,24 +2674,17 @@ html, body {
 <div class="intro-section" id="introSection">
   <div class="intro-collapsed-bar" onclick="toggleIntro()">
     <div class="intro-collapsed-icon">🗞️</div>
-    <div class="intro-collapsed-text">Today's Dispatch &amp; Beat</div>
+    <div class="intro-collapsed-text">Today's Dispatch &amp; Question</div>
     <div class="intro-collapsed-toggle">▼ Open</div>
   </div>
 
   <!-- The Dispatch (Tab 1 opener — every lesson) -->
   <div class="dispatch-card">
     <div class="dispatch-header">
-      <!-- ✏️ Dispatch label includes lesson code -->
       <span class="dispatch-label">▶ Dispatch · 5.11.04</span>
       <span class="dispatch-stamp">From the Editor's Desk</span>
     </div>
     <div class="dispatch-body">
-      <!-- ✏️ DISPATCH BODY — Use the planning table's Dispatch / Callback Prompt column.
-           Pattern: 2-3 short paragraphs.
-           Paragraph 1: callback to prior lesson (skip on 5.01.01).
-           Paragraph 2: today's file arrives at the [Desk]. Mention The Hasty Herald
-           has already rushed its own version into print.
-           Keep tone warm, fifth-grade reading level, evidence-first stance. -->
       <p>The Editorial Board is in session, and the file on the table is <em>5.11.04 — Bill of Rights and Limits on Government</em>. Last issue, we examined how the Constitution divides power among three branches. Now the question is: what rights do citizens have, and do those rights have limits? The Hasty Herald has already rushed its version to print, claiming citizens "have rights with no need for limits or responsibility."</p>
     </div>
   </div>
@@ -2821,15 +2695,12 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">📝</div>
         <div>
-          <div class="intro-card-head-label">Today's Beat</div>
+          <div class="intro-card-head-label">Today's Question</div>
           <div class="intro-card-head-title">Junior Editor's Question</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S BEAT — One open-ended question that frames the day's investigation.
-             5th-grade reading level. Connected to the lesson's content AND to the
-             Hasty Herald's incomplete claim. -->
-        <p>Rights and Limits</p>
+        <p>Does the Bill of Rights protect people by giving them rights — or by putting limits on what the government is allowed to do?</p>
       </div>
     </div>
 
@@ -2837,13 +2708,11 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">🎯</div>
         <div>
-          <div class="intro-card-head-label">Today's Coverage</div>
+          <div class="intro-card-head-label">Today's Goals</div>
           <div class="intro-card-head-title">What You'll Learn</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S COVERAGE — 2-3 student-facing objectives. Concrete verbs.
-             Aligned to standards in the info strip. -->
         <div class="obj-line"><span class="obj-icon">▸</span> I can identify key rights protected by the Bill of Rights.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> I can explain how the Bill of Rights limits the power of government.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> I can describe why rights come with responsibilities and limits.</div>
@@ -2874,7 +2743,6 @@ html, body {
      ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel active" id="panel-dispatch">
 
-  <!-- ✏️ WELCOME VIDEO PLACEHOLDER -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-11-04-welcome -->
@@ -2894,21 +2762,16 @@ html, body {
       <!-- Read two perspectives — usually "Read the Hasty Herald's claim" or similar opening -->
       <span class="todays-path-step"><span class="todays-path-step-num">1</span>Read two perspectives</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 2 — varies by desk: "Work the Front Page Desk" / "Study the source" / "Read the map" / "Hear the perspectives" -->
       <span class="todays-path-step"><span class="todays-path-step-num">2</span>Weigh perspectives on rights</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 3 — varies by assignment type: "Publish your Front Page Brief" / "Print the Correction" / "File your Map Note" / "Send your Recommendation" -->
       <span class="todays-path-step"><span class="todays-path-step-num">3</span>Write your Editorial Recommendation</span>
     </div>
   </div>
 
   <!-- VIRTUE LENS — connects today's virtue to honest editorial practice -->
   <div class="virtue-lens">
-    <!-- ✏️ Replace "Honesty" with today's virtue from planning table (capitalized). -->
     <div class="virtue-lens-label">★ Editor's Lens · Honesty ★</div>
     <div class="virtue-lens-text">
-      <!-- ✏️ 1-2 sentences connecting the virtue to careful journalism / careful history.
-           Pattern: "A [virtue] editor [does what]... it's tempting to [shortcut], but [virtue] means [careful action]." -->
       Honesty means reporting the whole picture — rights and responsibilities together, not just the part that makes a good headline. The Herald left out the limits. An honest editor includes them.
     </div>
   </div>
@@ -2919,18 +2782,12 @@ html, body {
     <div class="herald-clipping">
       <div class="herald-masthead">The Hasty Herald</div>
       <div class="herald-tagline">Today's News · Yesterday · Maybe</div>
-      <!-- ✏️ HERALD HEADLINE — a snappy headline-style version of the Herald's claim.
-           Should sound exaggerated, certain, or oversimplified. -->
       <div class="herald-headline">Unlimited Rights for All!</div>
-      <!-- ✏️ HERALD CLAIM — EXACT quote from planning table's Hasty Herald Claim column.
-           Will be wrapped in quotation marks automatically by CSS. -->
       <p class="herald-claim">The Hasty Herald says the Bill of Rights means citizens have rights with no need for limits or responsibility.</p>
       <div class="herald-byline">— Filed by The Herald, minutes ago</div>
       <div class="herald-stamp">Rushed to Print!</div>
     </div>
     <div class="herald-task">
-      <!-- ✏️ TASK PROMPT — invite the student to figure out what's wrong with the claim.
-           Keep it short. Reference "junior editor" and the day's investigation. -->
       <strong>Your job, junior editor:</strong> You'll investigate how the Bill of Rights protects freedoms while also setting limits — and why responsibility matters.
     </div>
   </div>
@@ -2950,20 +2807,12 @@ html, body {
       <span class="editors-desk-from">— from Ms. Avery, Editor-in-Chief</span>
     </div>
     <div class="editors-desk-body">
-      <!-- ✏️ Virtue tag matches the lesson's virtue from planning table. -->
       <span class="editors-desk-virtue-tag">Honesty</span>
       <div class="editors-desk-question">
-        <!-- ✏️ SOCRATIC QUESTION — pulled from planning table's Editor's Desk Prompt column,
-             specifically the "Socratic focus:" line embedded in it.
-             Examples: "Which event changed what came next — and how do we know?"
-                       "What does this source say, what can we infer, what must we still question?"
-                       "What does this map show, and what choice or pattern does it help us explain?" -->
         "What decision would serve the common good, and what evidence supports that judgment?"
       </div>
       <div class="editors-desk-prompt">
-        <!-- ✏️ FOLLOW-UP — 1-2 sentences explaining how an editor practicing the day's virtue
-             should approach the question. Use phrases from planning table verbatim where helpful. -->
-        Keep this question on your desk. The founders added the Bill of Rights to protect citizens from government overreach — but they also understood that rights require responsibility. Your job is to weigh the evidence honestly.
+        Keep this question on your desk. The founders added the Bill of Rights to protect citizens from the government taking more power than it should — but they also understood that rights require responsibility. Your job is to weigh the evidence honestly.
       </div>
     </div>
   </div>
@@ -2973,18 +2822,8 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 2 — 🔍 THE DESK
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ DESK VARIANT — choose ONE based on the planning table's Planning Routine:
-       • Enter the Scene             → use `desk-header front-page`     (gold accent)
-       • Source Study                → use `desk-header source-desk`     (blue accent)
-       • Map Quest                   → use `desk-header map-room`        (green accent)
-       • Socratic Seminar + Notebook → use `desk-header editorial-board` (wood accent)
-     The desk identity in the header text changes accordingly. -->
 <div class="tab-panel" id="panel-desk">
 
-  <!-- ✏️ EXPLORE VIDEO PLACEHOLDER -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-11-04-explore-explainer -->
@@ -2993,23 +2832,15 @@ html, body {
     <div class="video-placeholder-title">At the Editorial Board: Bill of Rights and Limits on Government</div>
     <div class="video-placeholder-filename">5-11-04-explore-explainer.mp4</div>
     <div class="video-placeholder-notes">
-      <strong>Teacher recording notes:</strong> Walk students through key amendments: 1st (speech, religion, press), 2nd (bear arms), 4th (search and seizure), and 10th (reserved powers). Discuss how rights have limits — you can't yell 'fire' in a crowded theater.</div>
+      <strong>Teacher recording notes:</strong> Walk students through key amendments: 1st (speech, religion, press), 2nd (bear arms), 4th (search and seizure), and 10th (reserved powers). Discuss how rights have limits — for example, the 1st Amendment does not protect real threats to hurt someone.</div>
   </div>
 </div>
 
-  <!-- DESK HEADER — ✏️ swap variant class + icon + title to match today's desk -->
   <div class="desk-header editorial-board">
-    <!-- ✏️ Icon options by desk: 🗞️ front-page · 🔍 source-desk · 🗺️ map-room · ⚖️ editorial-board -->
     <div class="desk-icon-wrap">⚖️</div>
     <div class="desk-meta">
-      <div class="desk-label">Today's Workstation</div>
-      <!-- ✏️ Title options: Front Page Desk · Source Desk · Map Room · Editorial Board -->
+      <div class="desk-label">Today's Desk</div>
       <div class="desk-title">Editorial Board</div>
-      <!-- ✏️ Subtitle reflects what the desk does:
-           Front Page Desk: "Where junior editors gather the facts and write the brief."
-           Source Desk:     "Where one source is examined for what it says — and leaves out."
-           Map Room:        "Where map evidence helps explain patterns and choices."
-           Editorial Board: "Where the team weighs perspectives before recommending." -->
       <div class="desk-subtitle">Where editors weigh evidence and decide what the Gazette will say.</div>
     </div>
   </div>
@@ -3033,22 +2864,24 @@ html, body {
       </div>
     </div>
 
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:16px 0;">
-      <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #1A2138;">
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin:16px 0;">
+      <div class="rg-keep-off" style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #1A2138;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#1A2138; font-size:15px; margin-bottom:8px;">📜 Key Rights in the Bill of Rights</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0 0 8px;"><strong>1st Amendment:</strong> Freedom of speech, religion, press, assembly, and petition. Citizens can speak freely, worship as they choose, and criticize the government.</p>
+          <p style="margin:0 0 8px;">James Madison proposed these <strong>amendments</strong> (changes added to the Constitution) on 8 June 1789. Congress sent 12 to the states on 25 September 1789, and ten were <strong>ratified</strong> (officially approved) on 15 December 1791. Those ten are the Bill of Rights.</p>
+          <p style="margin:0 0 8px;"><strong>1st Amendment:</strong> Freedom of speech, religion, press, <strong>assembly</strong> (gathering peacefully), and <strong>petition</strong> (asking the government to change something). Citizens can speak freely, worship as they choose, and criticize the government.</p>
           <p style="margin:0 0 8px;"><strong>2nd Amendment:</strong> The right to keep and bear arms.</p>
-          <p style="margin:0 0 8px;"><strong>4th Amendment:</strong> Protection against unreasonable searches. The government needs a warrant to search your home.</p>
+          <p style="margin:0 0 8px;"><strong>4th Amendment:</strong> Protection against unreasonable searches. The government usually needs a <strong>warrant</strong> (a judge’s written OK) to search your home.</p>
+          <p style="margin:0 0 8px;"><strong>9th Amendment:</strong> Listing some rights does not take away other rights the people keep.</p>
           <p style="margin:0;"><strong>10th Amendment:</strong> Powers not given to the national government belong to the states or the people.</p>
         </div>
       </div>
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #8B2D26;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#8B2D26; font-size:15px; margin-bottom:8px;">🚫 Rights Have Limits</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0 0 8px;">Freedom of speech doesn't mean you can say anything anywhere. You can't yell "fire!" in a crowded theater if there's no fire — that's dangerous, not free speech.</p>
+          <p style="margin:0 0 8px;">Freedom of speech doesn't mean you can say anything anywhere. It does not protect real threats to hurt someone — that's dangerous, not free speech.</p>
           <p style="margin:0 0 8px;">Freedom of the press doesn't mean a newspaper can print lies on purpose. Honest reporting requires evidence.</p>
-          <p style="margin:0;">Every right comes with responsibility. The right to speak freely means the responsibility to speak truthfully. The right to assemble means the responsibility to do so peacefully.</p>
+          <p style="margin:0;">Every right comes with responsibility. The 1st Amendment protects a lot of speech, even some that is wrong. Honest speech is a responsibility citizens take on, and it's the Gazette's whole job. The right to assemble means the responsibility to do so peacefully.</p>
         </div>
       </div>
     </div>
@@ -3056,17 +2889,17 @@ html, body {
     <div class="callout callout-think">
       <div class="callout-icon">⚖️</div>
       <div>
-        <strong>Two Perspectives</strong>
-        <p><strong>Perspective A:</strong> "Rights should be absolute — the government should never interfere with individual freedom."</p>
-        <p><strong>Perspective B:</strong> "Rights must be balanced with responsibility — unlimited rights for one person can harm another."</p>
-        <p>Which perspective does the Bill of Rights actually support? Look at the evidence.</p>
+        <strong>Two Sides</strong>
+        <p><strong>Side A:</strong> "Rights should be absolute (no limits at all) — the government should never interfere with individual freedom."</p>
+        <p><strong>Side B:</strong> "Rights must be balanced with responsibility — unlimited rights for one person can harm another."</p>
+        <p>Which side does the Bill of Rights actually support? Look at the evidence.</p>
       </div>
     </div>
 
     <div class="owl-buddy">
       <div class="owl-icon">🦉⚖️</div>
       <div class="owl-bubble">
-        Notice that the Bill of Rights limits the <em>government</em>, not just individuals. The 1st Amendment says "Congress shall make no law..." — it's telling the government what it <em>cannot</em> do. That's a limit on power designed to protect the people.
+        Notice that the Bill of Rights limits the <em>government</em>, not just individuals. The 1st Amendment says "Congress shall make no law..." — it's telling the government what it <em>cannot</em> do. That's a limit on power designed to protect the people. Some founders said these rights belonged to people before any list. You decide which is the bigger idea.
       </div>
     </div>
 
@@ -3074,12 +2907,18 @@ html, body {
       <div class="callout-icon">💡</div>
       <div>
         <strong>Key Concept</strong>
-        <p>The Bill of Rights protects citizens' freedoms by limiting government power — but rights also come with responsibilities. The founders understood that freedom without responsibility leads to harm, just as government without limits leads to tyranny.</p>
+        <p>The Bill of Rights protects citizens' freedoms by limiting government power — but rights also come with responsibilities. The founders understood that freedom without responsibility leads to harm, just as government without limits leads to <strong>tyranny</strong> (cruel, unfair use of power). But many founders believed people had these rights before any list was written. You decide which idea matters more.</p>
       </div>
     </div>
   </div>
 
   
+
+  <div class="word-desk">
+    <h3>🔎 The Word Desk: <em>mend</em></h3>
+    <p><strong>mend</strong> comes from an old Latin word for a flaw. To <strong>mend</strong> something is to fix it. To <strong>amend</strong> is to change something to fix or improve it, and an <strong>amendment</strong> is a change added to the Constitution. The first ten amendments are the Bill of Rights.</p>
+    <p>Write one sentence about the Bill of Rights, using the word <strong>amendment</strong>.</p>
+  </div>
 
   <div class="reflection-block">
     <h3>📓 Editor's Notebook</h3>
@@ -3120,10 +2959,6 @@ html, body {
 </div>
 
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 3 — ✏️ FACT-CHECK
-     "Before the Gazette goes to print, fact-check the claims"
-     ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel" id="panel-factcheck">
 
   <div class="factcheck-intro">
@@ -3132,14 +2967,6 @@ html, body {
     <div class="factcheck-intro-sub">Check each claim carefully. An honest paper publishes only what holds up.</div>
   </div>
 
-  <!-- ═══ 3 MULTIPLE-CHOICE QUESTIONS ═══
-       ✏️ Question structure: each MC has 3 options, exactly ONE correct.
-       Mark correctness with the second parameter of checkAnswer(qId, this, true|false).
-       Question types to vary:
-       Q1 — identification/categorization (apply definitions)
-       Q2 — application to a new example
-       Q3 — editor's-judgment question (often "what would an honest editor do?")
-  -->
 
   <!-- QUESTION 1 -->
   <div class="factcheck-q" id="fc-q1">
@@ -3150,15 +2977,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>To give the President more power</span>
+        <span>To give the President more power over Congress and the courts</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
         <span class="factcheck-option-letter">B</span>
-        <span>To protect citizens' freedoms by limiting what the government can do</span>
+        <span>To protect freedoms by limiting what the government can do</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>To allow citizens to do anything they want without consequences</span>
+        <span>To let citizens do anything they want without any consequences</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q1"></div>
@@ -3171,17 +2998,17 @@ html, body {
       <span class="factcheck-q-text">Which is an example of how rights come with limits?</span>
     </div>
     <div class="factcheck-options">
-      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
-        <span class="factcheck-option-letter">A</span>
-        <span>Citizens can vote for anyone they want</span>
-      </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
+        <span class="factcheck-option-letter">A</span>
+        <span>Freedom of speech does not protect real threats to hurt someone</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">B</span>
-        <span>Freedom of speech does not protect someone who yells 'fire' in a crowded theater when there is no fire</span>
+        <span>Citizens can vote for any candidate they want in every election they join</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>The government can search your home whenever it wants</span>
+        <span>The government can search your home whenever it wants, for no reason at all</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q2"></div>
@@ -3196,15 +3023,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>Because the Bill of Rights only applies to the President</span>
-      </div>
-      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
-        <span class="factcheck-option-letter">B</span>
-        <span>Because rights come with responsibilities, and unlimited rights for one person can harm others</span>
+        <span>Because the Bill of Rights only applies to the President and the members of Congress, not to citizens</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
+        <span class="factcheck-option-letter">B</span>
+        <span>Because the Bill of Rights was never ratified by the states, so it does not count as part of the Constitution</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because the Bill of Rights was never ratified</span>
+        <span>Because rights come with responsibilities, and unlimited rights for one person can harm others</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q3"></div>
@@ -3216,7 +3043,6 @@ html, body {
     <div class="factcheck-score-meta" id="factcheckScoreMeta"></div>
   </div>
 
-  <!-- ✏️ CONDITIONAL VIDEOS -->
   <div id="quizPerfectVideo" style="display:none;">
     <div class="video-placeholder">
       <span class="video-placeholder-icon">🎉</span>
@@ -3238,21 +3064,8 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 4 — 📰 GO TO PRESS
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ ASSIGNMENT ARTIFACT — choose ONE based on the planning table's routine:
-       • Enter the Scene    → Front Page Brief        (mini-masthead + headline + brief body)
-       • Source Study       → Gazette Correction      (mini-masthead + "CORRECTION NOTICE" + struck-through Herald wording + corrected text)
-       • Map Quest          → Gazette Map Note        (mini-masthead + "MAP NOTE" + map evidence callouts)
-       • Socratic Seminar   → Editorial Board Rec.    (mini-masthead + "lines.push('--- EDITORIAL BOARD RECOMMENDATION ---')" + perspectives + final rec)
-     The template below shows the Front Page Brief variant. Adapt the label and body
-     guidance per the routine. The structural shell (mini-masthead, headline input,
-     editable byline, body area, Archive Line, gathered answers, checklist, certificate)
-     is identical across all four. -->
 <div class="tab-panel" id="panel-press">
 
-  <!-- ✏️ ASSIGNMENT EXPLAINER VIDEO -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-11-04-assignment-explainer -->
@@ -3272,8 +3085,6 @@ html, body {
       <div class="gazette-masthead-mini">
         <div class="gazette-masthead-mini-flags">
           <span>Vol. 1 · Issue 58</span>
-          <!-- ✏️ Label varies by assignment type:
-               "Front Page Brief" / "Gazette Correction" / "Map Note" / "Editorial Board" -->
           <span>Editorial Board Recommendation</span>
         </div>
         <div class="gazette-masthead-mini-title">The Republic Gazette</div>
@@ -3281,17 +3092,13 @@ html, body {
       </div>
 
       <div class="gazette-article-area">
-        <!-- ✏️ Article label — match the artifact type -->
         <div class="gazette-article-label">★ Editorial Board Recommendation — Junior Editor's Submission ★</div>
 
         <input class="gazette-headline-input" id="brief-headline" data-label="Headline" placeholder="Write your headline here..." />
         <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="✏️ Type your name" /></div>
 
         <div class="gazette-body-guidance">
-          <!-- ✏️ Guidance content varies by assignment type. Use the planning table's
-               "Gazette Assignment Prompt" column for the exact wording.
-               General pattern: 3-part structure with numbered items. -->
-          <strong>What goes in a Editorial Board Recommendation:</strong>
+          <strong>What goes in an Editorial Board Recommendation:</strong>
           <span>Write a recommendation (3–5 sentences) explaining what the Bill of Rights really promises. Name at least one right and one limit. Correct the Herald's claim that rights need no limits.</span>
         </div>
 
@@ -3306,9 +3113,6 @@ html, body {
     <div class="archive-line-label">★ For the Archive ★</div>
     <div class="archive-line-title">Today's Archive Line</div>
     <div class="archive-line-desc">
-      <!-- ✏️ Use planning table's Archive Line Prompt column. Pattern is consistent:
-           "Some sentences are too important to lose. In one careful sentence,
-           write what future citizens should remember about [today's topic]." -->
       Some sentences are too important to lose. In one careful sentence, write what <strong>future citizens</strong> should remember about the Bill of Rights and the limits on government.
     </div>
     <textarea class="archive-line-input" id="archive-line" data-label="Archive Line" placeholder="Future citizens should remember..."></textarea>
@@ -3337,8 +3141,6 @@ html, body {
   <!-- TURN-IN CHECKLIST — above Next Issue. Certificate unlocks when ALL checked. -->
   <div class="checklist-card">
     <h3>✓ Before You Submit</h3>
-    <!-- ✏️ 5-6 checklist items. Adjust to match the lesson's actual deliverables.
-         Recommended pattern: Notebook → Fact-Check → Headline+Brief → Byline → Archive Line → Copy/Download -->
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Answered all 3 questions in the Editor's Notebook</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Completed the Fact-Check questions</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Wrote a headline and editorial board recommendation</span></div>
@@ -3353,32 +3155,21 @@ html, body {
   <!-- CERTIFICATE — locked by default. Reveals + fires confetti when checklist complete. -->
   <div class="cert-card locked" id="certCard">
     <div class="cert-label">★ The Republic Gazette Certifies ★</div>
-    <!-- ✏️ Certificate headline can vary per lesson:
-         General: "Issue 58 Published"
-         Synthesis lessons: "Special Edition Published"
-         Unit closers: "Volume ✏️ Issue ✏️ — Closed and Archived" -->
     <div class="cert-headline">Issue 58 Published</div>
     <div class="cert-message">
-      <!-- ✏️ 2-sentence celebration. Reference the day's accomplishment and tie back to virtue/the Herald. -->
       <strong>Well done, Junior Editor.</strong> You weighed both sides with honesty and discovered that rights and responsibilities go together — not apart.
     </div>
   </div>
 
   <!-- NEXT ISSUE TEASER — points at the next lesson with a hook -->
   <div class="next-issue-teaser">
-    <!-- ✏️ Label includes the next lesson code. -->
     <div class="next-issue-label">★ In the Next Issue (5.11.05) ★</div>
-    <!-- ✏️ Title is the next lesson's exact title from the planning table. -->
     <div class="next-issue-title">Federalism, Amendments, and the Florida Constitution</div>
     <div class="next-issue-tease">
-      <!-- ✏️ Pull from planning table's Next-Issue Cliffhanger column.
-           Pattern: name the desk where the dispatch will arrive, mention the Herald has
-           already rushed to print a related claim. -->
-      A new dispatch arrives at the <em>Front Page Desk</em> — and <strong>The Hasty Herald has already rushed to print</strong>. Next issue, the Herald claims federalism is just two governments sharing space. You'll investigate how federal and state power actually works. Editors, sharpen your pencils.
+      A new dispatch arrives at the <em>Front Page Desk</em> — and <strong>The Hasty Herald has already rushed to print</strong>, claiming federalism is just two governments sharing space. You'll investigate how federal and state power actually works. Editors, sharpen your pencils.
     </div>
   </div>
 
-  <!-- ✏️ CLOSING VIDEO -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-11-04-closing -->
@@ -3641,7 +3432,7 @@ function checklistCheck() {
     if (cert.classList.contains('locked')) {
       cert.classList.remove('locked');
       cert.classList.add('unlocked');
-      hint.innerHTML = '<strong>🎉 Issue 58 certified!</strong> Your Front Page Brief is filed. The Gazette grows by one issue.';
+      hint.innerHTML = '<strong>🎉 Issue 58 certified!</strong> Your Editorial Board Recommendation is filed. The Gazette grows by one issue.';
       hint.style.borderLeftColor = 'var(--editor-stamp)';
       hint.style.background = 'rgba(92, 122, 74, 0.12)';
       if (!confettiFired) {
@@ -3652,7 +3443,7 @@ function checklistCheck() {
   } else {
     cert.classList.add('locked');
     cert.classList.remove('unlocked');
-    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 1 and certify the edition. (' + checked + ' of ' + rows.length + ')';
+    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 58 and certify the edition. (' + checked + ' of ' + rows.length + ')';
     hint.style.borderLeftColor = 'var(--gazette-gold)';
     hint.style.background = 'var(--paper-cream)';
     confettiFired = false; // allow re-fire if user unchecks and re-completes
@@ -4009,5 +3800,7 @@ window.addEventListener('load',function(){run();setTimeout(run,800);setTimeout(r
 })();
 </script>
 <!-- /OAO-STD-TIPS -->
+<script type="application/json" id="rg-data">{"lesson":"5.11.04","title":"Bill of Rights and Limits on Government","issue":58,"quiet":false,"minWords":25,"keepCase":false,"pWho":"voice","place":"the Editorial Board at The Republic Gazette","drawerSub":"<b>Evidence<\/b> is a detail that helps answer today’s question: <i>does the Bill of Rights protect people by giving them rights, or by putting limits on what the government is allowed to do?<\/i>","connector":"Last issue split the government into three branches with three jobs. Today: what does the Constitution promise the people themselves?","storySoFar":"You’re a Junior Editor at The Republic Gazette, a newspaper that checks before it prints. Our rival, The Hasty Herald, prints fast and checks little. Every issue you publish gets filed in the Morgue.","recordFoot":"(The Herald’s clipping was written for this lesson. Words in quotation marks on the amendment cards are from the Bill of Rights, ratified in 1791. The two packets quote George Mason (1787) and The Federalist No. 84 (1788). The Did-you-know quote is from Thomas Jefferson’s letter of 20 December 1787.)","lens":"Honesty means reporting the whole picture: rights and their limits together, not just the half that makes a good headline.","stages":[{"tab":"dispatch","t":"Break the seals","k":"The Dispatch","why":"In 1787 two founders argued about a missing list of rights. Hear both sides first."},{"tab":"desk","t":"Stamp the amendments","k":"The Editorial Board","why":"Read the real words of the ten amendments and stamp what each one protects."},{"tab":"factcheck","t":"Check the claims","k":"The Fact-Check","why":"Test one claim at a time with evidence."},{"tab":"press","t":"Write your recommendation","k":"Go to Press","why":"Tell readers what the Bill of Rights really promises, and back it with evidence."}],"steps":[{"t":"Plan your page"},{"t":"Write your recommendation"},{"t":"Write your Archive Line"},{"t":"Check, then print"}],"scene1":{"type":"seals","kicker":"Dispatch · two packets, 1787–1788","title":"Two packets, one missing list","noteT":"Both packets are real. The Constitution was signed in September 1787 with no list of rights. Then the arguing started.","breakT":"Break the seal","packets":[{"id":"mason","seal":"red","words":["OBJECTIONS","to this Constitution","of Government","by George Mason"],"stamp":"Written in September 1787","side":"add","ansT":"George Mason helped write the Constitution, but he refused to sign it. His first objection: “There is no Declaration of Rights.” He wanted the people’s rights written down.","who":"George Mason, “Objections to this Constitution of Government”","when":"1787","from":"Real source from the past","ctx":"Mason’s first objection to the Constitution, written in September 1787 and shared that October."},{"id":"fed84","seal":"blue","words":["THE FEDERALIST","No. 84","by “Publius”"],"stamp":"Printed in New York, 28 May 1788","side":"no","ansT":"Alexander Hamilton wrote it, signed “Publius.” He asked: “why declare that things shall not be done which there is no power to do?” He said a list could even give the government an excuse to claim more power.","who":"Alexander Hamilton, The Federalist No. 84","when":"1788","from":"Real source from the past","ctx":"Hamilton’s answer to people who wanted a bill of rights, printed in New York on 28 May 1788."}],"sides":[{"k":"add","t":"Add a list of rights"},{"k":"no","t":"No list needed"}],"askT":"Which side is this packet on?","todoT":"Tap each wax seal to open the packet.","todo2T":"Now pick a side for each packet.","doneT":"Same Constitution, two answers. One says write the rights down. The other says a list isn’t needed and could even cause trouble.","q":"Your gut call: should the Constitution get a written list of rights?","opts":["Yes. Write the rights down, or people could lose them.","No. A list could cause more trouble than it solves.","Not sure yet. Both sides make a good point."],"close":"Keep your gut call. On the Desk tab (tab 2), you’ll read the list they finally added.","job":{"do":"1. Tap each wax seal. 2. Read both packets. 3. Pick a side for each. 4. Make your gut call and lock it.","why":"In 1787 the founders argued about whether rights should be written down. Their argument is today’s question.","use":"The Desk shows your gut call again after you stamp the amendments.","words":[["Federalist","someone who wanted the new Constitution approved as it was"],["declaration of rights","an official written list of the people’s rights"]]}},"broadsheet":{"tab":"desk","kicker":"The Bill of Rights · Editorial Board","head":"Ten Amendments, One Big Question","deck":"The Herald says rights come with no limits. Read the real words of the ten amendments and stamp what each one protects.","dateline":"Vol. I · No. 58 · Price: One Penny","ears":["Issue 58 · The Bill of Rights","📜 Ratified 15 December 1791"],"fold":"Below the fold","place":"THE EDITORIAL BOARD","lede":"Proposed in 1789. Ratified in 1791. Ten amendments, in their own words.","evIntro":"Evidence is a detail that helps answer today’s question: does the Bill of Rights protect people by giving rights, or by limiting the government? Tap 🧰 Tools, then 🖍 Highlight, drag across a line on an amendment card, then ＋ Save as evidence. Save 2.","steps":[{"key":"sun","t":"Stamp the amendments"},{"key":"word","t":"Crack the word"},{"key":"notebook","t":"Write in your notebook"}]},"explore":{"reading":{"type":"stamps","kicker":"The Desk · stamp the amendments","title":"Stamp the amendments","readWho":"The Desk reading","readFrom":"Fact from the lesson","keyT":"The four stamps","trayL":"The amendments","stamps":[{"k":"speak","t":"Speak and believe","icon":"🗣️","d":"Speech, religion, the press, gathering, asking the government."},{"k":"home","t":"Home and safety","icon":"🏠","d":"Your home, your things, your safety."},{"k":"fair","t":"Fair treatment if accused","icon":"⚖️","d":"Trials, juries, punishments."},{"k":"kept","t":"Kept by the people","icon":"🗝️","d":"Rights and powers not on the list."}],"cards":[{"id":"a1","who":"The 1st Amendment","short":"1st","icon":"🗣️","stamp":"speak","lines":["“Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government…”","Plain words: Congress can’t set up an official religion or stop yours. It can’t cut down free speech, a free press, peaceful gatherings, or asking the government for change."],"proof":"It begins “Congress shall make no law.”","no":"Read the plain words again. Speech, religion and the press are on this card.","say":"Notice who the first words talk to."},{"id":"a2","who":"The 2nd Amendment","short":"2nd","icon":"🛡️","stamp":"home","lines":["“A well regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms, shall not be infringed.”","Plain words: the people’s right to keep and carry weapons “shall not be infringed” (taken away). A militia was an army of ordinary citizens."],"proof":"It speaks of “the right of the people.”","no":"This one is about keeping safe, not speech or trials.","say":"A right “of the people.”"},{"id":"a34","who":"The 3rd and 4th Amendments","short":"3rd–4th","icon":"🏠","stamp":"home","lines":["“The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated…”","Plain words: the government usually needs a warrant (a judge’s written OK) to search you or your home. The 3rd Amendment adds: no soldiers can be forced to live in your house in peacetime."],"proof":"“The right of the people … shall not be violated.”","no":"Look for the words houses and searches.","say":"Houses, papers, belongings."},{"id":"a56","who":"The 5th and 6th Amendments","short":"5th–6th","icon":"⚖️","stamp":"fair","lines":["“…nor shall be compelled in any criminal case to be a witness against himself, nor be deprived of life, liberty, or property, without due process of law…” · “In all criminal prosecutions, the accused shall enjoy the right to a speedy and public trial, by an impartial jury…”","Plain words: if you are accused of a crime, you don’t have to speak against yourself, the government must follow fair steps, and you get a quick, public trial with a fair jury."],"proof":"“The accused shall enjoy the right to a speedy and public trial.”","no":"Look for the words accused and trial.","say":"For a person accused of a crime."},{"id":"a78","who":"The 7th and 8th Amendments","short":"7th–8th","icon":"🔨","stamp":"fair","lines":["“…the right of trial by jury shall be preserved…” · “Excessive bail shall not be required, nor excessive fines imposed, nor cruel and unusual punishments inflicted.”","Plain words: many lawsuits get a jury. Bail (money paid to leave jail before a trial) and fines can’t be far too high. No cruel and unusual punishments."],"proof":"“…nor cruel and unusual punishments inflicted.”","no":"Juries, bail, punishments: who are these for?","say":"Juries and fair punishments."},{"id":"a910","who":"The 9th and 10th Amendments","short":"9th–10th","icon":"🗝️","stamp":"kept","lines":["“The enumeration in the Constitution, of certain rights, shall not be construed to deny or disparage others retained by the people.” · “The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people.”","Plain words: listing some rights doesn’t take away the ones not listed. Powers not given to the national government belong to the states or the people."],"proof":"“…others retained by the people.”","no":"These two are about what is NOT on the list.","say":"The list says it isn’t everything."}],"pickT":"Tap an amendment to read its real words.","askT":"What does it protect?","nextT":"Next amendment →","proofT":"Look at the words:","times":["What its words say","What it protects"],"cols":[{"id":"a1","who":"The 1st Amendment","icon":"🗣️","lines":["“Congress shall make no law…” abridging speech, religion, the press","Speak and believe"]},{"id":"a2","who":"The 2nd Amendment","icon":"🛡️","lines":["“the right of the people to keep and bear Arms”","Home and safety"]},{"id":"a34","who":"The 3rd and 4th Amendments","icon":"🏠","lines":["No soldiers in your house; no unreasonable searches","Home and safety"]},{"id":"a56","who":"The 5th and 6th Amendments","icon":"⚖️","lines":["Due process; a speedy, public trial with a fair jury","Fair treatment if accused"]},{"id":"a78","who":"The 7th and 8th Amendments","icon":"🔨","lines":["Jury trials; no cruel and unusual punishments","Fair treatment if accused"]},{"id":"a910","who":"The 9th and 10th Amendments","icon":"🗝️","lines":["“others retained by the people”; powers reserved to the states or the people","Kept by the people"]}],"close":"Ten amendments, ratified 15 December 1791. Some words say what the government “shall not” do. Some name rights “of the people.” Which matters more is your call.","reveal":["Mason’s side won: ten amendments were added in 1791.","Hamilton’s worry got an answer: the 9th Amendment says the list isn’t everything.","Fair. The founders argued about it too. The cards are your evidence now."],"after":{"title":"Two more things an honest editor checks","who":"After the stamps","lines":["The 9th Amendment answers Hamilton’s worry from tab 1: the list itself says it isn’t everything.","Who did they protect in 1791? They limited only the national government, not the states (the Supreme Court said so in 1833). They did not protect enslaved people, who were treated as property. After the 14th Amendment (1868), courts applied most of them to the states, one right at a time, mostly in the 1900s."]},"job":{"do":"1. Tap an amendment. 2. Read its real words and the plain words. 3. Stamp what it protects. 4. Read the last card that opens.","why":"Reading the real words is how you test the Herald’s claim and today’s question.","use":"Every card is evidence for your Editorial Board Recommendation.","words":[["amendment","a change added to the Constitution"],["ratify","officially approve"],["abridging","cutting down"],["due process","the fair steps the government must follow"],["enumeration","listing"],["warrant","a judge’s written OK to search"]]}}},"almanac":{"mini":{"img":false,"k":"source","title":"Did you know?","who":"Thomas Jefferson, letter to James Madison","when":"1787","from":"Real source from the past","t":"Writing from Paris on 20 December 1787, Thomas Jefferson told James Madison that “a bill of rights is what the people are entitled to against every government on earth.” Madison wasn’t sure a list was needed. On 8 June 1789, he proposed it in Congress.","q":"Does “entitled to” sound like rights a government gives, or rights people already own?","cap":"Real source from the past: Thomas Jefferson to James Madison, 20 December 1787."}},"vocab":{"type":"worddesk","title":"The Word Desk: mend","root":"mend","meaning":"fix a flaw","words":[{"parts":["a","mend","ment"],"root":1,"m":"a change added to fix or improve a document"},{"parts":["a","mend"],"root":1,"m":"to change something to fix or improve it"},{"parts":["mend"],"root":0,"m":"to fix something that is torn or broken"},{"parts":["mend","ing"],"root":0,"m":"fixing something"}],"factQ":"Discovery:","fact":"mend comes from an old Latin word for a flaw. An amendment fixes or improves the Constitution. The first ten amendments are the Bill of Rights.","claim":{"prompt":"Use the word amendment in a sentence about the Bill of Rights.","starter":"The 1st Amendment…","must":"amendment","word":"amendment","min":8},"job":{"do":"1. Tap the root mend in each word. 2. Read what each word means. 3. Use amendment in one sentence.","why":"Spotting mend shows that an amendment is a fix added to the Constitution.","use":"You can use the word in your recommendation."}},"claimIntro":{"title":"Two harder claims","todo":"The Herald printed one more claim, and a reader wrote in. For each one: make your call (Supported, Misleading, or Not enough evidence), pick the detail that helps you decide, then explain the connection in your own words."},"claimChecks":[{"id":"unlim","claim":"The Hasty Herald says: “Unlimited Rights for All! Citizens have rights with no need for limits or responsibility.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"The reading names a limit: real threats to hurt someone aren’t protected."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. The rights are real. But they have limits, and the Herald left those out."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: the amendment cards and the limits box."}],"details":[{"from":"The Herald:","t":"“Unlimited Rights for All!”","ok":false,"say":"That is the claim you are checking, not evidence for it."},{"from":"The Desk:","t":"Freedom of speech does not protect real threats to hurt someone.","ok":true,"say":"Yes — a right with a limit."},{"from":"The Desk:","t":"“Congress shall make no law … abridging the freedom of speech.”","ok":true,"say":"Yes — the right is real. That’s the true part the Herald started from."}],"whyQ":"How does it show that?"},{"id":"after87","claim":"A reader writes in: “The Bill of Rights was added to the Constitution after the Constitution was signed.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":true,"say":"Yes. Signed in 1787 with no list; the ten amendments were ratified in 1791."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":false,"say":"It doesn’t point anywhere wrong. Check the dates on the Desk."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"The dates are the evidence. Check the Desk again."}],"details":[{"from":"The Desk:","t":"Ten amendments were ratified on 15 December 1791.","ok":true,"say":"Yes — four years after 1787."},{"from":"The Herald:","t":"“Unlimited Rights for All!”","ok":false,"say":"That is the Herald’s claim, and it’s about something else."},{"from":"The Dispatch:","t":"Mason, 1787: “There is no Declaration of Rights.”","ok":true,"say":"Yes — in 1787 the list was missing."}],"whyQ":"How does it show that?"}],"quizMiss":[{"A":"The Bill of Rights doesn’t add power to the President. It names what the government may not do.","C":"Rights have limits. The 1st Amendment doesn’t protect real threats, for example."},{"B":"That’s true about voting, but it doesn’t show a limit on a right.","C":"The opposite. The 4th Amendment protects you from unreasonable searches."},{"A":"It limits the whole national government, not just the President.","B":"It was ratified on 15 December 1791."}],"planner":{"type":"layout","title":"Plan your recommendation","why":{"icon":"⚖️","q":"Why plan first?","t":"Before the Editorial Board recommends anything, it decides what the point is and which evidence carries it."},"todo":"1. Pick your angle. 2. Pick two amendments. 3. Say what each one does.","head":{"label":"Your angle: what will your recommendation say?","own":"Or write your own:","choices":[{"t":"A list that limits the government","ok":true,"tip":"The 1st Amendment card and Mason’s packet carry this.","fit":["a1","a34","a56"],"fitTip":"Good fits: the 1st, the 3rd–4th and the 5th–6th.","ideas":["Congress Shall Make No Law","Ten Limits on Power"]},{"t":"Rights people already had, written down","ok":true,"tip":"The 9th Amendment and Jefferson’s letter carry this.","fit":["a910","a2","a1"],"fitTip":"Good fits: the 9th–10th and the 2nd.","ideas":["Rights We Already Had","Written Down, Not Handed Out"]},{"t":"Rights have edges","ok":true,"tip":"The reading’s limits box and the 1st Amendment card carry this.","fit":["a1","a78"],"fitTip":"Good fits: the 1st and the 7th–8th.","ideas":["Rights Have Edges","Free, but Not Unlimited"]},{"t":"Rights have no limits at all","ok":false,"hint":"That is the Herald’s headline. The reading names a limit: real threats to hurt someone aren’t protected."}]},"p1Label":"Amendment 1","p2Label":"Amendment 2","cmpHd":"Compare the two amendments you picked. These are your notes from the Desk tab.","cmpQ":"What does each one protect?","whyLabel":"Why the founders added it","factors":["What its words say","Who it limits","What it protects"],"close":"Good plan. Now write it in your own words in the newsroom below.","job":{"do":"1. Pick an angle. 2. Pick two amendments. 3. Pick what you will compare. 4. Write one line on why it matters.","why":"A recommendation needs a point, not just more facts.","use":"Your plan fills the headline and the first part below."}},"newsroom":{"title":"Your Editorial Board Recommendation","todo":"An Editorial Board Recommendation is the paper’s advice, agreed on by its editors. Write each part in your own words. Attach evidence.","trayFoot":"A line from an amendment card, or a packet from tab 1, is evidence you can use.","trayEmpty":"Nothing saved yet. On the Desk tab: 🧰 Tools, 🖍 Highlight, then <b>＋ Save as evidence<\/b>.","evMin":2,"whyMin":6,"corMin":15,"corAsk":"The Herald printed “Unlimited Rights for All!” Write one or two sentences saying what is true instead.","ideas":["Rights Have Edges","Congress Shall Make No Law"],"paras":[{"k":"cmp","t":"Make your recommendation","short":"Your recommendation (at least 25 words)","kick":"The recommendation","ask":"Tell readers what the Bill of Rights really promises. Use at least two amendments as evidence.","ph":"The Editorial Board recommends that readers know…","rows":5,"min":25,"ev":true,"notes":["journal1","journal2","cardnotes"],"starters":["The Editorial Board recommends that readers know","The 1st Amendment shows that"]},{"k":"exp","t":"Why it matters","short":"Why it matters (at least 15 words)","kick":"The reason","ask":"Name one limit, on a right or on the government, and explain why it matters.","ph":"One limit is…","rows":4,"min":15,"ev":true,"notes":["journal2","journal3","claims","cardnotes"],"starters":["One limit is","This matters because"]}],"job":{"do":"1. Write each part. 2. Tap ＋ Add evidence and say what it proves.","why":"A recommendation gives advice and backs it, instead of just listing facts.","use":"Your recommendation prints on the front page when you go to press."}},"evHints":{"nudges":[{"after":240,"below":1,"t":"{name,}your drawer is empty. Try a line on an amendment card.","choice":"evnudge1"},{"after":540,"below":2,"t":"{name,}one more? Try a different amendment card.","choice":"evnudge2"}],"check":{"rx":"\\b(amend\\w*|congress|government|right\\w*|people|speech|religio\\w*|press|assembl\\w*|petition\\w*|arms|militia|soldier\\w*|search\\w*|warrant\\w*|trial\\w*|jury|juries|accused|bail|fine\\w*|punish\\w*|process|state\\w*|power\\w*|limit\\w*|threat\\w*|list\\w*|enumerat\\w*|retained|reserved|declaration|mason|hamilton|jefferson|madison|federalist|ratif\\w*|1787|1788|1789|1791|1833|1868|shall)\\b","off":"Does this help answer today’s question? Try a line on an amendment card.","herald":"That’s the Herald’s own claim. Save a fact that answers it instead.","direction":"That’s a direction, not evidence. Highlight a line on an amendment card."},"find":{"cmp":{"t":"Try the real words on two different amendment cards.","go":[{"l":"The amendment cards","tab":"desk","sel":"#rg-bs-sun"}]},"exp":{"t":"Try the limits box in the reading, the 9th Amendment, or a packet from 1787–88.","go":[{"l":"The amendment cards","tab":"desk","sel":"#rg-bs-sun"},{"l":"The two packets","tab":"dispatch","sel":".rg-seals"}]}}},"readyGroups":[{"t":"Finish the Desk and Fact-Check","k":["notebook","fact"]},{"t":"Write your recommendation","k":["head","by","cmp","exp","cor","rev","arch"]},{"t":"Add evidence (at least 2, each with your reason)","k":["ev"]},{"t":"Check your own work","k":["self"]}],"selfIntro":"Before you print, check your own work.","selfCheck":["I said what the Bill of Rights protects.","I used at least two amendments as evidence.","I named one limit.","I wrote an honest Archive Line sentence."],"hlCoach":{"title":"Highlight like an editor","tips":[["🟩","Save evidence first.","Drag across a line on an amendment card, then tap ＋ Save as evidence. It turns green and goes in your drawer."],["🔑","Key words carry the idea.","Mark the words that do the work, like “shall not”, “of the people” or “retained”."],["✂️","Skip the glue words.","Leave the, a, and, of plain — they don’t carry the idea."]],"practice":"Try it on the 1st Amendment card."},"camera":{"missions":["Snap a sign or rule near you that says what someone may not do — then ask: who does it limit, and who does it protect?"],"how":"Tap 🧰 Tools at the bottom right, then 📷 Snap, then drag a box around anything. You can put your photo in your evidence drawer.","onPage":false},"flags":{"journal-q1":[{"t":"Names two rights","rx":"speech|religio|press|assembl|gather|petition|arms|weapon|search|warrant|soldier|trial|jury|bail|punish|lawyer|due process","n":2},{"t":"Says what it protects from","rx":"government|congress|search|punish|jail|soldier|unfair|from","n":1}],"journal-q2":[{"t":"Names a limit","rx":"threat|lie|harm|hurt|peaceabl|peaceful|warrant|limit|not protect","n":1},{"t":"Says why","rx":"because|so |harm|safe|hurt|danger|other people","n":1}],"journal-q3":[{"t":"Names a limit or responsibility","rx":"limit|threat|harm|responsib|hurt","n":1},{"t":"Uses evidence","rx":"amendment|congress|9th|ninth|threat|because|card","n":1}]},"hints":{"journal-q1":["Look at the amendment cards on the Desk.","Pick two cards. What does each one stop the government from doing?","Try: “The ___ Amendment protects ___ from ___.”"],"journal-q2":["Read the limits box in the reading.","What kind of speech is not protected?","Try: “Freedom of speech does not protect ___ because ___.”"],"journal-q3":["What did the Herald leave out?","Name one limit from the Desk.","Try: “The Herald is wrong because ___.”"]},"texts":{"hello":"Good morning, Junior Editor. It’s Ms. Avery.","toast":"A clipping from the Herald just came in. Tap my picture at the top.","opening":[{"t":"The Herald says citizens have rights with no limits at all. Its headline is on tab 1."},{"t":"Before you read, go back to 1787. Break the two seals: should the new Constitution get a list of rights?","choice":"start"}],"choices":{"start":{"scene":"open","list":[{"t":"Why 1787?","reply":"Because the Constitution was signed that September with no list of rights. The fight over that list is today’s story."},{"t":"I’m ready.","end":true,"reply":"Good. Break both seals, then lock your gut call."}]},"evnudge1":{"scene":"desk","list":[{"t":"Show me where.","reply":"Highlight a line on any amendment card you have read.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’ve got it.","end":true,"reply":"Good."}]},"evnudge2":{"scene":"desk","list":[{"t":"Show me another.","reply":"Try a different amendment card.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’m okay.","end":true,"reply":"All right."}]}},"beats":{"spyLocked":[{"t":"Locked. Now go to the Desk tab (tab 2).","scene":"dispatch"}],"sunDone":[{"t":"All stamped. Next: the Fact-Check tab (tab 3).","scene":"desk"}],"quizDone":[{"t":"Claims checked. Now the Go to Press tab (tab 4). Plan your page first, then write.","scene":"factcheck"}]}},"voice":[{"at":"desk","slot":"v1","label":"Read the real words","script":"Two founders argued about a list. Now read the list they got. Every card has the real words. Read them slowly, then stamp what each one protects. Watch for two kinds of words: what the government shall not do, and what belongs to the people."},{"at":"press","slot":"v2","label":"The whole story","script":"The Herald printed half a story: rights, with no limits. Write the whole story. Name a right, name a limit, and use two amendment cards as your proof. Then say what you recommend."}],"cues":{"v1":[{"at":"^list","sel":"#panel-desk .rg-sm-tray","fx":"glow","scroll":true},{"at":"^stamp","sel":"#panel-desk .rg-sm-key","fx":"point"}],"v2":[{"at":"^half","sel":"#panel-press .rg-nd-sec","fx":"glow","scroll":true},{"at":"^limit","sel":"#panel-press .rg-nd-sec.cor","fx":"glow"}]},"cueWords":{},"audioBudget":{"hold":"Q4 audio hold: scripts only, nothing recorded, 0 credits used","perLesson":1050,"target":800,"rows":[{"clip":"v1-memo-desk","allot":275,"chars":241},{"clip":"v2-memo-press","allot":275,"chars":179},{"clip":"text-open-1","allot":125,"chars":85},{"clip":"text-open-2","allot":125,"chars":104}],"used":0,"ledgerTotal":39112}}</script>
+<script src="assets/sparkle/rg-sparkle.js"></script>
 </body>
 </html>

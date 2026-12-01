@@ -1562,7 +1562,7 @@
      keyT, pickT, askT, nextT, close, reveal:[per sealed guess], after:{title,who,lines:[]}, cols, times, readWho, readFrom} */
   MOD.stamps=function(c,anchor){ var st=mstate('stamps',{set:{},at:null}); if(!st.set) st.set={};
     var CD=c.cards||[], SP=c.stamps||[], AF=c.after||{};
-    var g=gameShell('rg-stamps','The Desk · record or legend?',c.title||'Record or legend?',c);
+    var g=gameShell('rg-stamps',c.kicker||'The Desk · record or legend?',c.title||'Record or legend?',c);
     if(c.keepReading!==false){ anchor.classList.remove('rg-off'); $$('.rg-keep-off',anchor).forEach(function(x){ x.classList.add('rg-off'); }); }
     g.innerHTML+='<div class="rg-sm-key" role="list" aria-label="'+esc(c.keyT||'The three stamps')+'">'+SP.map(function(s){ return '<div class="rg-sm-kk" role="listitem"><span class="rg-sm-ink s-'+esc(s.k)+'">'+esc(s.icon||'')+' '+esc(s.t)+'</span><span>'+esc(s.d||'')+'</span></div>'; }).join('')+'</div>'+
       '<div class="rg-sm-strip" aria-hidden="true"></div><div class="rg-sm-tray" role="group" aria-label="'+esc(c.trayL||'The stories')+'"></div><div class="rg-sm-card" aria-live="polite"></div><p class="rg-sm-say" aria-live="polite"></p>'+
@@ -1691,7 +1691,7 @@
      DATA.scene1 = {type:'seals', title, job, noteT, packets:[{id,seal,stamp,words:[lines],side,sideT,ansT}], sides:[{k,t}], breakT, askT, todoT, doneT, q, opts:[t], close} */
   MOD.seals=function(c,anchor){ var st=mstate('seals',{open:{},side:{}}); if(!st.open) st.open={}; if(!st.side) st.side={};
     var PK=c.packets||[], OP=c.opts||[], SD=c.sides||[{k:'sold',t:'The soldiers’ side'},{k:'town',t:'The town’s side'}];
-    var g=gameShell('rg-seals','Dispatch · two packets, one night',c.title||'Break the seals',c);
+    var g=gameShell('rg-seals',c.kicker||'Dispatch · two packets, one night',c.title||'Break the seals',c);
     g.innerHTML+=(c.noteT?'<p class="rg-sl-note">'+esc(c.noteT)+'</p>':'')+'<div class="rg-sl-grid" role="list"></div><p class="rg-sl-say" aria-live="polite"></p><div class="rg-zm-close rg-sl-todo"></div><div class="rg-ads-seal rg-sl-seal"></div><p class="rg-sl-close"></p>';
     after(anchor,g);
     function sideT(k){ var s=SD.filter(function(x){ return x.k===k; })[0]; return s?s.t:''; }
@@ -2448,7 +2448,7 @@
     if(block.closest('.rg-pair-tbl')) return m({k:'routine', who:'Study two people', from:rd.srcLabel||'Example written for this lesson', ctx:rd.period||'', tags:['routine','compare','highlight']});
     var sh=block.closest('.rg-ship'); if(sh){ var s0=(rd.cols||[]).filter(function(x){ return x.id===sh.dataset.id; })[0]||{}, ln=block.closest('.rg-ship-line'), li=ln?+ln.dataset.i:-1; return m({k:'lesson', who:s0.who||'', when:li>-1?(rd.times||[])[li]||'':'', where:s0.ship?'Ship: '+s0.ship:'', from:rd.srcLabel||'Fact from the lesson', tags:[s0.id||'','ship',li===2?'native':'motive','highlight']}); }
     var S1L=DATA.scene1||{};
-    var sla=block.closest('.rg-sl-ans'); if(sla){ var PC=sla.closest('.rg-sl-pk'), SP=((S1L.packets||[]).filter(function(x){ return PC&&x.id===PC.dataset.id; })[0])||{}; return m({k:'source', who:SP.who||'A 1770 packet', when:'1770', from:SP.from||'Real source from the past', ctx:SP.ctx||'', tags:['seals',SP.id||'','highlight']}); }
+    var sla=block.closest('.rg-sl-ans'); if(sla){ var PC=sla.closest('.rg-sl-pk'), SP=((S1L.packets||[]).filter(function(x){ return PC&&x.id===PC.dataset.id; })[0])||{}; return m({k:'source', who:SP.who||'A 1770 packet', when:SP.when||'1770', from:SP.from||'Real source from the past', ctx:SP.ctx||'', tags:['seals',SP.id||'','highlight']}); }
     var svl=block.closest('.rg-sv-line'); if(svl){ var SC2=(rd.cards||[])[+svl.dataset.i]||{}, SHF=((rd.shelves||[]).filter(function(x){ return x.k===SC2.k; })[0])||{}; return m({k:'lesson', who:((rd.sideL||{})[SC2.side]||'A side')+' reason', where:SHF.t?'Shelf: '+SHF.t:'', from:'Fact from the lesson', ctx:SC2.say||'', tags:['shelves',SC2.id||'',SC2.side||'','highlight']}); }
     if(block.closest('.rg-shelves .content-section')) return m({k:'lesson', who:rd.readWho||'The Desk reading', from:rd.readFrom||'Fact from the lesson', tags:['reading','highlight']});
     var vtc=block.closest('.rg-vt-then'); if(vtc){ var VC=vtc.closest('.rg-vt-card'), VP=((S1L.people||[]).filter(function(x){ return VC&&x.id===VC.dataset.id; })[0])||{}; return m({k:'lesson', who:VP.who||'An ID card', when:S1L.year||'1789', where:VP.where||'', from:'Fact from the lesson', tags:['voters',VP.id||'','highlight']}); }
