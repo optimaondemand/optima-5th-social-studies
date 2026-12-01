@@ -2257,6 +2257,7 @@ html, body {
 </style>
 <!-- OAO-VIDEO-HIDE v1: empty video slots stay hidden; the manifest loader reveals a slot only when a ready video is placed in it -->
 <style>.video-ratio:not(.has-video){display:none !important;}</style>
+<link rel="stylesheet" href="assets/sparkle/rg-sparkle.css">
 </head>
 <body>
 
@@ -2496,163 +2497,105 @@ html, body {
     <div class="masthead-tagline">Honest Reporting · Evidence First · For Every Citizen</div>
   </div>
   <div class="hero-illustration-wrap">
-    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <linearGradient id="deskGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#A67B45"/>
-        </linearGradient>
-        <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FFE5A0" stop-opacity="0.7"/>
-          <stop offset="1" stop-color="#FFE5A0" stop-opacity="0"/>
-        </radialGradient>
-        <linearGradient id="paperGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#FAF0E0"/>
-          <stop offset="1" stop-color="#F0E0C0"/>
-        </linearGradient>
-        <linearGradient id="lensGrad" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stop-color="#B8E5FF" stop-opacity="0.45"/>
-          <stop offset="1" stop-color="#E5F4FF" stop-opacity="0.25"/>
-        </linearGradient>
-        <linearGradient id="bookGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#7B3A2A"/>
-          <stop offset="1" stop-color="#5C2818"/>
-        </linearGradient>
-        <linearGradient id="photoFrameGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#8B5A2E"/>
-        </linearGradient>
-        <pattern id="newsprint" patternUnits="userSpaceOnUse" width="60" height="6">
-          <rect width="60" height="1.5" fill="#1A2138" opacity="0.18"/>
-          <rect y="3" width="50" height="1.2" fill="#1A2138" opacity="0.15"/>
-        </pattern>
-      </defs>
-
-      <!-- Desk surface -->
-      <rect x="0" y="160" width="920" height="100" fill="url(#deskGrad)"/>
-      <line x1="0" y1="180" x2="920" y2="180" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-      <line x1="0" y1="210" x2="920" y2="210" stroke="#8B5A2E" stroke-width="0.5" opacity="0.3"/>
-      <line x1="0" y1="240" x2="920" y2="240" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-
-      <!-- Wall behind desk -->
-      <rect x="0" y="0" width="920" height="160" fill="#F4ECD8"/>
-
-      <!-- Lamp glow -->
-      <circle cx="180" cy="40" r="120" fill="url(#lampGlow)"/>
-
-      <!-- Floating Gazette newsprint pages -->
-      <g transform="translate(720, 30)">
-        <g style="animation: heroDrift1 7s ease-in-out infinite;">
-          <rect x="0" y="0" width="80" height="100" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(8)"/>
-          <rect x="6" y="10" width="68" height="3" fill="#1A2138" opacity="0.6" transform="rotate(8)"/>
-          <rect x="6" y="20" width="68" height="80" fill="url(#newsprint)" transform="rotate(8)"/>
-        </g>
-      </g>
-      <g transform="translate(800, 60)">
-        <g style="animation: heroDrift2 9s ease-in-out infinite 0.5s;">
-          <rect x="0" y="0" width="70" height="90" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(-6)"/>
-          <rect x="6" y="10" width="58" height="3" fill="#1A2138" opacity="0.6" transform="rotate(-6)"/>
-          <rect x="6" y="20" width="58" height="70" fill="url(#newsprint)" transform="rotate(-6)"/>
-        </g>
-      </g>
-
-      <!-- Quill + inkwell -->
-      <g transform="translate(50, 150)">
-        <ellipse cx="0" cy="40" rx="22" ry="6" fill="#5C2818" opacity="0.4"/>
-        <path d="M -18 36 L -22 5 L 22 5 L 18 36 Z" fill="#3D1F12"/>
-        <ellipse cx="0" cy="5" rx="22" ry="6" fill="#1A1F2E"/>
-        <ellipse cx="0" cy="5" rx="14" ry="3" fill="#0E1426"/>
-        <line x1="5" y1="0" x2="55" y2="-80" stroke="#8B5A2E" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 50 -75 Q 60 -82 65 -85 Q 70 -80 60 -70 Q 55 -65 48 -68 Z" fill="#FAF3E0" stroke="#D4C9A8" stroke-width="0.8"/>
-        <path d="M 52 -75 Q 58 -78 62 -80" stroke="#D4A574" stroke-width="0.6" fill="none"/>
-      </g>
-
-      <!-- Source 1: Handwritten letter -->
-      <g transform="translate(180, 70) rotate(-4)">
-        <rect x="0" y="0" width="160" height="180" fill="url(#paperGrad)" stroke="#8B7355" stroke-width="1.5"/>
-        <line x1="12" y1="22" x2="148" y2="22" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="34" x2="135" y2="34" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="46" x2="142" y2="46" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="58" x2="120" y2="58" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="70" x2="145" y2="70" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="82" x2="128" y2="82" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="94" x2="140" y2="94" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="106" x2="115" y2="106" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="118" x2="138" y2="118" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="130" x2="100" y2="130" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <path d="M 90 155 Q 100 150 110 155 T 130 158" stroke="#5C3D24" stroke-width="1.4" fill="none"/>
-        <circle cx="135" cy="155" r="14" fill="none" stroke="#8B2D26" stroke-width="1.5" opacity="0.5"/>
-        <circle cx="135" cy="155" r="9" fill="none" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-        <path d="M 128 155 L 142 155 M 135 148 L 135 162" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-      </g>
-
-      <!-- Source 2: History textbook -->
-      <g transform="translate(360, 90) rotate(3)">
-        <rect x="0" y="0" width="140" height="170" fill="url(#bookGrad)" rx="3"/>
-        <rect x="0" y="0" width="6" height="170" fill="#4A1E10"/>
-        <rect x="20" y="20" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="28" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="35" y="50" width="70" height="50" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <circle cx="70" cy="75" r="14" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <path d="M 60 75 L 80 75 M 70 65 L 70 85" stroke="#D4A574" stroke-width="1" opacity="0.7"/>
-        <rect x="20" y="115" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="123" width="80" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="150" width="60" height="2" fill="#D4A574" opacity="0.5"/>
-      </g>
-
-      <!-- Source 3: Photograph in frame -->
-      <g transform="translate(520, 105) rotate(-2)">
-        <rect x="0" y="0" width="130" height="120" fill="url(#photoFrameGrad)"/>
-        <rect x="8" y="8" width="114" height="104" fill="#3D2A1C"/>
-        <rect x="14" y="14" width="102" height="92" fill="#E8C088"/>
-        <rect x="14" y="14" width="102" height="40" fill="#A8C4D4"/>
-        <circle cx="90" cy="30" r="8" fill="#FAE5A0"/>
-        <path d="M 14 54 L 30 38 L 50 50 L 75 32 L 100 48 L 116 42 L 116 54 Z" fill="#7B5C40"/>
-        <rect x="14" y="54" width="102" height="52" fill="#9D7A50"/>
-        <ellipse cx="30" cy="78" rx="10" ry="14" fill="#5C7A4A"/>
-        <ellipse cx="90" cy="82" rx="11" ry="15" fill="#4A6238"/>
-        <path d="M 0 0 L 18 0 L 0 18 Z" fill="#8B5A2E" opacity="0.4"/>
-      </g>
-
-      <!-- Magnifying lens (floating animation) -->
-      <g transform="translate(440, 60)" style="animation: heroLensFloat 4.5s ease-in-out infinite;">
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#8B5A2E" transform="rotate(35 55 60)"/>
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#5C3D24" opacity="0.5" transform="rotate(35 55 60)"/>
-        <circle cx="40" cy="40" r="38" fill="none" stroke="#B8923E" stroke-width="6"/>
-        <circle cx="40" cy="40" r="38" fill="url(#lensGrad)"/>
-        <ellipse cx="30" cy="30" rx="14" ry="8" fill="#FFFFFF" opacity="0.35"/>
-        <path d="M 12 38 Q 18 22 30 18" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.6"/>
-      </g>
-
-      <!-- Ink sparkles (pulsing animation) -->
-      <g transform="translate(55, 105)" style="animation: heroSparkle 2.5s ease-in-out infinite;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-      <g transform="translate(675, 95)" style="animation: heroSparkle 3.2s ease-in-out infinite 1s;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-
-      <style>
-        @keyframes heroLensFloat {
-          0%, 100% { transform: translate(440px, 60px) rotate(0deg); }
-          50% { transform: translate(445px, 55px) rotate(-3deg); }
-        }
-        @keyframes heroDrift1 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(-4px) rotate(2deg); }
-        }
-        @keyframes heroDrift2 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(3px) rotate(-2deg); }
-        }
-        @keyframes heroSparkle {
-          0%, 100% { opacity: 0.4; transform: scale(1); }
-          50% { opacity: 1; transform: scale(1.4); }
-        }
-      </style>
-    </svg>
+    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="A brick textile mill town at dawn: three tall smokestacks send slow smoke into a pink sky, a row of narrow tenement houses stands beside the mill, and a freight train loaded with cotton bales rolls past on the tracks in front.">
+  <defs>
+    <linearGradient id="mt-sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#34405F"/><stop offset=".5" stop-color="#9A7F8C"/><stop offset="1" stop-color="#EDB98A"/></linearGradient>
+    <radialGradient id="mt-sun" cx=".8" cy=".95" r=".5"><stop offset="0" stop-color="#FFE0A0" stop-opacity=".8"/><stop offset="1" stop-color="#FFE0A0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="mt-brick" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9A4E3A"/><stop offset="1" stop-color="#6E3428"/></linearGradient>
+    <linearGradient id="mt-ten" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6B5A55"/><stop offset="1" stop-color="#4A3E3C"/></linearGradient>
+    <linearGradient id="mt-ground" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5B4E44"/><stop offset="1" stop-color="#3A322C"/></linearGradient>
+    <filter id="mt-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <style>
+    .mt-smoke{animation:mtSmoke 14s ease-in-out infinite}
+    .mt-s2{animation-delay:-4.5s}.mt-s3{animation-delay:-9s}
+    .mt-glow{animation:mtGlow 10s ease-in-out infinite alternate}
+    .mt-win{animation:mtWin 7s ease-in-out infinite alternate}
+    .mt-train{animation:mtTrain 34s linear infinite}
+    .mt-puff{animation:mtPuff 3s ease-out infinite}
+    @keyframes mtSmoke{0%{transform:translate(0,0) scale(.7);opacity:0}15%{opacity:.75}100%{transform:translate(70px,-60px) scale(1.6);opacity:0}}
+    @keyframes mtGlow{from{opacity:.6}to{opacity:1}}
+    @keyframes mtWin{from{opacity:.55}to{opacity:1}}
+    @keyframes mtTrain{from{transform:translateX(-420px)}to{transform:translateX(980px)}}
+    @keyframes mtPuff{0%{transform:translate(0,0) scale(.6);opacity:.7}100%{transform:translate(-30px,-26px) scale(1.5);opacity:0}}
+    @media (prefers-reduced-motion: reduce){.mt-smoke,.mt-glow,.mt-win,.mt-train,.mt-puff{animation:none}.mt-smoke{opacity:.6}.mt-train{transform:translateX(420px)}}
+  </style>
+  <rect width="920" height="260" fill="url(#mt-sky)"/>
+  <rect class="mt-glow" width="920" height="260" fill="url(#mt-sun)"/>
+  <g fill="#FFF4DC" opacity=".45"><circle cx="90" cy="26" r="1.2"/><circle cx="160" cy="44" r="1"/><circle cx="40" cy="60" r="1.1"/><circle cx="250" cy="20" r="1"/></g>
+  <!-- far hills -->
+  <path d="M0,182 C120,160 220,170 330,158 C450,146 560,166 680,154 C780,144 860,156 920,150 L920,200 L0,200 Z" fill="#7A6A73" opacity=".55"/>
+  <!-- smoke (behind the stacks) -->
+  <g fill="#D9CFC8" filter="url(#mt-soft)" opacity=".8">
+    <g transform="translate(468,44)"><circle class="mt-smoke" r="16"/><circle class="mt-smoke mt-s2" r="14"/><circle class="mt-smoke mt-s3" r="18"/></g>
+    <g transform="translate(548,30)"><circle class="mt-smoke mt-s2" r="17"/><circle class="mt-smoke mt-s3" r="15"/><circle class="mt-smoke" r="19"/></g>
+    <g transform="translate(628,52)"><circle class="mt-smoke mt-s3" r="15"/><circle class="mt-smoke" r="13"/><circle class="mt-smoke mt-s2" r="17"/></g>
+  </g>
+  <!-- smokestacks -->
+  <g fill="#7C3D2E" stroke="#4E261C" stroke-width="1.5">
+    <path d="M460,48 h16 l4,120 h-24 z"/><path d="M540,34 h16 l5,134 h-26 z"/><path d="M620,56 h16 l4,112 h-24 z"/>
+  </g>
+  <g fill="#3E1E16"><rect x="458" y="46" width="20" height="5"/><rect x="538" y="32" width="20" height="5"/><rect x="618" y="54" width="20" height="5"/></g>
+  <!-- the mill -->
+  <rect x="400" y="110" width="330" height="92" fill="url(#mt-brick)" stroke="#4E261C" stroke-width="1.5"/>
+  <path d="M392,112 L565,82 L738,112 Z" fill="#5A2C22" stroke="#3E1E16" stroke-width="1.5"/>
+  <rect x="540" y="66" width="34" height="46" fill="#7C3D2E" stroke="#4E261C" stroke-width="1.5"/>
+  <path d="M534,68 L557,52 L580,68 Z" fill="#4E261C"/>
+  <g fill="#FFD98A">
+    <g class="mt-win">
+      <rect x="414" y="122" width="14" height="20" rx="1"/><rect x="440" y="122" width="14" height="20" rx="1"/><rect x="466" y="122" width="14" height="20" rx="1"/><rect x="492" y="122" width="14" height="20" rx="1"/><rect x="518" y="122" width="14" height="20" rx="1"/><rect x="596" y="122" width="14" height="20" rx="1"/><rect x="622" y="122" width="14" height="20" rx="1"/><rect x="648" y="122" width="14" height="20" rx="1"/><rect x="674" y="122" width="14" height="20" rx="1"/><rect x="700" y="122" width="14" height="20" rx="1"/>
+    </g>
+    <g class="mt-win" style="animation-delay:-3s">
+      <rect x="414" y="156" width="14" height="20" rx="1"/><rect x="440" y="156" width="14" height="20" rx="1"/><rect x="466" y="156" width="14" height="20" rx="1"/><rect x="492" y="156" width="14" height="20" rx="1"/><rect x="518" y="156" width="14" height="20" rx="1"/><rect x="596" y="156" width="14" height="20" rx="1"/><rect x="622" y="156" width="14" height="20" rx="1"/><rect x="648" y="156" width="14" height="20" rx="1"/><rect x="674" y="156" width="14" height="20" rx="1"/><rect x="700" y="156" width="14" height="20" rx="1"/>
+    </g>
+  </g>
+  <rect x="548" y="150" width="34" height="52" fill="#3E1E16"/>
+  <!-- tenement row -->
+  <g stroke="#2E2624" stroke-width="1.2">
+    <rect x="70" y="118" width="62" height="84" fill="url(#mt-ten)"/><rect x="134" y="104" width="58" height="98" fill="#5E4E4A"/><rect x="194" y="124" width="60" height="78" fill="url(#mt-ten)"/><rect x="256" y="110" width="56" height="92" fill="#544643"/><rect x="314" y="128" width="58" height="74" fill="url(#mt-ten)"/>
+  </g>
+  <g fill="#2E2624"><rect x="68" y="114" width="66" height="5"/><rect x="132" y="100" width="62" height="5"/><rect x="192" y="120" width="64" height="5"/><rect x="254" y="106" width="60" height="5"/><rect x="312" y="124" width="62" height="5"/></g>
+  <g fill="#F2C97E" opacity=".85">
+    <rect x="82" y="132" width="9" height="13"/><rect x="108" y="132" width="9" height="13"/><rect x="146" y="118" width="9" height="13"/><rect x="170" y="140" width="9" height="13"/><rect x="206" y="140" width="9" height="13"/><rect x="232" y="160" width="9" height="13"/><rect x="268" y="124" width="9" height="13"/><rect x="292" y="148" width="9" height="13"/><rect x="326" y="144" width="9" height="13"/><rect x="350" y="166" width="9" height="13"/>
+  </g>
+  <g fill="#3A3230"><rect x="82" y="160" width="9" height="13"/><rect x="108" y="176" width="9" height="13"/><rect x="146" y="150" width="9" height="13"/><rect x="206" y="172" width="9" height="13"/><rect x="268" y="160" width="9" height="13"/><rect x="292" y="120" width="9" height="13"/><rect x="326" y="172" width="9" height="13"/></g>
+  <!-- right: warehouse and water tower -->
+  <rect x="760" y="140" width="120" height="62" fill="#6A4A3C" stroke="#3E2A22" stroke-width="1.2"/>
+  <path d="M754,142 L820,120 L886,142 Z" fill="#4E362C"/>
+  <g stroke="#3E2A22" stroke-width="2"><line x1="900" y1="202" x2="896" y2="120"/><line x1="914" y1="202" x2="918" y2="120"/></g>
+  <rect x="888" y="96" width="36" height="28" rx="3" fill="#5E463A"/>
+  <!-- ground and tracks -->
+  <rect x="0" y="200" width="920" height="60" fill="url(#mt-ground)"/>
+  <rect x="0" y="232" width="920" height="4" fill="#2A231F"/>
+  <g fill="#4A3F36"><rect x="0" y="236" width="920" height="6"/></g>
+  <g fill="#2A231F" opacity=".7"><rect x="10" y="236" width="10" height="8"/><rect x="50" y="236" width="10" height="8"/><rect x="90" y="236" width="10" height="8"/><rect x="130" y="236" width="10" height="8"/><rect x="170" y="236" width="10" height="8"/><rect x="210" y="236" width="10" height="8"/><rect x="250" y="236" width="10" height="8"/><rect x="290" y="236" width="10" height="8"/><rect x="330" y="236" width="10" height="8"/><rect x="370" y="236" width="10" height="8"/><rect x="410" y="236" width="10" height="8"/><rect x="450" y="236" width="10" height="8"/><rect x="490" y="236" width="10" height="8"/><rect x="530" y="236" width="10" height="8"/><rect x="570" y="236" width="10" height="8"/><rect x="610" y="236" width="10" height="8"/><rect x="650" y="236" width="10" height="8"/><rect x="690" y="236" width="10" height="8"/><rect x="730" y="236" width="10" height="8"/><rect x="770" y="236" width="10" height="8"/><rect x="810" y="236" width="10" height="8"/><rect x="850" y="236" width="10" height="8"/><rect x="890" y="236" width="10" height="8"/></g>
+  <!-- freight train (cars first, engine leading right) -->
+  <g class="mt-train">
+    <g fill="#2B2B2E" stroke="#16161A" stroke-width="1">
+      <!-- three flatcars with cotton bales -->
+      <rect x="0" y="214" width="84" height="12" rx="2"/><rect x="92" y="214" width="84" height="12" rx="2"/><rect x="184" y="214" width="84" height="12" rx="2"/>
+    </g>
+    <g fill="#EFE6D6" stroke="#B8AA92" stroke-width="1">
+      <rect x="6" y="196" width="22" height="18" rx="2"/><rect x="31" y="196" width="22" height="18" rx="2"/><rect x="56" y="196" width="22" height="18" rx="2"/><rect x="18" y="180" width="22" height="16" rx="2"/><rect x="44" y="180" width="22" height="16" rx="2"/>
+      <rect x="98" y="196" width="22" height="18" rx="2"/><rect x="123" y="196" width="22" height="18" rx="2"/><rect x="148" y="196" width="22" height="18" rx="2"/><rect x="110" y="180" width="22" height="16" rx="2"/><rect x="136" y="180" width="22" height="16" rx="2"/>
+      <rect x="190" y="196" width="22" height="18" rx="2"/><rect x="215" y="196" width="22" height="18" rx="2"/><rect x="240" y="196" width="22" height="18" rx="2"/><rect x="202" y="180" width="22" height="16" rx="2"/>
+    </g>
+    <!-- engine -->
+    <g fill="#1F1F24" stroke="#0E0E12" stroke-width="1">
+      <rect x="276" y="186" width="44" height="40" rx="3"/>
+      <rect x="318" y="198" width="70" height="28" rx="10"/>
+      <rect x="360" y="178" width="12" height="22"/>
+      <path d="M386,226 l14,0 l-6,-12 z"/>
+    </g>
+    <rect x="282" y="192" width="14" height="12" fill="#FFD98A"/>
+    <rect x="384" y="204" width="6" height="6" rx="3" fill="#FFE9B0"/>
+    <g fill="#E3DAD2" filter="url(#mt-soft)"><circle class="mt-puff" cx="366" cy="172" r="8"/><circle class="mt-puff" style="animation-delay:-1.5s" cx="366" cy="172" r="7"/></g>
+    <g fill="#101014" stroke="#5A5A60" stroke-width="2">
+      <circle cx="16" cy="230" r="6"/><circle cx="68" cy="230" r="6"/><circle cx="108" cy="230" r="6"/><circle cx="160" cy="230" r="6"/><circle cx="200" cy="230" r="6"/><circle cx="252" cy="230" r="6"/>
+      <circle cx="290" cy="228" r="8"/><circle cx="312" cy="228" r="8"/><circle cx="340" cy="230" r="6"/><circle cx="370" cy="230" r="6"/>
+    </g>
+  </g>
+</svg>
   </div>
   <div class="hero-headline-strip serif">Industrialization, Immigration & Free Enterprise</div>
 </div>
@@ -2693,7 +2636,7 @@ html, body {
     <span class="story-block-icon">🗞️</span>
     <span class="story-block-label">Newsroom Status</span>
     <span class="story-block-summary">
-      Vol. 1 · Issue 68 · Circulation ~4,200 · <em>Investigating industrialization, immigration & free enterprise.</em>
+      Vol. 1 · Issue 68 · Readers ~4,200 · <em>Investigating industrialization, immigration & free enterprise.</em>
     </span>
     <span class="story-block-toggle">▼</span>
   </div>
@@ -2703,19 +2646,18 @@ html, body {
       <span class="ns-row-value"><strong>Vol. 1 · Issue 68</strong> — <em>The Texas Supplement: covering the American story from 1850 to today.</em></span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Circulation</span>
+      <span class="ns-row-label">Readers</span>
       <span class="ns-row-value">
         <span class="circulation-meter"><span class="circulation-number">~4,200</span> <span class="circulation-unit">readers</span></span>
-        — Full circulation. The Gazette is the paper of record.
+        — The Gazette is the paper people trust to keep the true record.
       </span>
     </div>
     <div class="ns-row">
       <span class="ns-row-label">Open Desks</span>
       <span class="ns-row-value">
         <span class="desk-chip">🗞️ Front Page Desk</span>
-        <span class="desk-chip">🔍 Map Room</span>
         <span class="desk-chip">🗺️ Map Room</span>
-        <span class="desk-chip">⚖️ Editorial Board</span>
+        <span class="desk-chip">⚖️ The editors</span>
       </span>
     </div>
     <div class="ns-row">
@@ -2723,9 +2665,9 @@ html, body {
       <span class="ns-row-value"><strong>Ms. Avery</strong> — investigating industrialization, immigration & free enterprise.</span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Rival Watch</span>
+      <span class="ns-row-label">Rival paper</span>
       <span class="ns-row-value">
-        <span class="threat-meter">📢 The Hasty Herald · Aggressive</span>
+        <span class="threat-meter">📢 The Hasty Herald · pushy</span>
         <span style="margin-left:8px;font-family:'Crimson Text',serif;font-size:14px;color:var(--ink-soft);font-style:italic;">— prints fast, checks little.</span>
       </span>
     </div>
@@ -2736,12 +2678,12 @@ html, body {
   <div class="story-block-bar" onclick="toggleStoryBlock('lastEditionBlock')">
     <span class="story-block-icon">⏪</span>
     <span class="story-block-label">Last Edition</span>
-    <span class="story-block-summary">Last issue, we investigated the Civil War and discovered it was a moral crisis over slavery — not just a regional disagreement. The 13th, 14th, and 15th Amendments transformed the Constitution. Now the war is over, and a new kind of revolution begins.</span>
+    <span class="story-block-summary">Last issue, we investigated the Civil War and discovered it was a moral crisis over slavery — not just a regional disagreement. The 13th, 14th and 15th Amendments changed the Constitution, but after 1877 many of those rights were taken away in real life. Now the war is over, and a different kind of big change begins: factories.</span>
     <span class="story-block-toggle">▼</span>
   </div>
   <div class="story-block-body">
     <div style="font-family:'Crimson Text',Georgia,serif;font-size:15px;color:var(--ink);line-height:1.6;padding:4px 0;">
-      Last issue, we investigated the Civil War and discovered it was a moral crisis over slavery — not just a regional disagreement. The 13th, 14th, and 15th Amendments transformed the Constitution. Now the war is over, and a new kind of revolution begins.
+      Last issue, we investigated the Civil War and discovered it was a moral crisis over slavery — not just a regional disagreement. The 13th, 14th and 15th Amendments changed the Constitution, but after 1877 many of those rights were taken away in real life. Now the war is over, and a different kind of big change begins: factories.
     </div>
   </div>
 </div>
@@ -2749,7 +2691,7 @@ html, body {
 <div class="intro-section" id="introSection">
   <div class="intro-collapsed-bar" onclick="toggleIntro()">
     <div class="intro-collapsed-icon">🗞️</div>
-    <div class="intro-collapsed-text">Today's Dispatch &amp; Beat</div>
+    <div class="intro-collapsed-text">Today's Dispatch &amp; Question</div>
     <div class="intro-collapsed-toggle">▼ Open</div>
   </div>
 
@@ -2759,7 +2701,7 @@ html, body {
       <span class="dispatch-stamp">From the Editor's Desk</span>
     </div>
     <div class="dispatch-body">
-      <p>A new file arrives at the Front Page Desk: <em>5.14.02 — Industrialization, Immigration &amp; Free Enterprise</em>. After the Civil War, America transformed from a farming nation into an industrial powerhouse. The Hasty Herald has already rushed its version to print, calling industrialization "nothing but progress."</p>
+      <p>A new file arrives at the Front Page Desk: <em>5.14.02 — Industrialization, Immigration &amp; Free Enterprise</em>. After the Civil War, America transformed from a farming nation into a nation of factories. The Hasty Herald has already rushed its version to print, calling industrialization "nothing but progress."</p>
     </div>
   </div>
 
@@ -2768,7 +2710,7 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">📝</div>
         <div>
-          <div class="intro-card-head-label">Today's Beat</div>
+          <div class="intro-card-head-label">Today's Question</div>
           <div class="intro-card-head-title">Junior Editor's Question</div>
         </div>
       </div>
@@ -2781,7 +2723,7 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">🎯</div>
         <div>
-          <div class="intro-card-head-label">Today's Coverage</div>
+          <div class="intro-card-head-label">Today's Goals</div>
           <div class="intro-card-head-title">What You'll Learn</div>
         </div>
       </div>
@@ -2894,7 +2836,7 @@ html, body {
   <div class="desk-header front-page">
     <div class="desk-icon-wrap">🗞️</div>
     <div class="desk-meta">
-      <div class="desk-label">Today's Workstation</div>
+      <div class="desk-label">Today's Desk</div>
       <div class="desk-title">Front Page Desk</div>
       <div class="desk-subtitle">Where junior editors gather the facts and write the brief.</div>
     </div>
@@ -2905,20 +2847,13 @@ html, body {
     <h2>🗞️ The Industrial Revolution: Progress for Whom?</h2>
     <p>The Hasty Herald says industrialization was "nothing but progress." But the evidence shows a more complicated picture. Today at the Front Page Desk, you'll investigate how factories, railroads, and the free-enterprise system transformed America — and who benefited most.</p>
 
-    <div class="source-image-placeholder" data-image="source-5-14-02-industrialization-immigration">
-        🖼️ <strong>Image placeholder:</strong> Photograph of a turn-of-the-century factory floor, Ellis Island immigrants arriving, or an early assembly line showing industrial growth.<br><br>
-        <strong>Save your image as:</strong>
-        <code>source-5-14-02-industrialization-immigration.jpg</code>
-      </div>
-      <div class="source-image-caption">
-        <em>How did factories and immigration change the way Americans lived and worked?</em>
-      </div>
+
 
     <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:16px 0;">
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #1A2138;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#1A2138; font-size:15px; margin-bottom:8px;">🏭 The Rise of Industry</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0 0 8px;">After the Civil War, the United States industrialized rapidly. <strong>Factories</strong> replaced workshops. <strong>Railroads</strong> connected cities and markets across the continent. <strong>Mass production</strong> — making large quantities of goods using machines — lowered prices and changed daily life.</p>
+          <p style="margin:0 0 8px;">After the Civil War, the United States built factories and machines fast (industrialized). <strong>Factories</strong> replaced workshops. <strong>Railroads</strong> connected cities and markets across the continent. <strong>Mass production</strong> — making large quantities of goods using machines — lowered prices and changed daily life.</p>
           <p style="margin:0;">New inventions like the telephone, electric light, and steel-frame buildings transformed how Americans communicated, worked, and lived.</p>
         </div>
       </div>
@@ -2926,7 +2861,7 @@ html, body {
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#B8923E; font-size:15px; margin-bottom:8px;">💰 Free Enterprise at Work</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
           <p style="margin:0 0 8px;"><strong>Free enterprise</strong> means people and businesses make their own choices about what to produce, buy, and sell. This system drove industrial growth.</p>
-          <p style="margin:0 0 8px;"><strong>Supply and demand</strong> determined prices: when many people wanted steel, the price rose and more companies made it.</p>
+          <p style="margin:0 0 8px;"><strong>Supply and demand</strong> determined prices: when many people wanted steel, the price rose and more companies made it. When steelmakers found cheaper ways to make steel, its price fell, and railroads and skyscrapers used more of it.</p>
           <p style="margin:0;"><strong>Specialization</strong> (focusing on one product) and <strong>division of labor</strong> (breaking work into smaller tasks) made factories more efficient — but also made workers' jobs repetitive and sometimes dangerous.</p>
         </div>
       </div>
@@ -2936,15 +2871,15 @@ html, body {
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #4A6FB5;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#4A6FB5; font-size:15px; margin-bottom:8px;">🗽 Immigration and Urbanization</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0 0 8px;">Millions of <strong>immigrants</strong> arrived from Europe and Asia, seeking jobs and opportunity. Many passed through <strong>Ellis Island</strong> (New York) or <strong>Angel Island</strong> (San Francisco).</p>
-          <p style="margin:0;">Cities grew rapidly as workers crowded into <strong>tenements</strong> — small, cramped apartments. Immigrants brought diverse cultures, languages, and traditions that enriched American life, but they also faced discrimination and difficult conditions.</p>
+          <p style="margin:0 0 8px;">Millions of <strong>immigrants</strong> (people who move to a new country to live) arrived from Europe, Asia and Mexico, seeking jobs and opportunity. Many passed through <strong>Ellis Island</strong> (New York) or <strong>Angel Island</strong> (San Francisco).</p>
+          <p style="margin:0;">Cities grew rapidly as workers crowded into <strong>tenements</strong> — small, cramped apartments. Immigrants brought diverse cultures, languages, and traditions that enriched American life, but they also faced discrimination (unfair treatment because of where someone came from or how they looked) and difficult conditions. In 1882 the Chinese Exclusion Act stopped most Chinese workers from coming at all.</p>
         </div>
       </div>
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #8B2D26;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#8B2D26; font-size:15px; margin-bottom:8px;">⚠️ The Human Cost</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0 0 8px;">Not everyone benefited equally. Factory workers — including <strong>children</strong> — often worked 12–16 hour days in dangerous conditions for low pay.</p>
-          <p style="margin:0;">Factory owners grew wealthy while many workers barely survived. This tension between industrial progress and workers' rights would shape American politics for decades.</p>
+          <p style="margin:0 0 8px;">Not everyone benefited equally. Factory workers — including <strong>children</strong> — often worked 10 to 12 hours a day, six days a week, and some worked even longer, in dangerous conditions for low pay.</p>
+          <p style="margin:0;">Factory owners grew wealthy while many workers barely survived. This tension between industrial progress and workers' rights (fair pay, safe work, shorter days) would shape American politics for decades.</p>
         </div>
       </div>
     </div>
@@ -2965,6 +2900,24 @@ html, body {
     </div>
   </div>
 
+  <div class="content-section">
+    <h2>🖼️ A Real Photo from 1920</h2>
+    <p>Look closely at this photo. Who is in it, and what are they carrying?</p>
+    <div class="source-image-frame">
+  <div class="source-image-placeholder" data-image="source-5-14-02-industrialization-immigration">
+        🖼️ <strong>Arriving at Ellis Island</strong> (Bain News Service, 1920): newcomers carrying their trunks and bags past the immigration station. The photo is loading.
+      </div>
+      <div class="source-image-caption">
+        <em>How did factories and immigration change the way Americans lived and worked?</em><br>“Arriving at Ellis Island.” Photograph (glass negative), Bain News Service, 1920. Library of Congress.
+      </div>
+    </div>
+  </div>
+
+  <div class="word-desk">
+    <h3>🔎 The Word Desk: <em>fac / fact</em></h3>
+    <p><strong>fac</strong> and <strong>fact</strong> mean <em>make</em> or <em>do</em>. A <strong>factory</strong> is a place where things are made. To <strong>manufacture</strong> is to make goods (<em>manu</em> means hand). A <strong>factor</strong> is something that helps make a result happen.</p>
+    <p>Write one sentence about who did the work, using the word <strong>factory</strong>.</p>
+  </div>
   <div class="reflection-block">
     <h3>📓 Editor's Notebook</h3>
     <p style="font-family:'Crimson Text',Georgia,serif;font-size:14px;color:var(--ink-soft);font-style:italic;margin-bottom:10px;">Write a few sentences for each. These notes will help you write your Front Page Brief on the next tab.</p>
@@ -3016,15 +2969,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>A government program that gives free goods to citizens</span>
-      </div>
-      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
-        <span class="factcheck-option-letter">B</span>
-        <span>A system where people and businesses make their own choices about what to produce, buy, and sell</span>
+        <span>A government program that gives free goods and free food to every citizen</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
+        <span class="factcheck-option-letter">B</span>
+        <span>A type of factory that pays no wages, so the owner keeps all the money</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
         <span class="factcheck-option-letter">C</span>
-        <span>A type of factory that pays no wages</span>
+        <span>A system where people and businesses choose what to make, buy, and sell</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q1"></div>
@@ -3041,11 +2994,11 @@ html, body {
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">B</span>
-        <span>Dividing factory profits equally among all workers</span>
+        <span>Dividing the factory's profits equally among all of the workers each week</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Splitting the country into regions for trade</span>
+        <span>Splitting the country into separate regions that trade with each other</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q2"></div>
@@ -3058,15 +3011,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>Because factories never existed</span>
+        <span>Because factories never really existed in America until long after the year 1900</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
         <span class="factcheck-option-letter">B</span>
-        <span>Because while industrialization created wealth and innovation, many workers — including children — endured dangerous conditions and low pay</span>
+        <span>Because it created wealth and new inventions, but many workers, including children, had dangerous jobs and low pay</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because only farmers benefited from industrialization</span>
+        <span>Because only farmers gained from industrialization, while factory owners, shopkeepers and city people all lost money</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q3"></div>
@@ -3124,9 +3077,9 @@ html, body {
       <div class="gazette-article-area">
         <div class="gazette-article-label">★ Front Page Brief — Junior Editor's Submission ★</div>
         <input class="gazette-headline-input" id="brief-headline" data-label="Headline" placeholder="Write your headline here..." />
-        <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="✏️ Type your name" /></div>
+        <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="Type your name" /></div>
         <div class="gazette-body-guidance"><strong>What goes in a Front Page Brief:</strong> <span>Write a brief (3–5 sentences) explaining how industrialization, immigration, and free enterprise changed America. Include both benefits and costs. Correct the Herald's claim.</span></div>
-        <textarea class="gazette-body-input" id="brief-body" data-label="Front Page Brief" placeholder="FRONT PAGE BRIEF — Industrialization & Free Enterprise\n\nAfter the Civil War, America... Free enterprise means... But not everyone benefited because..."></textarea>
+        <textarea class="gazette-body-input" id="brief-body" data-label="Front Page Brief" placeholder="Front Page Brief — Industrialization & Free Enterprise\n\nAfter the Civil War, America... Free enterprise means... But not everyone benefited because..."></textarea>
       </div>
     </div>
   </div>
@@ -3340,7 +3293,7 @@ function refreshGathered() {
   lines.push('');
   const headline = document.getElementById('brief-headline').value.trim();
   const briefBody = document.getElementById('brief-body').value.trim();
-  lines.push('--- FRONT PAGE BRIEF ---');
+  lines.push('--- Front Page Brief ---');
   lines.push('Headline: ' + (headline || '(blank)'));
   lines.push('Byline: ' + (byname || '(blank)'));
   lines.push('');
@@ -3704,5 +3657,7 @@ window.addEventListener('load',function(){run();setTimeout(run,800);setTimeout(r
 })();
 </script>
 <!-- /OAO-STD-TIPS -->
+<script type="application/json" id="rg-data">{"lesson":"5.14.02","title":"Industrialization, Immigration & Free Enterprise","issue":68,"quiet":false,"minWords":25,"keepCase":false,"pWho":"voice","place":"the Front Page Desk at The Republic Gazette","drawerSub":"<b>Evidence</b> is a detail that helps answer today’s question: <i>did factories, railroads and new machines make life better for everyone, or did some people pay the costs?</i>","connector":"Last issue, the war and the amendments. Today, the factories, and the people who came to work in them.","storySoFar":"You’re a Junior Editor at The Republic Gazette, a paper that checks before it prints. The Hasty Herald prints fast and checks little. This is the Texas Supplement: six special issues on the American story after 1850.","recordFoot":"(The shirt’s trail on the Dispatch is an example written for this lesson; each stop is built from real facts. The weights on the Desk are facts from the lesson. The photo is real: “Arriving at Ellis Island,” Bain News Service, 1920, Library of Congress.)","lens":"Diligence means doing careful, thorough work and not rushing to a conclusion. A diligent editor weighs the gains and the costs before printing the story.","stages":[{"tab":"dispatch","t":"Follow one shirt","k":"The Dispatch","why":"Follow a shirt from a Texas field to a store, and see who did the work and who got paid."},{"tab":"desk","t":"Weigh the gains and the costs","k":"The Front Page Desk","why":"Put each fact on the balance, then read a real photo from 1920."},{"tab":"factcheck","t":"Check the claims","k":"The Fact-Check","why":"Test one claim at a time with evidence."},{"tab":"press","t":"Write your Front Page Brief","k":"Go to Press","why":"Tell the true story in your own words, with evidence."}],"steps":[{"t":"Plan your brief"},{"t":"Write your brief"},{"t":"Write your Archive Line"},{"t":"Check, then print"}],"scene1":{"type":"trail","title":"Follow one shirt","kicker":"Dispatch · follow the shirt","icon":"👕","nextT":"Move the shirt to the next stop","trailT":"The shirt’s trail","srcLabel":"Example written for this lesson (the shirt’s trail)","q":"In Issue 63 you followed a cotton bale to a mill in the 1840s. Now it’s the 1890s, and the cotton becomes a shirt. Follow it from a Texas field to a store.","lockedT":"Answer the question to move on","ledger":{"title":"The shirt’s account book","stop":"Stop","work":"Who did the work","paid":"Who got the most money","close":"Every stop had paid workers this time, but the biggest money went to the owners."},"stops":[{"id":"field","icon":"🌱","short":"Field","place":"A cotton farm in Texas","when":"1890s, fall","kind":"work","t":"Many Texas farm families didn’t own their land. They paid the owner with part of the crop (sharecropping).","ask":"Who picked this cotton?","opts":[{"t":"Factory owners from the North","ok":false,"say":"Owners didn’t pick cotton. The answer is:"},{"t":"Sharecroppers and their families, Black, white and Mexican American","ok":true,"say":"Yes. Whole families picked, children too."},{"t":"A cotton-picking machine","ok":false,"say":"Cotton was still picked by hand in the 1890s. The answer is:"}],"fact":"Many ended each year in debt to the landowner.","work":"Sharecropping families, children too","paid":"The landowner"},{"id":"port","icon":"⚓","short":"Galveston","place":"The port of Galveston, Texas","when":"Winter","kind":"move","t":"Trains carried the bales to Galveston, a busy cotton port.","ask":"What did railroads change for Texas cotton?","opts":[{"t":"Nothing; wagons were faster","ok":false,"say":"Trains were much faster. The answer is:"},{"t":"Cotton got to the port faster and more cheaply","ok":true,"say":"Yes. Faster and cheaper."},{"t":"Cotton stayed inside Texas","ok":false,"say":"Railroads and ships carried it far away. The answer is:"}],"work":"Dockworkers, many of them Black","paid":"Railroad and shipping companies"},{"id":"mill","icon":"🏭","short":"Mill","place":"A cotton mill","when":"Spring","kind":"work","calm":true,"t":"Machines spun and wove the cotton. Children often worked beside adults.","ask":"How were mill workers paid?","opts":[{"t":"Low wages for long days","ok":true,"say":"Yes. Paid, but not much, for long days."},{"t":"Nothing at all","ok":false,"say":"Slavery had ended in 1865. Workers were paid. The answer is:"},{"t":"A share of the profits","ok":false,"say":"The owners kept the profits. The answer is:"}],"work":"Mill workers, children too","paid":"Mill owners"},{"id":"shop","icon":"🧵","short":"Garment shop","place":"A garment shop in New York City","when":"Summer","kind":"work","t":"Cloth went to crowded sewing shops. Many workers were immigrant women and girls from Italy and Eastern Europe.","ask":"How were many garment workers paid?","opts":[{"t":"The same pay every week","ok":false,"say":"Most were paid by the piece. The answer is:"},{"t":"A few cents for each shirt (by the piece)","ok":true,"say":"Yes. The faster they sewed, the more they earned."},{"t":"In free shirts","ok":false,"say":"They were paid in money. The answer is:"}],"work":"Immigrant women and girls","paid":"The shop owner"},{"id":"store","icon":"🏬","short":"Store","place":"A big store, or a mail-order catalog","when":"Fall","kind":"money","t":"Stores and catalogs sold ready-made shirts everywhere, cheaper than ever.","ask":"Who gained at the store?","opts":[{"t":"Nobody","ok":false,"say":"It was sold. The answer is:"},{"t":"Only the sewers","ok":false,"say":"They had already been paid their few cents. The answer is:"},{"t":"The owner, and shoppers who paid less","ok":true,"say":"Yes. Owners made money, and shoppers saved money."}],"work":"Clerks and delivery workers","paid":"Store and catalog owners; shoppers saved"}],"seal":{"q":"Who got the most money from the shirt?","opts":["The workers","The owners","Everyone the same"],"reveal":["The workers did the most work, but the balance shows the money went mostly to owners.","The balance backs you up: the gains and the hardest costs fell on different people.","That’s the Herald’s answer: “new wealth for everyone.” The balance shows who got what."]},"sealed":"It opens again on the Desk tab.","job":{"do":"1. Read the stop. 2. Answer the question. 3. Move the shirt on. 4. After stop 5, answer and seal it.","why":"The Herald says factories meant “new wealth for everyone.” Following one shirt shows who did the work and who got the most money.","use":"Your account book saves to your evidence drawer. Your sealed answer comes back on the Desk.","words":[["sharecropping","farming someone else’s land and paying with part of the crop"],["mill","a factory where machines spin thread and weave cloth"],["by the piece","paid for each item finished, not for each hour"]]}},"broadsheet":{"tab":"desk","kicker":"The Texas Supplement · Front Page Desk","head":"Progress for Everyone?","deck":"The Herald weighed only the gains. Weigh every fact, then read a real 1920 photo.","dateline":"Vol. I · No. 68 · Price: One Penny","ears":["Issue 68 · The Texas Supplement","🖼️ A real photo, 1920"],"fold":"Below the fold","place":"THE FRONT PAGE DESK","lede":"Eight weights and one real photo.","evIntro":"Evidence is a detail that helps answer today’s question: did industrialization make life better for everyone? Tap 🧰 Tools, then 🖍 Highlight, drag across a line on a weight card, then ＋ Save as evidence. Save 2: try one gain and one cost.","steps":[{"key":"sun","t":"Weigh the gains and the costs"},{"key":"picture","t":"Read a real photo from 1920","fold":true},{"key":"word","t":"Crack the word"},{"key":"notebook","t":"Write in your notebook"}]},"explore":{"reading":{"type":"scale","title":"Gains, costs, or both?","srcLabel":"Fact from the lesson","pans":[{"k":"gain","side":"l","icon":"🪙","t":"Gains","d":"what got better, and for whom"},{"k":"cost","side":"r","icon":"⚖️","t":"Costs","d":"who paid, and how"},{"k":"both","side":"tray","icon":"↔️","t":"Both","d":"a gain for some and a cost for others"}],"times":["Fact","Who"],"sortQ":"Gain, cost, or both? Tap the weight, then tap where it goes.","deskEmpty":"Tap the button to read the first weight.","prefNote":"The Herald is right about this part: cheaper goods were a real gain.","readT":"Gains: {l} · Costs: {r}","tiltL":"The beam tips toward the gains. That is all the Herald saw.","tiltR":"The beam tips toward the costs, for now.","tiltE":"The beam is level. Now look at who sits on each side.","cols":[{"id":"rail","short":"Railroads and inventions","who":"Railroads and inventions","icon":"🚂","pan":"gain","lines":["By 1900, railroads crossed the country. Then came the telephone (1876) and electric light (1879).","Goods moved fast and cheaply."],"say":"Yes. Real gains.","hint":"Did this help people, or cost them?"},{"id":"goods","short":"Cheaper goods","who":"Cheaper goods","icon":"👕","pan":"gain","lines":["Machines made huge amounts of goods (mass production).","Prices fell for shoppers."],"say":"Yes. Shoppers gained.","hint":"Who got something cheaper here?","pref":true},{"id":"jobs","short":"Jobs for newcomers","who":"Jobs for newcomers","icon":"🧳","pan":"gain","lines":["Millions of immigrants (people who move to a new country to live) found jobs.","Many built new lives."],"say":"Yes. Many newcomers gained.","hint":"Did these newcomers gain something?"},{"id":"child","short":"Child labor","who":"Child labor","icon":"🧒","pan":"cost","lines":["In 1900, about 1.75 million children ages 10 to 15 worked for pay.","Many missed school. Some were hurt."],"say":"Right. Children paid a price.","hint":"Who paid for this, and how?","calm":true},{"id":"hours","short":"Long days, crowded homes","who":"Long days, crowded homes","icon":"⏱️","pan":"cost","lines":["Workers often worked 10 to 12 hours a day, six days a week, at unsafe machines.","Many families crowded into tenements (small, dark apartments)."],"say":"Right. Workers and families paid this price.","hint":"Was this a gain, or a cost for workers?"},{"id":"exclude","short":"The Chinese Exclusion Act","who":"The Chinese Exclusion Act","icon":"🚫","pan":"cost","lines":["Chinese workers helped build the first railroad across the country. Then, in 1882, came the Chinese Exclusion Act.","It shut most Chinese workers out."],"say":"Right. Chinese workers were shut out.","hint":"Did this law help Chinese workers, or keep them out?","calm":true},{"id":"divide","short":"Division of labor","who":"Division of labor","icon":"⚙️","pan":"both","lines":["Division of labor breaks a job into small tasks. Specialization means focusing on one thing.","Faster, cheaper goods; boring, sometimes dangerous work."],"say":"Yes. It did both.","hint":"Read both lines. Only good, only bad, or both?"},{"id":"supply","short":"Free enterprise","who":"Free enterprise: supply and demand","icon":"🏗️","pan":"both","lines":["In free enterprise, people choose what to make, buy and sell. When many want something, its price tends to rise.","Cheaper ways of making steel made its price fall. Steelworkers worked 12-hour shifts."],"say":"Yes. It did both.","hint":"Who gained, and who worked hard for it? Maybe both."}],"myths":[{"after":5,"calm":true,"claim":"America welcomed every newcomer with open arms!","fact":"Many were. But the Chinese Exclusion Act shut out most Chinese workers, and many newcomers faced discrimination (unfair treatment).","stop":"Hold the presses. A careful paper checks a claim before it prints it. Tap Fact-check it."},{"after":7,"claim":"Free enterprise means no rules at all!","fact":"Laws still apply. Workers and reformers pushed for new ones, like child labor laws.","stop":"Hold the presses. A careful paper checks a claim before it prints it. Tap Fact-check it."}],"miniAfter":2,"flip":{"title":"Then and later: children at work","q":"Read the card, then flip it.","front":{"k":"1900","t":"Children at work","p":["No national law said how young a factory worker could be."]},"back":{"k":"1938","t":"A national law","p":["The Fair Labor Standards Act: most factory workers must be at least 16."]},"done":"The costs were real, and people changed the law because of them."},"close":"Real gains, real costs. The Herald weighed one side. The gains and the hardest costs fell on different people.","job":{"do":"1. Read each weight. 2. Put it on Gains, Costs, or Both. 3. Fact-check the Herald when it prints. 4. Flip the last card.","why":"The Herald weighed only the gains. Weighing both sides shows who gained and who paid.","use":"The weights are evidence for your Front Page Brief.","words":[["mass production","making huge amounts of goods with machines"],["division of labor","breaking one job into small tasks"],["specialization","focusing on making one thing"],["supply and demand","how much there is to sell, and how much people want it"],["tenement","a small, crowded city apartment building"]]}},"closeups":{"title":"Look closer at the photo","who":"Bain News Service photo","when":"1920","where":"Ellis Island, New York","from":"Real source from the past: photograph, Bain News Service, Ellis Island, 1920 (Library of Congress)","items":[{"img":"close-5-14-02-boy","btn":"Look at the boy","alt":"Close-up of a boy in a cap, short jacket and knee pants, carrying a huge dark sack on his shoulder. A woven basket sits on the ground behind him.","cap":"A boy carries a sack almost as big as he is. The photo can’t tell us his age, his name, or where he came from."},{"img":"close-5-14-02-caption","btn":"Read the writing","alt":"Close-up of handwriting along the top of the photo: ARRIVING AT ELLIS ISLAND, and the number 5202.","cap":"Someone at the photo agency wrote “Arriving at Ellis Island” and the number 5202 right on the glass plate. The number helped them find the photo in their files."}],"close":"Real people, a real place, a real year. Now mark it up like an editor.","job":{"do":"1. Tap each button. 2. Read what each close-up shows. 3. Read the writing on the photo.","why":"Small details tell you who made the photo, and what it can and can’t show.","use":"You’ll use them when you mark up the photo next."}},"evidence":{"type":"redpen","title":"Mark up the photo","img":"source-5-14-02-industrialization-immigration","alt":"A black-and-white photo of immigrants walking past a large brick building on Ellis Island. A man carries a wooden trunk, a woman in a wide hat carries a coat and bundles, a woman on the left carries bags and a rolled bundle, and a boy carries a huge sack on his shoulder. More people with suitcases walk behind them. Handwriting at the top says Arriving at Ellis Island.","srcWho":"Bain News Service photo","srcName":"the 1920 photo","srcCant":"This photo","showsWord":"The photo shows ","need":3,"why":{"icon":"🖍️","q":"Why mark it up?","t":"Editors mark pages in colored pencil so their notes stand out. Do the same here."},"lookQ":"Before the editor’s marks appear, look closely. Write one thing you notice about what these people are carrying.","spots":[{"x":72,"y":52,"rx":9,"ry":26,"lx":88,"ly":88,"label":"Everything they own?","t":"Trunks, sacks and baskets. Many newcomers carried all they owned. The boy carries a sack almost as big as he is."},{"x":42,"y":55,"rx":9,"ry":28,"lx":22,"ly":88,"label":"A wooden trunk","t":"A trunk like this held clothes, tools and family things for a new life."},{"x":27,"y":18,"rx":25,"ry":16,"lx":12,"ly":46,"label":"The station","t":"The main building on Ellis Island. Newcomers were checked here: their health, their papers, their answers to questions."},{"x":88,"y":40,"rx":10,"ry":20,"lx":62,"ly":30,"label":"More behind them","t":"More people walk behind, all carrying bags. About 12 million people came through Ellis Island between 1892 and 1954."}],"date":{"tapT":"Now tap the 📅 date mark at the top of the photo to read the writing on it.","x":56,"y":0.5,"w":44,"h":5,"year":1920,"shows":1920,"yearT":"June 1, 1920","showsT":"that same day","gapT":"a photo shows the moment it was taken","madeT":"photographed 1920","text":"Written on the glass plate: “Arriving at Ellis Island 5202.” The Library of Congress dates this photo to June 1, 1920.","madeBy":"Made by Bain News Service, a company that sold news photos to newspapers","showsWhy":"It shows newcomers arriving at Ellis Island in 1920, more than 50 years after the Civil War.","cmp":"Now explain what the date can tell you.","q":"In your own words: this photo was taken in 1920. What can it tell us about the 1880s and 1890s, and what can’t it?","check":["say it was taken in 1920?","say it was taken after the years in today’s reading?","say what it can or can’t show about earlier years?"],"model":"The photo was taken in 1920, after many years of immigration. It shows what arriving at Ellis Island looked like then. It can’t show what arriving was like in the 1880s, or what jobs these people found.","card":"This photo was taken in 1920. It shows newcomers arriving at Ellis Island, but it can’t show the earlier years or the jobs they found."},"missing":{"q":"What can this photo tell us, and what can’t it?","todo":"Tap a card, then tap the box where it belongs.","cats":[{"k":"shown","t":"Shown in the photo","icon":"🖼"},{"k":"notshown","t":"Not shown in this scene","icon":"🚫"},{"k":"cant","t":"Can’t tell from this source alone","icon":"❓"}],"cards":[{"t":"People carrying trunks, sacks and baskets","k":"shown","say":"Yes. Look at every person’s hands.","hint":"Look at what people are holding."},{"t":"A big building on Ellis Island","k":"shown","say":"Yes. It fills the left side.","hint":"Look behind the people."},{"t":"The jobs they would find","k":"notshown","say":"Right. The photo stops at the island. It can’t show the mills, mines or shops.","hint":"Where are they in this photo?"},{"t":"Chinese newcomers kept out by the Exclusion Act","k":"notshown","say":"Right. They aren’t here. Many were held at Angel Island in California.","hint":"Who is missing?","calm":true},{"t":"How old the boy is","k":"cant","say":"Right. He looks young, but a photo can’t prove anyone’s age.","hint":"Can a picture prove a person’s age?"},{"t":"Which country they came from","k":"cant","say":"Right. Clothes alone can’t prove where someone came from.","hint":"Is there anything that names their country?"}]},"followup":{"q":"You can’t tell from this photo where these people came from. Which other source could help?","opts":[{"t":"Another photo of the same walkway on a different day","ok":false,"say":"That has the same problem. A photo doesn’t name anyone’s country."},{"t":"The ship’s passenger list, which recorded each person’s name, age and home town","ok":true,"say":"Yes. Ships kept lists of every passenger, and many still exist."},{"t":"The Hasty Herald’s headline","ok":false,"say":"The Herald is the claim you are checking. It can’t be the proof as well."}],"limQ":"Now write it in your own words: what is one thing this photo can’t show? (This is called a limitation.)","limPh":"This photo can’t show…"},"from":"Real source from the past: “Arriving at Ellis Island,” photograph (glass negative), Bain News Service, 1920. Library of Congress.","zoomCap":"“Arriving at Ellis Island.” Bain News Service, 1920. Library of Congress.","close":"One photo from 1920: real people at a real door. It can’t show what happened next.","job":{"do":"1. Write one thing you notice. 2. Tap each red number. 3. Tap 📅 and explain the date. 4. Sort the cards. 5. Write the limitation.","why":"This photo shows real newcomers. Check what it can and can’t prove.","use":"Your notes save themselves and help you write your brief.","words":[["limitation","something a source cannot tell you"],["glass plate","the glass a camera recorded the photo on, before film"]]}}},"almanac":{"mini":{"img":false,"k":"fact","title":"Did you know?","who":"The port of Galveston","when":"1907 to 1914","where":"Galveston, Texas","from":"Fact from the lesson","t":"Not every newcomer came through New York. Galveston was the main door into Texas. From 1907 to 1914, about 10,000 Jewish immigrants landed there and found work across Texas and the West.","q":"Why might a newcomer choose Texas over New York?","cap":"Fact from the lesson"}},"vocab":{"type":"worddesk","title":"The Word Desk: fac/fact","root":"fac / fact","meaning":"make, do","words":[{"parts":["fact","ory"],"root":0,"m":"a place where things are made"},{"parts":["manu","fact","ure"],"root":1,"m":"to make goods, at first by hand (manu means hand), later by machine"},{"parts":["fact","or"],"root":0,"m":"something that helps make a result happen"}],"factQ":"Discovery:","fact":"fac and fact mean make or do. A factory is a place for making, and a factor is something that helps make a result happen.","claim":{"prompt":"Use the word factory in a sentence about who did the work.","starter":"In the factory,","must":"factor","word":"factory","min":8},"job":{"do":"1. Tap the root fact in each word. 2. Read what each word means. 3. Use factory in one sentence.","why":"Spotting fact shows that a factory is, at heart, a place where people make things.","use":"You can use the word in your Front Page Brief."}},"redpencil":{"why":{"icon":"✏️","q":"Why a correction?","t":"Honest papers fix their mistakes. Strike the Herald’s claim, and your correction prints in its place."},"win":"Printed. Your front page and correction are on the record, and Issue 68 is filed in the Morgue.","claim":"Factories Mean Progress! Industrialization was nothing but progress: new machines, new jobs, new wealth for everyone."},"claimIntro":{"title":"Two harder claims","todo":"The Herald printed its claim, and a reader wrote in. For each one: make your call (Supported, Misleading, or Not enough evidence), pick the detail that helps you decide, then explain the connection in your own words."},"claimChecks":[{"id":"progress","claim":"Factories Mean Progress! Industrialization was nothing but progress: new machines, new jobs, new wealth for everyone.","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"Some of it is true, but look at the Costs side of the balance."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. The machines and jobs were real, but “nothing but progress” and “for everyone” leave out who paid."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: the shirt’s account book and the balance."}],"details":[{"from":"The Herald:","t":"“Factories Mean Progress!”","ok":false,"say":"That is the claim you are checking, not evidence for it."},{"from":"The Desk:","t":"In 1900, about 1.75 million children ages 10 to 15 worked for pay.","ok":true,"say":"Yes — children paid a cost the Herald leaves out."},{"from":"The Dispatch:","t":"Garment workers were paid a few cents for each shirt; the owners got the most money.","ok":true,"say":"Yes — the new wealth didn’t go to everyone."}],"whyQ":"How does it show that?"},{"id":"galveston","by":"A reader writes in","claim":"Not every immigrant came through Ellis Island. Many came into Texas through the port of Galveston.","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":true,"say":"Yes. The Galveston card shows it."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":false,"say":"It doesn’t point anywhere wrong. Read the Galveston card again."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"The lesson has this. Read the Galveston card on the Desk."}],"details":[{"from":"The Desk:","t":"Galveston was the main door into Texas for immigrants; about 10,000 Jewish immigrants landed there from 1907 to 1914.","ok":true,"say":"Yes — that is exactly the reader’s point."},{"from":"The Herald:","t":"“Factories Mean Progress!”","ok":false,"say":"That is the Herald’s claim, and it’s about something else."},{"from":"The reading:","t":"Many immigrants passed through Ellis Island (New York) or Angel Island (San Francisco).","ok":true,"say":"Yes — there was more than one door."}],"whyQ":"How does it show that?"}],"quizMiss":[{"A":"That’s not it. Free enterprise is about people and businesses choosing, not the government giving things away.","B":"Factories paid wages, often low ones. Free enterprise is about choosing what to make, buy and sell."},{"B":"Owners kept most of the profits. Division of labor is about splitting up the work, not the money.","C":"That’s about regions, not work. Division of labor breaks one job into small tasks."},{"A":"Factories were everywhere after the Civil War. That’s why the lesson is about them.","C":"Factory owners gained the most. The Herald leaves out the workers who paid the costs."}],"planner":{"type":"layout","title":"Plan your Front Page Brief","why":{"icon":"🗞️","q":"Why plan first?","t":"A brief is short. Editors decide the one point it makes, and the two facts that prove it, before they write."},"todo":"1. Pick your angle. 2. Pick two weights. 3. Pick what the Herald leaves out.","head":{"label":"Your angle: what will your brief say?","own":"Or write your own:","choices":[{"t":"Progress, but for whom?","ok":true,"tip":"One gain and one cost carry this.","fit":["goods","child","hours","jobs","exclude"],"fitTip":"Good fits: Cheaper goods and Child labor, or Jobs for newcomers and the Chinese Exclusion Act.","ideas":["Progress, but for Whom?","Cheap Shirts, Long Days"]},{"t":"Who built it, who got paid","ok":true,"tip":"The shirt’s account book and the Both weights carry this.","fit":["goods","hours","supply","child"],"fitTip":"Good fits: Cheaper goods and Long days, crowded homes, or Free enterprise.","ideas":["Who Built It, Who Got Paid","Many Hands, Few Owners"]}]},"p1Label":"Weight 1 from the balance","p2Label":"Weight 2 from the balance","cmpHd":"Compare the two weights. These are your notes from the Desk tab.","cmpQ":"Who gained, and who paid?","whyLabel":"What the Herald leaves out","factors":["Workers, children too, paid the costs","Owners got most of the new wealth","Not every newcomer was welcomed"],"close":"Good plan. Now write it in your own words in the newsroom below.","job":{"do":"1. Pick an angle. 2. Pick two weights. 3. Pick what the Herald leaves out.","why":"A brief needs one clear point, not every fact.","use":"Your plan fills the headline and the first part below."}},"newsroom":{"title":"Your Front Page Brief","todo":"A Front Page Brief is a short news story: 3 to 5 sentences that tell readers what really happened. Write each part in your own words. Attach evidence.","trayFoot":"A line from a weight on the Desk, a row of the shirt’s account book, or a note from the 1920 photo is evidence you can use.","trayEmpty":"Nothing saved yet. On the Desk tab: 🧰 Tools, 🖍 Highlight, then <b>＋ Save as evidence</b>.","evMin":2,"whyMin":6,"corMin":15,"corAsk":"The Herald printed “Factories Mean Progress! … new wealth for everyone.” Write one or two sentences saying what is true instead.","ideas":["Progress, but for Whom?","Who Built It, Who Got Paid"],"paras":[{"k":"cmp","t":"Tell the story","short":"What changed (at least 25 words)","kick":"The story","ask":"Tell how factories, railroads and immigration changed America. Use your two weights: one gain and one cost.","ph":"After the Civil War, factories…","rows":5,"min":25,"ev":true,"notes":["journal1","journal2","cardnotes"],"starters":["After the Civil War, factories","Many immigrants came to"]},{"k":"exp","t":"Why the Herald is wrong","short":"Who paid the costs (at least 15 words)","kick":"The reason","ask":"Explain what “nothing but progress” leaves out, and who paid.","ph":"The Herald leaves out…","rows":4,"min":15,"ev":true,"notes":["journal3","claims","cardnotes"],"starters":["The Herald leaves out","Not everyone gained:"]}],"job":{"do":"1. Write each part. 2. Tap ＋ Add evidence and say what it proves.","why":"A brief tells the true story and backs it with evidence.","use":"Your brief prints on the front page when you go to press."}},"evHints":{"nudges":[{"after":240,"below":1,"t":"{name,}your drawer is empty. Try a line on a weight card.","choice":"evnudge1"},{"after":540,"below":2,"t":"{name,}one more? Try a weight from the Costs side, or a note from the 1920 photo.","choice":"evnudge2"}],"check":{"rx":"\\b(factor\\w*|industr\\w*|mill\\w*|machine\\w*|rail\\w*|train\\w*|steel\\w*|price\\w*|cheap\\w*|goods|shirt\\w*|cotton|cloth|sew\\w*|garment|immigra\\w*|newcomer\\w*|ellis|angel island|galveston|texas|chinese|exclusion|discriminat\\w*|tenement\\w*|cit(y|ies)|child\\w*|labor|work\\w*|hours?|shifts?|dangerous|safety|wages?|paid|pay|piece|owner\\w*|wealth\\w*|rich|money|profit\\w*|cost\\w*|gain\\w*|supply|demand|division|specializ\\w*|mass production|telephone|electric\\w*|light|skyscraper\\w*|invent\\w*|law\\w*|1876|1879|1882|1890s|1900|1907|1914|1920|1938|million\\w*|10,000|12)\\b","off":"Does this help answer today’s question? Try a line on a weight card.","herald":"That’s the Herald’s own claim. Save a fact that answers it instead.","direction":"That’s a direction, not evidence. Highlight a line on a weight card."},"find":{"cmp":{"t":"Try one weight from Gains and one from Costs.","go":[{"l":"The balance","tab":"desk","sel":"#rg-bs-sun"},{"l":"The 1920 photo","tab":"desk","sel":"#rg-bs-picture"}]},"exp":{"t":"Try Child labor, Long days, crowded homes, or the Chinese Exclusion Act.","go":[{"l":"The balance","tab":"desk","sel":"#rg-bs-sun"}]}}},"readyGroups":[{"t":"Finish the Desk and Fact-Check","k":["notebook","fact"]},{"t":"Write your Front Page Brief","k":["head","by","cmp","exp","cor","rev","arch"]},{"t":"Add evidence (at least 2, each with your reason)","k":["ev"]},{"t":"Check your own work","k":["self"]}],"selfIntro":"Before you print, check your own work.","selfCheck":["I named a real gain.","I named who paid a cost.","I used at least one fact from the Desk.","I corrected the Herald’s claim."],"hlCoach":{"title":"Highlight like an editor","tips":[["🟩","Save evidence first.","Drag across a line on a weight card, then tap ＋ Save as evidence. It turns green and goes in your drawer."],["🔑","Key words carry the idea.","Mark who gained or paid: owners, workers, children, newcomers."],["✂️","Skip the glue words.","Leave the, a, and, of plain — they don’t carry the idea."]],"practice":"Try it on the first weight."},"camera":{"missions":["Snap a clothing tag (with a grown-up’s OK) that says where it was made. Say who might have made it."],"how":"Tap 🧰 Tools at the bottom right, then 📷 Snap, then drag a box around anything. You can put your photo in your evidence drawer.","onPage":false},"flags":{"journal-q1":[{"t":"Names a change","rx":"factor|machine|rail|train|city|cities|invent|telephone|light|steel|goods|job|immigra","n":1},{"t":"Says how life changed","rx":"because|so |cheap|fast|moved|crowd|work|live|bought|buy","n":1}],"journal-q2":[{"t":"Explains supply and demand","rx":"supply|demand|price|want","n":1},{"t":"Explains specialization or division of labor","rx":"special|divi|task|one thing|small","n":1}],"journal-q3":[{"t":"Names a cost","rx":"child|hour|danger|tenement|low pay|wage|chinese|exclu|hurt|unsafe|poor","n":1},{"t":"Says who gained more","rx":"owner|rich|wealth|profit|not everyone|some people","n":1}]},"hints":{"journal-q1":["Look at the Gains weights.","What new things did people have by 1900?","Try: “Industrialization changed life because ___.”"],"journal-q2":["Read the Free enterprise and Division of labor weights.","What happens to a price when many people want something?","Try: “Supply and demand means ___. Division of labor means ___.”"],"journal-q3":["Look at the Costs weights.","Who did the work on the shirt’s trail, and who got the most money?","Try: “The Herald is wrong because ___.”"]},"texts":{"hello":"Good morning, Junior Editor. It’s Ms. Avery.","toast":"Ms. Avery has a new story for you. Tap my picture at the top.","opening":[{"t":"The war is over, and the factories are booming. The Herald says it was nothing but progress, new wealth for everyone."},{"t":"Let’s check who got that wealth. Start on tab 1: follow one shirt from a Texas field to a store.","choice":"start"}],"choices":{"start":{"scene":"open","list":[{"t":"Didn’t we follow cotton before?","reply":"In Issue 63, a bale in the 1840s. Now it’s the 1890s, slavery has ended, and the workers are paid. The question is how much."},{"t":"Was it really progress?","reply":"Some of it was. That’s today’s question: progress for whom?"},{"t":"I’m ready.","end":true,"reply":"Good. Weigh both sides before you decide."}]},"evnudge1":{"scene":"desk","list":[{"t":"Show me where.","reply":"Highlight a line on the weight card you have open.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’ve got it.","end":true,"reply":"Good."}]},"evnudge2":{"scene":"desk","list":[{"t":"Show me another.","reply":"Try a weight from the Costs side, or the 1920 photo.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’m okay.","end":true,"reply":"All right."}]}},"beats":{"spyLocked":[{"t":"Sealed. Now go to the Desk tab (tab 2). Your answer opens at the end of the balance.","scene":"dispatch"}],"sunDone":[{"t":"Every weight is placed. Next: the 1920 photo, just below.","scene":"desk"}],"quizDone":[{"t":"Claims checked. Now the Go to Press tab (tab 4). Plan your brief first, then write.","scene":"factcheck"}]}},"voice":[{"at":"dispatch","slot":"v1","label":"Follow the shirt","script":"Good morning, Junior Editor. The Herald says factories meant new wealth for everyone. Let's test that with one shirt. Follow it from a Texas cotton field to a store, and at every stop ask two things: who did the work, and who got the money?"},{"at":"desk","slot":"v2","label":"Then and later","script":"You've reached the last card. In 1900, many children your age worked long days in mills and mines, and that was legal. Workers and reformers pushed for years, and in 1938 the law changed. Progress was real. So were its costs."}],"cues":{},"cueWords":{},"audioBudget":{"hold":"Q4 audio hold: scripts only, nothing recorded, 0 credits used","perLesson":1050,"target":998,"rows":[{"clip":"v1-memo-dispatch","allot":275,"chars":240},{"clip":"v2-memo-desk","allot":275,"chars":225},{"clip":"text-open-1","allot":125,"chars":117},{"clip":"text-open-2","allot":125,"chars":96},{"clip":"text-spyLocked","allot":125,"chars":84},{"clip":"text-quizDone","allot":125,"chars":83}],"used":0,"ledgerTotal":39112}}</script>
+<script src="assets/sparkle/rg-sparkle.js"></script>
 </body>
 </html>
