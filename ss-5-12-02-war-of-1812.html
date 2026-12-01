@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>5.12.02: Was the War of 1812 really just a series of battles on a map — or can those maps reveal the causes, consequences, and choices behind the conflict? | The Republic Gazette (Grade 5)</title>
+<title>5.12.02: War of 1812 | The Republic Gazette (Grade 5)</title>
 
 <!-- Newspaper-themed Google Fonts (with system fallbacks if blocked) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2258,6 +2258,7 @@ html, body {
 </style>
 <!-- OAO-VIDEO-HIDE v1: empty video slots stay hidden; the manifest loader reveals a slot only when a ready video is placed in it -->
 <style>.video-ratio:not(.has-video){display:none !important;}</style>
+<link rel="stylesheet" href="assets/sparkle/rg-sparkle.css">
 </head>
 <body>
 
@@ -2489,11 +2490,6 @@ html, body {
   <span class="progress-pct" id="progressPct">0%</span>
 </div>
 
-<!-- ═══ HERO — NEWSPAPER MASTHEAD WITH STANDARD ILLUSTRATION ═══
-     ✏️ MASTHEAD: keep "The Republic Gazette" title and Honest Reporting tagline static.
-     ✏️ FLAGS: update Vol. (academic year), Issue # (count up across the year), and date.
-     HERO SVG: the "historian's desk" scene below is STANDARD across all G5 lessons.
-     Do NOT rebuild it. Only change the hero-headline-strip text (lesson title). -->
 <div class="hero-newspaper">
   <div class="masthead-overlay">
     <div class="masthead-flags">
@@ -2505,167 +2501,45 @@ html, body {
   </div>
 
   <div class="hero-illustration-wrap">
-    <!-- STANDARD G5 HERO — Historian's Desk scene. Same on every G5 lesson.
-         Do NOT rebuild per lesson. The desk (letter, textbook, framed photo,
-         magnifying glass, gazette pages, quill + inkwell) represents the
-         Republic Gazette editorial workspace year-round. -->
-    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <linearGradient id="deskGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#A67B45"/>
-        </linearGradient>
-        <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FFE5A0" stop-opacity="0.7"/>
-          <stop offset="1" stop-color="#FFE5A0" stop-opacity="0"/>
-        </radialGradient>
-        <linearGradient id="paperGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#FAF0E0"/>
-          <stop offset="1" stop-color="#F0E0C0"/>
-        </linearGradient>
-        <linearGradient id="lensGrad" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stop-color="#B8E5FF" stop-opacity="0.45"/>
-          <stop offset="1" stop-color="#E5F4FF" stop-opacity="0.25"/>
-        </linearGradient>
-        <linearGradient id="bookGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#7B3A2A"/>
-          <stop offset="1" stop-color="#5C2818"/>
-        </linearGradient>
-        <linearGradient id="photoFrameGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#8B5A2E"/>
-        </linearGradient>
-        <pattern id="newsprint" patternUnits="userSpaceOnUse" width="60" height="6">
-          <rect width="60" height="1.5" fill="#1A2138" opacity="0.18"/>
-          <rect y="3" width="50" height="1.2" fill="#1A2138" opacity="0.15"/>
-        </pattern>
-      </defs>
-
-      <!-- Desk surface -->
-      <rect x="0" y="160" width="920" height="100" fill="url(#deskGrad)"/>
-      <line x1="0" y1="180" x2="920" y2="180" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-      <line x1="0" y1="210" x2="920" y2="210" stroke="#8B5A2E" stroke-width="0.5" opacity="0.3"/>
-      <line x1="0" y1="240" x2="920" y2="240" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-
-      <!-- Wall behind desk -->
-      <rect x="0" y="0" width="920" height="160" fill="#F4ECD8"/>
-
-      <!-- Lamp glow -->
-      <circle cx="180" cy="40" r="120" fill="url(#lampGlow)"/>
-
-      <!-- Floating Gazette newsprint pages -->
-      <g transform="translate(720, 30)">
-        <g style="animation: heroDrift1 7s ease-in-out infinite;">
-          <rect x="0" y="0" width="80" height="100" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(8)"/>
-          <rect x="6" y="10" width="68" height="3" fill="#1A2138" opacity="0.6" transform="rotate(8)"/>
-          <rect x="6" y="20" width="68" height="80" fill="url(#newsprint)" transform="rotate(8)"/>
-        </g>
-      </g>
-      <g transform="translate(800, 60)">
-        <g style="animation: heroDrift2 9s ease-in-out infinite 0.5s;">
-          <rect x="0" y="0" width="70" height="90" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(-6)"/>
-          <rect x="6" y="10" width="58" height="3" fill="#1A2138" opacity="0.6" transform="rotate(-6)"/>
-          <rect x="6" y="20" width="58" height="70" fill="url(#newsprint)" transform="rotate(-6)"/>
-        </g>
-      </g>
-
-      <!-- Quill + inkwell -->
-      <g transform="translate(50, 150)">
-        <ellipse cx="0" cy="40" rx="22" ry="6" fill="#5C2818" opacity="0.4"/>
-        <path d="M -18 36 L -22 5 L 22 5 L 18 36 Z" fill="#3D1F12"/>
-        <ellipse cx="0" cy="5" rx="22" ry="6" fill="#1A1F2E"/>
-        <ellipse cx="0" cy="5" rx="14" ry="3" fill="#0E1426"/>
-        <line x1="5" y1="0" x2="55" y2="-80" stroke="#8B5A2E" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 50 -75 Q 60 -82 65 -85 Q 70 -80 60 -70 Q 55 -65 48 -68 Z" fill="#FAF3E0" stroke="#D4C9A8" stroke-width="0.8"/>
-        <path d="M 52 -75 Q 58 -78 62 -80" stroke="#D4A574" stroke-width="0.6" fill="none"/>
-      </g>
-
-      <!-- Source 1: Handwritten letter -->
-      <g transform="translate(180, 70) rotate(-4)">
-        <rect x="0" y="0" width="160" height="180" fill="url(#paperGrad)" stroke="#8B7355" stroke-width="1.5"/>
-        <line x1="12" y1="22" x2="148" y2="22" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="34" x2="135" y2="34" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="46" x2="142" y2="46" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="58" x2="120" y2="58" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="70" x2="145" y2="70" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="82" x2="128" y2="82" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="94" x2="140" y2="94" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="106" x2="115" y2="106" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="118" x2="138" y2="118" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="130" x2="100" y2="130" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <path d="M 90 155 Q 100 150 110 155 T 130 158" stroke="#5C3D24" stroke-width="1.4" fill="none"/>
-        <circle cx="135" cy="155" r="14" fill="none" stroke="#8B2D26" stroke-width="1.5" opacity="0.5"/>
-        <circle cx="135" cy="155" r="9" fill="none" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-        <path d="M 128 155 L 142 155 M 135 148 L 135 162" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-      </g>
-
-      <!-- Source 2: History textbook -->
-      <g transform="translate(360, 90) rotate(3)">
-        <rect x="0" y="0" width="140" height="170" fill="url(#bookGrad)" rx="3"/>
-        <rect x="0" y="0" width="6" height="170" fill="#4A1E10"/>
-        <rect x="20" y="20" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="28" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="35" y="50" width="70" height="50" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <circle cx="70" cy="75" r="14" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <path d="M 60 75 L 80 75 M 70 65 L 70 85" stroke="#D4A574" stroke-width="1" opacity="0.7"/>
-        <rect x="20" y="115" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="123" width="80" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="150" width="60" height="2" fill="#D4A574" opacity="0.5"/>
-      </g>
-
-      <!-- Source 3: Photograph in frame -->
-      <g transform="translate(520, 105) rotate(-2)">
-        <rect x="0" y="0" width="130" height="120" fill="url(#photoFrameGrad)"/>
-        <rect x="8" y="8" width="114" height="104" fill="#3D2A1C"/>
-        <rect x="14" y="14" width="102" height="92" fill="#E8C088"/>
-        <rect x="14" y="14" width="102" height="40" fill="#A8C4D4"/>
-        <circle cx="90" cy="30" r="8" fill="#FAE5A0"/>
-        <path d="M 14 54 L 30 38 L 50 50 L 75 32 L 100 48 L 116 42 L 116 54 Z" fill="#7B5C40"/>
-        <rect x="14" y="54" width="102" height="52" fill="#9D7A50"/>
-        <ellipse cx="30" cy="78" rx="10" ry="14" fill="#5C7A4A"/>
-        <ellipse cx="90" cy="82" rx="11" ry="15" fill="#4A6238"/>
-        <path d="M 0 0 L 18 0 L 0 18 Z" fill="#8B5A2E" opacity="0.4"/>
-      </g>
-
-      <!-- Magnifying lens (floating animation) -->
-      <g transform="translate(440, 60)" style="animation: heroLensFloat 4.5s ease-in-out infinite;">
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#8B5A2E" transform="rotate(35 55 60)"/>
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#5C3D24" opacity="0.5" transform="rotate(35 55 60)"/>
-        <circle cx="40" cy="40" r="38" fill="none" stroke="#B8923E" stroke-width="6"/>
-        <circle cx="40" cy="40" r="38" fill="url(#lensGrad)"/>
-        <ellipse cx="30" cy="30" rx="14" ry="8" fill="#FFFFFF" opacity="0.35"/>
-        <path d="M 12 38 Q 18 22 30 18" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.6"/>
-      </g>
-
-      <!-- Ink sparkles (pulsing animation) -->
-      <g transform="translate(55, 105)" style="animation: heroSparkle 2.5s ease-in-out infinite;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-      <g transform="translate(675, 95)" style="animation: heroSparkle 3.2s ease-in-out infinite 1s;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-
-      <style>
-        @keyframes heroLensFloat {
-          0%, 100% { transform: translate(440px, 60px) rotate(0deg); }
-          50% { transform: translate(445px, 55px) rotate(-3deg); }
-        }
-        @keyframes heroDrift1 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(-4px) rotate(2deg); }
-        }
-        @keyframes heroDrift2 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(3px) rotate(-2deg); }
-        }
-        @keyframes heroSparkle {
-          0%, 100% { opacity: 0.4; transform: scale(1); }
-          50% { opacity: 1; transform: scale(1.4); }
-        }
-      </style>
-    </svg>
+<svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="A star-shaped brick fort on a harbor at dawn, with a large striped flag moving slowly in the wind above it.">
+  <defs>
+    <linearGradient id="fm-sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#C9D6E6"/><stop offset=".6" stop-color="#F4DDB8"/><stop offset="1" stop-color="#F2CFA0"/></linearGradient>
+    <linearGradient id="fm-water" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7F97A8"/><stop offset="1" stop-color="#4F6878"/></linearGradient>
+    <linearGradient id="fm-wall" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#B5704E"/><stop offset="1" stop-color="#8A4F35"/></linearGradient>
+  </defs>
+  <style>
+    .fm-flag{animation:fmWave 4s ease-in-out infinite;transform-box:fill-box;transform-origin:0% 50%}
+    .fm-wave{animation:fmDrift 10s linear infinite}
+    .fm-cloud{animation:fmCloud 60s linear infinite}
+    @keyframes fmWave{0%,100%{transform:skewY(0deg) scaleX(1)}50%{transform:skewY(-3deg) scaleX(.97)}}
+    @keyframes fmDrift{from{transform:translateX(0)}to{transform:translateX(-60px)}}
+    @keyframes fmCloud{from{transform:translateX(-120px)}to{transform:translateX(980px)}}
+    @media (prefers-reduced-motion: reduce){.fm-flag,.fm-wave,.fm-cloud{animation:none}}
+  </style>
+  <rect width="920" height="260" fill="url(#fm-sky)"/>
+  <g class="fm-cloud" fill="#FFF8EE" opacity=".7"><ellipse cx="120" cy="54" rx="50" ry="12"/><ellipse cx="150" cy="46" rx="28" ry="11"/></g>
+  <!-- far shore -->
+  <path d="M0 176 L160 168 L300 174 L460 166 L920 172 L920 186 L0 186 Z" fill="#8E9F86"/>
+  <!-- harbor water -->
+  <rect x="0" y="184" width="920" height="76" fill="url(#fm-water)"/>
+  <g class="fm-wave" stroke="#D7E1E7" stroke-width="1.4" opacity=".45" fill="none">
+    <path d="M0 206 q15 -4 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>
+    <path d="M10 236 q15 -4 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>
+  </g>
+  <!-- the fort on its point of land -->
+  <path d="M500 188 L840 188 L860 200 L480 200 Z" fill="#9C8E6A"/>
+  <path d="M540 186 L560 160 L610 168 L640 146 L700 146 L730 168 L780 160 L800 186 Z" fill="url(#fm-wall)"/>
+  <path d="M560 160 L610 168 L640 146 L700 146 L730 168 L780 160" fill="none" stroke="#6E3E29" stroke-width="2"/>
+  <rect x="648" y="132" width="44" height="16" fill="#C6895F"/>
+  <!-- flagpole and flag (kept clear of the walls) -->
+  <line x1="670" y1="132" x2="670" y2="34" stroke="#4A3524" stroke-width="3"/>
+  <g class="fm-flag">
+    <rect x="672" y="36" width="96" height="58" fill="#F5F0E6"/>
+    <g fill="#A8322D"><rect x="672" y="36" width="96" height="6.4"/><rect x="672" y="48.8" width="96" height="6.4"/><rect x="672" y="61.6" width="96" height="6.4"/><rect x="672" y="74.4" width="96" height="6.4"/><rect x="672" y="87.2" width="96" height="6.8"/></g>
+    <rect x="672" y="36" width="40" height="32" fill="#22355E"/>
+    <g fill="#F5F0E6"><circle cx="680" cy="44" r="1.6"/><circle cx="692" cy="44" r="1.6"/><circle cx="704" cy="44" r="1.6"/><circle cx="686" cy="52" r="1.6"/><circle cx="698" cy="52" r="1.6"/><circle cx="680" cy="60" r="1.6"/><circle cx="692" cy="60" r="1.6"/><circle cx="704" cy="60" r="1.6"/></g>
+  </g>
+</svg>
   </div>
 
   <div class="hero-headline-strip serif">War of 1812</div>
@@ -2677,7 +2551,6 @@ html, body {
     <div class="info-icon">📅</div>
     <div>
       <div class="info-label">Week</div>
-      <!-- ✏️ Week comes from planning table Week column. Q1=W1-8, Q2=W9-16, Q3=W17-24, Q4=W25+ -->
       <div class="info-value">Week 31 · Q4</div>
     </div>
   </div>
@@ -2685,14 +2558,13 @@ html, body {
     <div class="info-icon">🗞️</div>
     <div>
       <div class="info-label">Unit G5-U12</div>
-      <div class="info-value">Revolution and Birth of a New Nation</div>
+      <div class="info-value">Expansion, Innovation, and Consequences</div>
     </div>
   </div>
   <div class="info-cell">
     <div class="info-icon" style="background:#E8DCC0;">🌿</div>
     <div>
       <div class="info-label">Virtue Lens</div>
-      <!-- ✏️ Virtue rotates per lesson per planning table. Use the lesson's row's Virtue Lens column. -->
       <div class="info-value">Courage</div>
     </div>
   </div>
@@ -2700,7 +2572,6 @@ html, body {
     <div class="info-icon" style="background:#F0E8FF;">📋</div>
     <div>
       <div class="info-label">Standards</div>
-      <!-- ✏️ Standards from planning table. Use the lesson's row's Standards Focus column. -->
       <div class="info-value" style="font-size:12px;">SS.5.A.6.5 · TEKS 4(A)</div>
     </div>
   </div>
@@ -2720,7 +2591,7 @@ html, body {
     <span class="story-block-icon">🗞️</span>
     <span class="story-block-label">Newsroom Status</span>
     <span class="story-block-summary">
-      Vol. 1 · Issue 62 · Circulation ~4,040 · <em>Investigating war of 1812.</em>
+      Vol. 1 · Issue 62 · Readers about 4,060 · <em>Investigating war of 1812.</em>
     </span>
     <span class="story-block-toggle">▼</span>
   </div>
@@ -2732,10 +2603,10 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Circulation</span>
+      <span class="ns-row-label">Readers</span>
       <span class="ns-row-value">
         <span class="circulation-meter">
-          <span class="circulation-number">~4,040</span>
+          <span class="circulation-number">about 4,060</span>
           <span class="circulation-unit">readers</span>
         </span>
         — Readership climbing. Your courageous reporting is making a difference.
@@ -2744,8 +2615,6 @@ html, body {
     <div class="ns-row">
       <span class="ns-row-label">Open Desks</span>
       <span class="ns-row-value">
-        <!-- ✏️ Mark each desk as open (regular .desk-chip) or .desk-chip.locked.
-             Add "opens X.XX.XX" hint to locked desks for student anticipation. -->
         <span class="desk-chip">🗞️ Front Page Desk</span>
         <span class="desk-chip">🔍 Map Room</span>
         <span class="desk-chip">🗺️ Map Room</span>
@@ -2759,20 +2628,15 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Rival Watch</span>
+      <span class="ns-row-label">Rival paper</span>
       <span class="ns-row-value">
-        <span class="threat-meter">📢 The Hasty Herald · Aggressive</span>
+        <span class="threat-meter">📢 The Hasty Herald · pushy</span>
         <span style="margin-left:8px;font-family:'Crimson Text',serif;font-size:14px;color:var(--ink-soft);font-style:italic;">— prints fast, checks little.</span>
       </span>
     </div>
   </div>
 </div>
 
-<!-- ═══ LAST EDITION BLOCK (Grade 5 — REQUIRED on every lesson EXCEPT year opener 5.01.01) ═══
-     ✏️ DELETE this entire block on lesson 5.01.01 ONLY.
-     ✏️ ON EVERY OTHER LESSON: keep this block and fill in the callback.
-     Story callback to the prior lesson. Default collapsed. Quote the prior
-     lesson's Archive Line when possible to stitch lessons together. -->
 <div class="story-block last-edition collapsed" id="lastEditionBlock">
   <div class="story-block-bar" onclick="toggleStoryBlock('lastEditionBlock')">
     <span class="story-block-icon">⏪</span>
@@ -2784,7 +2648,7 @@ html, body {
   </div>
   <div class="story-block-body">
     <div style="font-family:'Crimson Text',Georgia,serif;font-size:15px;color:var(--ink);line-height:1.6;padding:4px 0;">
-      Last issue’s Archive Line read: <em>“A government built on ancient foundations isn’t invented from nothing — it’s built on the lessons of history.”</em> We traced the founders’ ideas to their ancient roots. Now we turn to a different kind of evidence: a campaign map of the Revolutionary War.
+      Last issue showed that the Louisiana Purchase was more than a bargain. Now the young nation goes to war again.
     </div>
   </div>
 </div>
@@ -2793,24 +2657,17 @@ html, body {
 <div class="intro-section" id="introSection">
   <div class="intro-collapsed-bar" onclick="toggleIntro()">
     <div class="intro-collapsed-icon">🗞️</div>
-    <div class="intro-collapsed-text">Today's Dispatch &amp; Beat</div>
+    <div class="intro-collapsed-text">Today's Dispatch &amp; Question</div>
     <div class="intro-collapsed-toggle">▼ Open</div>
   </div>
 
   <!-- The Dispatch (Tab 1 opener — every lesson) -->
   <div class="dispatch-card">
     <div class="dispatch-header">
-      <!-- ✏️ Dispatch label includes lesson code -->
       <span class="dispatch-label">▶ Dispatch · 5.12.02</span>
       <span class="dispatch-stamp">From the Editor's Desk</span>
     </div>
     <div class="dispatch-body">
-      <!-- ✏️ DISPATCH BODY — Use the planning table's Dispatch / Callback Prompt column.
-           Pattern: 2-3 short paragraphs.
-           Paragraph 1: callback to prior lesson (skip on 5.01.01).
-           Paragraph 2: today's file arrives at the [Desk]. Mention The Hasty Herald
-           has already rushed its own version into print.
-           Keep tone warm, fifth-grade reading level, evidence-first stance. -->
       <p>A new file arrives at the Map Room: <em>5.12.02 — War of 1812</em>. Last issue, we investigated the Louisiana Purchase. Now we trace a new conflict on the map. The Hasty Herald has already rushed its version to print, claiming the War of 1812 was "only about battles on a map."</p>
     </div>
   </div>
@@ -2821,15 +2678,12 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">📝</div>
         <div>
-          <div class="intro-card-head-label">Today's Beat</div>
+          <div class="intro-card-head-label">Today's Question</div>
           <div class="intro-card-head-title">Junior Editor's Question</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S BEAT — One open-ended question that frames the day's investigation.
-             5th-grade reading level. Connected to the lesson's content AND to the
-             Hasty Herald's incomplete claim. -->
-        <p>War of 1812</p>
+        <p>Was the War of 1812 really just a series of battles on a map — or can those maps reveal the causes, consequences, and choices behind the conflict?</p>
       </div>
     </div>
 
@@ -2837,13 +2691,11 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">🎯</div>
         <div>
-          <div class="intro-card-head-label">Today's Coverage</div>
+          <div class="intro-card-head-label">Today's Goals</div>
           <div class="intro-card-head-title">What You'll Learn</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S COVERAGE — 2-3 student-facing objectives. Concrete verbs.
-             Aligned to standards in the info strip. -->
         <div class="obj-line"><span class="obj-icon">▸</span> I can identify the main causes of the War of 1812.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> I can use map evidence to explain key events and locations of the war.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> I can describe the consequences of the War of 1812 for American national identity.</div>
@@ -2874,7 +2726,6 @@ html, body {
      ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel active" id="panel-dispatch">
 
-  <!-- ✏️ WELCOME VIDEO PLACEHOLDER -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-12-02-welcome -->
@@ -2892,23 +2743,18 @@ html, body {
     <div class="todays-path-title">🗺️ Today's Path</div>
     <div class="todays-path-steps">
       <!-- Read the map as evidence — usually "Read the Hasty Herald's claim" or similar opening -->
-      <span class="todays-path-step"><span class="todays-path-step-num">1</span>Read the map as evidence</span>
+      <span class="todays-path-step"><span class="todays-path-step-num">1</span>Find the causes</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 2 — varies by desk: "Work the Front Page Desk" / "Study the source" / "Read the map" / "Hear the perspectives" -->
-      <span class="todays-path-step"><span class="todays-path-step-num">2</span>Read the map evidence</span>
+      <span class="todays-path-step"><span class="todays-path-step-num">2</span>Read the map</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 3 — varies by assignment type: "Publish your Front Page Brief" / "Print the Correction" / "File your Map Note" / "Send your Recommendation" -->
       <span class="todays-path-step"><span class="todays-path-step-num">3</span>File your Gazette Map Note</span>
     </div>
   </div>
 
   <!-- VIRTUE LENS — connects today's virtue to honest editorial practice -->
   <div class="virtue-lens">
-    <!-- ✏️ Replace "Honesty" with today's virtue from planning table (capitalized). -->
     <div class="virtue-lens-label">★ Editor's Lens · Courage ★</div>
     <div class="virtue-lens-text">
-      <!-- ✏️ 1-2 sentences connecting the virtue to careful journalism / careful history.
-           Pattern: "A [virtue] editor [does what]... it's tempting to [shortcut], but [virtue] means [careful action]." -->
       Courage means reading the map honestly — even when the patterns are complicated. The Herald sees dots and lines. A courageous editor sees causes, choices, and consequences.
     </div>
   </div>
@@ -2919,18 +2765,12 @@ html, body {
     <div class="herald-clipping">
       <div class="herald-masthead">The Hasty Herald</div>
       <div class="herald-tagline">Today's News · Yesterday · Maybe</div>
-      <!-- ✏️ HERALD HEADLINE — a snappy headline-style version of the Herald's claim.
-           Should sound exaggerated, certain, or oversimplified. -->
       <div class="herald-headline">Just Battles on a Map!</div>
-      <!-- ✏️ HERALD CLAIM — EXACT quote from planning table's Hasty Herald Claim column.
-           Will be wrapped in quotation marks automatically by CSS. -->
       <p class="herald-claim">The Hasty Herald says the War of 1812 was only about battles on a map — nothing more.</p>
       <div class="herald-byline">— Filed by The Herald, minutes ago</div>
       <div class="herald-stamp">Rushed to Print!</div>
     </div>
     <div class="herald-task">
-      <!-- ✏️ TASK PROMPT — invite the student to figure out what's wrong with the claim.
-           Keep it short. Reference "junior editor" and the day's investigation. -->
       <strong>Your job, junior editor:</strong> You'll read the map evidence and discover what the War of 1812 was really about — national identity, trade, and consequences.
     </div>
   </div>
@@ -2950,19 +2790,11 @@ html, body {
       <span class="editors-desk-from">— from Ms. Avery, Editor-in-Chief</span>
     </div>
     <div class="editors-desk-body">
-      <!-- ✏️ Virtue tag matches the lesson's virtue from planning table. -->
       <span class="editors-desk-virtue-tag">Courage</span>
       <div class="editors-desk-question">
-        <!-- ✏️ SOCRATIC QUESTION — pulled from planning table's Editor's Desk Prompt column,
-             specifically the "Socratic focus:" line embedded in it.
-             Examples: "Which event changed what came next — and how do we know?"
-                       "What does this source say, what can we infer, what must we still question?"
-                       "What does this map show, and what choice or pattern does it help us explain?" -->
         "What does this map show, and what choice or pattern does it help us explain?"
       </div>
       <div class="editors-desk-prompt">
-        <!-- ✏️ FOLLOW-UP — 1-2 sentences explaining how an editor practicing the day's virtue
-             should approach the question. Use phrases from planning table verbatim where helpful. -->
         Keep this question on your desk. A map is evidence. As you trace the War of 1812, ask: what patterns do I see, and what do they help me explain?
       </div>
     </div>
@@ -2973,18 +2805,8 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 2 — 🔍 THE DESK
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ DESK VARIANT — choose ONE based on the planning table's Planning Routine:
-       • Enter the Scene             → use `desk-header front-page`     (gold accent)
-       • Source Study                → use `desk-header map-room`     (blue accent)
-       • Map Quest                   → use `desk-header map-room`        (green accent)
-       • Socratic Seminar + Notebook → use `desk-header editorial-board` (wood accent)
-     The desk identity in the header text changes accordingly. -->
 <div class="tab-panel" id="panel-desk">
 
-  <!-- ✏️ EXPLORE VIDEO PLACEHOLDER -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-12-02-explore-explainer -->
@@ -2997,19 +2819,11 @@ html, body {
   </div>
 </div>
 
-  <!-- DESK HEADER — ✏️ swap variant class + icon + title to match today's desk -->
   <div class="desk-header map-room">
-    <!-- ✏️ Icon options by desk: 🗞️ front-page · 🔍 map-room · 🗺️ map-room · ⚖️ editorial-board -->
     <div class="desk-icon-wrap">🗺️</div>
     <div class="desk-meta">
-      <div class="desk-label">Today's Workstation</div>
-      <!-- ✏️ Title options: Front Page Desk · Map Room · Map Room · Editorial Board -->
+      <div class="desk-label">Today's Desk</div>
       <div class="desk-title">Map Room</div>
-      <!-- ✏️ Subtitle reflects what the desk does:
-           Front Page Desk: "Where junior editors gather the facts and write the brief."
-           Map Room:     "Where map evidence helps explain patterns and choices."
-           Map Room:        "Where map evidence helps explain patterns and choices."
-           Editorial Board: "Where the team weighs perspectives before recommending." -->
       <div class="desk-subtitle">Where primary sources get examined, questioned, and verified.</div>
     </div>
   </div>
@@ -3025,27 +2839,21 @@ html, body {
     <h2>🗺️ The War of 1812: What Does the Map Reveal?</h2>
     <p>The Hasty Herald says "the War of 1812 was only about battles on a map." But maps tell stories. Today in the Map Room, you'll trace the War of 1812 and discover what the map evidence really shows.</p>
 
-    <div class="source-image-placeholder" data-image="source-5-12-02-war-of-1812-map">
-      🖼️ <strong>Image placeholder:</strong> Map of the War of 1812 showing key battle locations, British naval blockade, and territorial boundaries.<br><br>
-      <strong>Save your image as:</strong>
-      <code>source-5-12-02-war-of-1812-map.jpg</code>
-    </div>
-
     <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:16px 0;">
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #1A2138;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#1A2138; font-size:15px; margin-bottom:8px;">⚓ Why Did the War Start?</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0 0 8px;"><strong>Impressment:</strong> The British navy was stopping American ships and forcing American sailors to serve on British vessels.</p>
+          <p style="margin:0 0 8px;"><strong>Impressment</strong> (forcing sailors to serve in another country’s navy)<strong>:</strong> The British navy was stopping American ships and forcing American sailors to serve on British vessels.</p>
           <p style="margin:0 0 8px;"><strong>Trade restrictions:</strong> Britain and France were at war, and both restricted American trade.</p>
-          <p style="margin:0;"><strong>Native American alliances:</strong> The British supported Native nations resisting American expansion in the Northwest Territory.</p>
+          <p style="margin:0;"><strong>Native American alliances:</strong> The British supported Native nations resisting American expansion in the Northwest Territory. Tecumseh, a Shawnee leader, united many nations in a confederacy (a group of nations joined together) and allied with Britain. He was killed at the Battle of the Thames in October 1813.</p>
         </div>
       </div>
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #8B2D26;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#8B2D26; font-size:15px; margin-bottom:8px;">⚔️ Key Events on the Map</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0 0 8px;"><strong>Battle of Lake Erie (1813):</strong> Oliver Hazard Perry's victory gave the U.S. control of the Great Lakes.</p>
+          <p style="margin:0 0 8px;"><strong>Battle of Lake Erie (1813):</strong> Oliver Hazard Perry's victory gave the U.S. control of Lake Erie.</p>
           <p style="margin:0 0 8px;"><strong>Burning of Washington D.C. (1814):</strong> British forces burned the White House and Capitol.</p>
-          <p style="margin:0;"><strong>Battle of New Orleans (1815):</strong> Andrew Jackson's victory happened <em>after</em> the peace treaty was signed.</p>
+          <p style="margin:0;"><strong>Battle of New Orleans (1815):</strong> Andrew Jackson's victory happened <em>after</em> the peace treaty was signed. News crossed the ocean by ship, and the war didn't officially end until the Senate approved the treaty in February 1815.</p>
         </div>
       </div>
     </div>
@@ -3054,9 +2862,9 @@ html, body {
       <div class="callout-icon">🗺️</div>
       <div>
         <strong>Consequences</strong>
-        <p><strong>National pride:</strong> Surviving a war against Britain boosted American confidence and identity.</p>
-        <p><strong>Native American nations weakened:</strong> With British support gone, Native nations lost a powerful ally.</p>
-        <p><strong>American manufacturing grew:</strong> Cut off from British goods, Americans started making their own.</p>
+        <p><strong>National pride:</strong> Surviving a war against Britain boosted American confidence and identity. The peace treaty mostly put things back the way they were before the war, but Americans still felt they had won.</p>
+        <p><strong>Native American nations weakened:</strong> With British support gone, Native nations lost a powerful ally. After Jackson defeated the Creek at Horseshoe Bend (1814), the Treaty of Fort Jackson forced them to give up more than 20 million acres.</p>
+        <p><strong>American manufacturing grew:</strong> Cut off from British goods by the war and a British blockade (ships blocking a coast so trade can’t get in or out), Americans started making their own.</p>
       </div>
     </div>
 
@@ -3078,6 +2886,26 @@ html, body {
 
   
 
+  <div class="content-section">
+    <h2>🗺️ The Map: War of 1812</h2>
+    <p>Look closely at this map. Where did the fighting happen? Where did British ships block the coast? What can a map like this show, and what can’t it show?</p>
+
+    <div class="source-image-frame">
+      <div class="source-image-placeholder" data-image="source-5-12-02-war-of-1812-map">
+        🗺️ Loading the map: “War of 1812 Map” from the National Park Service.
+      </div>
+      <div class="source-image-caption">
+        <strong>Real source:</strong> U.S. National Park Service, “War of 1812 Map,” made for Perry’s Victory and International Peace Memorial in Ohio (NPGallery). Yellow stars mark battles; the red line at sea marks the British blockade. Public domain.
+      </div>
+    </div>
+  </div>
+
+  <div class="word-desk">
+    <h3>🔎 The Word Desk: <em>press</em></h3>
+    <p><strong>press</strong> means <em>push or force</em>. To <strong>impress</strong> sailors was to force them into a navy. <strong>Impressment</strong> is forcing sailors to serve in another country’s navy. <strong>Pressure</strong> is a pushing force, or a strong push to do something.</p>
+    <p>Write one sentence about the War of 1812, using the word <strong>impressment</strong>.</p>
+  </div>
+
   <div class="reflection-block">
     <h3>📓 Editor's Notebook</h3>
     <p style="font-family:'Crimson Text',Georgia,serif;font-size:14px;color:var(--ink-soft);font-style:italic;margin-bottom:10px;">Write a few sentences for each. These notes will help you write your Gazette Map Note on the next tab.</p>
@@ -3088,7 +2916,7 @@ html, body {
         What were two causes of the War of 1812? What map evidence supports your answer?
         <span class="reflection-save-dot" id="dot-q1"></span>
       </div>
-      <textarea class="reflection-textarea" id="journal-q1" data-label="Q1 — Beyond troop movements" placeholder="Two causes of the war were..." oninput="autoSave(this, 'dot-q1')"></textarea>
+      <textarea class="reflection-textarea" id="journal-q1" data-label="Q1 — Two causes and the map" placeholder="Two causes of the war were..." oninput="autoSave(this, 'dot-q1')"></textarea>
     </div>
 
     <div class="reflection-q">
@@ -3097,7 +2925,7 @@ html, body {
         Pick one key event from the map. What happened, and why does the location matter?
         <span class="reflection-save-dot" id="dot-q2"></span>
       </div>
-      <textarea class="reflection-textarea" id="journal-q2" data-label="Q2 — Geographic shift" placeholder="One key event was... The location matters because..." oninput="autoSave(this, 'dot-q2')"></textarea>
+      <textarea class="reflection-textarea" id="journal-q2" data-label="Q2 — One key event and its place" placeholder="One key event was... The location matters because..." oninput="autoSave(this, 'dot-q2')"></textarea>
     </div>
 
     <div class="reflection-q">
@@ -3106,7 +2934,7 @@ html, body {
         Why is the Herald wrong to say the War of 1812 was 'only about battles on a map'?
         <span class="reflection-save-dot" id="dot-q3"></span>
       </div>
-      <textarea class="reflection-textarea" id="journal-q3" data-label="Q3 — Herald too simple" placeholder="The Herald is wrong because..." oninput="autoSave(this, 'dot-q3')"></textarea>
+      <textarea class="reflection-textarea" id="journal-q3" data-label="Q3 — Why the Herald is wrong" placeholder="The Herald is wrong because..." oninput="autoSave(this, 'dot-q3')"></textarea>
     </div>
   </div>
 
@@ -3117,10 +2945,6 @@ html, body {
 </div>
 
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 3 — ✏️ FACT-CHECK
-     "Before the Gazette goes to print, fact-check the claims"
-     ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel" id="panel-factcheck">
 
   <div class="factcheck-intro">
@@ -3129,14 +2953,6 @@ html, body {
     <div class="factcheck-intro-sub">Check each claim carefully. An honest paper publishes only what holds up.</div>
   </div>
 
-  <!-- ═══ 3 MULTIPLE-CHOICE QUESTIONS ═══
-       ✏️ Question structure: each MC has 3 options, exactly ONE correct.
-       Mark correctness with the second parameter of checkAnswer(qId, this, true|false).
-       Question types to vary:
-       Q1 — identification/categorization (apply definitions)
-       Q2 — application to a new example
-       Q3 — editor's-judgment question (often "what would an honest editor do?")
-  -->
 
   <!-- QUESTION 1 -->
   <div class="factcheck-q" id="fc-q1">
@@ -3147,15 +2963,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>The United States wanted to buy Canada from Britain</span>
-      </div>
-      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
-        <span class="factcheck-option-letter">B</span>
-        <span>The British were impressing (forcing) American sailors to serve on British ships</span>
+        <span>The United States wanted to buy the whole of Canada from Britain, just as it had bought Louisiana</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
+        <span class="factcheck-option-letter">B</span>
+        <span>France declared war on the United States and sent its navy across the Atlantic</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
         <span class="factcheck-option-letter">C</span>
-        <span>France declared war on the United States</span>
+        <span>The British were impressing (forcing) American sailors to serve on British ships</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q1"></div>
@@ -3170,7 +2986,7 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>The British captured New Orleans permanently</span>
+        <span>The British captured New Orleans and kept it for good, so the city stayed British for many years after the war ended</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
         <span class="factcheck-option-letter">B</span>
@@ -3178,7 +2994,7 @@ html, body {
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>The French helped the Americans defeat the British navy</span>
+        <span>The French helped the Americans defeat the British navy in one great battle on the Mississippi River</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q2"></div>
@@ -3191,17 +3007,17 @@ html, body {
       <span class="factcheck-q-text">Why is the Herald's claim that the war was 'only about battles on a map' misleading?</span>
     </div>
     <div class="factcheck-options">
-      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
-        <span class="factcheck-option-letter">A</span>
-        <span>Because the War of 1812 never involved any battles</span>
-      </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
-        <span class="factcheck-option-letter">B</span>
+        <span class="factcheck-option-letter">A</span>
         <span>Because the war was about trade, sovereignty, and national identity — the map reveals causes and consequences the Herald ignored</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
+        <span class="factcheck-option-letter">B</span>
+        <span>Because the War of 1812 never involved any battles at all, so there was nothing for a mapmaker to put on any map in the first place</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because the war was fought entirely at sea</span>
+        <span>Because the war was fought entirely at sea, so a map of the land could not show any part of it</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q3"></div>
@@ -3213,7 +3029,6 @@ html, body {
     <div class="factcheck-score-meta" id="factcheckScoreMeta"></div>
   </div>
 
-  <!-- ✏️ CONDITIONAL VIDEOS -->
   <div id="quizPerfectVideo" style="display:none;">
     <div class="video-placeholder">
       <span class="video-placeholder-icon">🎉</span>
@@ -3235,21 +3050,8 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 4 — 📰 GO TO PRESS
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ ASSIGNMENT ARTIFACT — choose ONE based on the planning table's routine:
-       • Enter the Scene    → Front Page Brief        (mini-masthead + headline + brief body)
-       • Source Study       → Gazette Correction      (mini-masthead + "CORRECTION NOTICE" + struck-through Herald wording + corrected text)
-       • Map Quest          → Gazette Map Note        (mini-masthead + "MAP NOTE" + map evidence callouts)
-       • Socratic Seminar   → Editorial Board Rec.    (mini-masthead + "lines.push('--- GAZETTE MAP NOTE ---')" + perspectives + final rec)
-     The template below shows the Front Page Brief variant. Adapt the label and body
-     guidance per the routine. The structural shell (mini-masthead, headline input,
-     editable byline, body area, Archive Line, gathered answers, checklist, certificate)
-     is identical across all four. -->
 <div class="tab-panel" id="panel-press">
 
-  <!-- ✏️ ASSIGNMENT EXPLAINER VIDEO -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-12-02-assignment-explainer -->
@@ -3269,8 +3071,6 @@ html, body {
       <div class="gazette-masthead-mini">
         <div class="gazette-masthead-mini-flags">
           <span>Vol. 1 · Issue 62</span>
-          <!-- ✏️ Label varies by assignment type:
-               "Front Page Brief" / "Gazette Correction" / "Map Note" / "Editorial Board" -->
           <span>Gazette Map Note</span>
         </div>
         <div class="gazette-masthead-mini-title">The Republic Gazette</div>
@@ -3278,17 +3078,13 @@ html, body {
       </div>
 
       <div class="gazette-article-area">
-        <!-- ✏️ Article label — match the artifact type -->
         <div class="gazette-article-label">★ Gazette Map Note — Junior Editor's Submission ★</div>
 
         <input class="gazette-headline-input" id="brief-headline" data-label="Headline" placeholder="Write your headline here..." />
         <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="✏️ Type your name" /></div>
 
         <div class="gazette-body-guidance">
-          <!-- ✏️ Guidance content varies by assignment type. Use the planning table's
-               "Gazette Assignment Prompt" column for the exact wording.
-               General pattern: 3-part structure with numbered items. -->
-          <strong>What goes in a Gazette Map Note:</strong>
+          <strong>What goes in a Gazette Map Note</strong> (a short note that explains what a map shows, with evidence):
           <span>Write a map note (3-5 sentences) explaining what the map reveals. Name at least one cause, one key event, and one consequence.</span>
         </div>
 
@@ -3305,9 +3101,6 @@ The map shows... The causes included... One key event was... The consequences we
     <div class="archive-line-label">★ For the Archive ★</div>
     <div class="archive-line-title">Today's Archive Line</div>
     <div class="archive-line-desc">
-      <!-- ✏️ Use planning table's Archive Line Prompt column. Pattern is consistent:
-           "Some sentences are too important to lose. In one careful sentence,
-           write what future citizens should remember about [today's topic]." -->
       Some sentences are too important to lose. In one careful sentence, write what <strong>future citizens</strong> should remember about the War of 1812 and what map evidence reveals about its causes and consequences.
     </div>
     <textarea class="archive-line-input" id="archive-line" data-label="Archive Line" placeholder="Future citizens should remember..."></textarea>
@@ -3336,8 +3129,6 @@ The map shows... The causes included... One key event was... The consequences we
   <!-- TURN-IN CHECKLIST — above Next Issue. Certificate unlocks when ALL checked. -->
   <div class="checklist-card">
     <h3>✓ Before You Submit</h3>
-    <!-- ✏️ 5-6 checklist items. Adjust to match the lesson's actual deliverables.
-         Recommended pattern: Notebook → Fact-Check → Headline+Brief → Byline → Archive Line → Copy/Download -->
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Answered all 3 questions in the Editor's Notebook</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Completed the Fact-Check questions</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Wrote a headline and gazette map note</span></div>
@@ -3352,32 +3143,21 @@ The map shows... The causes included... One key event was... The consequences we
   <!-- CERTIFICATE — locked by default. Reveals + fires confetti when checklist complete. -->
   <div class="cert-card locked" id="certCard">
     <div class="cert-label">★ The Republic Gazette Certifies ★</div>
-    <!-- ✏️ Certificate headline can vary per lesson:
-         General: "Issue 62 Published"
-         Synthesis lessons: "Special Edition Published"
-         Unit closers: "Volume ✏️ Issue ✏️ — Closed and Archived" -->
     <div class="cert-headline">Issue 62 Published</div>
     <div class="cert-message">
-      <!-- ✏️ 2-sentence celebration. Reference the day's accomplishment and tie back to virtue/the Herald. -->
       <strong>Well done, Junior Editor.</strong> You read the map with courage and reported the full story — causes, events, and consequences.
     </div>
   </div>
 
   <!-- NEXT ISSUE TEASER — points at the next lesson with a hook -->
   <div class="next-issue-teaser">
-    <!-- ✏️ Label includes the next lesson code. -->
     <div class="next-issue-label">★ In the Next Issue (5.12.03) ★</div>
-    <!-- ✏️ Title is the next lesson's exact title from the planning table. -->
     <div class="next-issue-title">Transportation, Communication, and Inventions</div>
     <div class="next-issue-tease">
-      <!-- ✏️ Pull from planning table's Next-Issue Cliffhanger column.
-           Pattern: name the desk where the dispatch will arrive, mention the Herald has
-           already rushed to print a related claim. -->
-      A new dispatch arrives at the <em>Front Page Desk</em> — and <strong>The Hasty Herald has already rushed to print</strong>. Next issue, the Herald claims new inventions helped everyone the same way. You'll investigate how innovation changed the nation — and who benefited. Editors, sharpen your pencils.
+      <strong>The Hasty Herald has already rushed to print</strong>, claiming new inventions helped everyone the same way.
     </div>
   </div>
 
-  <!-- ✏️ CLOSING VIDEO -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-12-02-closing -->
@@ -3640,7 +3420,7 @@ function checklistCheck() {
     if (cert.classList.contains('locked')) {
       cert.classList.remove('locked');
       cert.classList.add('unlocked');
-      hint.innerHTML = '<strong>🎉 Issue 62 certified!</strong> Your Front Page Brief is filed. The Gazette grows by one issue.';
+      hint.innerHTML = '<strong>🎉 Issue 62 certified!</strong> Your Gazette Map Note is filed. The Gazette grows by one issue.';
       hint.style.borderLeftColor = 'var(--editor-stamp)';
       hint.style.background = 'rgba(92, 122, 74, 0.12)';
       if (!confettiFired) {
@@ -3651,7 +3431,7 @@ function checklistCheck() {
   } else {
     cert.classList.add('locked');
     cert.classList.remove('unlocked');
-    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 1 and certify the edition. (' + checked + ' of ' + rows.length + ')';
+    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 62 and certify the edition. (' + checked + ' of ' + rows.length + ')';
     hint.style.borderLeftColor = 'var(--gazette-gold)';
     hint.style.background = 'var(--paper-cream)';
     confettiFired = false; // allow re-fire if user unchecks and re-completes
@@ -4008,5 +3788,7 @@ window.addEventListener('load',function(){run();setTimeout(run,800);setTimeout(r
 })();
 </script>
 <!-- /OAO-STD-TIPS -->
+<script type="application/json" id="rg-data">{"lesson":"5.12.02","title":"War of 1812","issue":62,"quiet":false,"minWords":25,"keepCase":false,"pWho":"voice","place":"the Map Room at The Republic Gazette","drawerSub":"<b>Evidence<\/b> is a detail that helps answer today’s question: <i>was the War of 1812 just battles on a map, or can the map reveal causes, consequences and choices?<\/i>","connector":"Last issue showed that the Louisiana Purchase was more than a bargain. Now the young nation goes to war again.","storySoFar":"You’re a Junior Editor at The Republic Gazette, a newspaper that checks before it prints. Our rival, The Hasty Herald, prints fast and checks little. Every issue you publish gets filed in the Morgue.","recordFoot":"(The Herald’s clipping was written for this lesson. The map is a real source: U.S. National Park Service, “War of 1812 Map,” Perry’s Victory and International Peace Memorial (NPGallery). Public domain.)","lens":"Courage means reading the map honestly, even when the patterns are complicated. The Herald sees dots and lines; a courageous editor sees causes, choices and consequences.","stages":[{"tab":"dispatch","t":"When was this map made?","k":"The Dispatch","why":"Guess first, then find out at the Desk."},{"tab":"desk","t":"Causes, the map, consequences","k":"The Map Room","why":"Build two chains, then read the map like an editor."},{"tab":"factcheck","t":"Check the claims","k":"The Fact-Check","why":"Test one claim at a time with evidence."},{"tab":"press","t":"File your Gazette Map Note","k":"Go to Press","why":"Explain what the map shows, and what it can’t."}],"steps":[{"t":"Plan your map note"},{"t":"Write your map note"},{"t":"Write your Archive Line"},{"t":"Check, then print"}],"scene1":{"type":"dateit","title":"When was this map made?","img":"source-5-12-02-war-of-1812-map","alt":"A map of the War of 1812 from the National Park Service. It shows the United States and British North America, from Louisiana and Florida up to the Great Lakes and Nova Scotia. Yellow stars mark battles, such as Lake Erie (Perry's Victory), the Thames, Baltimore and Washington, Horseshoe Bend and New Orleans. Dots mark forts, American Indian villages and towns. A red line along the Atlantic coast marks the British blockade of United States ports.","cap":"A map of the War of 1812.","q":"The map shows a war fought from 1812 to 1815. Drag the slider to the year you think the map was MADE.","min":1800,"max":2030,"step":5,"later":{"q":"Who made this map?","opts":["Someone during the war, as it happened","Mapmakers later, working from records"]},"clues":["Distances in both miles and kilometers","A key explains every symbol","It shows the whole war at once, start to finish","Smooth, even lettering and colors"],"sealed":"We’ll open this on the Desk tab, when you read the map closely.","sealedT":"you think this map was made about","answer":"2011","shows":"1812 to 1815","job":{"do":"1. Look at the map. 2. Drag the slider to your year. 3. Answer who made it, pick clues, then lock it.","why":"Guessing first helps you notice the difference between when a war happened and when a map of it was made.","use":"You’ll open your sealed guess at the Desk and explain it better than any guess could.","words":[["map key","the box that explains a map’s symbols"],["symbol","a small mark that stands for something"]]}},"broadsheet":{"tab":"desk","kicker":"War of 1812 · Map Room","head":"More Than Dots and Lines","deck":"Build two chains, why it started and what it led to, then read the map like an editor.","dateline":"Vol. I · No. 62 · Price: One Penny","ears":["Issue 62 · The Map Room","⚓ 1812 to 1815"],"fold":"Below the fold","place":"THE MAP ROOM","lede":"One war, one big map, two chains.","evIntro":"Evidence is a detail that helps answer today’s question: was the War of 1812 just battles on a map, or can the map reveal more? Tap 🧰 Tools, then 🖍 Highlight, drag across a chain link or a map note, then ＋ Save as evidence. Save 2.","steps":[{"key":"sun","t":"Build the two chains"},{"key":"picture","t":"Read the map"},{"key":"word","t":"Crack the word"},{"key":"notebook","t":"Write in your notebook"}]},"explore":{"reading":{"type":"chains","title":"Why it started, and what it led to","note":"Each link is one real thing that happened. Read it, then put it in its chain.","chains":[{"k":"why","t":"Why it started","d":"The causes","icon":"⚓"},{"k":"led","t":"What it led to","d":"The consequences (what happened because of the war)","icon":"🧭"}],"times":["What happened","What it meant"],"myths":[{"after":3,"calm":true,"claim":"Only the United States and Britain fought in this war.","fact":"Native nations fought too, on both sides. Tecumseh’s confederacy allied with Britain, and Native nations lost the most when the war ended."},{"after":5,"claim":"The Battle of New Orleans ended the war.","fact":"The treaty was signed on 24 December 1814; news crossed the ocean by ship, so the battle came on 8 January 1815. The war ended when the Senate approved the treaty on 16 February 1815."}],"sortQ":"Which chain does this link belong in? Tap the link, then tap its chain above.","deskEmpty":"Tap the button to read the first link.","close":"Two chains: a war over sailors, trade and land that led to pride, factories, and Native nations’ loss.","srcLabel":"Fact from the lesson","cols":[{"id":"imp","chain":"why","order":1,"short":"Impressment","who":"Sailors at sea","icon":"⚓","lines":["British warships stopped American ships and took sailors off them to serve in the British navy. This was called impressment (forcing sailors to serve in another country’s navy).","Americans saw it as an attack on their sovereignty (a nation’s right to make its own choices)."],"say":"Why it started.","hint":"Did this happen before the war, or because of it?"},{"id":"pride","chain":"led","order":1,"short":"National pride","who":"Americans after 1815","icon":"🎆","lines":["The United States survived a second war with Britain, and Americans cheered victories like Lake Erie and New Orleans.","Americans felt more united and proud. Many began to think of themselves first as Americans."],"say":"What it led to.","hint":"Is this something that came before the war, or after it?"},{"id":"trade","chain":"why","order":2,"short":"Trade cut off","who":"Farmers and merchants","icon":"🚢","lines":["Britain and France were at war with each other. Each tried to stop American ships from trading with the other side.","American farmers and merchants lost money, and anger at Britain grew."],"say":"Why it started.","hint":"Did this happen before the war, or because of it?"},{"id":"tecumseh","chain":"why","order":3,"short":"Tecumseh’s confederacy","who":"Tecumseh, a Shawnee leader","icon":"🪶","calm":true,"lines":["Tecumseh united many Native nations in a confederacy (a group of nations joined together) to stop U.S. settlers taking their land. Britain supported them.","Americans who wanted that land blamed Britain, and some called for war."],"say":"Why it started: land in the West.","hint":"Did this happen before the war, or because of it?"},{"id":"factories","chain":"led","order":2,"short":"American factories","who":"Workers and mills","icon":"🏭","lines":["The war and the British blockade (ships blocking a coast so trade can’t get in or out) cut off British goods.","Americans built more factories and made more of their own goods."],"say":"What it led to.","hint":"Is this something that came before the war, or after it?"},{"id":"land","chain":"led","order":3,"short":"Native nations’ loss","who":"The Shawnee, the Creek and other nations","icon":"🌾","calm":true,"lines":["Tecumseh was killed at the Battle of the Thames in 1813. After Horseshoe Bend (1814), the Treaty of Fort Jackson forced the Creek to give up more than 20 million acres.","Native nations lost their British ally and much of their land."],"say":"What it led to: a heavy price.","hint":"Is this something that came before the war, or after it?"}],"job":{"do":"1. Read a link. 2. Decide: why it started, or what it led to? 3. Tap its chain. 4. Place all six.","why":"Sorting each link shows that the war had causes and consequences, not just battles.","use":"Your chains are evidence for your Gazette Map Note.","words":[["impressment","forcing sailors to serve in another country’s navy"],["sovereignty","a nation’s right to make its own choices"],["confederacy","a group of nations joined together"],["blockade","ships blocking a coast so trade can’t get in or out"],["consequence","what happens because of something"]]}},"pins":{"title":"Pin four places on the map","who":"The National Park Service","when":"first posted 2011","from":"Real source: U.S. National Park Service, “War of 1812 Map,” Perry’s Victory and International Peace Memorial (NPGallery). Public domain.","img":"source-5-12-02-war-of-1812-map","alt":"A map of the War of 1812 from the National Park Service. It shows the United States and British North America, from Louisiana and Florida up to the Great Lakes and Nova Scotia. Yellow stars mark battles, such as Lake Erie (Perry's Victory), the Thames, Baltimore and Washington, Horseshoe Bend and New Orleans. Dots mark forts, American Indian villages and towns. A red line along the Atlantic coast marks the British blockade of United States ports.","aspect":1.028,"cap":"“War of 1812 Map.” U.S. National Park Service, Perry’s Victory and International Peace Memorial. Public domain.","regions":[{"k":"erie","t":"Lake Erie, 1813","icon":"⛵","box":[44,37,51,44],"zone":"The Great Lakes, middle","hint":"Find Lake Erie, then the big star in the red box.","say":"✓ Lake Erie: Perry’s fleet won control of the lake."},{"k":"washington","t":"Washington, 1814","icon":"🏛️","box":[60,46,67,52],"zone":"The Chesapeake Bay, right","hint":"Look near the Chesapeake Bay, below Baltimore.","say":"✓ Washington: the British burned the capital."},{"k":"horseshoe","t":"Horseshoe Bend, 1814","icon":"🌾","box":[38,69,45,75],"zone":"The South, middle","hint":"Look in the Mississippi Territory, by the Tallapoosa River.","say":"✓ Horseshoe Bend: Jackson’s army defeated the Creek."},{"k":"orleans","t":"New Orleans, 1815","icon":"🎺","box":[26,81,32,87],"zone":"The Gulf coast, bottom left","hint":"Look near the bottom, where the Mississippi meets the Gulf.","say":"✓ New Orleans: the battle after the treaty was signed."}],"close":"Four pins, from the Great Lakes to the Gulf. Now mark the map up like an editor.","job":{"do":"1. Tap a place name. 2. Tap it on the map. 3. Pin all four.","why":"Pinning places shows how spread out the war was.","use":"Keep the pattern in mind for the red pencil next."}},"evidence":{"type":"redpen","title":"Mark up the map like an editor","img":"source-5-12-02-war-of-1812-map","alt":"A map of the War of 1812 from the National Park Service. It shows the United States and British North America, from Louisiana and Florida up to the Great Lakes and Nova Scotia. Yellow stars mark battles, such as Lake Erie (Perry's Victory), the Thames, Baltimore and Washington, Horseshoe Bend and New Orleans. Dots mark forts, American Indian villages and towns. A red line along the Atlantic coast marks the British blockade of United States ports.","from":"Historical source: U.S. National Park Service, “War of 1812 Map,” Perry’s Victory and International Peace Memorial (NPGallery). Public domain.","srcWho":"The National Park Service map","srcName":"the Park Service map","srcCant":"This map","showsWord":"The map shows ","lookQ":"Before the editor’s marks appear, look closely. Write one thing you notice on this map.","need":4,"spots":[{"x":41,"y":47,"label":"The Old Northwest","t":"Tecumseh’s alliance of Native nations fought here for their homelands. Tecumseh died at the Thames in 1813.","rx":6,"ry":5},{"x":48,"y":40,"label":"Perry’s Victory on Lake Erie","t":"Perry’s fleet won here on 10 September 1813. This map was made for his memorial.","rx":4,"ry":4},{"x":77,"y":46,"label":"A red line at sea","t":"The British blockade: warships blocked American ports, so trade could not get in or out.","rx":4,"ry":6},{"x":65,"y":48,"label":"Stars by the Chesapeake","t":"The British burned Washington in August 1814, then attacked Baltimore and Fort McHenry in September.","rx":5,"ry":5},{"x":41,"y":72,"label":"Stars in Creek country","t":"Jackson’s army defeated the Creek here in 1814. Green dots mark Native villages.","rx":6,"ry":5}],"date":{"x":2,"y":77,"w":17,"h":11,"year":"2011","shows":"1812–1815","yearT":"first posted 2011","showsT":"1812–1815 (the war)","madeBy":"made by the National Park Service for a modern park","showsWhy":"the War of 1812","gapT":"about 200 years later","tapT":"Now tap the map key, bottom left, to find out who made this map.","text":"The war was fought from 1812 to 1815. The National Park Service made this map for a park about 200 years later (first posted in 2011), working from records.","cmp":"Now explain the gap better than any guess could.","q":"In your own words: how far apart are the war and the map, and why does that matter?","check":["Name both times (1812 to 1815, and our own time)?","Say the mapmakers were not at the war?","Say why that matters for using the map?"],"model":"The war was 1812 to 1815, but the Park Service made this map about 200 years later from records. It is good for showing where things happened, but it can’t show why people fought, so I’d check a letter or newspaper from the war too.","card":"Made in our own time (2011); shows the war of 1812–1815."},"missing":{"q":"What can this map tell us, and what can’t it?","todo":"Choose a card, then choose where it belongs.","cats":[{"k":"in","t":"Shown on this map"},{"k":"out","t":"Not shown on this map"},{"k":"cant","t":"Can’t tell from this map alone"}],"cards":[{"t":"Where the battles and campaigns happened","k":"in","say":"Yes.","hint":"Look at the names and the lines."},{"t":"Where forts and towns stood","k":"in","say":"Yes, the dots in the key.","hint":"Look at the map key, bottom left."},{"t":"Why British ships took American sailors","k":"out","say":"Right. Where, not why.","hint":"Is there any writing about reasons on the map?"},{"t":"How much land the Creek Nation lost after the war","k":"out","say":"Right. That came in a treaty.","hint":"Does the map show any land being handed over?","calm":true},{"t":"How the people living near each battle felt","k":"cant","say":"Right.","hint":"Can a line on a map tell you how someone felt?"},{"t":"Who really won the war","k":"cant","say":"Right. You’d need the treaty too.","hint":"Does a battle mark tell you how the whole war ended?"}]},"followup":{"q":"Which other source would best help you learn why the war started?","opts":[{"t":"A letter or newspaper written in 1812","ok":true,"say":"Yes. A source from the time can tell you what people said and why."},{"t":"Another battle map, also made today","ok":false,"say":"Another modern map has the same limit: it shows where, not why."},{"t":"A modern movie about the War of 1812","ok":false,"say":"A movie is made today too, long after the war."}],"limQ":"Write in your own words: what can’t this map prove, even though it looks so exact?","limPh":"This map can’t show…"},"close":"You read the map like an editor: what it shows, when it was made, and what it can’t prove on its own.","job":{"do":"1. Write one thing you notice. 2. Show the marks and open 4. 3. Open the date. 4. Sort the cards, then write the limitation.","why":"A good editor trusts a source only for what it can really show.","use":"Your “Can’t tell” notes keep your map note honest."}}},"almanac":{"mini":{"img":false,"k":"lesson","title":"Did you know?","who":"Fort McHenry, 1814","from":"Fact from the lesson","t":"Fort McHenry is on this map, near Baltimore. British ships bombarded it for 25 hours on 13–14 September 1814. Next morning a huge American flag flew over it, and Francis Scott Key wrote a poem. In 1931 it became the national anthem, “The Star-Spangled Banner.”","q":"Why would a poem about one fort become the whole country’s song?","cap":"Fact from the lesson: Fort McHenry, Baltimore, September 1814."}},"vocab":{"type":"worddesk","title":"The Word Desk: press","root":"press","meaning":"push or force","words":[{"parts":["im","press"],"root":1,"m":"to force someone into service (or to press a mark into something)"},{"parts":["im","press","ment"],"root":1,"m":"forcing sailors to serve in another country’s navy"},{"parts":["press","ure"],"root":0,"m":"a pushing force, or a strong push to do something"}],"factQ":"Discovery:","fact":"press means push or force. Impressment pressed sailors into a navy they never chose.","claim":{"prompt":"Use the word impressment in a sentence about the War of 1812.","starter":"Impressment…","must":"impress","word":"impressment","min":8},"job":{"do":"1. Tap the root press in each word. 2. Read what each word means. 3. Use impressment in one sentence.","why":"Spotting press shows why impressment made Americans so angry.","use":"You can use the word in your map note."}},"claimIntro":{"title":"Two harder claims","todo":"The Herald printed its claim, and a reader wrote in. For each one: make your call (Supported, Misleading, or Not enough evidence), pick the detail that helps you decide, then explain the connection in your own words."},"claimChecks":[{"id":"map","claim":"The Hasty Herald says: “Just Battles on a Map! The War of 1812 was only about battles on a map — nothing more.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"There were battles, but the chains show causes and consequences too."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. There were many battles, but “nothing more” leaves out why it started and what it led to."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: the two chains and the map."}],"details":[{"from":"The Herald:","t":"“Just Battles on a Map!”","ok":false,"say":"That is the claim you are checking, not evidence for it."},{"from":"The Desk:","t":"British warships took sailors off American ships.","ok":true,"say":"Yes — a cause the map can’t show."},{"from":"The Desk:","t":"Americans built more factories and made their own goods.","ok":true,"say":"Yes — a consequence the map can’t show."}],"whyQ":"How does it show that?"},{"id":"date","claim":"A reader writes in: “This map was drawn by soldiers during the war, so it proves exactly what happened.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"Open the map key again. Who made it, and when?"},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. It is a real map of the war, but the Park Service made it about 200 years later, so it can’t prove everything."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"The date on the map is the evidence."}],"details":[{"from":"The map:","t":"Made by the Park Service about 200 years after the war.","ok":true,"say":"Yes — the mapmakers were not at the war."},{"from":"The Herald:","t":"“Just Battles on a Map!”","ok":false,"say":"That is the Herald’s claim, and it’s about something else."},{"from":"The map:","t":"It shows where battles happened, not why.","ok":true,"say":"Yes — that is its limit."}],"whyQ":"How does it show that?"}],"quizMiss":[{"A":"The U.S. didn’t try to buy Canada. Impressment, trade and land in the West were causes.","B":"France didn’t declare war on the U.S. Britain and France were fighting each other."},{"A":"Jackson’s army stopped the British at New Orleans.","C":"The French were not part of this battle."},{"B":"There were many battles. The Herald’s mistake is stopping there.","C":"There were land battles too, all over the map."}],"planner":{"type":"layout","title":"Plan your Gazette Map Note","why":{"icon":"🗺️","q":"Why plan first?","t":"Before writing a map note, an editor decides what the map shows and which evidence explains it."},"todo":"1. Pick your angle. 2. Pick two chain links. 3. Pick what you will show.","head":{"label":"Your angle: what will your map note say?","own":"Or write your own:","choices":[{"t":"The map shows where; the causes show why","ok":true,"tip":"Impressment and pride carry this.","fit":["imp","pride"],"fitTip":"Good fits: Impressment and National pride.","ideas":["Where, and Why","More Than a Map"]},{"t":"A war that changed how Americans saw themselves","ok":true,"tip":"Pride and factories carry this.","fit":["pride","factories"],"fitTip":"Good fits: National pride and American factories.","ideas":["A Prouder Nation","Made in America"]},{"t":"Native nations paid the biggest price","ok":true,"tip":"Tecumseh and the Creek carry this.","fit":["tecumseh","land"],"fitTip":"Good fits: Tecumseh’s confederacy and Native nations’ loss.","ideas":["Off the Map","Who Paid the Price"]},{"t":"Just battles on a map","ok":false,"hint":"That is the Herald’s headline. Your chains showed causes and consequences the map can’t show."}]},"p1Label":"Link 1","p2Label":"Link 2","cmpHd":"Compare the two links. These are your notes from the Desk tab.","cmpQ":"How does each link help explain the map?","whyLabel":"What will your map note show?","factors":["A cause the map can’t show","A place on the map","A consequence of the war"],"close":"Good plan. Now write it in your own words in the newsroom below.","job":{"do":"1. Pick an angle. 2. Pick two links. 3. Pick what you will show.","why":"A map note needs a point, not just a list of places.","use":"Your plan fills the headline and the first part below."}},"newsroom":{"title":"Your Gazette Map Note","todo":"A Gazette Map Note is a short note that explains what a map shows, with evidence. Write each part in your own words. Attach evidence.","trayFoot":"A chain link or one of your notes on the map is evidence you can use.","trayEmpty":"Nothing saved yet. On the Desk tab: 🧰 Tools, 🖍 Highlight, then <b>＋ Save as evidence<\/b>.","evMin":2,"whyMin":6,"corMin":15,"corAsk":"The Herald printed “Just Battles on a Map!” Write one or two sentences saying what is true instead.","ideas":["Where, and Why","More Than a Map"],"paras":[{"k":"cmp","t":"What the map shows","short":"Your map note (at least 25 words)","kick":"The map note","ask":"Explain what the War of 1812 map shows, and name one cause and one consequence it can’t show by itself. Use at least two details.","ph":"The map shows…","rows":5,"min":25,"ev":true,"notes":["journal1","journal2","cardnotes"],"starters":["The map shows where","But the map can’t show"]},{"k":"exp","t":"Who it changed","short":"Who it changed (at least 15 words)","kick":"The people","ask":"Say who gained and who lost after the war, and why that matters.","ph":"After the war…","rows":4,"min":15,"ev":true,"notes":["journal2","journal3","claims","cardnotes"],"starters":["After the war, Americans","Native nations"]}],"job":{"do":"1. Write each part. 2. Tap ＋ Add evidence and say what it proves.","why":"A map note explains a map instead of just listing places.","use":"Your map note prints on the front page when you go to press."}},"evHints":{"nudges":[{"after":240,"below":1,"t":"{name,}your drawer is empty. Try a line on a chain link.","choice":"evnudge1"},{"after":540,"below":2,"t":"{name,}one more? Try one of the editor’s notes on the map.","choice":"evnudge2"}],"check":{"rx":"\\b(impress\\w*|sailor\\w*|navy|ship\\w*|trade|france|french|britain|british|tecumseh|shawnee|creek|native|nations?|confedera\\w*|land|acres?|horseshoe|thames|lake erie|perry|washington|baltimore|mchenry|new orleans|jackson|treaty|ghent|senate|pride|factor\\w*|blockade|sovereign\\w*|map\\w*|1812|1813|1814|1815|2011|park|star|red|battle\\w*)\\b","off":"Does this help answer today’s question? Try a chain link or a map note.","herald":"That’s the Herald’s own claim. Save a fact that answers it instead.","direction":"That’s a direction, not evidence. Highlight a chain link."},"find":{"cmp":{"t":"Try a chain link, or one of the editor’s notes on the map.","go":[{"l":"The chains","tab":"desk","sel":"#rg-bs-sun"},{"l":"The map","tab":"desk","sel":"#rg-bs-picture"}]},"exp":{"t":"Try the links about pride, factories, or Native nations’ loss.","go":[{"l":"The chains","tab":"desk","sel":"#rg-bs-sun"}]}}},"readyGroups":[{"t":"Finish the Desk and Fact-Check","k":["notebook","fact"]},{"t":"Write your Gazette Map Note","k":["head","by","cmp","exp","cor","rev","arch"]},{"t":"Add evidence (at least 2, each with your reason)","k":["ev"]},{"t":"Check your own work","k":["self"]}],"selfIntro":"Before you print, check your own work.","selfCheck":["I said what the map shows and what it can’t.","I named a cause and a consequence.","I named who gained and who lost.","I wrote an honest Archive Line sentence."],"hlCoach":{"title":"Highlight like an editor","tips":[["🟩","Save evidence first.","Drag across a line on a chain link, then tap ＋ Save as evidence. It turns green and goes in your drawer."],["🔑","Key words carry the idea.","Mark the cause or the result: impressment, trade, land, pride, factories."],["✂️","Skip the glue words.","Leave the, a, and, of plain — they don’t carry the idea."]],"practice":"Try it on the impressment link."},"camera":{"missions":["Snap any map near you and ask: when was it made, and what can’t it show?"],"how":"Tap 🧰 Tools at the bottom right, then 📷 Snap, then drag a box around anything. You can put your photo in your evidence drawer.","onPage":false},"flags":{"journal-q1":[{"t":"Names two causes","rx":"impress|sailor|trade|tecumseh|land|native|britain","n":2},{"t":"Uses the map","rx":"map|lake|great lakes|line|star|key|red|blockade","n":1}],"journal-q2":[{"t":"Names an event","rx":"erie|perry|washington|burn|new orleans|horseshoe|mchenry|baltimore|thames","n":1},{"t":"Says why the place matters","rx":"because|control|capital|river|gulf|lake|port|city","n":1}],"journal-q3":[{"t":"Names what the map leaves out","rx":"cause|why|reason|impress|trade|land|native|pride|consequence","n":1},{"t":"Uses evidence","rx":"because|chain|1812|1814|1815|treaty|map|park","n":1}]},"hints":{"journal-q1":["Look at the 'Why it started' chain.","Which two causes can you find a place for on the map?","Try: “Two causes were ___ and ___. On the map, ___.”"],"journal-q2":["Look at your four pins.","Why would that place matter in a war?","Try: “At ___, ___ happened. The place matters because ___.”"],"journal-q3":["Look at the 'Not shown' cards.","What does the map leave out?","Try: “The Herald is wrong because ___.”"]},"texts":{"hello":"Good morning, Junior Editor. It’s Ms. Avery.","toast":"A map just came in from the Herald’s files. Tap my picture at the top.","opening":[{"t":"Welcome to the Map Room. The Herald says the War of 1812 was just battles on a map."},{"t":"A real map is on tab 1. Before we trust it, guess when it was made.","choice":"start"}],"choices":{"start":{"scene":"open","list":[{"t":"Why does it matter when?","reply":"A map made long after a war can show where things happened. It can’t always show why."},{"t":"I’m ready.","end":true,"reply":"Good. Slide to your year, answer who made it, then lock it."}]},"evnudge1":{"scene":"desk","list":[{"t":"Show me where.","reply":"Highlight a line on a chain link.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’ve got it.","end":true,"reply":"Good."}]},"evnudge2":{"scene":"desk","list":[{"t":"Show me another.","reply":"Try one of the editor’s notes on the map.","go":{"tab":"desk","sel":"#rg-bs-picture"}},{"t":"I’m okay.","end":true,"reply":"All right."}]}},"beats":{"dateLocked":[{"t":"Sealed. Now go to the Desk tab (tab 2).","scene":"dispatch"}],"sunDone":[{"t":"Both chains built. Next, read the map.","scene":"desk"}],"quizDone":[{"t":"Claims checked. Now the Go to Press tab (tab 4). Plan your map note first, then write.","scene":"factcheck"}]}},"voice":[{"at":"desk","slot":"v1","label":"Two chains, one map","script":"Two chains first: why the war started, and what it led to. Then the map. A map tells you where. Your chains tell you why. Put them together and you have the whole story."},{"at":"press","slot":"v2","label":"Where, and why","script":"The Herald saw dots and lines. You saw sailors, trade, land and pride. Tell your readers what the map shows, and what it can't show by itself."}],"cues":{"v1":[{"at":"^chains","sel":"#panel-desk .rg-chains","fx":"glow","scroll":true}],"v2":[{"at":"^lines","sel":"#panel-press .rg-nd-sec","fx":"glow","scroll":true}]},"cueWords":{},"audioBudget":{"hold":"Q4 audio hold: scripts only, nothing recorded, 0 credits used","perLesson":1050,"target":800,"rows":[{"clip":"v1-memo-desk","allot":275,"chars":169},{"clip":"v2-memo-press","allot":275,"chars":142},{"clip":"text-open-1","allot":125,"chars":83},{"clip":"text-open-2","allot":125,"chars":67}],"used":0,"ledgerTotal":39112}}</script>
+<script src="assets/sparkle/rg-sparkle.js"></script>
 </body>
 </html>
