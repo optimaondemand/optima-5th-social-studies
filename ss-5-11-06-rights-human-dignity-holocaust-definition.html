@@ -2258,6 +2258,7 @@ html, body {
 </style>
 <!-- OAO-VIDEO-HIDE v1: empty video slots stay hidden; the manifest loader reveals a slot only when a ready video is placed in it -->
 <style>.video-ratio:not(.has-video){display:none !important;}</style>
+<link rel="stylesheet" href="assets/sparkle/rg-sparkle.css">
 </head>
 <body>
 
@@ -2489,11 +2490,6 @@ html, body {
   <span class="progress-pct" id="progressPct">0%</span>
 </div>
 
-<!-- ═══ HERO — NEWSPAPER MASTHEAD WITH STANDARD ILLUSTRATION ═══
-     ✏️ MASTHEAD: keep "The Republic Gazette" title and Honest Reporting tagline static.
-     ✏️ FLAGS: update Vol. (academic year), Issue # (count up across the year), and date.
-     HERO SVG: the "historian's desk" scene below is STANDARD across all G5 lessons.
-     Do NOT rebuild it. Only change the hero-headline-strip text (lesson title). -->
 <div class="hero-newspaper">
   <div class="masthead-overlay">
     <div class="masthead-flags">
@@ -2505,167 +2501,48 @@ html, body {
   </div>
 
   <div class="hero-illustration-wrap">
-    <!-- STANDARD G5 HERO — Historian's Desk scene. Same on every G5 lesson.
-         Do NOT rebuild per lesson. The desk (letter, textbook, framed photo,
-         magnifying glass, gazette pages, quill + inkwell) represents the
-         Republic Gazette editorial workspace year-round. -->
-    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <linearGradient id="deskGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#A67B45"/>
-        </linearGradient>
-        <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FFE5A0" stop-opacity="0.7"/>
-          <stop offset="1" stop-color="#FFE5A0" stop-opacity="0"/>
-        </radialGradient>
-        <linearGradient id="paperGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#FAF0E0"/>
-          <stop offset="1" stop-color="#F0E0C0"/>
-        </linearGradient>
-        <linearGradient id="lensGrad" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stop-color="#B8E5FF" stop-opacity="0.45"/>
-          <stop offset="1" stop-color="#E5F4FF" stop-opacity="0.25"/>
-        </linearGradient>
-        <linearGradient id="bookGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#7B3A2A"/>
-          <stop offset="1" stop-color="#5C2818"/>
-        </linearGradient>
-        <linearGradient id="photoFrameGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#8B5A2E"/>
-        </linearGradient>
-        <pattern id="newsprint" patternUnits="userSpaceOnUse" width="60" height="6">
-          <rect width="60" height="1.5" fill="#1A2138" opacity="0.18"/>
-          <rect y="3" width="50" height="1.2" fill="#1A2138" opacity="0.15"/>
-        </pattern>
-      </defs>
-
-      <!-- Desk surface -->
-      <rect x="0" y="160" width="920" height="100" fill="url(#deskGrad)"/>
-      <line x1="0" y1="180" x2="920" y2="180" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-      <line x1="0" y1="210" x2="920" y2="210" stroke="#8B5A2E" stroke-width="0.5" opacity="0.3"/>
-      <line x1="0" y1="240" x2="920" y2="240" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-
-      <!-- Wall behind desk -->
-      <rect x="0" y="0" width="920" height="160" fill="#F4ECD8"/>
-
-      <!-- Lamp glow -->
-      <circle cx="180" cy="40" r="120" fill="url(#lampGlow)"/>
-
-      <!-- Floating Gazette newsprint pages -->
-      <g transform="translate(720, 30)">
-        <g style="animation: heroDrift1 7s ease-in-out infinite;">
-          <rect x="0" y="0" width="80" height="100" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(8)"/>
-          <rect x="6" y="10" width="68" height="3" fill="#1A2138" opacity="0.6" transform="rotate(8)"/>
-          <rect x="6" y="20" width="68" height="80" fill="url(#newsprint)" transform="rotate(8)"/>
-        </g>
-      </g>
-      <g transform="translate(800, 60)">
-        <g style="animation: heroDrift2 9s ease-in-out infinite 0.5s;">
-          <rect x="0" y="0" width="70" height="90" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(-6)"/>
-          <rect x="6" y="10" width="58" height="3" fill="#1A2138" opacity="0.6" transform="rotate(-6)"/>
-          <rect x="6" y="20" width="58" height="70" fill="url(#newsprint)" transform="rotate(-6)"/>
-        </g>
-      </g>
-
-      <!-- Quill + inkwell -->
-      <g transform="translate(50, 150)">
-        <ellipse cx="0" cy="40" rx="22" ry="6" fill="#5C2818" opacity="0.4"/>
-        <path d="M -18 36 L -22 5 L 22 5 L 18 36 Z" fill="#3D1F12"/>
-        <ellipse cx="0" cy="5" rx="22" ry="6" fill="#1A1F2E"/>
-        <ellipse cx="0" cy="5" rx="14" ry="3" fill="#0E1426"/>
-        <line x1="5" y1="0" x2="55" y2="-80" stroke="#8B5A2E" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 50 -75 Q 60 -82 65 -85 Q 70 -80 60 -70 Q 55 -65 48 -68 Z" fill="#FAF3E0" stroke="#D4C9A8" stroke-width="0.8"/>
-        <path d="M 52 -75 Q 58 -78 62 -80" stroke="#D4A574" stroke-width="0.6" fill="none"/>
-      </g>
-
-      <!-- Source 1: Handwritten letter -->
-      <g transform="translate(180, 70) rotate(-4)">
-        <rect x="0" y="0" width="160" height="180" fill="url(#paperGrad)" stroke="#8B7355" stroke-width="1.5"/>
-        <line x1="12" y1="22" x2="148" y2="22" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="34" x2="135" y2="34" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="46" x2="142" y2="46" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="58" x2="120" y2="58" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="70" x2="145" y2="70" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="82" x2="128" y2="82" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="94" x2="140" y2="94" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="106" x2="115" y2="106" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="118" x2="138" y2="118" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="130" x2="100" y2="130" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <path d="M 90 155 Q 100 150 110 155 T 130 158" stroke="#5C3D24" stroke-width="1.4" fill="none"/>
-        <circle cx="135" cy="155" r="14" fill="none" stroke="#8B2D26" stroke-width="1.5" opacity="0.5"/>
-        <circle cx="135" cy="155" r="9" fill="none" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-        <path d="M 128 155 L 142 155 M 135 148 L 135 162" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-      </g>
-
-      <!-- Source 2: History textbook -->
-      <g transform="translate(360, 90) rotate(3)">
-        <rect x="0" y="0" width="140" height="170" fill="url(#bookGrad)" rx="3"/>
-        <rect x="0" y="0" width="6" height="170" fill="#4A1E10"/>
-        <rect x="20" y="20" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="28" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="35" y="50" width="70" height="50" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <circle cx="70" cy="75" r="14" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <path d="M 60 75 L 80 75 M 70 65 L 70 85" stroke="#D4A574" stroke-width="1" opacity="0.7"/>
-        <rect x="20" y="115" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="123" width="80" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="150" width="60" height="2" fill="#D4A574" opacity="0.5"/>
-      </g>
-
-      <!-- Source 3: Photograph in frame -->
-      <g transform="translate(520, 105) rotate(-2)">
-        <rect x="0" y="0" width="130" height="120" fill="url(#photoFrameGrad)"/>
-        <rect x="8" y="8" width="114" height="104" fill="#3D2A1C"/>
-        <rect x="14" y="14" width="102" height="92" fill="#E8C088"/>
-        <rect x="14" y="14" width="102" height="40" fill="#A8C4D4"/>
-        <circle cx="90" cy="30" r="8" fill="#FAE5A0"/>
-        <path d="M 14 54 L 30 38 L 50 50 L 75 32 L 100 48 L 116 42 L 116 54 Z" fill="#7B5C40"/>
-        <rect x="14" y="54" width="102" height="52" fill="#9D7A50"/>
-        <ellipse cx="30" cy="78" rx="10" ry="14" fill="#5C7A4A"/>
-        <ellipse cx="90" cy="82" rx="11" ry="15" fill="#4A6238"/>
-        <path d="M 0 0 L 18 0 L 0 18 Z" fill="#8B5A2E" opacity="0.4"/>
-      </g>
-
-      <!-- Magnifying lens (floating animation) -->
-      <g transform="translate(440, 60)" style="animation: heroLensFloat 4.5s ease-in-out infinite;">
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#8B5A2E" transform="rotate(35 55 60)"/>
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#5C3D24" opacity="0.5" transform="rotate(35 55 60)"/>
-        <circle cx="40" cy="40" r="38" fill="none" stroke="#B8923E" stroke-width="6"/>
-        <circle cx="40" cy="40" r="38" fill="url(#lensGrad)"/>
-        <ellipse cx="30" cy="30" rx="14" ry="8" fill="#FFFFFF" opacity="0.35"/>
-        <path d="M 12 38 Q 18 22 30 18" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.6"/>
-      </g>
-
-      <!-- Ink sparkles (pulsing animation) -->
-      <g transform="translate(55, 105)" style="animation: heroSparkle 2.5s ease-in-out infinite;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-      <g transform="translate(675, 95)" style="animation: heroSparkle 3.2s ease-in-out infinite 1s;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-
-      <style>
-        @keyframes heroLensFloat {
-          0%, 100% { transform: translate(440px, 60px) rotate(0deg); }
-          50% { transform: translate(445px, 55px) rotate(-3deg); }
-        }
-        @keyframes heroDrift1 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(-4px) rotate(2deg); }
-        }
-        @keyframes heroDrift2 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(3px) rotate(-2deg); }
-        }
-        @keyframes heroSparkle {
-          0%, 100% { opacity: 0.4; transform: scale(1); }
-          50% { opacity: 1; transform: scale(1.4); }
-        }
-      </style>
-    </svg>
+<svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="A single remembrance candle burns quietly beside a closed archive book on a dark wooden desk.">
+  <defs>
+    <linearGradient id="rd-wall" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1A2138"/><stop offset="1" stop-color="#2B3452"/></linearGradient>
+    <linearGradient id="rd-desk" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5A4330"/><stop offset="1" stop-color="#3B2B1F"/></linearGradient>
+    <linearGradient id="rd-wax" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#E9E1CC"/><stop offset=".5" stop-color="#FBF7EC"/><stop offset="1" stop-color="#DCD2B8"/></linearGradient>
+    <linearGradient id="rd-cover" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7A2A24"/><stop offset="1" stop-color="#5C1F1A"/></linearGradient>
+    <radialGradient id="rd-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F6D98B" stop-opacity=".55"/><stop offset=".55" stop-color="#E9B44C" stop-opacity=".16"/><stop offset="1" stop-color="#E9B44C" stop-opacity="0"/></radialGradient>
+    <radialGradient id="rd-flame" cx=".5" cy=".7" r=".6"><stop offset="0" stop-color="#FFF8E1"/><stop offset=".45" stop-color="#F6D98B"/><stop offset="1" stop-color="#E9963C"/></radialGradient>
+  </defs>
+  <style>
+    .rd-halo{animation:rdGlow 7s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+    .rd-flame{animation:rdFlame 5s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+    @keyframes rdGlow{0%,100%{opacity:.8}50%{opacity:1}}
+    @keyframes rdFlame{0%,100%{transform:scale(1,1)}50%{transform:scale(.97,1.03)}}
+    @media (prefers-reduced-motion: reduce){.rd-halo,.rd-flame{animation:none}}
+  </style>
+  <rect width="920" height="260" fill="url(#rd-wall)"/>
+  <!-- glow on the wall behind the candle -->
+  <ellipse class="rd-halo" cx="540" cy="104" rx="210" ry="120" fill="url(#rd-glow)"/>
+  <!-- desk -->
+  <rect x="0" y="196" width="920" height="64" fill="url(#rd-desk)"/>
+  <rect x="0" y="194" width="920" height="4" fill="#7A5C40"/>
+  <!-- closed archive book (lying flat), with a gap from the candle -->
+  <g>
+    <rect x="300" y="168" width="176" height="28" rx="3" fill="#EFE6CF"/>
+    <g stroke="#D3C6A4" stroke-width="1"><line x1="304" y1="175" x2="472" y2="175"/><line x1="304" y1="181" x2="472" y2="181"/><line x1="304" y1="187" x2="472" y2="187"/></g>
+    <rect x="292" y="160" width="190" height="12" rx="3" fill="url(#rd-cover)"/>
+    <rect x="292" y="192" width="190" height="8" rx="3" fill="#5C1F1A"/>
+    <rect x="292" y="160" width="12" height="40" rx="3" fill="#4A1814"/>
+    <rect x="366" y="162" width="44" height="6" rx="1.5" fill="#C9A24E" opacity=".75"/>
+  </g>
+  <!-- candle on a small dish -->
+  <ellipse cx="540" cy="198" rx="48" ry="7" fill="#2A1E15" opacity=".45"/>
+  <ellipse cx="540" cy="194" rx="42" ry="7" fill="#B8923E"/>
+  <ellipse cx="540" cy="191" rx="36" ry="5" fill="#D8B866"/>
+  <rect x="522" y="112" width="36" height="80" rx="4" fill="url(#rd-wax)"/>
+  <ellipse cx="540" cy="112" rx="18" ry="4" fill="#F4EEDD"/>
+  <line x1="540" y1="112" x2="540" y2="102" stroke="#3A2E22" stroke-width="2"/>
+  <path class="rd-flame" d="M540 70 C 552 86, 551 99, 540 104 C 529 99, 528 86, 540 70 Z" fill="url(#rd-flame)"/>
+  <!-- a few quiet stars of light in the dark, far from the candle -->
+  <g fill="#F4EEDD" opacity=".35"><circle cx="110" cy="46" r="1.6"/><circle cx="196" cy="88" r="1.2"/><circle cx="780" cy="52" r="1.5"/><circle cx="846" cy="110" r="1.2"/><circle cx="690" cy="30" r="1"/></g>
+</svg>
   </div>
 
   <div class="hero-headline-strip serif">Rights, Human Dignity, and the Holocaust Definition</div>
@@ -2677,7 +2554,6 @@ html, body {
     <div class="info-icon">📅</div>
     <div>
       <div class="info-label">Week</div>
-      <!-- ✏️ Week comes from planning table Week column. Q1=W1-8, Q2=W9-16, Q3=W17-24, Q4=W25+ -->
       <div class="info-value">Week 30 · Q4</div>
     </div>
   </div>
@@ -2692,7 +2568,6 @@ html, body {
     <div class="info-icon" style="background:#E8DCC0;">🌿</div>
     <div>
       <div class="info-label">Virtue Lens</div>
-      <!-- ✏️ Virtue rotates per lesson per planning table. Use the lesson's row's Virtue Lens column. -->
       <div class="info-value">Honesty</div>
     </div>
   </div>
@@ -2700,7 +2575,6 @@ html, body {
     <div class="info-icon" style="background:#F0E8FF;">📋</div>
     <div>
       <div class="info-label">Standards</div>
-      <!-- ✏️ Standards from planning table. Use the lesson's row's Standards Focus column. -->
       <div class="info-value" style="font-size:12px;">SS.5.CG.1.2 · SS.5.CG.1.3 · SS.5.CG.1.4 · SS.5.CG.2.3 · SS.5.CG.2.4 · SS.5.CG.2.5 · SS.5.CG.3.1 · SS.5.CG.3.2 · SS.5.HE.1.1 · TEKS 19(A)</div>
     </div>
   </div>
@@ -2720,7 +2594,7 @@ html, body {
     <span class="story-block-icon">🗞️</span>
     <span class="story-block-label">Newsroom Status</span>
     <span class="story-block-summary">
-      Vol. 1 · Issue 60 · Circulation ~4,000 · <em>Investigating rights, human dignity, and the holocaust definition.</em>
+      Vol. 1 · Issue 60 · Readers about 4,020 · <em>Investigating rights, human dignity, and the holocaust definition.</em>
     </span>
     <span class="story-block-toggle">▼</span>
   </div>
@@ -2732,10 +2606,10 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Circulation</span>
+      <span class="ns-row-label">Readers</span>
       <span class="ns-row-value">
         <span class="circulation-meter">
-          <span class="circulation-number">~4,000</span>
+          <span class="circulation-number">about 4,020</span>
           <span class="circulation-unit">readers</span>
         </span>
         — Readership climbing. Your courageous reporting is making a difference.
@@ -2744,8 +2618,6 @@ html, body {
     <div class="ns-row">
       <span class="ns-row-label">Open Desks</span>
       <span class="ns-row-value">
-        <!-- ✏️ Mark each desk as open (regular .desk-chip) or .desk-chip.locked.
-             Add "opens X.XX.XX" hint to locked desks for student anticipation. -->
         <span class="desk-chip">🗞️ Front Page Desk</span>
         <span class="desk-chip">🔍 Source Desk</span>
         <span class="desk-chip">🗺️ Map Room</span>
@@ -2759,20 +2631,15 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Rival Watch</span>
+      <span class="ns-row-label">Rival paper</span>
       <span class="ns-row-value">
-        <span class="threat-meter">📢 The Hasty Herald · Aggressive</span>
+        <span class="threat-meter">📢 The Hasty Herald · pushy</span>
         <span style="margin-left:8px;font-family:'Crimson Text',serif;font-size:14px;color:var(--ink-soft);font-style:italic;">— prints fast, checks little.</span>
       </span>
     </div>
   </div>
 </div>
 
-<!-- ═══ LAST EDITION BLOCK (Grade 5 — REQUIRED on every lesson EXCEPT year opener 5.01.01) ═══
-     ✏️ DELETE this entire block on lesson 5.01.01 ONLY.
-     ✏️ ON EVERY OTHER LESSON: keep this block and fill in the callback.
-     Story callback to the prior lesson. Default collapsed. Quote the prior
-     lesson's Archive Line when possible to stitch lessons together. -->
 <div class="story-block last-edition collapsed" id="lastEditionBlock">
   <div class="story-block-bar" onclick="toggleStoryBlock('lastEditionBlock')">
     <span class="story-block-icon">⏪</span>
@@ -2784,7 +2651,7 @@ html, body {
   </div>
   <div class="story-block-body">
     <div style="font-family:'Crimson Text',Georgia,serif;font-size:15px;color:var(--ink);line-height:1.6;padding:4px 0;">
-      Last issue’s Archive Line read: <em>“Freedom without a framework is chaos — the Constitution was built not to limit liberty, but to protect it.”</em> We learned why the founders created the Constitution. Now we ask: what kind of government did they build?
+      Last issue showed how the nation and the states divide the work. Today we ask what happens when a government stops protecting people’s dignity.
     </div>
   </div>
 </div>
@@ -2793,24 +2660,17 @@ html, body {
 <div class="intro-section" id="introSection">
   <div class="intro-collapsed-bar" onclick="toggleIntro()">
     <div class="intro-collapsed-icon">🗞️</div>
-    <div class="intro-collapsed-text">Today's Dispatch &amp; Beat</div>
+    <div class="intro-collapsed-text">Today's Dispatch &amp; Question</div>
     <div class="intro-collapsed-toggle">▼ Open</div>
   </div>
 
   <!-- The Dispatch (Tab 1 opener — every lesson) -->
   <div class="dispatch-card">
     <div class="dispatch-header">
-      <!-- ✏️ Dispatch label includes lesson code -->
       <span class="dispatch-label">▶ Dispatch · 5.11.06</span>
       <span class="dispatch-stamp">From the Editor's Desk</span>
     </div>
     <div class="dispatch-body">
-      <!-- ✏️ DISPATCH BODY — Use the planning table's Dispatch / Callback Prompt column.
-           Pattern: 2-3 short paragraphs.
-           Paragraph 1: callback to prior lesson (skip on 5.01.01).
-           Paragraph 2: today's file arrives at the [Desk]. Mention The Hasty Herald
-           has already rushed its own version into print.
-           Keep tone warm, fifth-grade reading level, evidence-first stance. -->
       <p>The Editorial Board is in session, and the file on the table is <em>5.11.06 — Rights, Human Dignity, and the Holocaust Definition</em>. Last issue, we investigated federalism. Now we face the hardest question: what happens when a government denies human dignity? The Hasty Herald has already rushed its version to print, claiming dignity is "just a feeling."</p>
     </div>
   </div>
@@ -2821,14 +2681,11 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">📝</div>
         <div>
-          <div class="intro-card-head-label">Today's Beat</div>
+          <div class="intro-card-head-label">Today's Question</div>
           <div class="intro-card-head-title">Junior Editor's Question</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S BEAT — One open-ended question that frames the day's investigation.
-             5th-grade reading level. Connected to the lesson's content AND to the
-             Hasty Herald's incomplete claim. -->
         <p>What happens when a government treats human dignity as something that can be taken away — and why does understanding the Holocaust matter for protecting rights today?</p>
       </div>
     </div>
@@ -2837,13 +2694,11 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">🎯</div>
         <div>
-          <div class="intro-card-head-label">Today's Coverage</div>
+          <div class="intro-card-head-label">Today's Goals</div>
           <div class="intro-card-head-title">What You'll Learn</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S COVERAGE — 2-3 student-facing objectives. Concrete verbs.
-             Aligned to standards in the info strip. -->
         <div class="obj-line"><span class="obj-icon">▸</span> I can explain why human dignity is a principle, not just a feeling.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> I can describe what happened when the Holocaust denied human dignity.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> I can explain how constitutional protections help safeguard human dignity.</div>
@@ -2874,7 +2729,6 @@ html, body {
      ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel active" id="panel-dispatch">
 
-  <!-- ✏️ WELCOME VIDEO PLACEHOLDER -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-11-06-welcome -->
@@ -2892,23 +2746,18 @@ html, body {
     <div class="todays-path-title">🗺️ Today's Path</div>
     <div class="todays-path-steps">
       <!-- Read two perspectives — usually "Read the Hasty Herald's claim" or similar opening -->
-      <span class="todays-path-step"><span class="todays-path-step-num">1</span>Read two perspectives</span>
+      <span class="todays-path-step"><span class="todays-path-step-num">1</span>Read the Herald's claim</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 2 — varies by desk: "Work the Front Page Desk" / "Study the source" / "Read the map" / "Hear the perspectives" -->
-      <span class="todays-path-step"><span class="todays-path-step-num">2</span>Weigh perspectives on human dignity</span>
+      <span class="todays-path-step"><span class="todays-path-step-num">2</span>Follow the record, 1933 to 1948</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 3 — varies by assignment type: "Publish your Front Page Brief" / "Print the Correction" / "File your Map Note" / "Send your Recommendation" -->
-      <span class="todays-path-step"><span class="todays-path-step-num">3</span>Write your Editorial Recommendation</span>
+      <span class="todays-path-step"><span class="todays-path-step-num">3</span>Write your recommendation</span>
     </div>
   </div>
 
   <!-- VIRTUE LENS — connects today's virtue to honest editorial practice -->
   <div class="virtue-lens">
-    <!-- ✏️ Replace "Honesty" with today's virtue from planning table (capitalized). -->
     <div class="virtue-lens-label">★ Editor's Lens · Honesty ★</div>
     <div class="virtue-lens-text">
-      <!-- ✏️ 1-2 sentences connecting the virtue to careful journalism / careful history.
-           Pattern: "A [virtue] editor [does what]... it's tempting to [shortcut], but [virtue] means [careful action]." -->
       Honesty means facing difficult truths — even when they're uncomfortable. The Herald dismisses dignity as a feeling. An honest editor reports that dignity is a principle people have fought and died to protect.
     </div>
   </div>
@@ -2918,19 +2767,12 @@ html, body {
     <div class="herald-pin"></div>
     <div class="herald-clipping">
       <div class="herald-masthead">The Hasty Herald</div>
-      <div class="herald-tagline">Today's News · Yesterday · Maybe</div>
-      <!-- ✏️ HERALD HEADLINE — a snappy headline-style version of the Herald's claim.
-           Should sound exaggerated, certain, or oversimplified. -->
+      <div class="herald-tagline">Prints fast, checks little</div>
       <div class="herald-headline">Dignity Is Just a Feeling!</div>
-      <!-- ✏️ HERALD CLAIM — EXACT quote from planning table's Hasty Herald Claim column.
-           Will be wrapped in quotation marks automatically by CSS. -->
       <p class="herald-claim">The Hasty Herald says human dignity is a feeling, not a principle citizens must understand and protect.</p>
       <div class="herald-byline">— Filed by The Herald, minutes ago</div>
-      <div class="herald-stamp">Rushed to Print!</div>
     </div>
     <div class="herald-task">
-      <!-- ✏️ TASK PROMPT — invite the student to figure out what's wrong with the claim.
-           Keep it short. Reference "junior editor" and the day's investigation. -->
       <strong>Your job, junior editor:</strong> You'll investigate why human dignity is a principle — not just an emotion — and what happens when governments deny it.
     </div>
   </div>
@@ -2950,19 +2792,11 @@ html, body {
       <span class="editors-desk-from">— from Ms. Avery, Editor-in-Chief</span>
     </div>
     <div class="editors-desk-body">
-      <!-- ✏️ Virtue tag matches the lesson's virtue from planning table. -->
       <span class="editors-desk-virtue-tag">Honesty</span>
       <div class="editors-desk-question">
-        <!-- ✏️ SOCRATIC QUESTION — pulled from planning table's Editor's Desk Prompt column,
-             specifically the "Socratic focus:" line embedded in it.
-             Examples: "Which event changed what came next — and how do we know?"
-                       "What does this source say, what can we infer, what must we still question?"
-                       "What does this map show, and what choice or pattern does it help us explain?" -->
         "What decision would serve the common good, and what evidence supports that judgment?"
       </div>
       <div class="editors-desk-prompt">
-        <!-- ✏️ FOLLOW-UP — 1-2 sentences explaining how an editor practicing the day's virtue
-             should approach the question. Use phrases from planning table verbatim where helpful. -->
         Keep this question on your desk. This is a hard topic. The founders believed every person has inherent worth. When governments deny that principle, the consequences are devastating. Your job is to report the truth with honesty and care.
       </div>
     </div>
@@ -2973,18 +2807,8 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 2 — 🔍 THE DESK
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ DESK VARIANT — choose ONE based on the planning table's Planning Routine:
-       • Enter the Scene             → use `desk-header front-page`     (gold accent)
-       • Source Study                → use `desk-header source-desk`     (blue accent)
-       • Map Quest                   → use `desk-header map-room`        (green accent)
-       • Socratic Seminar + Notebook → use `desk-header editorial-board` (wood accent)
-     The desk identity in the header text changes accordingly. -->
 <div class="tab-panel" id="panel-desk">
 
-  <!-- ✏️ EXPLORE VIDEO PLACEHOLDER -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-11-06-explore-explainer -->
@@ -2997,19 +2821,11 @@ html, body {
   </div>
 </div>
 
-  <!-- DESK HEADER — ✏️ swap variant class + icon + title to match today's desk -->
   <div class="desk-header editorial-board">
-    <!-- ✏️ Icon options by desk: 🗞️ front-page · 🔍 source-desk · 🗺️ map-room · ⚖️ editorial-board -->
     <div class="desk-icon-wrap">⚖️</div>
     <div class="desk-meta">
-      <div class="desk-label">Today's Workstation</div>
-      <!-- ✏️ Title options: Front Page Desk · Source Desk · Map Room · Editorial Board -->
+      <div class="desk-label">Today's Desk</div>
       <div class="desk-title">Editorial Board</div>
-      <!-- ✏️ Subtitle reflects what the desk does:
-           Front Page Desk: "Where junior editors gather the facts and write the brief."
-           Source Desk:     "Where one source is examined for what it says — and leaves out."
-           Map Room:        "Where map evidence helps explain patterns and choices."
-           Editorial Board: "Where the team weighs perspectives before recommending." -->
       <div class="desk-subtitle">Where editors weigh evidence and decide what the Gazette will say.</div>
     </div>
   </div>
@@ -3029,23 +2845,23 @@ html, body {
       <div class="callout-icon">⚖️</div>
       <div>
         <strong>A Serious Topic</strong>
-        <p>This lesson covers a difficult subject. Read carefully and thoughtfully. An honest editor treats serious topics with respect.</p>
+        <p>This lesson covers a difficult subject. Read carefully and thoughtfully. An honest editor treats serious topics with respect. If this feels heavy, it’s okay to pause and talk with your teacher or a family member.</p>
       </div>
     </div>
 
     <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; margin:16px 0; border-top:4px solid #1A2138;">
       <div style="font-family:'Playfair Display',serif; font-weight:800; color:#1A2138; font-size:15px; margin-bottom:8px;">📜 What Is Human Dignity?</div>
       <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-        <p style="margin:0 0 8px;"><strong>Human dignity</strong> means that every person has inherent worth — value that doesn't depend on what they look like, where they come from, or what they believe. It's not a feeling you have sometimes. It's a principle: the idea that every human being deserves to be treated with respect.</p>
-        <p style="margin:0;">The founders built this idea into the Declaration of Independence: "all men are created equal." The Constitution and the Bill of Rights were designed to protect this principle through laws and limits on government power.</p>
+        <p style="margin:0 0 8px;"><strong>Human dignity</strong> means that every person has inherent worth (worth that is part of you because you are human; no one hands it out or takes it back) — value that doesn't depend on what they look like, where they come from, or what they believe. It's not a feeling you have sometimes. It's a principle (a basic belief that guides what we do): the idea that every human being deserves to be treated with respect.</p>
+        <p style="margin:0;">The founders built this idea into the Declaration of Independence: "all men are created equal." In 1776, those words did not protect everyone — enslaved people, for example, were left out — and Americans had to keep working to widen them. The Constitution and the Bill of Rights were designed to protect this principle through laws and limits on government power.</p>
       </div>
     </div>
 
     <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; margin:16px 0; border-top:4px solid #8B2D26;">
       <div style="font-family:'Playfair Display',serif; font-weight:800; color:#8B2D26; font-size:15px; margin-bottom:8px;">🕯️ The Holocaust: When Dignity Was Denied</div>
       <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-        <p style="margin:0 0 8px;">The <strong>Holocaust</strong> was the systematic, state-sponsored persecution and murder of approximately six million Jewish people by the Nazi German government and its collaborators between 1933 and 1945. Millions of others were also targeted.</p>
-        <p style="margin:0 0 8px;">The Nazi government stripped Jewish citizens of their rights, forced them from their homes, and ultimately carried out mass murder. It began with words: propaganda that denied Jewish people's dignity and worth.</p>
+        <p style="margin:0 0 8px;">The <strong>Holocaust</strong> was the systematic (planned and organized, step by step), state-sponsored (carried out by the government itself) persecution (treating a group cruelly and unfairly, again and again, because of who they are) and murder of approximately six million Jewish people by the Nazi German government and its collaborators (people and governments who helped the Nazis) between 1933 and 1945. Nazi Germany also persecuted and murdered millions of other people, including Roma families and people with disabilities.</p>
+        <p style="margin:0 0 8px;">The Nazi government stripped Jewish citizens of their rights, forced them from their homes, and ultimately carried out mass murder. It began with words: propaganda (messages spread to make people believe something, often lies) that denied Jewish people's dignity and worth. Then came laws. In 1935 the Nuremberg Laws took away Jewish Germans' citizenship (being a full member of a country, with its rights) and rights.</p>
         <p style="margin:0;">The Holocaust is the most devastating example of what happens when a government denies human dignity.</p>
       </div>
     </div>
@@ -3076,6 +2892,12 @@ html, body {
 
   
 
+  <div class="word-desk">
+    <h3>🔎 The Word Desk: <em>dign</em></h3>
+    <p><strong>dign</strong> means <em>worth</em>. <strong>Dignity</strong> is the worth every person has, just for being human. A <strong>dignified</strong> person is calm and serious and shows self-respect. To be <strong>indignant</strong> is to be upset because something is unfair or unworthy.</p>
+    <p>Write one sentence about rights, using the word <strong>dignity</strong>.</p>
+  </div>
+
   <div class="reflection-block">
     <h3>📓 Editor's Notebook</h3>
     <p style="font-family:'Crimson Text',Georgia,serif;font-size:14px;color:var(--ink-soft);font-style:italic;margin-bottom:10px;">Write a few sentences for each. These notes will help you write your Editorial Board Recommendation on the next tab.</p>
@@ -3086,7 +2908,7 @@ html, body {
         What is human dignity? Why is it a principle, not just a feeling?
         <span class="reflection-save-dot" id="dot-q1"></span>
       </div>
-      <textarea class="reflection-textarea" id="journal-q1" data-label="Q1 — Evidence for each perspective" placeholder="Human dignity means... It's a principle because..." oninput="autoSave(this, 'dot-q1')"></textarea>
+      <textarea class="reflection-textarea" id="journal-q1" data-label="Q1 — What human dignity is" placeholder="Human dignity means... It's a principle because..." oninput="autoSave(this, 'dot-q1')"></textarea>
     </div>
 
     <div class="reflection-q">
@@ -3095,7 +2917,7 @@ html, body {
         What was the Holocaust? How did denying human dignity lead to this tragedy?
         <span class="reflection-save-dot" id="dot-q2"></span>
       </div>
-      <textarea class="reflection-textarea" id="journal-q2" data-label="Q2 — Democracy vs republic" placeholder="The Holocaust was... It happened because..." oninput="autoSave(this, 'dot-q2')"></textarea>
+      <textarea class="reflection-textarea" id="journal-q2" data-label="Q2 — What the Holocaust was" placeholder="The Holocaust was... It happened because..." oninput="autoSave(this, 'dot-q2')"></textarea>
     </div>
 
     <div class="reflection-q">
@@ -3104,7 +2926,7 @@ html, body {
         Why is the Herald wrong to say human dignity is 'just a feeling'?
         <span class="reflection-save-dot" id="dot-q3"></span>
       </div>
-      <textarea class="reflection-textarea" id="journal-q3" data-label="Q3 — Limits on majority" placeholder="The Herald is wrong because..." oninput="autoSave(this, 'dot-q3')"></textarea>
+      <textarea class="reflection-textarea" id="journal-q3" data-label="Q3 — Why the Herald is wrong" placeholder="The Herald is wrong because..." oninput="autoSave(this, 'dot-q3')"></textarea>
     </div>
   </div>
 
@@ -3115,10 +2937,6 @@ html, body {
 </div>
 
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 3 — ✏️ FACT-CHECK
-     "Before the Gazette goes to print, fact-check the claims"
-     ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel" id="panel-factcheck">
 
   <div class="factcheck-intro">
@@ -3127,14 +2945,6 @@ html, body {
     <div class="factcheck-intro-sub">Check each claim carefully. An honest paper publishes only what holds up.</div>
   </div>
 
-  <!-- ═══ 3 MULTIPLE-CHOICE QUESTIONS ═══
-       ✏️ Question structure: each MC has 3 options, exactly ONE correct.
-       Mark correctness with the second parameter of checkAnswer(qId, this, true|false).
-       Question types to vary:
-       Q1 — identification/categorization (apply definitions)
-       Q2 — application to a new example
-       Q3 — editor's-judgment question (often "what would an honest editor do?")
-  -->
 
   <!-- QUESTION 1 -->
   <div class="factcheck-q" id="fc-q1">
@@ -3145,15 +2955,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>A feeling that comes and goes depending on your mood</span>
-      </div>
-      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
-        <span class="factcheck-option-letter">B</span>
-        <span>The principle that every person has inherent worth and deserves respect</span>
+        <span>A feeling that comes and goes, depending on what kind of mood you are in that day</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
+        <span class="factcheck-option-letter">B</span>
+        <span>A rule that only applies to the people who work for the national government</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
         <span class="factcheck-option-letter">C</span>
-        <span>A rule that only applies to people in government</span>
+        <span>The principle that every person has inherent worth and deserves respect</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q1"></div>
@@ -3166,17 +2976,17 @@ html, body {
       <span class="factcheck-q-text">What was the Holocaust?</span>
     </div>
     <div class="factcheck-options">
-      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
-        <span class="factcheck-option-letter">A</span>
-        <span>A war between the United States and Germany</span>
-      </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
+        <span class="factcheck-option-letter">A</span>
+        <span>The state-sponsored persecution and murder of six million European Jews by Nazi Germany and its collaborators</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">B</span>
-        <span>The systematic, state-sponsored murder of six million Jewish people by the Nazi German government</span>
+        <span>A war between the United States and Germany, fought only by soldiers on the battlefields of Europe and nowhere else</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>A period when all European countries lost their constitutions</span>
+        <span>A period of time when every country in Europe lost its constitution and had no written laws left to protect anyone</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q2"></div>
@@ -3191,15 +3001,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>Because feelings are more important than principles</span>
+        <span>Because feelings are always more important than principles, so a newspaper should only ever report on how its readers feel</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
         <span class="factcheck-option-letter">B</span>
-        <span>Because treating dignity as optional allowed governments like Nazi Germany to deny people's rights, leading to devastation</span>
+        <span>Because treating dignity as optional allowed governments like Nazi Germany to deny people&#39;s rights, leading to devastation</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because the Herald never prints anything about feelings</span>
+        <span>Because the Herald never prints anything about feelings, so this story must have been printed by some other careless newspaper</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q3"></div>
@@ -3211,11 +3021,10 @@ html, body {
     <div class="factcheck-score-meta" id="factcheckScoreMeta"></div>
   </div>
 
-  <!-- ✏️ CONDITIONAL VIDEOS -->
   <div id="quizPerfectVideo" style="display:none;">
     <div class="video-placeholder">
       <span class="video-placeholder-icon">🎉</span>
-      <div class="video-placeholder-title">You did it!</div>
+      <div class="video-placeholder-title">Fact-Check done.</div>
       <div class="video-placeholder-notes">Great work today — you're ready to move on.</div>
     </div>
   </div>
@@ -3233,21 +3042,8 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 4 — 📰 GO TO PRESS
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ ASSIGNMENT ARTIFACT — choose ONE based on the planning table's routine:
-       • Enter the Scene    → Front Page Brief        (mini-masthead + headline + brief body)
-       • Source Study       → Gazette Correction      (mini-masthead + "CORRECTION NOTICE" + struck-through Herald wording + corrected text)
-       • Map Quest          → Gazette Map Note        (mini-masthead + "MAP NOTE" + map evidence callouts)
-       • Socratic Seminar   → Editorial Board Rec.    (mini-masthead + "lines.push('--- EDITORIAL BOARD RECOMMENDATION ---')" + perspectives + final rec)
-     The template below shows the Front Page Brief variant. Adapt the label and body
-     guidance per the routine. The structural shell (mini-masthead, headline input,
-     editable byline, body area, Archive Line, gathered answers, checklist, certificate)
-     is identical across all four. -->
 <div class="tab-panel" id="panel-press">
 
-  <!-- ✏️ ASSIGNMENT EXPLAINER VIDEO -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-11-06-assignment-explainer -->
@@ -3267,8 +3063,6 @@ html, body {
       <div class="gazette-masthead-mini">
         <div class="gazette-masthead-mini-flags">
           <span>Vol. 1 · Issue 60</span>
-          <!-- ✏️ Label varies by assignment type:
-               "Front Page Brief" / "Gazette Correction" / "Map Note" / "Editorial Board" -->
           <span>Editorial Board Recommendation</span>
         </div>
         <div class="gazette-masthead-mini-title">The Republic Gazette</div>
@@ -3276,17 +3070,13 @@ html, body {
       </div>
 
       <div class="gazette-article-area">
-        <!-- ✏️ Article label — match the artifact type -->
         <div class="gazette-article-label">★ Editorial Board Recommendation — Junior Editor's Submission ★</div>
 
         <input class="gazette-headline-input" id="brief-headline" data-label="Headline" placeholder="Write your headline here..." />
         <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="✏️ Type your name" /></div>
 
         <div class="gazette-body-guidance">
-          <!-- ✏️ Guidance content varies by assignment type. Use the planning table's
-               "Gazette Assignment Prompt" column for the exact wording.
-               General pattern: 3-part structure with numbered items. -->
-          <strong>What goes in a Editorial Board Recommendation:</strong>
+          <strong>What goes in an Editorial Board Recommendation</strong> (your editorial: what the Gazette advises readers, and why):
           <span>Write a recommendation (3-5 sentences) explaining what human dignity means as a principle. Reference the Holocaust as evidence for why dignity must be protected. Correct the Herald's claim.</span>
         </div>
 
@@ -3303,9 +3093,6 @@ The Hasty Herald calls dignity 'just a feeling.' But human dignity means... The 
     <div class="archive-line-label">★ For the Archive ★</div>
     <div class="archive-line-title">Today's Archive Line</div>
     <div class="archive-line-desc">
-      <!-- ✏️ Use planning table's Archive Line Prompt column. Pattern is consistent:
-           "Some sentences are too important to lose. In one careful sentence,
-           write what future citizens should remember about [today's topic]." -->
       Some sentences are too important to lose. In one careful sentence, write what <strong>future citizens</strong> should remember about human dignity and the lessons of the Holocaust.
     </div>
     <textarea class="archive-line-input" id="archive-line" data-label="Archive Line" placeholder="Future citizens should remember..."></textarea>
@@ -3334,8 +3121,6 @@ The Hasty Herald calls dignity 'just a feeling.' But human dignity means... The 
   <!-- TURN-IN CHECKLIST — above Next Issue. Certificate unlocks when ALL checked. -->
   <div class="checklist-card">
     <h3>✓ Before You Submit</h3>
-    <!-- ✏️ 5-6 checklist items. Adjust to match the lesson's actual deliverables.
-         Recommended pattern: Notebook → Fact-Check → Headline+Brief → Byline → Archive Line → Copy/Download -->
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Answered all 3 questions in the Editor's Notebook</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Completed the Fact-Check questions</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Wrote a headline and editorial board recommendation</span></div>
@@ -3350,32 +3135,21 @@ The Hasty Herald calls dignity 'just a feeling.' But human dignity means... The 
   <!-- CERTIFICATE — locked by default. Reveals + fires confetti when checklist complete. -->
   <div class="cert-card locked" id="certCard">
     <div class="cert-label">★ The Republic Gazette Certifies ★</div>
-    <!-- ✏️ Certificate headline can vary per lesson:
-         General: "Issue 60 Published"
-         Synthesis lessons: "Special Edition Published"
-         Unit closers: "Volume ✏️ Issue ✏️ — Closed and Archived" -->
     <div class="cert-headline">Issue 60 Published</div>
     <div class="cert-message">
-      <!-- ✏️ 2-sentence celebration. Reference the day's accomplishment and tie back to virtue/the Herald. -->
       <strong>Well done, Junior Editor.</strong> You faced a difficult truth with honesty and care. Protecting dignity is every citizen's responsibility — and every editor's.
     </div>
   </div>
 
   <!-- NEXT ISSUE TEASER — points at the next lesson with a hook -->
   <div class="next-issue-teaser">
-    <!-- ✏️ Label includes the next lesson code. -->
     <div class="next-issue-label">★ In the Next Issue (5.12.01) ★</div>
-    <!-- ✏️ Title is the next lesson's exact title from the planning table. -->
     <div class="next-issue-title">Louisiana Purchase and Western Exploration</div>
     <div class="next-issue-tease">
-      <!-- ✏️ Pull from planning table's Next-Issue Cliffhanger column.
-           Pattern: name the desk where the dispatch will arrive, mention the Herald has
-           already rushed to print a related claim. -->
-      A new dispatch arrives at the <em>Front Page Desk</em> — and <strong>The Hasty Herald has already rushed to print</strong>. Next issue, we open a new unit: Expansion, Innovation, and Consequences. The Herald says the Louisiana Purchase was simply a great bargain. You'll investigate what it really meant. Editors, sharpen your pencils.
+      Next issue opens a new unit: the Herald says the Louisiana Purchase was simply a great bargain, and you'll investigate what it really meant.
     </div>
   </div>
 
-  <!-- ✏️ CLOSING VIDEO -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-11-06-closing -->
@@ -3638,18 +3412,18 @@ function checklistCheck() {
     if (cert.classList.contains('locked')) {
       cert.classList.remove('locked');
       cert.classList.add('unlocked');
-      hint.innerHTML = '<strong>🎉 Issue 60 certified!</strong> Your Front Page Brief is filed. The Gazette grows by one issue.';
+      hint.innerHTML = '<strong>Issue 60 certified.</strong> Your Editorial Board Recommendation is filed. The Gazette grows by one issue.';
       hint.style.borderLeftColor = 'var(--editor-stamp)';
       hint.style.background = 'rgba(92, 122, 74, 0.12)';
       if (!confettiFired) {
         confettiFired = true;
-        fireConfetti();
+        /* fully quiet lesson: no confetti */
       }
     }
   } else {
     cert.classList.add('locked');
     cert.classList.remove('unlocked');
-    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 1 and certify the edition. (' + checked + ' of ' + rows.length + ')';
+    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 60 and certify the edition. (' + checked + ' of ' + rows.length + ')';
     hint.style.borderLeftColor = 'var(--gazette-gold)';
     hint.style.background = 'var(--paper-cream)';
     confettiFired = false; // allow re-fire if user unchecks and re-completes
@@ -4006,5 +3780,7 @@ window.addEventListener('load',function(){run();setTimeout(run,800);setTimeout(r
 })();
 </script>
 <!-- /OAO-STD-TIPS -->
+<script type="application/json" id="rg-data">{"lesson":"5.11.06","title":"Rights, Human Dignity, and the Holocaust Definition","issue":60,"quiet":true,"minWords":25,"keepCase":false,"pWho":"voice","place":"the Editorial Board at The Republic Gazette","drawerSub":"<b>Evidence<\/b> is a detail that helps answer today’s question: <i>what happens when a government treats human dignity as something that can be taken away?<\/i>","connector":"Last issue showed how the nation and the states divide the work. Today we ask what happens when a government stops protecting people’s dignity.","storySoFar":"You’re a Junior Editor at The Republic Gazette, a newspaper that checks before it prints. Our rival, The Hasty Herald, prints fast and checks little. Every issue you publish gets filed in the Morgue.","recordFoot":"(The Herald’s clipping was written for this lesson. The record on the Desk comes from the United States Holocaust Memorial Museum. The 1948 words are from the Universal Declaration of Human Rights, United Nations.)","lens":"Honesty means facing hard history plainly and with care. The Herald shrank dignity to a feeling; an honest editor checks the record.","stages":[{"tab":"dispatch","t":"Words that stay","k":"The Dispatch","why":"Start with real words from 1948, and make a careful guess."},{"tab":"desk","t":"The record, 1933 to 1948","k":"The Editorial Board","why":"Follow what happened one stop at a time, and save evidence."},{"tab":"factcheck","t":"Check the claims","k":"The Fact-Check","why":"Test one claim at a time with evidence."},{"tab":"press","t":"Write your recommendation","k":"Go to Press","why":"Recommend what citizens should do to protect dignity, and back it with evidence."}],"steps":[{"t":"Plan your recommendation"},{"t":"Write your recommendation"},{"t":"Write your Archive Line"},{"t":"Check, then print"}],"scene1":{"type":"eraser","title":"Can these words be rubbed out?","when":"1948","where":"Universal Declaration of Human Rights, Article 1","line":"All human beings are born free and equal in dignity and rights.","cardWho":"The Universal Declaration of Human Rights","cardFrom":"Real source: the Universal Declaration of Human Rights, adopted by the United Nations on 10 December 1948.","rubs":3,"rubT":"Rub it out","doneT":"✓ The words stayed","rubSay":["Still there.","Still there.","The words won’t come off the paper."],"reveal":"The words stayed on the paper. But can words on paper protect people by themselves? The Desk shows what happened in Germany before 1948, one step at a time.","revealWho":"Words on paper","todoT":"Tap Rub it out, or drag across the paper.","q":"Your gut call: if a right is written down, can a government still take it away?","opts":["No — once a right is written down, it’s safe","Yes — a government can pass laws that take it away","Not sure yet"],"close":"Now go to the Desk tab (tab 2). Go slowly there.","job":{"do":"1. Read the words from 1948. 2. Tap Rub it out 3 times. 3. Make your gut call and lock it.","why":"The Herald says dignity is just a feeling. These real words call it something every person is born with.","use":"Your answer opens again at the end of the record on the Desk tab.","words":[["dignity","the worth every person has, just for being human"],["Universal Declaration of Human Rights","a 1948 promise by the world’s nations (the United Nations) about the rights every person has"]]}},"broadsheet":{"tab":"desk","kicker":"Human Dignity · Editorial Board","head":"The Record, 1933 to 1948","deck":"The Herald says dignity is just a feeling. Follow the record one stop at a time.","dateline":"Vol. I · No. 60 · Price: One Penny","ears":["Issue 60 · Editorial Board Edition","🕯️ A serious issue"],"fold":"Below the fold","place":"THE EDITORIAL BOARD","lede":"A serious topic. Read slowly. If it feels heavy, it’s okay to pause and talk with your teacher or a family member.","evIntro":"Evidence is a detail that helps answer today’s question: what happens when a government treats dignity as something it can take away? Tap 🧰 Tools, then 🖍 Highlight, drag across a line in a stop or the 1948 card, then ＋ Save as evidence. Save 2.","steps":[{"key":"sun","t":"Follow the record"},{"key":"word","t":"Crack the word"},{"key":"notebook","t":"Write in your notebook"}]},"explore":{"reading":{"type":"yearslide","title":"The record, one stop at a time","keepReading":false,"people":[],"stops":[{"yr":"1933","label":"The Nazi Party takes power","t":"Adolf Hitler and the Nazi Party take control of Germany’s government. Their propaganda (messages spread to make people believe something, often lies) says Jewish people are not equal. On 7 April 1933, a new law pushes Jewish people out of government jobs.","who":"Rights were taken away by law, one step at a time, not all at once."},{"yr":"1935","label":"The Nuremberg Laws","t":"On 15 September 1935, the Nazi government announces two laws at a party rally in Nuremberg. They say Jewish people cannot be full citizens of Germany.","who":"Jewish Germans lost their citizenship (being a full member of a country, with its rights), including the right to vote."},{"yr":"1938–39","label":"Shut out of everyday life","t":"In November 1938, Jewish homes, shops and synagogues (Jewish houses of worship) are attacked across Germany. Soon after, new laws bar Jewish children from public schools, and Jewish families are forced to sell their businesses.","who":"Step by step, the law shut Jewish people out of school, work and public life."},{"yr":"1941–45","label":"The Holocaust","t":"During World War II, Nazi Germany and its collaborators (people and governments who helped the Nazis) systematically (in a planned and organized way) murdered six million Jews across Europe. Nazi Germany also persecuted (treated cruelly and unfairly, again and again) and murdered millions of other people, including Roma families and people with disabilities.","who":"This was not a battle between armies. It was a government murdering people because of who they were.","calm":"Honest editors name this plainly and carefully. Take a breath before the next stop."},{"yr":"1948","label":"The world writes it down","t":"On 10 December 1948, the United Nations (a group of the world’s nations) adopts the Universal Declaration of Human Rights. Its first words name “the inherent dignity” of every person.","who":"Inherent means part of you because you are human. No one hands it out or takes it back.","calm":"In 1776, “all men are created equal” did not protect everyone; enslaved people, for example, were left out. In 1948, the world wrote “all human beings.”"}],"cols":[{"id":"y1933","who":"1933: the Nazi Party takes power","short":"1933","icon":"📜","lines":["Adolf Hitler and the Nazi Party take control of Germany’s government. Their propaganda (messages spread to make people believe something, often lies) says Jewish people are not equal. On 7 April 1933, a new law pushes Jewish people out of government jobs.","Rights were taken away by law, one step at a time, not all at once."]},{"id":"y1935","who":"1935: the Nuremberg Laws","short":"1935","icon":"⚖️","lines":["On 15 September 1935, the Nazi government announces two laws at a party rally in Nuremberg. They say Jewish people cannot be full citizens of Germany.","Jewish Germans lost their citizenship (being a full member of a country, with its rights), including the right to vote."]},{"id":"y1938","who":"1938–39: shut out of everyday life","short":"1938–39","icon":"🏫","lines":["In November 1938, Jewish homes, shops and synagogues (Jewish houses of worship) are attacked across Germany. Soon after, new laws bar Jewish children from public schools, and Jewish families are forced to sell their businesses.","Step by step, the law shut Jewish people out of school, work and public life."]},{"id":"y1948","who":"1948: the world writes it down","short":"1948","icon":"🕊️","lines":["On 10 December 1948, the United Nations (a group of the world’s nations) adopts the Universal Declaration of Human Rights. Its first words name “the inherent dignity” of every person.","Inherent means part of you because you are human. No one hands it out or takes it back."]}],"times":["What happened","What it meant for rights"],"changedT":"What happened:","pushT":"What it meant for rights:","sliderL":"Year in the record","leftT":"Stops left to read: {n}","readWho":"The record","readFrom":"Fact from the lesson","close":"Five stops, 1933 to 1948: hateful words, then laws, then millions of lives taken, then a world that wrote dignity down. ","reveal":["The record shows otherwise: in 1935 a law took away Jewish Germans’ citizenship. Your recommendation can say what keeps rights safe.","The record agrees: laws took rights away step by step. Your recommendation can say what keeps rights safe.","Fair. The five stops are your evidence now."],"job":{"do":"1. Read the first stop (1933). 2. Tap ▶ to go to the next year. 3. Read all five stops. 4. Save 2 details as evidence.","why":"Following the record step by step shows how rights were taken away, and what the world did after.","use":"The stops are your evidence for the Editorial Board Recommendation.","words":[["dignity","the worth every person has, just for being human"],["propaganda","messages spread to make people believe something, often lies"],["citizenship","being a full member of a country, with its rights"],["collaborators","people and governments who helped the Nazis"],["persecution","treating a group cruelly and unfairly, again and again, because of who they are"]]}}},"almanac":{"mini":{"img":false,"k":"source","title":"Did you know?","who":"The Universal Declaration of Human Rights","when":"10 December 1948","where":"The United Nations","from":"Real source from the past","t":"The Declaration’s first sentence begins: “Whereas recognition of the inherent dignity and of the equal and inalienable rights of all members of the human family is the foundation of freedom, justice and peace in the world, …” Inherent means part of you because you are human. Inalienable means it can’t be taken or given away.","q":"Why would the world write this down in 1948?","cap":"Real source: Universal Declaration of Human Rights, Preamble (United Nations, 10 December 1948)."}},"vocab":{"type":"worddesk","title":"The Word Desk: dign","root":"dign","meaning":"worth","words":[{"parts":["dign","ity"],"root":0,"m":"the worth every person has, just for being human"},{"parts":["dign","ified"],"root":0,"m":"calm and serious, showing worth and self-respect"},{"parts":["in","dign","ant"],"root":1,"m":"upset because something is unfair or unworthy"}],"factQ":"Discovery:","fact":"dign means worth. Dignity is worth itself, not a feeling that comes and goes.","claim":{"prompt":"Use the word dignity in a sentence about rights.","starter":"Every person has dignity, so…","must":"dignit","word":"dignity","min":8},"job":{"do":"1. Tap the root dign in each word. 2. Read what each word means. 3. Use dignity in one sentence.","why":"Spotting dign shows that dignity is about worth, not a mood.","use":"You can use the word in your recommendation."}},"claimIntro":{"title":"Two harder claims","todo":"The Herald printed its claim, and a reader wrote in. For each one: make your call (Supported, Misleading, or Not enough evidence), pick the detail that helps you decide, then explain the connection in your own words."},"claimChecks":[{"id":"feeling","claim":"The Hasty Herald says: “Dignity Is Just a Feeling! Human dignity is a feeling, not a principle citizens must understand and protect.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"The 1948 words call dignity something every person is born with, not a mood."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. People can feel respected, but the record treats dignity as a principle written into laws and declarations."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: the five stops and the 1948 words."}],"details":[{"from":"The Herald:","t":"“Dignity Is Just a Feeling!”","ok":false,"say":"That is the claim you are checking, not evidence for it."},{"from":"The Dispatch:","t":"All human beings are born free and equal in dignity and rights.","ok":true,"say":"Yes — the world wrote dignity down as something everyone is born with."},{"from":"The Desk:","t":"In 1935, laws took away Jewish Germans’ citizenship.","ok":true,"say":"Yes — treating dignity as optional led to real laws that took rights away."}],"whyQ":"How does it show that?"},{"id":"laws","claim":"A reader writes in: “Laws came before the mass murder. In 1935, Jewish Germans lost their citizenship by law.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":true,"say":"Yes. The 1933 and 1935 stops show laws taking rights away first."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":false,"say":"It doesn’t point anywhere wrong. Read the 1935 stop again."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"The record is the evidence. Read the 1935 stop again."}],"details":[{"from":"The Desk:","t":"In 1935, the Nuremberg Laws said Jewish people could not be full citizens.","ok":true,"say":"Yes — that is the law the reader means."},{"from":"The Herald:","t":"“Dignity Is Just a Feeling!”","ok":false,"say":"That is the Herald’s claim, and it’s about something else."},{"from":"The Desk:","t":"In April 1933, a law pushed Jewish people out of government jobs.","ok":true,"say":"Yes — the laws started even earlier."}],"whyQ":"How does it show that?"}],"quizMiss":[{"A":"Dignity doesn’t come and go with your mood. It is worth every person has, all the time.","B":"Dignity belongs to every person, not just people in government."},{"B":"It happened during World War II, but the Holocaust was a government murdering people, not a battle between armies.","C":"Countries didn’t all lose their constitutions. The Holocaust was the persecution and murder of six million Jews."},{"A":"The lesson says dignity is a principle, which is more than a feeling.","C":"The problem is the Herald’s claim, not who printed it. Treating dignity as optional let governments deny rights."}],"planner":{"type":"layout","title":"Plan your recommendation","why":{"icon":"⚖️","q":"Why plan first?","t":"Before writing a recommendation, the Editorial Board decides what it will advise and which evidence carries it."},"todo":"1. Pick your angle. 2. Pick two moments from the record. 3. Pick what protects dignity.","head":{"label":"Your angle: what will your recommendation say?","own":"Or write your own:","choices":[{"t":"Laws can protect dignity, or take it away","ok":true,"tip":"The 1935 and 1948 stops carry this.","fit":["y1935","y1948"],"fitTip":"Good fits: 1935 and 1948.","ideas":["Laws Can Protect Dignity, or Take It Away","What a Law Can Do"]},{"t":"Rights on paper need citizens who defend them","ok":true,"tip":"The 1948 words and the 1933 stop carry this.","fit":["y1933","y1948"],"fitTip":"Good fits: 1933 and 1948.","ideas":["Words Need Defenders","Rights Need Citizens"]},{"t":"Remembering the Holocaust helps protect rights today","ok":true,"tip":"The steps from 1933 to 1938 carry this.","fit":["y1933","y1938"],"fitTip":"Good fits: 1933 and 1938–39.","ideas":["Why We Remember","Remembering Protects Rights"]}]},"p1Label":"Moment 1 from the record","p2Label":"Moment 2 from the record","cmpHd":"Compare the two moments. These are your notes from the Desk tab.","cmpQ":"What changed between these two moments?","whyLabel":"What protects dignity?","factors":["Laws that protect rights","Citizens who speak up","Remembering what happened"],"close":"Good plan. Now write it in your own words in the newsroom below.","job":{"do":"1. Pick an angle. 2. Pick two moments. 3. Pick what protects dignity.","why":"A recommendation needs a clear piece of advice, not just facts.","use":"Your plan fills the headline and the first part below."}},"newsroom":{"title":"Your Editorial Board Recommendation","todo":"An Editorial Board Recommendation is your editorial: what the Gazette advises readers, and why. Write each part in your own words. Attach evidence.","trayFoot":"A line from a stop on the Desk, or the 1948 words, is evidence you can use.","trayEmpty":"Nothing saved yet. On the Desk tab: 🧰 Tools, 🖍 Highlight, then <b>＋ Save as evidence<\/b>.","evMin":2,"whyMin":6,"corMin":15,"corAsk":"The Herald printed “Dignity Is Just a Feeling!” Write one or two sentences saying what is true instead.","ideas":["Why We Remember","Rights Need Citizens"],"paras":[{"k":"cmp","t":"Make your recommendation","short":"Your recommendation (at least 25 words)","kick":"The recommendation","ask":"Recommend what citizens should do to protect human dignity, and explain why. Use at least one detail from the record.","ph":"The Editorial Board recommends…","rows":5,"min":25,"ev":true,"notes":["journal1","journal2","cardnotes"],"starters":["The Editorial Board recommends that citizens","Human dignity must be protected because"]},{"k":"exp","t":"Why it matters","short":"Why it matters (at least 15 words)","kick":"The reason","ask":"Explain what the record shows can happen when a government treats dignity as something it can take away.","ph":"The record shows…","rows":4,"min":15,"ev":true,"notes":["journal2","journal3","claims","cardnotes"],"starters":["The record shows that","In 1935,"]}],"job":{"do":"1. Write each part. 2. Tap ＋ Add evidence and say what it proves.","why":"A recommendation gives advice and backs it with evidence.","use":"Your recommendation prints on the front page when you go to press."}},"evHints":{"nudges":[{"after":240,"below":1,"t":"{name,}your drawer is empty. Try a line from one of the stops.","choice":"evnudge1"},{"after":540,"below":2,"t":"{name,}one more? Try the 1948 card at the end of the record.","choice":"evnudge2"}],"check":{"rx":"\\b(dignit\\w*|inherent|human|rights?|law\\w*|citizen\\w*|nazi\\w*|jew\\w*|holocaust|nuremberg|germany|german\\w*|government|propaganda|school\\w*|jobs?|vote|persecut\\w*|murder\\w*|million\\w*|roma|disabilit\\w*|collaborat\\w*|united nations|declaration|universal|equal|worth|1933|1935|1938|1939|1941|1945|1948)\\b","off":"Does this help answer today’s question? Try a line from one of the stops.","herald":"That’s the Herald’s own claim. Save a fact that answers it instead.","direction":"That’s a direction, not evidence. Highlight a line in a stop."},"find":{"cmp":{"t":"Try a stop that shows a law, or the 1948 words.","go":[{"l":"The record","tab":"desk","sel":"#rg-bs-sun"},{"l":"The 1948 card","tab":"desk","sel":".rg-almini"}]},"exp":{"t":"Try the 1933, 1935 or 1938–39 stop.","go":[{"l":"The record","tab":"desk","sel":"#rg-bs-sun"}]}}},"readyGroups":[{"t":"Finish the Desk and Fact-Check","k":["notebook","fact"]},{"t":"Write your recommendation","k":["head","by","cmp","exp","cor","rev","arch"]},{"t":"Add evidence (at least 2, each with your reason)","k":["ev"]},{"t":"Check your own work","k":["self"]}],"selfIntro":"Before you print, check your own work.","selfCheck":["I said what citizens should do to protect dignity.","I used at least one detail from the record.","I corrected the Herald’s claim.","I wrote a careful Archive Line sentence."],"hlCoach":{"title":"Highlight like an editor","tips":[["🟩","Save evidence first.","Drag across a line in a stop, then tap ＋ Save as evidence. It turns green and goes in your drawer."],["🔑","Key words carry the idea.","Mark what the law did: jobs, citizenship, schools."],["✂️","Skip the glue words.","Leave the, a, and, of plain — they don’t carry the idea."]],"practice":"Try it on the 1935 stop."},"camera":{"missions":["Snap something near you that shows respect for every person — a class rule, a welcome sign — and say how it protects dignity."],"how":"Tap 🧰 Tools at the bottom right, then 📷 Snap, then drag a box around anything. You can put your photo in your evidence drawer.","onPage":false},"flags":{"journal-q1":[{"t":"Says what dignity is","rx":"worth|value|respect|every person|everyone|human","n":1},{"t":"Says why it’s a principle","rx":"principle|always|born|law|rule|not a feeling|doesn","n":1}],"journal-q2":[{"t":"Names what happened","rx":"six million|6 million|jew|murder|holocaust|nazi","n":1},{"t":"Says how it started","rx":"law|citizen|right|propaganda|step|1933|1935|school|job","n":1}],"journal-q3":[{"t":"Names the Herald’s mistake","rx":"feeling|mood|principle|not just","n":1},{"t":"Uses evidence","rx":"1948|declaration|law|record|1935|because|holocaust","n":1}]},"hints":{"journal-q1":["Look at the words from 1948 on tab 1.","Is dignity something you are born with, or a mood?","Try: “Human dignity is ___. It is a principle because ___.”"],"journal-q2":["Read the 1933 and 1935 stops.","What did the laws take away first?","Try: “The Holocaust was ___. It started when laws ___.”"],"journal-q3":["What did the Herald shrink dignity to?","What does the record show happens when dignity is treated as optional?","Try: “The Herald is wrong because ___.”"]},"texts":{"hello":"Good morning, Junior Editor. It’s Ms. Avery.","toast":"A note from me is waiting. Tap my picture at the top.","opening":[{"t":"Today’s issue is the most serious one we publish. We’ll go slowly and carefully."},{"t":"The Herald says dignity is just a feeling. Start on tab 1, with words written in 1948.","choice":"start"}],"choices":{"start":{"scene":"open","list":[{"t":"What is dignity?","reply":"The worth every person has, just for being human. Today you’ll see why that matters."},{"t":"This topic feels heavy.","reply":"That’s okay. It is heavy. You can pause any time and talk with your teacher or someone in your family."},{"t":"I’m ready.","end":true,"reply":"Good. Take your time today."}]},"evnudge1":{"scene":"desk","list":[{"t":"Show me where.","reply":"Highlight a line in the stop you have open.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’ve got it.","end":true,"reply":"Good."}]},"evnudge2":{"scene":"desk","list":[{"t":"Show me another.","reply":"Try the 1948 card at the end of the record.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’m okay.","end":true,"reply":"All right."}]}},"beats":{"spyLocked":[{"t":"Sealed. Now go to the Desk tab (tab 2). Go slowly there.","scene":"dispatch"}],"sunDone":[{"t":"You’ve read every stop. Next: the Fact-Check tab (tab 3).","scene":"desk"}],"quizDone":[{"t":"Claims checked. Now the Go to Press tab (tab 4). Plan your recommendation first, then write.","scene":"factcheck"}]}},"voice":[{"at":"dispatch","slot":"v1","label":"A serious issue","script":"Today's issue is the most serious one we publish. We'll learn about the Holocaust, and about dignity: the worth every person has. Go slowly. If it feels heavy, it's okay to pause and talk with someone you trust."},{"at":"desk","slot":"v2","label":"One stop at a time","script":"Read the record one stop at a time, from 1933 to 1948. Notice what came first: laws that took rights away. Save the details that help answer today's question. Take your time with each stop."}],"cues":{},"cueWords":{},"audioBudget":{"hold":"Q4 audio hold: scripts only, nothing recorded, 0 credits used","perLesson":1050,"target":800,"rows":[{"clip":"v1-memo-dispatch","allot":275,"chars":211},{"clip":"v2-memo-desk","allot":275,"chars":189},{"clip":"text-open-1","allot":125,"chars":80},{"clip":"text-open-2","allot":125,"chars":86}],"used":0,"ledgerTotal":39112}}</script>
+<script src="assets/sparkle/rg-sparkle.js"></script>
 </body>
 </html>

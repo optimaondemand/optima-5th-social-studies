@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 11 Family Guide · Constitution and Constitutional Republic · The Republic Gazette</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=UnifrakturMaguntia&family=Special+Elite&family=Nunito:wght@400;600;700;800;900&display=swap');
+:root{
+  --navy:#1A2138; --navy2:#0E1426; --ink:#2A3142; --soft:#4A5568;
+  --gold:#B8923E; --gold2:#8B6F2E; --gold-bg:#F6ECD3;
+  --red:#8B2D26; --red2:#B83D2C; --red-bg:#F7E4E0;
+  --green:#5C7A4A; --green-bg:#E8EFE0;
+  --cream:#FAF3E0; --news:#F5F2EC; --edge:#D4C9A8; --paper:#FFFDF8;
+  --head:'Playfair Display',Georgia,serif; --type:'Special Elite','Courier New',monospace;
+  --black:'UnifrakturMaguntia','Playfair Display',Georgia,serif;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:var(--news);color:var(--ink);font-family:"Nunito",system-ui,sans-serif;font-size:18px;line-height:1.6;}
+.wrap{max-width:920px;margin:0 auto;padding:24px 16px 48px;}
+h1,h2,h3{font-family:var(--head);color:var(--navy);margin:0;}
+p{margin:0 0 10px;}
+strong{color:var(--navy);}
+a{color:var(--red);font-weight:800;}
+img{max-width:100%;}
+
+/* masthead */
+.mast{background:var(--cream);border:1px solid var(--edge);border-radius:6px;padding:18px 24px 22px;position:relative;}
+.mast-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--type);font-size:14px;color:var(--soft);border-bottom:1px solid var(--edge);padding-bottom:8px;}
+.brand{display:flex;align-items:center;gap:8px;}
+.brand img{width:30px;height:30px;border-radius:50%;background:#fff;border:1px solid var(--edge);}
+.paper-name{font-family:var(--black);font-weight:400;font-size:52px;line-height:1.05;text-align:center;color:var(--navy2);margin:14px 0 2px;}
+.motto{text-align:center;font-family:var(--type);font-size:14px;letter-spacing:.06em;color:var(--soft);}
+.rule{border:0;border-top:3px double var(--navy);margin:12px 0 0;}
+.mast-body{display:grid;grid-template-columns:1.5fr 1fr;gap:22px;margin-top:16px;align-items:start;}
+.kicker{font-family:var(--type);font-size:15px;color:var(--red);letter-spacing:.04em;}
+.mast h1{font-size:38px;line-height:1.15;margin:4px 0 6px;font-weight:900;}
+.deck{font-size:19px;color:var(--soft);margin-bottom:14px;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{background:#fff;border:1px solid var(--edge);border-radius:4px;padding:4px 11px;font-size:15px;font-weight:800;color:var(--navy);}
+.print-btn{display:inline-block;margin-top:16px;background:var(--navy);color:#fff;border:none;border-radius:4px;padding:9px 18px;font-family:"Nunito",sans-serif;font-weight:800;font-size:16px;cursor:pointer;}
+.print-btn:hover{background:var(--red);}
+.avery{background:#fff;border:1px solid var(--edge);border-top:4px solid var(--gold);border-radius:4px;padding:16px;text-align:center;}
+.avery img{width:116px;height:116px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);display:block;margin:0 auto 8px;}
+.avery b{display:block;font-family:var(--head);font-size:21px;color:var(--navy);}
+.avery .role{font-family:var(--type);font-size:14px;color:var(--red);}
+.avery p{font-size:16px;margin:8px 0 0;color:var(--soft);}
+
+/* cards */
+.card{background:var(--paper);border:1px solid var(--edge);border-radius:6px;padding:22px 24px;margin-top:18px;}
+.card-head{display:flex;align-items:baseline;gap:12px;margin-bottom:12px;flex-wrap:wrap;border-bottom:1px solid var(--edge);padding-bottom:8px;}
+.card-head .ico{font-size:24px;line-height:1;}
+.card-head h2{font-size:26px;font-weight:800;}
+.card-head .tag{margin-left:auto;font-family:var(--type);font-size:14px;color:var(--soft);}
+.small{font-size:16px;color:var(--soft);}
+
+.glance{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px;}
+.box{border-radius:4px;padding:14px 16px;font-size:17px;}
+.box-label{font-family:var(--type);font-size:14px;letter-spacing:.04em;margin-bottom:4px;}
+.b-gold{background:var(--gold-bg);} .b-gold .box-label{color:var(--gold2);}
+.b-green{background:var(--green-bg);} .b-green .box-label{color:#3F5A31;}
+.b-red{background:var(--red-bg);} .b-red .box-label{color:var(--red);}
+.quote{font-family:var(--head);font-style:italic;font-weight:700;font-size:21px;color:var(--navy);border-left:4px solid var(--red);padding:4px 0 4px 16px;margin:16px 0 0;}
+.quote small{display:block;font-family:"Nunito",sans-serif;font-style:normal;font-weight:600;font-size:15px;color:var(--soft);margin-top:4px;}
+.virtues{list-style:none;margin:6px 0 0;padding:0;}
+.virtues li{padding:3px 0;}
+
+/* how-to */
+.howto{background:var(--cream);border:1px solid var(--edge);border-radius:6px;padding:18px 22px;margin-top:18px;}
+.howto h2{font-size:23px;font-weight:800;margin-bottom:10px;}
+.howto ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;}
+.howto li{position:relative;padding-left:32px;font-size:17px;line-height:1.5;}
+.howto li span{position:absolute;left:0;top:0;font-size:20px;}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:4px;}
+.tabs b{font-family:var(--type);font-weight:400;font-size:14px;background:#fff;border:1px solid var(--edge);border-radius:3px;padding:1px 7px;color:var(--navy);}
+
+/* story */
+.story{background:var(--navy);color:#DCE2F0;border:none;}
+.story .card-head{border-bottom-color:rgba(255,255,255,.2);}
+.story h2,.story strong{color:#fff;}
+.story .card-head .tag{color:#C9B37A;}
+.cast{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0;}
+.cast div{background:rgba(255,255,255,.07);border-radius:4px;padding:12px 14px;font-size:16px;}
+.cast b{display:block;font-family:var(--head);font-size:19px;color:#fff;}
+.cast i{font-style:normal;font-family:var(--type);font-size:13px;color:#E4C77E;display:block;margin-bottom:4px;}
+.herald{display:grid;gap:8px;margin-top:10px;}
+.herald div{background:rgba(255,255,255,.07);border-left:4px solid var(--red2);border-radius:3px;padding:8px 12px;font-size:16px;}
+.herald em{font-family:var(--head);font-style:italic;color:#fff;font-size:17px;}
+.herald span{display:block;font-family:var(--type);font-size:13px;color:#C9B37A;}
+
+/* lessons */
+.issue{border:1px solid var(--edge);border-radius:6px;overflow:hidden;margin-top:14px;background:#fff;}
+.issue:first-of-type{margin-top:4px;}
+.issue-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;background:var(--cream);border-bottom:3px double var(--navy);padding:10px 16px;}
+.issue-top .num{font-family:var(--type);font-size:14px;color:var(--red);}
+.issue-top h3{font-size:22px;font-weight:800;}
+.issue-top .virtue{margin-left:auto;font-size:14px;font-weight:800;color:#3F5A31;background:var(--green-bg);border-radius:3px;padding:2px 9px;}
+.issue-body{display:grid;grid-template-columns:1.6fr 1fr;}
+.issue-body > div{padding:14px 16px;}
+.issue-body > div + div{border-left:1px solid var(--edge);background:var(--paper);}
+.lab{font-family:var(--type);font-size:13px;color:var(--soft);display:block;margin-bottom:2px;}
+.claim{font-family:var(--head);font-style:italic;color:var(--red);}
+.steps{margin:8px 0 0;padding-left:22px;font-size:17px;}
+.steps li{margin-bottom:5px;}
+.pill{display:inline-block;font-size:14px;font-weight:800;border-radius:3px;padding:2px 9px;margin:6px 6px 0 0;}
+.p-source{background:var(--gold-bg);color:var(--gold2);}
+.p-word{background:var(--red-bg);color:var(--red);}
+
+/* sources */
+.sources{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.src{border:1px solid var(--edge);border-radius:4px;background:#fff;overflow:hidden;display:flex;flex-direction:column;}
+.src img{display:block;width:100%;height:170px;object-fit:cover;object-position:center top;background:var(--cream);border-bottom:1px solid var(--edge);}
+.src div{padding:10px 12px;font-size:15px;}
+.src b{display:block;font-family:var(--head);font-size:17px;color:var(--navy);line-height:1.3;}
+.src .yr{font-family:var(--type);font-size:13px;color:var(--red);}
+.src q{display:block;font-family:var(--head);font-style:italic;color:var(--navy);margin-top:6px;quotes:"“" "”";}
+.src .cite{display:block;font-size:13px;color:var(--soft);margin-top:6px;}
+
+/* words */
+.words{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;}
+.word{border:1px solid var(--edge);border-radius:4px;padding:10px 14px;background:#fff;}
+.word b{font-family:var(--head);font-size:20px;color:var(--navy);}
+.word .from{font-family:var(--type);font-size:12px;color:var(--soft);margin-left:6px;}
+.word span{display:block;font-size:17px;}
+.roots{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;}
+.roots div{background:var(--red-bg);border-radius:4px;padding:10px 14px;font-size:16px;}
+.roots b{font-family:var(--type);font-weight:400;color:var(--red);font-size:16px;}
+
+/* ask */
+.ask{list-style:none;margin:0;padding:0;counter-reset:q;}
+.ask li{counter-increment:q;position:relative;padding:12px 0 12px 50px;border-bottom:1px dashed var(--edge);}
+.ask li:last-child{border-bottom:none;}
+.ask li::before{content:counter(q);position:absolute;left:0;top:11px;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--head);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:17px;}
+.ask .q{font-weight:800;color:var(--navy);display:block;}
+.ask .listen{font-size:16px;color:var(--soft);}
+
+/* lists */
+.check{list-style:none;margin:0;padding:0;}
+.check li{padding:7px 0 7px 32px;position:relative;}
+.check li::before{content:"✓";position:absolute;left:4px;top:6px;color:var(--green);font-weight:900;font-size:19px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.two > .card{margin-top:18px;}
+
+.next{background:var(--navy);color:#DCE2F0;border:none;}
+.next .card-head{border-bottom-color:rgba(255,255,255,.2);}
+.next h2,.next strong{color:#fff;}
+.next .claim{color:#F0B9AE;}
+.foot{text-align:center;font-size:15px;color:var(--soft);margin-top:26px;}
+.foot .end{font-family:var(--type);letter-spacing:.2em;color:var(--gold2);display:block;margin-bottom:8px;}
+
+@media (max-width:760px){
+  .paper-name{font-size:36px;}
+  .mast{padding:14px 16px 18px;}
+  .mast h1{font-size:30px;}
+  .mast-body,.glance,.howto ul,.cast,.issue-body,.sources,.words,.roots,.two{grid-template-columns:1fr;}
+  .issue-body > div + div{border-left:none;border-top:1px solid var(--edge);}
+  .issue-top .virtue{margin-left:0;}
+  .card{padding:18px 16px;}
+  .card-head .tag{margin-left:0;}
+  .src img{height:200px;}
+}
+@media print{
+  body{background:#fff;font-size:15px;}
+  .wrap{padding:0;}
+  .print-btn{display:none;}
+  .card,.issue,.howto,.src,.word{break-inside:avoid;}
+  .card{margin-top:12px;padding:14px 16px;}
+  .story,.next,.mast,.issue-top{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- MASTHEAD -->
+<header class="mast">
+<div class="mast-top">
+<span class="brand"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy Online">Family Guide · 5th Grade Social Studies</span>
+<span>Constitution and Constitutional Republic Edition</span>
+</div>
+<div class="paper-name">The Republic Gazette</div>
+<div class="motto">Honest Reporting · Evidence First · For Every Citizen</div>
+<hr class="rule">
+<div class="mast-body">
+<div>
+<div class="kicker">Unit 11 · Constitution and Constitutional Republic</div>
+<h1>The Plan That Protects Our Rights</h1>
+<div class="deck">Six lessons open the Constitution: why it replaced the Articles, how a republic works, the three branches, the Bill of Rights, and how the nation and the states share power. The unit ends with human dignity, and with what happened when a government treated it as something it could take away.</div>
+<div class="chips">
+<span class="chip">6 lessons</span>
+<span class="chip">Issues 55 to 60</span>
+<span class="chip">1776 to 1968</span>
+</div>
+<button class="print-btn" type="button" onclick="window.print()">🖨️ Print this guide</button>
+</div>
+<aside class="avery">
+<img src="images/rg/ms-avery-320.jpg" alt="Ms. Avery, Editor-in-Chief of The Republic Gazette">
+<b>Ms. Avery</b>
+<span class="role">Editor-in-Chief</span>
+<p>Careful, encouraging, and asks questions before answering them. She guides your student through every lesson.</p>
+</aside>
+</div>
+</header>
+
+<!-- HOW THE LESSON PAGES WORK -->
+<section class="howto">
+    <h2>🧭 How the Lesson Pages Work</h2>
+    <ul>
+      <li><span>🗂️</span><strong>Four tabs, in order:</strong><span class="tabs" style="position:static;font-size:inherit;"><b>The Dispatch</b>→<b>The Desk</b>→<b>Fact-Check</b>→<b>Go to Press</b></span>A button at the bottom of each tab moves to the next.</li>
+      <li><span>💬</span><strong>Ms. Avery sends messages.</strong> Your student taps her picture at the top to start. Her messages give tips and ask good questions. Some lessons also have short voice notes from her.</li>
+      <li><span>🖍️</span><strong>Saving evidence.</strong> Tap 🧰 Tools (bottom right), then Highlight, drag across a detail, and tap Save as evidence. It goes into an evidence drawer. Each lesson needs at least two.</li>
+      <li><span>✅</span><strong>Fact-Check has two parts:</strong> three quick questions, then a harder “editor’s call” where your student decides if a claim is Supported, Misleading, or Not enough evidence, and explains why.</li>
+      <li><span>💾</span><strong>Work saves as your student goes</strong>, but only in that browser on that computer. Switching computers or clearing the browser loses it.</li>
+      <li><span>📄</span><strong>Everything lands in one submission.</strong> At the end of Go to Press: Copy, Download a text file, or Print or save as PDF. Use that to <strong>submit in Canvas</strong>.</li>
+      <li><span>🔊</span><strong>Read aloud</strong> at the top reads the page aloud, with a speed control.</li>
+      <li><span>📓</span><strong>Reporter’s Notebook</strong> is a button that prints the notebook, or saves it as a PDF.</li>
+    </ul>
+  </section>
+
+<!-- THE STORY -->
+<section class="card story">
+<div class="card-head"><span class="ico">🗞️</span><h2>In the Republic Gazette</h2><span class="tag">The story in every lesson</span></div>
+<p>Your student is a <strong>Junior Editor</strong> at The Republic Gazette, a newspaper that checks before it prints. Each lesson is a new issue of the paper.</p>
+<div class="cast">
+<div><i>Editor-in-Chief</i><b>Ms. Avery</b>Sends the day’s story, gives tips, and asks good questions.</div>
+<div><i>The rival paper</i><b>The Hasty Herald</b>Prints fast and checks little. Every lesson, it has already printed a claim that’s too simple.</div>
+<div><i>The archive</i><b>The Morgue</b>The newspaper’s archive. Every issue your student publishes gets filed there. (“Morgue” is a real newsroom word for the clippings file.)</div>
+</div>
+<p>Each lesson goes the same way. Your student makes a first guess and locks it, tests the Herald’s rushed claim against real evidence, sees how the guess held up, then writes for the front page and “strikes” the Herald’s claim with a red pencil so an honest correction prints in its place. The Herald’s headlines this unit:</p>
+<div class="herald">
+<div><span>5.11.01 · The Herald printed:</span><em>“Freedom Is All You Need!”</em></div>
+<div><span>5.11.02 · The Herald printed:</span><em>“Majority Rules — End of Story!”</em></div>
+<div><span>5.11.03 · The Herald printed:</span><em>“Three Branches? Just Three Lists!”</em></div>
+<div><span>5.11.04 · The Herald printed:</span><em>“Unlimited Rights for All!”</em></div>
+<div><span>5.11.05 · The Herald printed:</span><em>“Two Governments, Same Space!”</em></div>
+<div><span>5.11.06 · The Herald printed:</span><em>“Dignity Is Just a Feeling!”</em></div>
+</div>
+</section>
+
+<!-- AT A GLANCE -->
+<section class="card">
+<div class="card-head"><span class="ico">🧭</span><h2>At a Glance</h2></div>
+<p>Unit 11 reads the Constitution itself. Each lesson gives your student real words to read carefully: the Preamble, the first ten amendments, George Mason’s objections, The Federalist No. 84, the Florida Constitution, and the 1948 Universal Declaration of Human Rights. Each one answers a simple-sounding claim from the Herald.</p>
+<div class="glance">
+<div class="box b-gold"><div class="box-label">History skill</div><strong>Use evidence to correct a claim.</strong> Your student decides whether a claim is Supported, Misleading, or Not enough evidence, picks the detail that settles it, and explains the connection in their own words.</div>
+<div class="box b-green"><div class="box-label">Virtue</div>
+<ul class="virtues">
+<li><strong>Honesty</strong> (all six lessons): not lumping things together, naming who does which job, and facing hard history plainly and with care.</li>
+</ul>
+</div>
+</div>
+<p class="quote">“An honest editor checks the record.”<small>The Editor’s Lens, in 5.11.06</small></p>
+</section>
+
+<!-- GOOD TO KNOW -->
+<section class="card">
+<div class="card-head"><span class="ico">🤝</span><h2>Good to Know Ahead of Time</h2><span class="tag">Hard history, told plainly</span></div>
+<p>Most of this unit is about how American government works. The last lesson, 5.11.06, is the most serious lesson of the year, and it helps to know what is in it before your student starts.</p>
+<ul class="check">
+<li><strong>The Holocaust (5.11.06).</strong> The lesson names it plainly: Nazi Germany and its collaborators systematically murdered six million Jews. Nazi Germany also persecuted and murdered millions of other people, including Roma and people with disabilities.</li>
+<li><strong>How it is taught.</strong> The lesson follows how rights were taken away step by step, starting with laws (1933 and 1935) that pushed Jewish Germans out of jobs and took away their citizenship. It ends with how the world answered in 1948, by writing down that every person is born with dignity.</li>
+<li><strong>What it leaves out on purpose.</strong> There are no pictures, no graphic details, and no made-up stories about the people who were murdered. The page is quiet: no sound effects, no games and no celebration at the end.</li>
+<li><strong>Who the 1776 words left out (5.11.06).</strong> “All men are created equal” did not protect everyone at first; enslaved people, for example, were left out. The lesson says so in one plain sentence.</li>
+</ul>
+<p><strong>How you can help with 5.11.06.</strong> Ask what your student read and how it felt; it’s okay for it to feel sad or hard. Let them pause, and sit with them for the Desk tab if they’d like. Answer questions simply and honestly, and it’s fine to say “I don’t know. Let’s look it up together.” The United States Holocaust Memorial Museum (ushmm.org) has material written for families. Keep the focus where the lesson puts it: what laws and ordinary citizens can do to protect every person’s dignity.</p>
+<p class="small" style="margin-top:10px;"><strong>Written vs. real:</strong> The Hasty Herald’s headlines and claims, the imaginary town vote in 5.11.02, and the short card lines were written for these lessons, and the pages say so. The dates, laws, amendments and quotations — from the Constitution, the Bill of Rights, George Mason, The Federalist No. 84, the Florida Constitution and the Universal Declaration of Human Rights — are real.</p>
+</section>
+
+<!-- UNIT TIMELINE -->
+<section class="card">
+<div class="card-head"><span class="ico">🗓️</span><h2>Unit 11 Timeline</h2><span class="tag">Dates from the lessons</span></div>
+<ul class="check tl">
+<li><strong>1776</strong> The Declaration of Independence: “all men are created equal” (5.11.03, 5.11.06)</li>
+<li><strong>1786–87</strong> Shays’ Rebellion in Massachusetts shows how weak the Articles of Confederation are (5.11.01)</li>
+<li><strong>1787</strong> The Constitution is signed in September, with no list of rights. George Mason objects (5.11.01, 5.11.04)</li>
+<li><strong>1788</strong> The Federalist No. 84 argues a bill of rights isn’t needed (5.11.04)</li>
+<li><strong>1791</strong> The Bill of Rights, the first ten amendments, is ratified on 15 December (5.11.02, 5.11.04)</li>
+<li><strong>1803</strong> The Supreme Court strikes down a law that breaks the Constitution (Marbury v. Madison) (5.11.02)</li>
+<li><strong>1933–1945</strong> Nazi Germany. The Nuremberg Laws (1935) take away Jewish Germans’ citizenship; the Holocaust (5.11.06)</li>
+<li><strong>1948</strong> The United Nations adopts the Universal Declaration of Human Rights on 10 December (5.11.06)</li>
+<li><strong>1968</strong> Florida’s current constitution is ratified on 5 November (5.11.05)</li>
+</ul>
+</section>
+
+<!-- LESSON BY LESSON -->
+<section class="card">
+<div class="card-head"><span class="ico">📅</span><h2>Lesson by Lesson</h2></div>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 55 · 5.11.01</span><h3>How and Why the U.S. Government Was Created by the Constitution</h3><span class="virtue">Honesty</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>If the Americans had already won their independence, why did they need to scrap their first plan of government and write an entirely new Constitution?</p>
+<ol class="steps">
+<li><strong>The headline that skipped four years.</strong> The Herald jumps from winning the war in 1783 straight to “all solved.” Your student holds it to the light and finds the hard years it skipped.</li>
+<li><strong>The Preamble, card by card.</strong> Each of the Preamble’s six goals is matched with the real problem behind it: no national courts, Shays’ Rebellion, an army of about 80, money trouble.</li>
+</ol>
+<span class="pill p-word">Word root: stit = to stand, or to set up (constitution, institution, substitute)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">The Articles of Confederation left Congress too weak to collect taxes, settle disputes or keep order. The Constitution was written to keep freedom safe, not to take it away.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Front Page Brief</strong> explaining why the country needed a new plan of government.</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 56 · 5.11.02</span><h3>Representative Government and the Constitutional Republic</h3><span class="virtue">Honesty</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Is a constitutional republic the same thing as a democracy — or did the founders build something different on purpose?</p>
+<ol class="steps">
+<li><strong>Try to erase a right.</strong> An imaginary town votes, 51, then 75, then 99 out of 100, to erase the freedom of speech and the press. The words stay.</li>
+<li><strong>Weigh both sides.</strong> Eight facts go on a scale: the people’s voice (voting, majority rule) on one side, limits that protect rights on the other.</li>
+</ol>
+<span class="pill p-word">Word root: dem = people (democracy, epidemic, pandemic)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">In a republic, citizens elect representatives to make laws. The majority decides most things, but the Constitution, the Bill of Rights and the courts put some rights out of its reach.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">An <strong>Editorial Board Recommendation</strong>: the Gazette’s advice to readers, backed by evidence.</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 57 · 5.11.03</span><h3>Articles I, II, and III: Powers of the National Government</h3><span class="virtue">Honesty</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Why did the founders split the government into three branches instead of giving all the power to one — and does that division actually prevent tyranny?</p>
+<ol class="steps">
+<li><strong>Who held the power in 1775?</strong> Three frames show who made the colonies’ rules, who carried them out and who judged them, all under the king and Parliament.</li>
+<li><strong>Four links, one chain.</strong> The House, the Senate, the President and the Supreme Court each get their job, and each has a brake on another branch.</li>
+</ol>
+<span class="pill p-word">Word root: jud / jur = judge, or law (judicial, judge, jury, prejudice)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">Congress makes the laws, the President carries them out, and the courts decide cases. Checks and balances keep any one branch from holding all the power.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Front Page Brief</strong> on why the power is split three ways.</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 58 · 5.11.04</span><h3>Bill of Rights and Limits on Government</h3><span class="virtue">Honesty</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Does the Bill of Rights protect people by giving them rights — or by putting limits on what the government is allowed to do?</p>
+<ol class="steps">
+<li><strong>Two sealed packets.</strong> Real writing from 1787 and 1788: George Mason objected that the Constitution had no list of rights, and Alexander Hamilton argued it didn’t need one.</li>
+<li><strong>Stamp the amendments.</strong> Your student reads the first ten amendments, ratified on 15 December 1791, and sorts them into four groups.</li>
+</ol>
+<span class="pill p-word">Word root: mend = fix a flaw (amendment, amend, mend)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">The Bill of Rights protects freedoms by limiting what the government can do. Rights come with responsibilities and limits; free speech, for example, does not protect real threats.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">An <strong>Editorial Board Recommendation</strong> on what the Bill of Rights is really for.</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 59 · 5.11.05</span><h3>Federalism, Amendments, and the Florida Constitution</h3><span class="virtue">Honesty</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Why does the United States need both a national government and state governments — and what happens when they disagree about who has the power?</p>
+<ol class="steps">
+<li><strong>Who do you call?</strong> Five facts were cut from the Herald’s story. Your student puts each back: a driver’s license, going to war, schools, treaties, taxes.</li>
+<li><strong>Two rulebooks, side by side.</strong> The U.S. Constitution and the Florida Constitution answer the same three questions about rights, branches and changes.</li>
+</ol>
+<span class="pill p-word">Word root: div = split or separate (divide, division, individual)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">Federalism divides power between the nation and the states, and some jobs are shared. National law wins when the two conflict. Florida’s voters approve every change to the Florida Constitution.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Front Page Brief</strong> on why the country needs both levels of government.</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 60 · 5.11.06</span><h3>Rights, Human Dignity, and the Holocaust Definition</h3><span class="virtue">Honesty</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>What happens when a government treats human dignity as something that can be taken away — and why does understanding the Holocaust matter for protecting rights today?</p>
+<ol class="steps">
+<li><strong>Words that stay.</strong> Your student tries to rub out the first line of the 1948 Universal Declaration of Human Rights: “All human beings are born free and equal in dignity and rights.”</li>
+<li><strong>The record, one stop at a time.</strong> Five calm stops, from 1933 to 1948, show how Nazi Germany took away Jewish people’s rights by law first, what the Holocaust was, and how the world answered afterward.</li>
+</ol>
+<span class="pill p-word">Word root: dign = worth (dignity, dignified, indignant)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">Human dignity is the worth every person has, a principle and not just a feeling. Rights can be taken away step by step, so laws and citizens have to protect them.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">An <strong>Editorial Board Recommendation</strong> on what citizens should do to protect human dignity.</p>
+</div>
+</div>
+</article>
+</section>
+
+<!-- WORDS TO KNOW -->
+<section class="card">
+<div class="card-head"><span class="ico">🔤</span><h2>Words to Know</h2><span class="tag">Use them at home!</span></div>
+<div class="words">
+<div class="word"><b>constitution</b><span>a written plan that sets up a government and its rules.</span></div>
+<div class="word"><b>republic</b><span>a government where citizens choose leaders to make decisions for them.</span></div>
+<div class="word"><b>majority</b><span>more than half.</span></div>
+<div class="word"><b>checks and balances</b><span>ways each branch of government can stop another from taking too much power.</span></div>
+<div class="word"><b>amendment</b><span>a change added to the Constitution.</span></div>
+<div class="word"><b>federalism</b><span>splitting power between the national government and the state governments.</span></div>
+<div class="word"><b>dignity</b><span>the worth every person has, just for being human.</span></div>
+<div class="word"><b>citizenship</b><span>being a full member of a country, with its rights.</span></div>
+</div>
+<div class="roots">
+<div><b>stit</b> (5.11.01), <b>dem</b> (5.11.02), <b>jud / jur</b> (5.11.03), <b>mend</b> (5.11.04), <b>div</b> (5.11.05) and <b>dign</b> (5.11.06): one word root per lesson, each cracking a word from that lesson.</div>
+</div>
+</section>
+
+<!-- ASK AT HOME -->
+<section class="card">
+<div class="card-head"><span class="ico">💬</span><h2>Ask at Home</h2><span class="tag">Better than “How was school?”</span></div>
+<ol class="ask">
+<li><span class="q">The Americans had already won their freedom. Why did they need a new plan of government?</span><span class="listen">Listen for the Articles being too weak: no taxes, no national courts, Shays’ Rebellion.</span></li>
+<li><span class="q">If most people vote for something, should it always happen?</span><span class="listen">Listen for majority rule for most laws, and rights that even a majority can’t erase.</span></li>
+<li><span class="q">Who would you call for a driver’s license? Who decides to go to war?</span><span class="listen">Listen for the state for licenses, Congress for war, and some jobs that are shared.</span></li>
+<li><span class="q">What is human dignity, and why does the Gazette say it’s more than a feeling?</span><span class="listen">Listen for the worth every person has, rights taken away by law step by step, and the 1948 Declaration.</span></li>
+</ol>
+</section>
+
+<!-- HOW LEARNING IS CHECKED -->
+<section class="card">
+<div class="card-head"><span class="ico">✅</span><h2>How Learning Is Checked</h2></div>
+<p>At the end of the unit, your student takes the <strong>Unit 11 Check</strong>, a short quiz of ten questions drawn from all six lessons — why the Articles were replaced, what makes a republic, why a vote can’t erase a right, the three branches and checks and balances, the 1st Amendment, state and national jobs, Florida’s voters, what dignity means, and how rights were taken away by law before the Holocaust. A few questions ask your student to reason with evidence, not just remember a fact. The writing in each lesson’s Go to Press tab is the main writing task.</p>
+</section>
+
+<div class="two">
+<section class="card">
+<div class="card-head"><span class="ico">📬</span><h2>What Gets Turned In</h2></div>
+<ul class="check">
+<li>A <strong>Front Page Brief</strong> or an <strong>Editorial Board Recommendation</strong> for each lesson, with at least two pieces of evidence.</li>
+<li>Three short <strong>Editor’s Notebook</strong> answers per lesson.</li>
+<li>One careful <strong>Archive Line</strong> per lesson — the sentence future citizens should remember.</li>
+<li>The whole packet is copied, downloaded, or printed and <strong>submitted in Canvas</strong>.</li>
+</ul>
+</section>
+<section class="card">
+<div class="card-head"><span class="ico">🏡</span><h2>Try at Home</h2><span class="tag">5 minutes</span></div>
+<p>Pick three things you use this week — a road, a school, a stamp, a driver’s license. Ask your student the Gazette question from 5.11.05: <strong>Who handles this: the nation, the state, or both?</strong> Then ask how they know.</p>
+</section>
+</div>
+
+<!-- COMING UP -->
+<section class="card next">
+<div class="card-head"><span class="ico">🔭</span><h2>Coming Up</h2></div>
+<p>Unit 12 opens a new chapter: expansion. In <strong>5.12.01, Louisiana Purchase and Western Exploration</strong>, <strong>The Hasty Herald</strong> has already rushed to print a claim that the Louisiana Purchase was simply a great bargain, and your student investigates what it really meant.</p>
+</section>
+
+<div class="foot">
+<span class="end">— 30 —</span>
+The Republic Gazette · Family Guide to Unit 11 · Optima Academy Online · 5th Grade Social Studies
+</div>
+
+</div>
+</body>
+</html>
