@@ -2258,6 +2258,7 @@ html, body {
 </style>
 <!-- OAO-VIDEO-HIDE v1: empty video slots stay hidden; the manifest loader reveals a slot only when a ready video is placed in it -->
 <style>.video-ratio:not(.has-video){display:none !important;}</style>
+<link rel="stylesheet" href="assets/sparkle/rg-sparkle.css">
 </head>
 <body>
 
@@ -2489,11 +2490,7 @@ html, body {
   <span class="progress-pct" id="progressPct">0%</span>
 </div>
 
-<!-- ═══ HERO — NEWSPAPER MASTHEAD WITH STANDARD ILLUSTRATION ═══
-     ✏️ MASTHEAD: keep "The Republic Gazette" title and Honest Reporting tagline static.
-     ✏️ FLAGS: update Vol. (academic year), Issue # (count up across the year), and date.
-     HERO SVG: the "historian's desk" scene below is STANDARD across all G5 lessons.
-     Do NOT rebuild it. Only change the hero-headline-strip text (lesson title). -->
+
 <div class="hero-newspaper">
   <div class="masthead-overlay">
     <div class="masthead-flags">
@@ -2505,167 +2502,41 @@ html, body {
   </div>
 
   <div class="hero-illustration-wrap">
-    <!-- STANDARD G5 HERO — Historian's Desk scene. Same on every G5 lesson.
-         Do NOT rebuild per lesson. The desk (letter, textbook, framed photo,
-         magnifying glass, gazette pages, quill + inkwell) represents the
-         Republic Gazette editorial workspace year-round. -->
-    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <linearGradient id="deskGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#A67B45"/>
-        </linearGradient>
-        <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FFE5A0" stop-opacity="0.7"/>
-          <stop offset="1" stop-color="#FFE5A0" stop-opacity="0"/>
-        </radialGradient>
-        <linearGradient id="paperGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#FAF0E0"/>
-          <stop offset="1" stop-color="#F0E0C0"/>
-        </linearGradient>
-        <linearGradient id="lensGrad" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stop-color="#B8E5FF" stop-opacity="0.45"/>
-          <stop offset="1" stop-color="#E5F4FF" stop-opacity="0.25"/>
-        </linearGradient>
-        <linearGradient id="bookGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#7B3A2A"/>
-          <stop offset="1" stop-color="#5C2818"/>
-        </linearGradient>
-        <linearGradient id="photoFrameGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#8B5A2E"/>
-        </linearGradient>
-        <pattern id="newsprint" patternUnits="userSpaceOnUse" width="60" height="6">
-          <rect width="60" height="1.5" fill="#1A2138" opacity="0.18"/>
-          <rect y="3" width="50" height="1.2" fill="#1A2138" opacity="0.15"/>
-        </pattern>
-      </defs>
-
-      <!-- Desk surface -->
-      <rect x="0" y="160" width="920" height="100" fill="url(#deskGrad)"/>
-      <line x1="0" y1="180" x2="920" y2="180" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-      <line x1="0" y1="210" x2="920" y2="210" stroke="#8B5A2E" stroke-width="0.5" opacity="0.3"/>
-      <line x1="0" y1="240" x2="920" y2="240" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-
-      <!-- Wall behind desk -->
-      <rect x="0" y="0" width="920" height="160" fill="#F4ECD8"/>
-
-      <!-- Lamp glow -->
-      <circle cx="180" cy="40" r="120" fill="url(#lampGlow)"/>
-
-      <!-- Floating Gazette newsprint pages -->
-      <g transform="translate(720, 30)">
-        <g style="animation: heroDrift1 7s ease-in-out infinite;">
-          <rect x="0" y="0" width="80" height="100" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(8)"/>
-          <rect x="6" y="10" width="68" height="3" fill="#1A2138" opacity="0.6" transform="rotate(8)"/>
-          <rect x="6" y="20" width="68" height="80" fill="url(#newsprint)" transform="rotate(8)"/>
-        </g>
-      </g>
-      <g transform="translate(800, 60)">
-        <g style="animation: heroDrift2 9s ease-in-out infinite 0.5s;">
-          <rect x="0" y="0" width="70" height="90" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(-6)"/>
-          <rect x="6" y="10" width="58" height="3" fill="#1A2138" opacity="0.6" transform="rotate(-6)"/>
-          <rect x="6" y="20" width="58" height="70" fill="url(#newsprint)" transform="rotate(-6)"/>
-        </g>
-      </g>
-
-      <!-- Quill + inkwell -->
-      <g transform="translate(50, 150)">
-        <ellipse cx="0" cy="40" rx="22" ry="6" fill="#5C2818" opacity="0.4"/>
-        <path d="M -18 36 L -22 5 L 22 5 L 18 36 Z" fill="#3D1F12"/>
-        <ellipse cx="0" cy="5" rx="22" ry="6" fill="#1A1F2E"/>
-        <ellipse cx="0" cy="5" rx="14" ry="3" fill="#0E1426"/>
-        <line x1="5" y1="0" x2="55" y2="-80" stroke="#8B5A2E" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 50 -75 Q 60 -82 65 -85 Q 70 -80 60 -70 Q 55 -65 48 -68 Z" fill="#FAF3E0" stroke="#D4C9A8" stroke-width="0.8"/>
-        <path d="M 52 -75 Q 58 -78 62 -80" stroke="#D4A574" stroke-width="0.6" fill="none"/>
-      </g>
-
-      <!-- Source 1: Handwritten letter -->
-      <g transform="translate(180, 70) rotate(-4)">
-        <rect x="0" y="0" width="160" height="180" fill="url(#paperGrad)" stroke="#8B7355" stroke-width="1.5"/>
-        <line x1="12" y1="22" x2="148" y2="22" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="34" x2="135" y2="34" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="46" x2="142" y2="46" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="58" x2="120" y2="58" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="70" x2="145" y2="70" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="82" x2="128" y2="82" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="94" x2="140" y2="94" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="106" x2="115" y2="106" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="118" x2="138" y2="118" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="130" x2="100" y2="130" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <path d="M 90 155 Q 100 150 110 155 T 130 158" stroke="#5C3D24" stroke-width="1.4" fill="none"/>
-        <circle cx="135" cy="155" r="14" fill="none" stroke="#8B2D26" stroke-width="1.5" opacity="0.5"/>
-        <circle cx="135" cy="155" r="9" fill="none" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-        <path d="M 128 155 L 142 155 M 135 148 L 135 162" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-      </g>
-
-      <!-- Source 2: History textbook -->
-      <g transform="translate(360, 90) rotate(3)">
-        <rect x="0" y="0" width="140" height="170" fill="url(#bookGrad)" rx="3"/>
-        <rect x="0" y="0" width="6" height="170" fill="#4A1E10"/>
-        <rect x="20" y="20" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="28" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="35" y="50" width="70" height="50" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <circle cx="70" cy="75" r="14" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <path d="M 60 75 L 80 75 M 70 65 L 70 85" stroke="#D4A574" stroke-width="1" opacity="0.7"/>
-        <rect x="20" y="115" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="123" width="80" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="150" width="60" height="2" fill="#D4A574" opacity="0.5"/>
-      </g>
-
-      <!-- Source 3: Photograph in frame -->
-      <g transform="translate(520, 105) rotate(-2)">
-        <rect x="0" y="0" width="130" height="120" fill="url(#photoFrameGrad)"/>
-        <rect x="8" y="8" width="114" height="104" fill="#3D2A1C"/>
-        <rect x="14" y="14" width="102" height="92" fill="#E8C088"/>
-        <rect x="14" y="14" width="102" height="40" fill="#A8C4D4"/>
-        <circle cx="90" cy="30" r="8" fill="#FAE5A0"/>
-        <path d="M 14 54 L 30 38 L 50 50 L 75 32 L 100 48 L 116 42 L 116 54 Z" fill="#7B5C40"/>
-        <rect x="14" y="54" width="102" height="52" fill="#9D7A50"/>
-        <ellipse cx="30" cy="78" rx="10" ry="14" fill="#5C7A4A"/>
-        <ellipse cx="90" cy="82" rx="11" ry="15" fill="#4A6238"/>
-        <path d="M 0 0 L 18 0 L 0 18 Z" fill="#8B5A2E" opacity="0.4"/>
-      </g>
-
-      <!-- Magnifying lens (floating animation) -->
-      <g transform="translate(440, 60)" style="animation: heroLensFloat 4.5s ease-in-out infinite;">
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#8B5A2E" transform="rotate(35 55 60)"/>
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#5C3D24" opacity="0.5" transform="rotate(35 55 60)"/>
-        <circle cx="40" cy="40" r="38" fill="none" stroke="#B8923E" stroke-width="6"/>
-        <circle cx="40" cy="40" r="38" fill="url(#lensGrad)"/>
-        <ellipse cx="30" cy="30" rx="14" ry="8" fill="#FFFFFF" opacity="0.35"/>
-        <path d="M 12 38 Q 18 22 30 18" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.6"/>
-      </g>
-
-      <!-- Ink sparkles (pulsing animation) -->
-      <g transform="translate(55, 105)" style="animation: heroSparkle 2.5s ease-in-out infinite;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-      <g transform="translate(675, 95)" style="animation: heroSparkle 3.2s ease-in-out infinite 1s;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-
-      <style>
-        @keyframes heroLensFloat {
-          0%, 100% { transform: translate(440px, 60px) rotate(0deg); }
-          50% { transform: translate(445px, 55px) rotate(-3deg); }
-        }
-        @keyframes heroDrift1 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(-4px) rotate(2deg); }
-        }
-        @keyframes heroDrift2 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(3px) rotate(-2deg); }
-        }
-        @keyframes heroSparkle {
-          0%, 100% { opacity: 0.4; transform: scale(1); }
-          50% { opacity: 1; transform: scale(1.4); }
-        }
-      </style>
-    </svg>
+<svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Sunrise over a long horizon. A Greek temple stands on the left, a Roman arch in the middle and a domed capitol on the right, and the light moves slowly from left to right.">
+  <defs>
+    <linearGradient id="ar-sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#34406A"/><stop offset=".5" stop-color="#B98A8A"/><stop offset=".86" stop-color="#F2C894"/><stop offset="1" stop-color="#F8E2B8"/>
+    </linearGradient>
+    <linearGradient id="ar-stone" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F1E7D2"/><stop offset="1" stop-color="#CDBB98"/></linearGradient>
+    <linearGradient id="ar-stone2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#E6D3B2"/><stop offset="1" stop-color="#B89A72"/></linearGradient>
+    <linearGradient id="ar-ground" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6E6A4A"/><stop offset="1" stop-color="#3C3A2A"/></linearGradient>
+    <radialGradient id="ar-sun"><stop offset="0" stop-color="#FFF1C9"/><stop offset=".5" stop-color="#FFE3A0" stop-opacity=".55"/><stop offset="1" stop-color="#FFE3A0" stop-opacity="0"/></radialGradient>
+    <clipPath id="ar-clip"><rect width="920" height="260"/></clipPath>
+  </defs>
+  <g clip-path="url(#ar-clip)">
+  <rect width="920" height="260" fill="url(#ar-sky)"/>
+  <g class="ar-sunpath"><circle cx="0" cy="188" r="70" fill="url(#ar-sun)"/><circle cx="0" cy="188" r="15" fill="#FFF4D2" opacity=".9"/></g>
+  <path d="M0,196 C120,186 220,192 330,188 C470,183 600,190 720,186 C810,183 870,187 920,185 L920,206 L0,206 Z" fill="#8A7A74" opacity=".45"/>
+  <g transform="translate(70,0)"><path d="M0,118 L95,92 L190,118 Z" fill="url(#ar-stone)" stroke="#A89474" stroke-width="1"/><path d="M24,114 L95,97 L166,114 Z" fill="#E2D3B6" opacity=".8"/><rect x="-4" y="118" width="198" height="9" fill="#E4D6B9"/><rect x="6" y="128" width="12" height="62" fill="url(#ar-stone)"/><path d="M9,130 V188 M15,130 V188" stroke="#C2AE88" stroke-width=".8"/><rect x="31" y="128" width="12" height="62" fill="url(#ar-stone)"/><path d="M34,130 V188 M40,130 V188" stroke="#C2AE88" stroke-width=".8"/><rect x="56" y="128" width="12" height="62" fill="url(#ar-stone)"/><path d="M59,130 V188 M65,130 V188" stroke="#C2AE88" stroke-width=".8"/><rect x="81" y="128" width="12" height="62" fill="url(#ar-stone)"/><path d="M84,130 V188 M90,130 V188" stroke="#C2AE88" stroke-width=".8"/><rect x="106" y="128" width="12" height="62" fill="url(#ar-stone)"/><path d="M109,130 V188 M115,130 V188" stroke="#C2AE88" stroke-width=".8"/><rect x="131" y="128" width="12" height="62" fill="url(#ar-stone)"/><path d="M134,130 V188 M140,130 V188" stroke="#C2AE88" stroke-width=".8"/><rect x="156" y="128" width="12" height="62" fill="url(#ar-stone)"/><path d="M159,130 V188 M165,130 V188" stroke="#C2AE88" stroke-width=".8"/><rect x="181" y="128" width="12" height="62" fill="url(#ar-stone)"/><path d="M184,130 V188 M190,130 V188" stroke="#C2AE88" stroke-width=".8"/><rect x="-8" y="190" width="206" height="7" fill="#D9C8A6"/><rect x="-14" y="197" width="218" height="7" fill="#CDB993"/></g>
+  <g transform="translate(390,0)">
+    <path d="M0,204 L0,104 L140,104 L140,204 L104,204 L104,166 A34,34 0 0 0 36,166 L36,204 Z" fill="url(#ar-stone2)" stroke="#9C8060" stroke-width="1"/>
+    <rect x="-6" y="96" width="152" height="10" fill="#E4D2AE"/><rect x="6" y="84" width="128" height="12" fill="#DCC6A0"/>
+    <path d="M36,166 A34,34 0 0 1 104,166" fill="none" stroke="#F3E5C8" stroke-width="2"/>
+    <path d="M66,132 L70,124 L74,132 Z" fill="#9C8060"/>
+    <rect x="12" y="116" width="16" height="40" fill="none" stroke="#C4A97F" stroke-width="1"/><rect x="112" y="116" width="16" height="40" fill="none" stroke="#C4A97F" stroke-width="1"/>
+  </g>
+  <g transform="translate(650,0)"><rect x="0" y="150" width="200" height="54" fill="url(#ar-stone)" stroke="#A89474" stroke-width="1"/><rect x="12" y="158" width="10" height="44" fill="#E9DFC8"/><rect x="39" y="158" width="10" height="44" fill="#E9DFC8"/><rect x="66" y="158" width="10" height="44" fill="#E9DFC8"/><rect x="93" y="158" width="10" height="44" fill="#E9DFC8"/><rect x="120" y="158" width="10" height="44" fill="#E9DFC8"/><rect x="147" y="158" width="10" height="44" fill="#E9DFC8"/><rect x="174" y="158" width="10" height="44" fill="#E9DFC8"/><path d="M60,150 L100,134 L140,150 Z" fill="#E4D6B9"/><rect x="64" y="104" width="72" height="34" fill="url(#ar-stone)"/><rect x="68" y="108" width="6" height="28" fill="#D6C7A8"/><rect x="80" y="108" width="6" height="28" fill="#D6C7A8"/><rect x="92" y="108" width="6" height="28" fill="#D6C7A8"/><rect x="104" y="108" width="6" height="28" fill="#D6C7A8"/><rect x="116" y="108" width="6" height="28" fill="#D6C7A8"/><rect x="128" y="108" width="6" height="28" fill="#D6C7A8"/><path d="M60,106 C60,62 140,62 140,106 Z" fill="url(#ar-stone)" stroke="#A89474" stroke-width="1"/><path d="M76,104 C78,74 92,66 100,66 M124,104 C122,74 108,66 100,66" stroke="#C9B48E" stroke-width="1" fill="none"/><rect x="94" y="54" width="12" height="14" fill="#EFE5CF"/><path d="M100,40 L100,54" stroke="#C9A24A" stroke-width="2"/><circle cx="100" cy="40" r="3" fill="#C9A24A"/></g>
+  <rect y="204" width="920" height="56" fill="url(#ar-ground)"/>
+  <path d="M0,206 H920" stroke="#9A8F68" stroke-width="1.4" opacity=".7"/>
+  <path d="M40,226 h90 M260,238 h120 M520,228 h80 M700,240 h140" stroke="#857A57" stroke-width="1.2" opacity=".55"/>
+  <g class="ar-glint" opacity="0"><rect x="0" y="0" width="920" height="260" fill="#FFF3D0" opacity=".08"/></g>
+  </g>
+  <style>
+    .ar-sunpath { animation: arSun 16s ease-in-out infinite alternate; }
+    @keyframes arSun { from { transform: translate(120px,0); } to { transform: translate(800px,-10px); } }
+    @media (prefers-reduced-motion: reduce) { .ar-sunpath { animation: none !important; transform: translate(460px,-6px) !important; } }
+  </style>
+</svg>
   </div>
 
   <div class="hero-headline-strip serif">Ancient Influences on Current Government Structures</div>
@@ -2677,7 +2548,7 @@ html, body {
     <div class="info-icon">📅</div>
     <div>
       <div class="info-label">Week</div>
-      <!-- ✏️ Week comes from planning table Week column. Q1=W1-8, Q2=W9-16, Q3=W17-24, Q4=W25+ -->
+      
       <div class="info-value">Week 27 · Q4</div>
     </div>
   </div>
@@ -2692,7 +2563,7 @@ html, body {
     <div class="info-icon" style="background:#E8DCC0;">🌿</div>
     <div>
       <div class="info-label">Virtue Lens</div>
-      <!-- ✏️ Virtue rotates per lesson per planning table. Use the lesson's row's Virtue Lens column. -->
+      
       <div class="info-value">Courage</div>
     </div>
   </div>
@@ -2700,7 +2571,7 @@ html, body {
     <div class="info-icon" style="background:#F0E8FF;">📋</div>
     <div>
       <div class="info-label">Standards</div>
-      <!-- ✏️ Standards from planning table. Use the lesson's row's Standards Focus column. -->
+      
       <div class="info-value" style="font-size:12px;">SS.5.A.5.5 · SS.5.A.5.6 · SS.5.A.5.7 · SS.5.A.5.8 · SS.5.A.5.9 · SS.5.A.5.10 · TEKS 3(A), 15(A)</div>
     </div>
   </div>
@@ -2720,7 +2591,7 @@ html, body {
     <span class="story-block-icon">🗞️</span>
     <span class="story-block-label">Newsroom Status</span>
     <span class="story-block-summary">
-      Vol. 1 · Issue 53 · Circulation ~3,880 · <em>New sources coming in — ancient roots of American government.</em>
+      Vol. 1 · Issue 53 · Readers about 3,880 · <em>New sources coming in — ancient roots of American government.</em>
     </span>
     <span class="story-block-toggle">▼</span>
   </div>
@@ -2732,10 +2603,10 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Circulation</span>
+      <span class="ns-row-label">Readers</span>
       <span class="ns-row-value">
         <span class="circulation-meter">
-          <span class="circulation-number">~3,880</span>
+          <span class="circulation-number">about 3,880</span>
           <span class="circulation-unit">readers</span>
         </span>
         — Readers trust the Gazette. Hold that trust by tracing ideas to their roots.
@@ -2744,8 +2615,7 @@ html, body {
     <div class="ns-row">
       <span class="ns-row-label">Open Desks</span>
       <span class="ns-row-value">
-        <!-- ✏️ Mark each desk as open (regular .desk-chip) or .desk-chip.locked.
-             Add "opens X.XX.XX" hint to locked desks for student anticipation. -->
+        
         <span class="desk-chip">🗞️ Front Page Desk</span>
         <span class="desk-chip">🔍 Source Desk</span>
         <span class="desk-chip">🗺️ Map Room</span>
@@ -2759,20 +2629,16 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Rival Watch</span>
+      <span class="ns-row-label">Rival paper</span>
       <span class="ns-row-value">
-        <span class="threat-meter">📢 The Hasty Herald · Aggressive</span>
+        <span class="threat-meter">📢 The Hasty Herald · pushy</span>
         <span style="margin-left:8px;font-family:'Crimson Text',serif;font-size:14px;color:var(--ink-soft);font-style:italic;">— prints fast, checks little.</span>
       </span>
     </div>
   </div>
 </div>
 
-<!-- ═══ LAST EDITION BLOCK (Grade 5 — REQUIRED on every lesson EXCEPT year opener 5.01.01) ═══
-     ✏️ DELETE this entire block on lesson 5.01.01 ONLY.
-     ✏️ ON EVERY OTHER LESSON: keep this block and fill in the callback.
-     Story callback to the prior lesson. Default collapsed. Quote the prior
-     lesson's Archive Line when possible to stitch lessons together. -->
+
 <div class="story-block last-edition collapsed" id="lastEditionBlock">
   <div class="story-block-bar" onclick="toggleStoryBlock('lastEditionBlock')">
     <span class="story-block-icon">⏪</span>
@@ -2784,7 +2650,7 @@ html, body {
   </div>
   <div class="story-block-body">
     <div style="font-family:'Crimson Text',Georgia,serif;font-size:15px;color:var(--ink);line-height:1.6;padding:4px 0;">
-      Last issue’s Archive Line read: <em>“When a framework fails, courageous leaders don’t cling to it — they build a better one.”</em> The Articles showed what happens when government is too weak. Now we ask: where did the founders look for better ideas?
+      Last issue showed the Articles were built weak on purpose, then rebuilt in 1787. Now we ask: where did the founders look for better ideas?
     </div>
   </div>
 </div>
@@ -2793,24 +2659,19 @@ html, body {
 <div class="intro-section" id="introSection">
   <div class="intro-collapsed-bar" onclick="toggleIntro()">
     <div class="intro-collapsed-icon">🗞️</div>
-    <div class="intro-collapsed-text">Today's Dispatch &amp; Beat</div>
+    <div class="intro-collapsed-text">Today's Dispatch &amp; Question</div>
     <div class="intro-collapsed-toggle">▼ Open</div>
   </div>
 
   <!-- The Dispatch (Tab 1 opener — every lesson) -->
   <div class="dispatch-card">
     <div class="dispatch-header">
-      <!-- ✏️ Dispatch label includes lesson code -->
+      
       <span class="dispatch-label">▶ Dispatch · 5.10.07</span>
       <span class="dispatch-stamp">From the Editor's Desk</span>
     </div>
     <div class="dispatch-body">
-      <!-- ✏️ DISPATCH BODY — Use the planning table's Dispatch / Callback Prompt column.
-           Pattern: 2-3 short paragraphs.
-           Paragraph 1: callback to prior lesson (skip on 5.01.01).
-           Paragraph 2: today's file arrives at the [Desk]. Mention The Hasty Herald
-           has already rushed its own version into print.
-           Keep tone warm, fifth-grade reading level, evidence-first stance. -->
+      
       <p>From the Articles of Confederation to the Constitutional Convention, we’ve seen the founders wrestle with how to govern. Now a new file arrives on the Front Page Desk: <em>5.10.07 — Ancient Influences on Current Government Structures</em>. The founders didn’t start from scratch — they studied governments thousands of years old. But The Hasty Herald has already rushed its version to print, claiming American government was “invented from nothing.”</p>
     </div>
   </div>
@@ -2821,14 +2682,12 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">📝</div>
         <div>
-          <div class="intro-card-head-label">Today's Beat</div>
+          <div class="intro-card-head-label">Today's Question</div>
           <div class="intro-card-head-title">Junior Editor's Question</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S BEAT — One open-ended question that frames the day's investigation.
-             5th-grade reading level. Connected to the lesson's content AND to the
-             Hasty Herald's incomplete claim. -->
+        
         <p>Did America's founders invent a brand-new kind of government — or did they borrow their biggest ideas from civilizations thousands of years older?</p>
       </div>
     </div>
@@ -2837,13 +2696,12 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">🎯</div>
         <div>
-          <div class="intro-card-head-label">Today's Coverage</div>
+          <div class="intro-card-head-label">Today's Goals</div>
           <div class="intro-card-head-title">What You'll Learn</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S COVERAGE — 2-3 student-facing objectives. Concrete verbs.
-             Aligned to standards in the info strip. -->
+        
         <div class="obj-line"><span class="obj-icon">▸</span> I can explain how ancient Greek democracy and the Roman Republic influenced the U.S. government.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> I can identify specific ideas the founders borrowed from Athens and Rome.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> I can explain why the founders added protections like separation of powers that ancient governments lacked.</div>
@@ -2874,7 +2732,7 @@ html, body {
      ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel active" id="panel-dispatch">
 
-  <!-- ✏️ WELCOME VIDEO PLACEHOLDER -->
+  
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-10-07-welcome -->
@@ -2893,23 +2751,22 @@ html, body {
     <div class="todays-path-title">🗺️ Today's Path</div>
     <div class="todays-path-steps">
       <!-- Read about ancient models — usually "Read the Hasty Herald's claim" or similar opening -->
-      <span class="todays-path-step"><span class="todays-path-step-num">1</span>Read about ancient models</span>
+      <span class="todays-path-step"><span class="todays-path-step-num">1</span>Read the Herald, then find who it left out</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 2 — varies by desk: "Work the Front Page Desk" / "Study the source" / "Read the map" / "Hear the perspectives" -->
+      
       <span class="todays-path-step"><span class="todays-path-step-num">2</span>Compare Athens and Rome</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 3 — varies by assignment type: "Publish your Front Page Brief" / "Print the Correction" / "File your Map Note" / "Send your Recommendation" -->
+      
       <span class="todays-path-step"><span class="todays-path-step-num">3</span>Write your Front Page Brief</span>
     </div>
   </div>
 
   <!-- VIRTUE LENS — connects today's virtue to honest editorial practice -->
   <div class="virtue-lens">
-    <!-- ✏️ Replace "Honesty" with today's virtue from planning table (capitalized). -->
+    
     <div class="virtue-lens-label">★ Editor's Lens · Courage ★</div>
     <div class="virtue-lens-text">
-      <!-- ✏️ 1-2 sentences connecting the virtue to careful journalism / careful history.
-           Pattern: "A [virtue] editor [does what]... it's tempting to [shortcut], but [virtue] means [careful action]." -->
+      
       It takes courage to look honestly at history — to trace ideas to their real origins instead of pretending they appeared out of nowhere. A courageous editor gives credit where it’s due, even when the truth is more complicated than the headline.
     </div>
   </div>
@@ -2920,18 +2777,15 @@ html, body {
     <div class="herald-clipping">
       <div class="herald-masthead">The Hasty Herald</div>
       <div class="herald-tagline">Today's News · Yesterday · Maybe</div>
-      <!-- ✏️ HERALD HEADLINE — a snappy headline-style version of the Herald's claim.
-           Should sound exaggerated, certain, or oversimplified. -->
+      
       <div class="herald-headline">American Government: Invented from Nothing!</div>
-      <!-- ✏️ HERALD CLAIM — EXACT quote from planning table's Hasty Herald Claim column.
-           Will be wrapped in quotation marks automatically by CSS. -->
+      
       <p class="herald-claim">The Hasty Herald says American government was a completely original invention, created from scratch by the founders with no outside influence.</p>
       <div class="herald-byline">— Filed by The Herald, minutes ago</div>
       <div class="herald-stamp">Rushed to Print!</div>
     </div>
     <div class="herald-task">
-      <!-- ✏️ TASK PROMPT — invite the student to figure out what's wrong with the claim.
-           Keep it short. Reference "junior editor" and the day's investigation. -->
+      
       <strong>Your job, junior editor:</strong> You’ll investigate the ancient roots of American government to see whether the Herald’s claim holds up.
     </div>
   </div>
@@ -2940,10 +2794,8 @@ html, body {
   <div class="role-callout">
     <div class="role-icon">✒️</div>
     <div class="role-text">
-      <!-- ✏️ ROLE TEXT — name the specific desk and what the team's been asked to do today.
-           Pattern: "You are a Junior Editor on the [Desk Name] at The Republic Gazette.
-           The Editor-in-Chief has asked the team to [verb] [today's topic]." -->
-      <strong>Your role today:</strong> You are a <strong>Junior Editor</strong> on the <strong>Front Page Desk</strong> at The Republic Gazette. The Editor-in-Chief has asked the team to You’ll read about ancient Greek democracy and the Roman Republic, then trace which ideas the founders borrowed and which problems they tried to fix. — and a Front Page Brief summarizing what the founders borrowed and what they changed.
+      
+      <strong>Your role today:</strong> You are a <strong>Junior Editor</strong> on the <strong>Front Page Desk</strong> at The Republic Gazette. The Editor-in-Chief has asked the team to trace which ideas the founders borrowed from Athens and Rome, and what they changed, then write a Front Page Brief about it.
     </div>
   </div>
 
@@ -2954,19 +2806,14 @@ html, body {
       <span class="editors-desk-from">— from Ms. Avery, Editor-in-Chief</span>
     </div>
     <div class="editors-desk-body">
-      <!-- ✏️ Virtue tag matches the lesson's virtue from planning table. -->
+      
       <span class="editors-desk-virtue-tag">Courage</span>
       <div class="editors-desk-question">
-        <!-- ✏️ SOCRATIC QUESTION — pulled from planning table's Editor's Desk Prompt column,
-             specifically the "Socratic focus:" line embedded in it.
-             Examples: "Which event changed what came next — and how do we know?"
-                       "What does this source say, what can we infer, what must we still question?"
-                       "What does this map show, and what choice or pattern does it help us explain?" -->
+        
         "What decision would serve the common good, and what evidence supports that judgment?"
       </div>
       <div class="editors-desk-prompt">
-        <!-- ✏️ FOLLOW-UP — 1-2 sentences explaining how an editor practicing the day's virtue
-             should approach the question. Use phrases from planning table verbatim where helpful. -->
+        
         Keep this question on your desk as you investigate. The founders made deliberate choices about which ancient ideas to keep and which to reject. Your job is to trace those choices and explain why they matter.
       </div>
     </div>
@@ -2977,18 +2824,10 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 2 — 🔍 THE DESK
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ DESK VARIANT — choose ONE based on the planning table's Planning Routine:
-       • Enter the Scene             → use `desk-header front-page`     (gold accent)
-       • Source Study                → use `desk-header source-desk`     (blue accent)
-       • Map Quest                   → use `desk-header map-room`        (green accent)
-       • Socratic Seminar + Notebook → use `desk-header editorial-board` (wood accent)
-     The desk identity in the header text changes accordingly. -->
+
 <div class="tab-panel" id="panel-desk">
 
-  <!-- ✏️ EXPLORE VIDEO PLACEHOLDER -->
+  
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-10-07-explore-explainer -->
@@ -3002,20 +2841,16 @@ html, body {
   </div>
 </div>
 
-  <!-- DESK HEADER — ✏️ swap variant class + icon + title to match today's desk -->
+  
   <div class="desk-header front-page">
-    <!-- ✏️ Icon options by desk: 🗞️ front-page · 🔍 source-desk · 🗺️ map-room · ⚖️ editorial-board -->
+    
     <div class="desk-icon-wrap">🗞️</div>
     <div class="desk-meta">
-      <div class="desk-label">Today's Workstation</div>
-      <!-- ✏️ Title options: Front Page Desk · Source Desk · Map Room · Editorial Board -->
+      <div class="desk-label">Today's Desk</div>
+      
       <div class="desk-title">Front Page Desk</div>
-      <!-- ✏️ Subtitle reflects what the desk does:
-           Front Page Desk: "Where junior editors gather the facts and write the brief."
-           Source Desk:     "Where one source is examined for what it says — and leaves out."
-           Map Room:        "Where map evidence helps explain patterns and choices."
-           Editorial Board: "Where the team weighs perspectives before recommending." -->
-      <div class="desk-subtitle">Where the biggest stories get their final check before print.</div>
+      
+      <div class="desk-subtitle">Where the biggest stories get their final check before print — the last look before the paper is printed.</div>
     </div>
   </div>
 
@@ -3028,9 +2863,9 @@ html, body {
   -->
     <div class="content-section">
     <h2>🗞️ Ancient Roots of American Government</h2>
-    <p>The Hasty Herald says "American government was invented from nothing." But the founders didn't start from scratch. They studied ancient governments — especially Greece and Rome — and borrowed ideas that still shape how the United States works today.</p>
+    <p>The Hasty Herald says “American government was invented from nothing.” But the founders didn’t start from scratch. They studied ancient governments — especially Greece and Rome — and borrowed ideas that still shape how the United States works today.</p>
 
-    <div class="callout callout-info" style="border-left-color: var(--gazette-gold);">
+    <div class="callout callout-info rg-keep-off" style="border-left-color: var(--gazette-gold);">
       <div class="callout-icon">🗞️</div>
       <div>
         <strong>Two Ancient Models</strong>
@@ -3038,21 +2873,21 @@ html, body {
       </div>
     </div>
 
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:16px 0;">
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin:16px 0;">
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #4A6FB5;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#4A6FB5; font-size:15px; margin-bottom:8px; text-align:center;">🏛️ Ancient Athens (Greece)</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0 0 8px;"><strong>Key idea:</strong> Democracy — "rule by the people." Citizens gathered in an assembly to vote directly on laws. This was <em>direct democracy</em>: no representatives, just citizens debating and deciding.</p>
-          <p style="margin:0 0 8px;"><strong>What the founders borrowed:</strong> The idea that government power comes from the people — not from kings or gods. The principle that citizens have a right to participate in governing themselves.</p>
-          <p style="margin:0;"><strong>What they changed:</strong> Athens only let free adult men be citizens (no women, enslaved people, or foreigners). And direct democracy doesn't work well with millions of people. The founders chose <em>representative</em> democracy instead.</p>
+          <p style="margin:0 0 8px;"><strong>Key idea:</strong> Democracy — “rule by the people.” Citizens gathered in a big meeting called an assembly to vote on laws themselves. This was <em>direct democracy</em>: citizens vote on every law, with no representatives in between.</p>
+          <p style="margin:0 0 8px;"><strong>What the founders borrowed:</strong> The idea that government power comes from the people — not from kings or gods. The idea that citizens have a right to take part in governing themselves.</p>
+          <p style="margin:0;"><strong>What they changed:</strong> Athens only let free adult men whose parents were both Athenian be citizens (no women, enslaved people, or foreigners). And direct democracy doesn’t work well with millions of people. The founders chose <em>representative</em> democracy instead: people elect representatives who make laws for them.</p>
         </div>
       </div>
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #8B2D26;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#8B2D26; font-size:15px; margin-bottom:8px; text-align:center;">⚔️ Ancient Rome (Republic)</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0 0 8px;"><strong>Key idea:</strong> A republic — citizens elect representatives to make laws on their behalf. Rome's republic had a Senate, elected officials called consuls, and written laws (the Twelve Tables).</p>
-          <p style="margin:0 0 8px;"><strong>What the founders borrowed:</strong> The structure of a republic with elected representatives. The idea of a Senate. The principle that laws should be written down and apply to everyone — not just made up by rulers.</p>
-          <p style="margin:0;"><strong>What they changed:</strong> Rome's republic eventually collapsed into a dictatorship. The founders studied why and added protections: separation of powers, checks and balances, and term limits.</p>
+          <p style="margin:0 0 8px;"><strong>Key idea:</strong> A republic — citizens choose leaders to make decisions for them, instead of having a king. Rome’s republic had a Senate, two leaders called consuls who were elected each year, and written laws (the Twelve Tables — Rome’s first written laws, set out on 12 tablets).</p>
+          <p style="margin:0 0 8px;"><strong>What the founders borrowed:</strong> The shape of a republic with elected leaders. The idea of a Senate. The idea that laws should be written down and apply to everyone — not just made up by rulers.</p>
+          <p style="margin:0;"><strong>What they changed:</strong> Rome’s republic finally fell into a dictatorship — rule by one person with total power. The founders studied why and added protections: separation of powers (splitting government into parts), checks and balances (each part can stop the others), and regular elections with set terms.</p>
         </div>
       </div>
     </div>
@@ -3069,13 +2904,13 @@ html, body {
           <div style="font-size:13px; color:var(--ink-soft);">Republic with elected representatives and written laws</div>
         </div>
         <div style="background:#E3F8ED; border:1px solid #B8E8CF; border-radius:8px; padding:10px; text-align:center;">
-          <div style="font-weight:700; font-size:13px; color:#1A2138;">American Addition</div>
-          <div style="font-size:13px; color:var(--ink-soft);">Separation of powers and checks and balances</div>
+          <div style="font-weight:700; font-size:13px; color:#1A2138;">Built stronger in 1787</div>
+          <div style="font-size:13px; color:var(--ink-soft);">Separation of powers (an idea from the French writer Montesquieu) and checks and balances</div>
         </div>
       </div>
     </div>
 
-    <div class="callout callout-think">
+    <div class="callout callout-think rg-keep-off">
       <div class="callout-icon">⚖️</div>
       <div>
         <strong>Cause — Choice — Consequence</strong>
@@ -3085,20 +2920,26 @@ html, body {
       </div>
     </div>
 
-    <div class="owl-buddy">
+    <div class="owl-buddy rg-keep-off">
       <div class="owl-icon">🦉🗞️</div>
       <div class="owl-bubble">
-        The word "Senate" comes directly from the Roman <em>Senatus</em>. The word "democracy" comes from the Greek <em>demos</em> (people) + <em>kratos</em> (power). The founders didn't invent these ideas — they inherited them and tried to build something that would last longer than Athens or Rome did.
+        The word "Senate" comes directly from the Roman <em>Senatus</em>. The word "democracy" comes from the Greek <em>demos</em> (people) + <em>kratos</em> (power). The founders didn't invent these ideas — they were handed down to them, and the founders tried to build something that would last longer than Athens or Rome did.
       </div>
     </div>
 
-    <div class="callout callout-tip">
+    <div class="callout callout-tip rg-keep-off">
       <div class="callout-icon">💡</div>
       <div>
         <strong>Key Concept</strong>
         <p>American government was not "invented from nothing." The founders studied ancient Greek democracy and the Roman Republic, borrowed their best ideas, learned from their failures, and added new protections like separation of powers.</p>
       </div>
     </div>
+  </div>
+
+  <div class="word-desk">
+    <h3>🔎 The Word Desk: <em>publ</em></h3>
+    <p><strong>publ</strong> comes from the Latin word for <em>the people</em>. Rome called its government <em>res publica</em>, “the people’s thing,” which became our word <strong>republic</strong>. Something <strong>public</strong> belongs to everyone. To <strong>publish</strong> is to make something public by printing it, and a newspaper is a <strong>publication</strong>.</p>
+    <p>Write one sentence about where American government came from using the word <strong>republic</strong> or <strong>public</strong>.</p>
   </div>
 
   <div class="reflection-block">
@@ -3142,10 +2983,7 @@ html, body {
 </div>
 
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 3 — ✏️ FACT-CHECK
-     "Before the Gazette goes to print, fact-check the claims"
-     ═══════════════════════════════════════════════════════════════════════ -->
+
 <div class="tab-panel" id="panel-factcheck">
 
   <div class="factcheck-intro">
@@ -3154,14 +2992,7 @@ html, body {
     <div class="factcheck-intro-sub">Check each claim carefully. An honest paper publishes only what holds up.</div>
   </div>
 
-  <!-- ═══ 3 MULTIPLE-CHOICE QUESTIONS ═══
-       ✏️ Question structure: each MC has 3 options, exactly ONE correct.
-       Mark correctness with the second parameter of checkAnswer(qId, this, true|false).
-       Question types to vary:
-       Q1 — identification/categorization (apply definitions)
-       Q2 — application to a new example
-       Q3 — editor's-judgment question (often "what would an honest editor do?")
-  -->
+  
 
   <!-- QUESTION 1 -->
   <div class="factcheck-q" id="fc-q1">
@@ -3172,15 +3003,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>Ancient Athens, because Athens was a republic</span>
+        <span>Ancient Athens, because Athens was a republic with a Senate</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
         <span class="factcheck-option-letter">B</span>
-        <span>Ancient Rome, because Rome elected representatives to its Senate and had written laws</span>
+        <span>Ancient Rome, where citizens elected leaders and wrote laws down</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Ancient Egypt, because Egypt had powerful rulers who made all the laws</span>
+        <span>Ancient Egypt, because Egypt had powerful rulers who made all of the laws</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q1"></div>
@@ -3193,17 +3024,17 @@ html, body {
       <span class="factcheck-q-text">Why did the founders add separation of powers and checks and balances to the Constitution?</span>
     </div>
     <div class="factcheck-options">
-      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
-        <span class="factcheck-option-letter">A</span>
-        <span>Because ancient Athens required every citizen to vote on every law</span>
-      </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
+        <span class="factcheck-option-letter">A</span>
+        <span>Because Rome’s republic became a dictatorship, and they wanted to prevent that</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">B</span>
-        <span>Because the Roman Republic collapsed into a dictatorship, and the founders wanted to prevent that</span>
+        <span>Because ancient Athens required every single citizen to vote on every new law</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because the British Parliament told them to include those features</span>
+        <span>Because the British Parliament told them they had to include all of those features</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q2"></div>
@@ -3218,15 +3049,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>Because the founders copied the British system exactly</span>
+        <span>Because the founders copied the British system of government exactly, with no changes</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
         <span class="factcheck-option-letter">B</span>
-        <span>Because the founders studied ancient Greek democracy and the Roman Republic and borrowed key ideas</span>
+        <span>Because the founders studied Athens and Rome and borrowed key ideas</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because the founders let the states design the national government</span>
+        <span>Because the founders let the thirteen states design the whole national government</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q3"></div>
@@ -3238,7 +3069,7 @@ html, body {
     <div class="factcheck-score-meta" id="factcheckScoreMeta"></div>
   </div>
 
-  <!-- ✏️ CONDITIONAL VIDEOS -->
+  
   <div id="quizPerfectVideo" style="display:none;">
     <div class="video-placeholder">
       <span class="video-placeholder-icon">🎉</span>
@@ -3260,21 +3091,10 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 4 — 📰 GO TO PRESS
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ ASSIGNMENT ARTIFACT — choose ONE based on the planning table's routine:
-       • Enter the Scene    → Front Page Brief        (mini-masthead + headline + brief body)
-       • Source Study       → Gazette Correction      (mini-masthead + "CORRECTION NOTICE" + struck-through Herald wording + corrected text)
-       • Map Quest          → Gazette Map Note        (mini-masthead + "MAP NOTE" + map evidence callouts)
-       • Socratic Seminar   → Editorial Board Rec.    (mini-masthead + "EDITORIAL BOARD RECOMMENDATION" + perspectives + final rec)
-     The template below shows the Front Page Brief variant. Adapt the label and body
-     guidance per the routine. The structural shell (mini-masthead, headline input,
-     editable byline, body area, Archive Line, gathered answers, checklist, certificate)
-     is identical across all four. -->
+
 <div class="tab-panel" id="panel-press">
 
-  <!-- ✏️ ASSIGNMENT EXPLAINER VIDEO -->
+  
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-10-07-assignment-explainer -->
@@ -3295,8 +3115,7 @@ html, body {
       <div class="gazette-masthead-mini">
         <div class="gazette-masthead-mini-flags">
           <span>Vol. 1 · Issue 53</span>
-          <!-- ✏️ Label varies by assignment type:
-               "Front Page Brief" / "Gazette Correction" / "Map Note" / "Editorial Board" -->
+          
           <span>Front Page Brief</span>
         </div>
         <div class="gazette-masthead-mini-title">The Republic Gazette</div>
@@ -3304,16 +3123,14 @@ html, body {
       </div>
 
       <div class="gazette-article-area">
-        <!-- ✏️ Article label — match the artifact type -->
+        
         <div class="gazette-article-label">★ Front Page Brief — Junior Editor's Submission ★</div>
 
         <input class="gazette-headline-input" id="brief-headline" data-label="Headline" placeholder="Write your headline here..." />
         <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="✏️ Type your name" /></div>
 
         <div class="gazette-body-guidance">
-          <!-- ✏️ Guidance content varies by assignment type. Use the planning table's
-               "Gazette Assignment Prompt" column for the exact wording.
-               General pattern: 3-part structure with numbered items. -->
+          
           <strong>What goes in a Front Page Brief:</strong>
           <span>Write a short brief (3–5 sentences) explaining what the founders borrowed from ancient Athens and Rome, and what protections they added. Use evidence from the lesson. Your brief should correct the Herald’s claim that American government was ‘invented from nothing.’</span>
         </div>
@@ -3331,10 +3148,8 @@ The founders of the United States studied ancient Greek democracy and the Roman 
     <div class="archive-line-label">★ For the Archive ★</div>
     <div class="archive-line-title">Today's Archive Line</div>
     <div class="archive-line-desc">
-      <!-- ✏️ Use planning table's Archive Line Prompt column. Pattern is consistent:
-           "Some sentences are too important to lose. In one careful sentence,
-           write what future citizens should remember about [today's topic]." -->
-      Some sentences are too important to lose. In one careful sentence, write what <strong>future citizens</strong> should remember about ancient influences on current government structures.
+      
+      Some sentences are too important to lose. In one careful sentence, write what <strong>future citizens</strong> should remember about the ancient ideas behind the U.S. government.
     </div>
     <textarea class="archive-line-input" id="archive-line" data-label="Archive Line" placeholder="Future citizens should remember..."></textarea>
   </div>
@@ -3362,8 +3177,7 @@ The founders of the United States studied ancient Greek democracy and the Roman 
   <!-- TURN-IN CHECKLIST — above Next Issue. Certificate unlocks when ALL checked. -->
   <div class="checklist-card">
     <h3>✓ Before You Submit</h3>
-    <!-- ✏️ 5-6 checklist items. Adjust to match the lesson's actual deliverables.
-         Recommended pattern: Notebook → Fact-Check → Headline+Brief → Byline → Archive Line → Copy/Download -->
+    
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Answered all 3 questions in the Editor's Notebook</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Completed the Fact-Check questions</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Wrote a headline and front page brief</span></div>
@@ -3378,32 +3192,27 @@ The founders of the United States studied ancient Greek democracy and the Roman 
   <!-- CERTIFICATE — locked by default. Reveals + fires confetti when checklist complete. -->
   <div class="cert-card locked" id="certCard">
     <div class="cert-label">★ The Republic Gazette Certifies ★</div>
-    <!-- ✏️ Certificate headline can vary per lesson:
-         General: "Issue 53 Published"
-         Synthesis lessons: "Special Edition Published"
-         Unit closers: "Volume ✏️ Issue ✏️ — Closed and Archived" -->
+    
     <div class="cert-headline">Issue 53 Published</div>
     <div class="cert-message">
-      <!-- ✏️ 2-sentence celebration. Reference the day's accomplishment and tie back to virtue/the Herald. -->
+      
       <strong>Well done, Junior Editor.</strong> You traced the roots of American government back to ancient Greece and Rome — real journalism means following the story to its source.
     </div>
   </div>
 
   <!-- NEXT ISSUE TEASER — points at the next lesson with a hook -->
   <div class="next-issue-teaser">
-    <!-- ✏️ Label includes the next lesson code. -->
+    
     <div class="next-issue-label">★ In the Next Issue (5.10.08) ★</div>
-    <!-- ✏️ Title is the next lesson's exact title from the planning table. -->
+    
     <div class="next-issue-title">Revolutionary War Campaign Map and Timeline</div>
     <div class="next-issue-tease">
-      <!-- ✏️ Pull from planning table's Next-Issue Cliffhanger column.
-           Pattern: name the desk where the dispatch will arrive, mention the Herald has
-           already rushed to print a related claim. -->
+      
       A new dispatch arrives at the <em>Source Desk</em> — and <strong>The Hasty Herald has already rushed to print</strong> Next issue, a campaign map arrives at the Source Desk. The Herald says it only shows where armies went — but you’ll read it like a historian and find strategy, geography, and turning points. Editors, sharpen your pencils.
     </div>
   </div>
 
-  <!-- ✏️ CLOSING VIDEO -->
+  
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-10-07-closing -->
@@ -3678,7 +3487,7 @@ function checklistCheck() {
   } else {
     cert.classList.add('locked');
     cert.classList.remove('unlocked');
-    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 1 and certify the edition. (' + checked + ' of ' + rows.length + ')';
+    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 53 and certify the edition. (' + checked + ' of ' + rows.length + ')';
     hint.style.borderLeftColor = 'var(--gazette-gold)';
     hint.style.background = 'var(--paper-cream)';
     confettiFired = false; // allow re-fire if user unchecks and re-completes
@@ -4035,5 +3844,7 @@ window.addEventListener('load',function(){run();setTimeout(run,800);setTimeout(r
 })();
 </script>
 <!-- /OAO-STD-TIPS -->
+<script type="application/json" id="rg-data">{"lesson":"5.10.07","title":"Ancient Influences on Current Government Structures","issue":53,"quiet":false,"minWords":25,"keepCase":false,"pWho":"voice","place":"the Front Page Desk at The Republic Gazette","drawerSub":"<b>Evidence<\/b> is a detail that helps answer today’s question: <i>Did the founders invent a brand-new government — or borrow their biggest ideas from Athens and Rome?<\/i>","connector":"Last issue: the founders rebuilt a weak first plan in 1787. Today: where they looked for better ideas — some of them more than 2,000 years old.","storySoFar":"You’re a Junior Editor at The Republic Gazette, a paper that checks before it prints. The Hasty Herald prints fast and checks little.","recordFoot":"(The Herald’s front page and the shelf cards were written for this lesson from facts the unit teaches. Athens’ assembly, the Roman Republic, the Twelve Tables, Rome’s Senate, Magna Carta, Montesquieu and the 1787 Constitution are real, and so are the dates on the frames.)","lens":"It takes courage to give credit where it is due. A courageous editor traces an idea to its real roots, even when “brand-new” would make a bigger headline.","stages":[{"tab":"dispatch","t":"Fill the empty frames","k":"The Dispatch","why":"The Herald says the founders started from nothing. Find who it left out, then make your gut call."},{"tab":"desk","t":"Shelve the ideas","k":"The Front Page Desk","why":"Decide which ideas the founders borrowed, which they changed, and which were new."},{"tab":"factcheck","t":"Check the claims","k":"The Fact-Check","why":"Test one claim at a time with evidence."},{"tab":"press","t":"Publish the Front Page Brief","k":"Go to Press","why":"Make your claim and back it with evidence."}],"scene1":{"type":"frames","title":"Who built American government? Read the Herald’s front page.","bigWho":"The Founders, 1787","bigCap":"The Herald prints the founders as if they started from nothing — and leaves everyone before them out as “nobody important.”","emptyT":"nobody important","frames":[{"icon":"🏛️","who":"Athens, 508 BC","t":"Citizens meet to vote on their own laws: rule by the people."},{"icon":"⚔️","who":"Rome, 509 BC","t":"Romans throw out their king and start a republic."},{"icon":"📜","who":"The Twelve Tables, about 450 BC","t":"Rome writes its laws down where everyone can see them."},{"icon":"🏛️","who":"Rome’s Senate","t":"A council of older leaders that guided Rome for centuries."},{"icon":"👑","who":"Magna Carta, 1215","t":"English nobles make their king promise that even he must follow the law."},{"icon":"✒️","who":"Montesquieu, 1748","t":"A French writer says: split power into parts so no one holds it all."}],"doneT":"Six ancestors the Herald called “nobody important.”","q":"Your gut call, before the evidence — did the founders invent a brand-new government?","opts":["Invented — it was brand-new","Borrowed — mostly old ideas","Some of both — borrowed, then changed"],"close":"Keep your gut call. At the Desk you’ll shelve each idea and see if the evidence moves you.","todoT":"Tap each empty frame to see who the Herald left out.","job":{"do":"1. Read the Herald’s headline. 2. Tap each empty frame. 3. Make your gut call. 4. Lock it.","why":"Noticing who the Herald left out sets up today’s question: invented, or borrowed?","use":"The Desk opens your gut call again after you shelve the ideas.","words":[["republic","a government where citizens choose leaders to make decisions for them"],["BC","years counted back before year 1; 508 BC is about 2,300 years before 1787"]]}},"broadsheet":{"tab":"desk","kicker":"Revolution and a New Nation · Front Page Desk","head":"Invented — or Handed Down?","deck":"The Herald says American government came from nothing. Put each idea on a shelf and see where it really came from.","dateline":"Vol. I · No. 53 · Price: One Penny","ears":["Issue 53 · Old Ideas, New Nation","📚 Kept · changed · new"],"fold":"Below the fold","place":"THE FRONT PAGE DESK","lede":"Two ancient governments, one English promise, one French writer — and one new country in 1787.","evIntro":"Evidence is a detail that helps answer today’s question: did the founders invent their government, or borrow it? Tap 🧰 Tools, then 🖍 Highlight, drag across a shelf card, then ＋ Save as evidence. Save 2.","steps":[{"key":"sun","t":"Shelve the ideas"},{"key":"word","t":"Crack the word"},{"key":"notebook","t":"Write in your notebook"}]},"explore":{"reading":{"type":"shelves","title":"Kept, changed, or new?","keepReading":true,"sideL":{"athens":"From Athens","rome":"From Rome","england":"From England","france":"From France","new":"From America"},"shelves":[{"k":"kept","t":"Borrowed as is","icon":"📦"},{"k":"changed","t":"Borrowed and changed","icon":"🔧"},{"k":"new","t":"New in 1787","icon":"✨"}],"cards":[{"id":"meeting","side":"athens","k":"changed","t":"🏛️ Every citizen votes on every law at one big meeting.","say":"Borrowed and changed. Millions of people can’t fit in one meeting, so Americans elect representatives instead.","hint":"Do Americans vote on every law themselves?"},{"id":"states","side":"new","k":"new","t":"🗺️ Power shared between one national government and the states.","say":"New in 1787. This is called federalism. It grew out of 13 states that wanted to keep their own governments.","hint":"Did Athens or Rome have 13 states, each with its own government?"},{"id":"people","side":"athens","k":"kept","t":"🏛️ Power comes from the people, not from a king.","say":"Borrowed as is. “We the People” are the first words of the Constitution.","hint":"How does the Constitution begin? Who holds the power?"},{"id":"senate","side":"rome","k":"changed","t":"⚔️ A Senate of older leaders, who often served for life.","say":"Borrowed and changed. The name and the idea stayed, but U.S. senators serve six-year terms and can be voted out.","hint":"Do U.S. senators serve for life?"},{"id":"split","side":"france","k":"changed","t":"⚖️ Split power into parts so no one person holds it all.","say":"Borrowed and changed. Montesquieu suggested it; the founders built three branches that can each check the others.","hint":"Montesquieu wrote this in 1748. Did the founders use it exactly, or build on it?"},{"id":"laws","side":"rome","k":"kept","t":"📜 Laws written down where everyone can see them.","say":"Borrowed as is. The Constitution is written down, and it is the highest law in the land.","hint":"Is the Constitution written down?"},{"id":"approve","side":"new","k":"new","t":"✅ The plan became law only after each state voted to accept it.","say":"New in 1787. Special state meetings voted on it — a new way to start a government.","hint":"Who had to say yes before the Constitution counted?"},{"id":"republic","side":"rome","k":"kept","t":"⚔️ A republic: citizens choose leaders instead of having a king.","say":"Borrowed as is. The United States is a republic.","hint":"Does the United States have a king?"}],"todoT":"Tap an idea card, then tap the shelf the evidence puts it on.","bothT":"More than one source","close":"Three shelves, and the first two are fullest. The founders were not inventors starting from nothing. They were careful borrowers who changed what didn’t fit and added what was missing.","reveal":["You guessed invented — but six of the eight ideas were borrowed first.","You guessed borrowed — the shelves back you: most of the ideas are old.","You guessed some of both — that is exactly where the evidence lands."],"times":["What it gave","What the founders did with it"],"cols":[{"id":"athens","who":"Athens","short":"Athens","icon":"🏛️","lines":["Power comes from the people.","Kept the idea; swapped the big meeting for elected representatives."]},{"id":"rome","who":"Rome","short":"Rome","icon":"⚔️","lines":["A republic, a Senate and written laws.","Kept all three; senators now serve terms instead of for life."]},{"id":"england","who":"Magna Carta","short":"Magna Carta","icon":"👑","lines":["Even the king must follow the law.","The Constitution limits every leader, even the president."]},{"id":"france","who":"Montesquieu","short":"Montesquieu","icon":"✒️","lines":["Split power so no one holds it all.","Built three branches that check each other."]}],"readWho":"The Desk reading","job":{"do":"1. Read the two boxes above. 2. Tap an idea card. 3. Tap its shelf. 4. Shelve all eight.","why":"Sorting each idea shows whether the Herald’s “invented from nothing” holds up.","use":"Your shelves are the evidence for your Front Page Brief.","words":[["federalism","power shared between a national government and state governments"],["representative","a person elected to make decisions for the people who voted"]]}}},"almanac":{"mini":{"img":false,"title":"Did you know?","t":"The word Senate comes from the Latin word senex, which means “old man.” Rome’s Senate began as a council of elders. The word you hear in today’s news is more than 2,000 years older than the United States.","q":"Why might a government want one part of its lawmakers to be older and slower to change?","cap":"Fact from the lesson"}},"vocab":{"type":"worddesk","title":"The Word Desk: publ","root":"publ","meaning":"the people","words":[{"parts":["re","publ","ic"],"root":1,"m":"a government where citizens choose leaders to run things for them"},{"parts":["publ","ic"],"root":0,"m":"for everyone; belonging to the people"},{"parts":["publ","ish"],"root":0,"m":"to make something public, especially by printing it"},{"parts":["publ","ication"],"root":0,"m":"something printed for the public to read, like a newspaper"}],"factQ":"Discovery:","fact":"publ comes from the Latin word for the people. Rome called its government res publica — “the people’s thing.” That became our word republic. And when the Gazette publishes, it makes the news belong to the people too.","claim":{"prompt":"Use the word republic or public in a sentence about where American government came from.","starter":"The United States is a republic because…","must":"republic|public","word":"republic or public","min":8},"job":{"do":"1. Tap the root publ in each word. 2. Read what each word means. 3. Use republic or public in one sentence.","why":"Spotting publ cracks the word republic — the biggest idea the founders borrowed from Rome.","use":"You can use the word in your Front Page Brief."}},"claimIntro":"The Herald printed two more claims. Check each one, one at a time: is it Supported, Misleading, or is there Not enough evidence?","claimChecks":[{"id":"everyone","claim":"The Hasty Herald says: “In ancient Athens, everyone got to vote.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"The reading names whole groups who could not vote."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. It is true that Athenian citizens voted on their own laws. But most people living in Athens were not citizens — women, enslaved people and foreigners could not vote."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: the Athens box says exactly who counted as a citizen."}],"details":[{"from":"The Desk:","t":"Only free adult men whose parents were both Athenian were citizens.","ok":true,"say":"Yes — that is a small slice of the people living there."},{"from":"The Desk:","t":"Women, enslaved people and foreigners could not vote.","ok":true,"say":"Yes — together they were most of the people in Athens."},{"from":"The Herald:","t":"“Democracy means everybody.”","ok":false,"say":"That is the claim you are checking, not evidence for it."}],"whyQ":"How does it show that?","calm":true},{"id":"checksnew","claim":"The Herald says: “Checks and balances were a brand-new American idea.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"Older thinkers and older governments split power too."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. The founders really did build checks and balances. But the idea was not brand-new — Montesquieu wrote about splitting power in 1748, and Rome had two consuls so neither could rule alone."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: the frames and the shelves both show older roots."}],"details":[{"from":"The Herald:","t":"“Nobody thought of it before 1787.”","ok":false,"say":"That is the claim you are checking, not evidence for it."},{"from":"The Desk:","t":"Montesquieu wrote about splitting power in 1748.","ok":true,"say":"Yes — 39 years before Philadelphia."},{"from":"The Desk:","t":"Rome chose two consuls each year, so neither could rule alone.","ok":true,"say":"Yes — an older kind of check on power."}],"whyQ":"How does it show that?"}],"quizMiss":[{"A":"Athens was a democracy where citizens voted directly, not a republic with elected leaders.","C":"Egypt was ruled by pharaohs. The founders wanted no kings at all."},{"B":"Athens did have citizens vote directly, but that is not why the founders split power.","C":"Britain told the founders nothing of the kind. They had just fought a war against it."},{"A":"The founders broke from Britain and built something different, with no king.","C":"The states agreed to the plan, but the delegates in Philadelphia designed it."}],"planner":{"type":"layout","title":"Plan your Front Page Brief","why":{"icon":"📰","q":"Why plan first?","t":"Before writing a brief, an editor decides what the claim is and which evidence carries it."},"todo":"1. Pick your angle. 2. Pick two sources of ideas. 3. Pick what you will compare.","head":{"label":"Your angle: what will your brief argue?","own":"Or write your own:","choices":[{"t":"The founders borrowed from Athens and Rome, then improved it","ok":true,"tip":"Use the Borrowed and changed shelf.","fit":["athens","rome","france","meeting","senate","split"],"fitTip":"Good fits: Athens and Rome, or Rome and Montesquieu.","ideas":["Borrowed, Then Built Better","Old Ideas, New Nation"]},{"t":"The founders invented it all from nothing","ok":false,"hint":"That is the Herald’s headline. Six of the eight ideas on your shelves were borrowed first."},{"t":"Even our government’s words prove the ideas are old","ok":true,"tip":"Senate, republic, democracy — follow the words.","fit":["rome","athens","republic","senate","people"],"fitTip":"Good fits: Rome and Athens.","ideas":["Old Words, Old Ideas","A 2,000-Year-Old Word"]}]},"p1Label":"Source of ideas 1","p2Label":"Source of ideas 2","cmpHd":"Compare the two sources you picked. These are your notes from the Desk tab.","cmpQ":"What did each one give, and what did the founders do with it?","whyLabel":"What the Herald leaves out","factors":["What it gave","What the founders did with it"],"close":"Good plan. Now write it in your own words in the newsroom below.","job":{"do":"1. Pick an angle. 2. Pick two sources of ideas. 3. Pick what you will compare.","why":"A brief needs a point, not just a list of facts.","use":"Your plan fills the headline and comparison below."}},"newsroom":{"title":"Your Front Page Brief","todo":"Write each part in your own words. Attach evidence.","trayFoot":"A shelf card or a frame is evidence you can use.","trayEmpty":"Nothing saved yet. On the Desk tab: 🧰 Tools, 🖍 Highlight, then <b>＋ Save as evidence<\/b>.","evMin":2,"whyMin":6,"corMin":15,"corAsk":"The Herald printed “Invented from Nothing!” Write one or two sentences saying what is true instead.","ideas":["Borrowed, Then Built Better","Old Words, Old Ideas"],"paras":[{"k":"cmp","t":"Make your claim","short":"Your Front Page Brief (at least 25 words)","kick":"The brief","ask":"Say whether the founders invented their government or borrowed it, and use two older sources of ideas as evidence.","ph":"The founders did not start from nothing. They…","rows":5,"min":25,"ev":true,"notes":["journal1","cardnotes"],"starters":["The founders did not start from nothing, because","From Rome, the founders borrowed"]},{"k":"exp","t":"What they changed","short":"What they changed (at least 15 words)","kick":"The reason","ask":"Explain one idea the founders changed or built stronger, and the problem they were trying to prevent.","ph":"One idea the founders changed was…","rows":4,"min":15,"ev":true,"notes":["journal2","journal3","claims","cardnotes"],"starters":["One idea the founders changed was","They built it stronger because Rome"]}],"job":{"do":"1. Write each part. 2. Tap ＋ Add evidence and say what it proves.","why":"Correct the Herald with evidence, not opinion.","use":"Your brief prints on the front page when you go to press."}},"evHints":{"nudges":{"ev1":"evnudge1","ev2":"evnudge2"},"check":{"rx":"athens|athenian|rome|roman|greek|greece|republic|democra|senate|senat|consul|twelve tables|written|law|magna carta|king|montesquieu|split|power|branch|check|balance|people|citizen|vote|represent|state|federal|1787|1748|1215|508|509|450|borrow|chang|new","off":"This looks like directions, not evidence. Try a shelf card or a frame.","herald":"That’s the Herald’s own claim. Save a fact that answers it instead.","direction":"That’s a direction, not evidence. Highlight a shelf card."},"find":{"cmp":{"t":"Try a card from the Borrowed shelves.","go":[{"l":"The shelves","tab":"desk","sel":"#rg-bs-sun"},{"l":"The empty frames","tab":"dispatch","sel":".rg-fr-wall"}]},"exp":{"t":"Try the Borrowed and changed shelf.","go":[{"l":"The shelves","tab":"desk","sel":"#rg-bs-sun"}]}}},"readyGroups":[{"t":"Finish the Desk and Fact-Check","k":["notebook","fact"]},{"t":"Write your Front Page Brief","k":["head","by","cmp","exp","cor","rev","arch"]},{"t":"Add evidence (at least 2, each with your reason)","k":["ev"]},{"t":"Check your own work","k":["self"]}],"selfIntro":"Before you print, check your own work.","selfCheck":["I said whether the founders invented or borrowed.","I used two older sources of ideas as evidence.","I named one idea the founders changed.","I wrote an honest Archive Line sentence."],"hlCoach":{"title":"Highlight like an editor","tips":[["🟩","Save evidence first.","Drag across a shelf card, then tap ＋ Save as evidence. It turns green and goes in your drawer."],["🔑","Key words carry the idea.","Mark the place, the year or the idea — Rome, 1748, written laws."],["✂️","Skip the glue words.","Leave the, a, and, of plain — they don’t carry the idea."]],"practice":"Try it on a shelf card at the Front Page Desk."},"camera":{"missions":["Snap a word or a building near you that came from Greece or Rome — a column, a dome, a word like “public” or “senior”"],"how":"Tap 🧰 Tools at the bottom right, then 📷 Snap, then drag a box around anything. You can put your photo in your evidence drawer.","onPage":false},"flags":{"journal-q1":[{"t":"Names an idea from Athens","rx":"people|democra|vote|citizen|assembly|rule by","n":1},{"t":"Names an idea from Rome","rx":"republic|senate|written|law|represent|consul|twelve","n":1}],"journal-q2":[{"t":"Names the protection","rx":"separat|check|balance|branch|split","n":1},{"t":"Names the ancient problem","rx":"rome|dictator|one (man|person|ruler)|emperor|took over|fell|collapse|too much power","n":1}],"journal-q3":[{"t":"Says what the claim leaves out","rx":"athens|rome|greek|roman|borrow|studied|old|ancient|montesquieu|magna","n":1},{"t":"Uses evidence","rx":"senate|republic|democra|written|law|1748|1215|508|509|because","n":1}]},"hints":{"journal-q1":["Look at the Borrowed as is shelf.","Find one card from Athens and one from Rome.","Try: “From Athens they borrowed ___. From Rome they borrowed ___.”"],"journal-q2":["What happened to Rome’s republic in the end?","Which shelf card splits power?","Try: “They added ___ to prevent ___.”"],"journal-q3":["Who did the Herald leave out of its front page?","Name one of the empty frames.","Try: “The claim is misleading because ___.”"]},"texts":{"hello":"Good morning, Junior Editor. It’s Ms. Avery.","toast":"A clipping from the Herald just came in. Tap my picture at the top.","opening":[{"t":"The Herald says American government was invented from nothing. Read its front page on tab 1."},{"t":"Then look at the empty frames. Six of them, and the Herald called every one nobody important.","choice":"start"}],"choices":{"start":{"scene":"open","list":[{"t":"Who could be in those frames?","reply":"People and places more than 2,000 years old. Tap each one and see."},{"t":"I’m ready.","end":true,"reply":"Good. Fill all six frames, then lock your gut call."}]},"evnudge1":{"scene":"desk","list":[{"t":"Show me where.","reply":"Highlight a card you have put on a shelf.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’ve got it.","end":true,"reply":"Good."}]},"evnudge2":{"scene":"desk","list":[{"t":"Show me another.","reply":"Try a card from a different shelf — one borrowed as is, one changed.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’m okay.","end":true,"reply":"All right."}]}},"beats":{"spyLocked":[{"t":"Locked. Now go to the Desk tab (tab 2).","scene":"dispatch"}],"sunDone":[{"t":"All eight shelved. Next: crack the word, then your notebook.","scene":"desk"}],"quizDone":[{"t":"Claims checked. Now go to the Go to Press tab (tab 4). Plan your page first, then write.","scene":"factcheck"}]}},"voice":[{"at":"desk","slot":"v1","label":"Kept, changed or new","script":"Before you shelve a card, ask one question. Did they keep this idea, change it, or build it new? Most of these are old. A few are not. Sort them carefully, and highlight the ones you will use."},{"at":"press","slot":"v2","label":"Give credit","script":"Now write the brief. Giving credit to the past takes courage, because brand-new makes a bigger headline. But borrowed and improved is the true story, and it is the better one."}],"cues":{"v1":[{"at":"^shelve","sel":"#panel-desk .rg-sv-shelves","fx":"glow","scroll":true},{"at":"^keep","sel":"#panel-desk .rg-sv-cards","fx":"point"}],"v2":[{"at":"^brief","sel":"#panel-press .rg-nd-sec","fx":"glow","scroll":true},{"at":"^credit","sel":"#panel-press .rg-nd-sec.cor","fx":"glow"}]},"cueWords":{}}</script>
+<script src="assets/sparkle/rg-sparkle.js"></script>
 </body>
 </html>
