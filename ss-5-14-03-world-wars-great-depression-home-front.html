@@ -2257,6 +2257,7 @@ html, body {
 </style>
 <!-- OAO-VIDEO-HIDE v1: empty video slots stay hidden; the manifest loader reveals a slot only when a ready video is placed in it -->
 <style>.video-ratio:not(.has-video){display:none !important;}</style>
+<link rel="stylesheet" href="assets/sparkle/rg-sparkle.css">
 </head>
 <body>
 
@@ -2496,163 +2497,79 @@ html, body {
     <div class="masthead-tagline">Honest Reporting · Evidence First · For Every Citizen</div>
   </div>
   <div class="hero-illustration-wrap">
-    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <linearGradient id="deskGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#A67B45"/>
-        </linearGradient>
-        <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FFE5A0" stop-opacity="0.7"/>
-          <stop offset="1" stop-color="#FFE5A0" stop-opacity="0"/>
-        </radialGradient>
-        <linearGradient id="paperGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#FAF0E0"/>
-          <stop offset="1" stop-color="#F0E0C0"/>
-        </linearGradient>
-        <linearGradient id="lensGrad" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stop-color="#B8E5FF" stop-opacity="0.45"/>
-          <stop offset="1" stop-color="#E5F4FF" stop-opacity="0.25"/>
-        </linearGradient>
-        <linearGradient id="bookGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#7B3A2A"/>
-          <stop offset="1" stop-color="#5C2818"/>
-        </linearGradient>
-        <linearGradient id="photoFrameGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#8B5A2E"/>
-        </linearGradient>
-        <pattern id="newsprint" patternUnits="userSpaceOnUse" width="60" height="6">
-          <rect width="60" height="1.5" fill="#1A2138" opacity="0.18"/>
-          <rect y="3" width="50" height="1.2" fill="#1A2138" opacity="0.15"/>
-        </pattern>
-      </defs>
-
-      <!-- Desk surface -->
-      <rect x="0" y="160" width="920" height="100" fill="url(#deskGrad)"/>
-      <line x1="0" y1="180" x2="920" y2="180" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-      <line x1="0" y1="210" x2="920" y2="210" stroke="#8B5A2E" stroke-width="0.5" opacity="0.3"/>
-      <line x1="0" y1="240" x2="920" y2="240" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-
-      <!-- Wall behind desk -->
-      <rect x="0" y="0" width="920" height="160" fill="#F4ECD8"/>
-
-      <!-- Lamp glow -->
-      <circle cx="180" cy="40" r="120" fill="url(#lampGlow)"/>
-
-      <!-- Floating Gazette newsprint pages -->
-      <g transform="translate(720, 30)">
-        <g style="animation: heroDrift1 7s ease-in-out infinite;">
-          <rect x="0" y="0" width="80" height="100" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(8)"/>
-          <rect x="6" y="10" width="68" height="3" fill="#1A2138" opacity="0.6" transform="rotate(8)"/>
-          <rect x="6" y="20" width="68" height="80" fill="url(#newsprint)" transform="rotate(8)"/>
-        </g>
-      </g>
-      <g transform="translate(800, 60)">
-        <g style="animation: heroDrift2 9s ease-in-out infinite 0.5s;">
-          <rect x="0" y="0" width="70" height="90" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(-6)"/>
-          <rect x="6" y="10" width="58" height="3" fill="#1A2138" opacity="0.6" transform="rotate(-6)"/>
-          <rect x="6" y="20" width="58" height="70" fill="url(#newsprint)" transform="rotate(-6)"/>
-        </g>
-      </g>
-
-      <!-- Quill + inkwell -->
-      <g transform="translate(50, 150)">
-        <ellipse cx="0" cy="40" rx="22" ry="6" fill="#5C2818" opacity="0.4"/>
-        <path d="M -18 36 L -22 5 L 22 5 L 18 36 Z" fill="#3D1F12"/>
-        <ellipse cx="0" cy="5" rx="22" ry="6" fill="#1A1F2E"/>
-        <ellipse cx="0" cy="5" rx="14" ry="3" fill="#0E1426"/>
-        <line x1="5" y1="0" x2="55" y2="-80" stroke="#8B5A2E" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 50 -75 Q 60 -82 65 -85 Q 70 -80 60 -70 Q 55 -65 48 -68 Z" fill="#FAF3E0" stroke="#D4C9A8" stroke-width="0.8"/>
-        <path d="M 52 -75 Q 58 -78 62 -80" stroke="#D4A574" stroke-width="0.6" fill="none"/>
-      </g>
-
-      <!-- Source 1: Handwritten letter -->
-      <g transform="translate(180, 70) rotate(-4)">
-        <rect x="0" y="0" width="160" height="180" fill="url(#paperGrad)" stroke="#8B7355" stroke-width="1.5"/>
-        <line x1="12" y1="22" x2="148" y2="22" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="34" x2="135" y2="34" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="46" x2="142" y2="46" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="58" x2="120" y2="58" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="70" x2="145" y2="70" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="82" x2="128" y2="82" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="94" x2="140" y2="94" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="106" x2="115" y2="106" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="118" x2="138" y2="118" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="130" x2="100" y2="130" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <path d="M 90 155 Q 100 150 110 155 T 130 158" stroke="#5C3D24" stroke-width="1.4" fill="none"/>
-        <circle cx="135" cy="155" r="14" fill="none" stroke="#8B2D26" stroke-width="1.5" opacity="0.5"/>
-        <circle cx="135" cy="155" r="9" fill="none" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-        <path d="M 128 155 L 142 155 M 135 148 L 135 162" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-      </g>
-
-      <!-- Source 2: History textbook -->
-      <g transform="translate(360, 90) rotate(3)">
-        <rect x="0" y="0" width="140" height="170" fill="url(#bookGrad)" rx="3"/>
-        <rect x="0" y="0" width="6" height="170" fill="#4A1E10"/>
-        <rect x="20" y="20" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="28" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="35" y="50" width="70" height="50" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <circle cx="70" cy="75" r="14" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <path d="M 60 75 L 80 75 M 70 65 L 70 85" stroke="#D4A574" stroke-width="1" opacity="0.7"/>
-        <rect x="20" y="115" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="123" width="80" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="150" width="60" height="2" fill="#D4A574" opacity="0.5"/>
-      </g>
-
-      <!-- Source 3: Photograph in frame -->
-      <g transform="translate(520, 105) rotate(-2)">
-        <rect x="0" y="0" width="130" height="120" fill="url(#photoFrameGrad)"/>
-        <rect x="8" y="8" width="114" height="104" fill="#3D2A1C"/>
-        <rect x="14" y="14" width="102" height="92" fill="#E8C088"/>
-        <rect x="14" y="14" width="102" height="40" fill="#A8C4D4"/>
-        <circle cx="90" cy="30" r="8" fill="#FAE5A0"/>
-        <path d="M 14 54 L 30 38 L 50 50 L 75 32 L 100 48 L 116 42 L 116 54 Z" fill="#7B5C40"/>
-        <rect x="14" y="54" width="102" height="52" fill="#9D7A50"/>
-        <ellipse cx="30" cy="78" rx="10" ry="14" fill="#5C7A4A"/>
-        <ellipse cx="90" cy="82" rx="11" ry="15" fill="#4A6238"/>
-        <path d="M 0 0 L 18 0 L 0 18 Z" fill="#8B5A2E" opacity="0.4"/>
-      </g>
-
-      <!-- Magnifying lens (floating animation) -->
-      <g transform="translate(440, 60)" style="animation: heroLensFloat 4.5s ease-in-out infinite;">
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#8B5A2E" transform="rotate(35 55 60)"/>
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#5C3D24" opacity="0.5" transform="rotate(35 55 60)"/>
-        <circle cx="40" cy="40" r="38" fill="none" stroke="#B8923E" stroke-width="6"/>
-        <circle cx="40" cy="40" r="38" fill="url(#lensGrad)"/>
-        <ellipse cx="30" cy="30" rx="14" ry="8" fill="#FFFFFF" opacity="0.35"/>
-        <path d="M 12 38 Q 18 22 30 18" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.6"/>
-      </g>
-
-      <!-- Ink sparkles (pulsing animation) -->
-      <g transform="translate(55, 105)" style="animation: heroSparkle 2.5s ease-in-out infinite;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-      <g transform="translate(675, 95)" style="animation: heroSparkle 3.2s ease-in-out infinite 1s;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-
-      <style>
-        @keyframes heroLensFloat {
-          0%, 100% { transform: translate(440px, 60px) rotate(0deg); }
-          50% { transform: translate(445px, 55px) rotate(-3deg); }
-        }
-        @keyframes heroDrift1 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(-4px) rotate(2deg); }
-        }
-        @keyframes heroDrift2 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(3px) rotate(-2deg); }
-        }
-        @keyframes heroSparkle {
-          0%, 100% { opacity: 0.4; transform: scale(1); }
-          50% { opacity: 1; transform: scale(1.4); }
-        }
-      </style>
-    </svg>
+    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="An airfield at dawn: a silver fighter plane with a red tail is parked beside a curved-roof hangar, a windsock lifts in the breeze, and a second plane crosses the pink sky far away.">
+  <defs>
+    <linearGradient id="af-sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2F3D5E"/><stop offset=".55" stop-color="#9C8296"/><stop offset="1" stop-color="#F0BE8C"/></linearGradient>
+    <radialGradient id="af-sun" cx=".22" cy=".98" r=".5"><stop offset="0" stop-color="#FFE3A3" stop-opacity=".85"/><stop offset="1" stop-color="#FFE3A3" stop-opacity="0"/></radialGradient>
+    <linearGradient id="af-metal" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#E6E3DC"/><stop offset=".6" stop-color="#B9B6AE"/><stop offset="1" stop-color="#8E8B84"/></linearGradient>
+    <linearGradient id="af-ground" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6F6A5E"/><stop offset="1" stop-color="#44413A"/></linearGradient>
+    <filter id="af-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <style>
+    .af-glow{animation:afGlow 10s ease-in-out infinite alternate}
+    .af-sock{transform-origin:742px 118px;animation:afSock 4s ease-in-out infinite alternate}
+    .af-far{animation:afFar 40s linear infinite}
+    .af-cloud{animation:afCloud 60s linear infinite}
+    .af-prop{transform-origin:572px 186px;animation:afProp 3s ease-in-out infinite alternate}
+    @keyframes afGlow{from{opacity:.6}to{opacity:1}}
+    @keyframes afSock{from{transform:rotate(-4deg)}to{transform:rotate(6deg)}}
+    @keyframes afFar{from{transform:translateX(-120px)}to{transform:translateX(1040px)}}
+    @keyframes afCloud{from{transform:translateX(0)}to{transform:translateX(160px)}}
+    @keyframes afProp{from{transform:rotate(0deg)}to{transform:rotate(18deg)}}
+    @media (prefers-reduced-motion: reduce){.af-glow,.af-sock,.af-far,.af-cloud,.af-prop{animation:none}.af-far{transform:translateX(640px)}}
+  </style>
+  <rect width="920" height="260" fill="url(#af-sky)"/>
+  <rect class="af-glow" width="920" height="260" fill="url(#af-sun)"/>
+  <g fill="#FFF4DC" opacity=".5"><circle cx="820" cy="24" r="1.2"/><circle cx="870" cy="50" r="1"/><circle cx="760" cy="16" r="1"/><circle cx="640" cy="30" r="1.1"/></g>
+  <g class="af-cloud" fill="#F6D9C4" opacity=".55" filter="url(#af-soft)"><ellipse cx="300" cy="60" rx="70" ry="10"/><ellipse cx="520" cy="44" rx="50" ry="8"/><ellipse cx="120" cy="90" rx="60" ry="8"/></g>
+  <!-- far plane -->
+  <g class="af-far" fill="#3C3A44">
+    <path d="M0,70 l26,-2 l6,-5 l3,0 l-2,6 l14,-1 l2,3 l-14,1 l2,6 l-3,0 l-6,-5 l-22,-1 z"/>
+  </g>
+  <!-- distant trees and tower -->
+  <path d="M0,176 C60,168 120,172 180,166 C260,160 320,170 400,164 C500,158 600,168 700,162 C780,158 860,166 920,160 L920,186 L0,186 Z" fill="#5E5A66" opacity=".7"/>
+  <g fill="#4A4652"><rect x="820" y="118" width="8" height="58"/><rect x="852" y="118" width="8" height="58"/><rect x="812" y="104" width="56" height="18" rx="2"/><rect x="818" y="108" width="44" height="8" fill="#F2C97E" opacity=".8"/></g>
+  <!-- hangar (curved roof) -->
+  <path d="M40,186 L40,128 Q160,70 280,128 L280,186 Z" fill="#6C6A70" stroke="#3E3C44" stroke-width="1.5"/>
+  <g stroke="#56545C" stroke-width="1"><path d="M70,186 L70,114"/><path d="M110,186 L110,100"/><path d="M160,186 L160,96"/><path d="M210,186 L210,100"/><path d="M250,186 L250,114"/></g>
+  <rect x="96" y="138" width="128" height="48" fill="#2E2C33"/>
+  <rect x="96" y="138" width="128" height="6" fill="#F2C97E" opacity=".35"/>
+  <!-- ground / runway -->
+  <rect x="0" y="184" width="920" height="76" fill="url(#af-ground)"/>
+  <rect x="0" y="214" width="920" height="22" fill="#5A564D"/>
+  <g fill="#EDE6D2" opacity=".75"><rect x="30" y="223" width="50" height="4"/><rect x="140" y="223" width="50" height="4"/><rect x="250" y="223" width="50" height="4"/><rect x="360" y="223" width="50" height="4"/><rect x="470" y="223" width="50" height="4"/><rect x="580" y="223" width="50" height="4"/><rect x="690" y="223" width="50" height="4"/><rect x="800" y="223" width="50" height="4"/></g>
+  <!-- windsock -->
+  <rect x="740" y="116" width="4" height="72" fill="#3E3C44"/>
+  <g class="af-sock"><path d="M744,118 L792,124 L792,134 L744,130 Z" fill="#E07A3C"/><path d="M760,120 L760,132 M776,122 L776,133" stroke="#F3EDE0" stroke-width="5"/></g>
+  <!-- parked fighter (P-40 style), facing right -->
+  <g>
+    <ellipse cx="470" cy="206" rx="120" ry="6" fill="#2A2824" opacity=".35"/>
+    <!-- tail -->
+    <path d="M366,176 L352,138 L372,138 L392,172 Z" fill="#B23A2E" stroke="#6E2018" stroke-width="1.2"/>
+    <path d="M360,178 L330,182 L332,188 L370,186 Z" fill="#B23A2E" stroke="#6E2018" stroke-width="1"/>
+    <!-- fuselage -->
+    <path d="M362,170 Q420,160 520,166 Q560,170 572,180 Q566,194 520,196 Q420,198 366,186 Z" fill="url(#af-metal)" stroke="#5C5A55" stroke-width="1.4"/>
+    <!-- canopy -->
+    <path d="M462,166 Q478,150 500,152 Q512,156 516,166 Z" fill="#8FA4B8" stroke="#4B5A66" stroke-width="1.2"/>
+    <path d="M478,166 L486,153 M498,166 L500,153" stroke="#4B5A66" stroke-width="1"/>
+    <!-- wing -->
+    <path d="M430,188 L540,188 L548,196 L424,198 Z" fill="#A8A59D" stroke="#5C5A55" stroke-width="1"/>
+    <!-- nose and exhausts -->
+    <path d="M540,170 Q564,172 572,180 Q566,192 540,194 Z" fill="#B23A2E" opacity=".9"/>
+    <g fill="#3A3833"><rect x="530" y="174" width="4" height="3"/><rect x="536" y="174" width="4" height="3"/><rect x="542" y="174" width="4" height="3"/></g>
+    <!-- propeller -->
+    <circle cx="573" cy="182" r="4" fill="#3A3833"/>
+    <g class="af-prop"><rect x="570" y="150" width="5" height="64" rx="2.5" fill="#2E2C28" opacity=".85"/></g>
+    <!-- landing gear -->
+    <g stroke="#3A3833" stroke-width="3"><line x1="470" y1="196" x2="466" y2="210"/><line x1="530" y1="196" x2="534" y2="210"/></g>
+    <g fill="#1F1E1B"><circle cx="466" cy="212" r="7"/><circle cx="534" cy="212" r="7"/><circle cx="372" cy="196" r="3.5"/></g>
+    <!-- star roundel -->
+    <circle cx="420" cy="180" r="7" fill="#2D3E73"/><path d="M420,174.5 l1.6,4 4.3,.2 -3.4,2.6 1.2,4.1 -3.7,-2.4 -3.7,2.4 1.2,-4.1 -3.4,-2.6 4.3,-.2z" fill="#F3EDE0"/>
+  </g>
+  <!-- fuel cart, at least a gap from everything -->
+  <g fill="#4E5A3C" stroke="#2E3624" stroke-width="1"><rect x="640" y="190" width="40" height="16" rx="2"/><rect x="646" y="182" width="16" height="10" rx="2"/></g>
+  <g fill="#1F1E1B"><circle cx="650" cy="208" r="4"/><circle cx="672" cy="208" r="4"/></g>
+</svg>
   </div>
   <div class="hero-headline-strip serif">World Wars, the Great Depression & the Home Front</div>
 </div>
@@ -2693,7 +2610,7 @@ html, body {
     <span class="story-block-icon">🗞️</span>
     <span class="story-block-label">Newsroom Status</span>
     <span class="story-block-summary">
-      Vol. 1 · Issue 69 · Circulation ~4,200 · <em>Investigating world wars, the great depression & the home front.</em>
+      Vol. 1 · Issue 69 · Readers ~4,200 · <em>Investigating world wars, the great depression & the home front.</em>
     </span>
     <span class="story-block-toggle">▼</span>
   </div>
@@ -2703,19 +2620,18 @@ html, body {
       <span class="ns-row-value"><strong>Vol. 1 · Issue 69</strong> — <em>The Texas Supplement: covering the American story from 1850 to today.</em></span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Circulation</span>
+      <span class="ns-row-label">Readers</span>
       <span class="ns-row-value">
         <span class="circulation-meter"><span class="circulation-number">~4,200</span> <span class="circulation-unit">readers</span></span>
-        — Full circulation. The Gazette is the paper of record.
+        — The Gazette is the paper people trust to keep the true record.
       </span>
     </div>
     <div class="ns-row">
       <span class="ns-row-label">Open Desks</span>
       <span class="ns-row-value">
         <span class="desk-chip">🗞️ Front Page Desk</span>
-        <span class="desk-chip">🔍 Map Room</span>
         <span class="desk-chip">🗺️ Map Room</span>
-        <span class="desk-chip">⚖️ Editorial Board</span>
+        <span class="desk-chip">⚖️ The editors</span>
       </span>
     </div>
     <div class="ns-row">
@@ -2723,9 +2639,9 @@ html, body {
       <span class="ns-row-value"><strong>Ms. Avery</strong> — investigating world wars, the great depression & the home front.</span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Rival Watch</span>
+      <span class="ns-row-label">Rival paper</span>
       <span class="ns-row-value">
-        <span class="threat-meter">📢 The Hasty Herald · Aggressive</span>
+        <span class="threat-meter">📢 The Hasty Herald · pushy</span>
         <span style="margin-left:8px;font-family:'Crimson Text',serif;font-size:14px;color:var(--ink-soft);font-style:italic;">— prints fast, checks little.</span>
       </span>
     </div>
@@ -2749,7 +2665,7 @@ html, body {
 <div class="intro-section" id="introSection">
   <div class="intro-collapsed-bar" onclick="toggleIntro()">
     <div class="intro-collapsed-icon">🗞️</div>
-    <div class="intro-collapsed-text">Today's Dispatch &amp; Beat</div>
+    <div class="intro-collapsed-text">Today's Dispatch &amp; Question</div>
     <div class="intro-collapsed-toggle">▼ Open</div>
   </div>
 
@@ -2768,7 +2684,7 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">📝</div>
         <div>
-          <div class="intro-card-head-label">Today's Beat</div>
+          <div class="intro-card-head-label">Today's Question</div>
           <div class="intro-card-head-title">Junior Editor's Question</div>
         </div>
       </div>
@@ -2781,7 +2697,7 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">🎯</div>
         <div>
-          <div class="intro-card-head-label">Today's Coverage</div>
+          <div class="intro-card-head-label">Today's Goals</div>
           <div class="intro-card-head-title">What You'll Learn</div>
         </div>
       </div>
@@ -2894,7 +2810,7 @@ html, body {
   <div class="desk-header front-page">
     <div class="desk-icon-wrap">🗞️</div>
     <div class="desk-meta">
-      <div class="desk-label">Today's Workstation</div>
+      <div class="desk-label">Today's Desk</div>
       <div class="desk-title">Front Page Desk</div>
       <div class="desk-subtitle">Where junior editors gather the facts and write the brief.</div>
     </div>
@@ -2905,20 +2821,13 @@ html, body {
     <h2>🗞️ Wars, Depression, and the Americans Who Served</h2>
     <p>The Hasty Herald says America "just stepped up and won." But the real story is far more complex — and far more courageous. Today at the Front Page Desk, you'll investigate the World Wars, the Great Depression, and the Americans whose stories the Herald left out.</p>
 
-    <div class="source-image-placeholder" data-image="source-5-14-03-world-wars-depression">
-        🖼️ <strong>Image placeholder:</strong> Photograph from the World War II home front — women in a factory, a Victory Garden poster, or soldiers from the Tuskegee Airmen or 442nd Regimental Combat Team.<br><br>
-        <strong>Save your image as:</strong>
-        <code>source-5-14-03-world-wars-depression.jpg</code>
-      </div>
-      <div class="source-image-caption">
-        <em>How did ordinary Americans contribute to the war effort — and what did they sacrifice?</em>
-      </div>
+
 
     <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; margin:16px 0; border-top:4px solid #1A2138;">
       <div style="font-family:'Playfair Display',serif; font-weight:800; color:#1A2138; font-size:15px; margin-bottom:8px;">🌍 World War I (1914–1918)</div>
       <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
         <p style="margin:0 0 8px;">World War I began in Europe in 1914. The United States entered in <strong>1917</strong> after German submarines attacked American ships. New technologies — <strong>machine guns, poison gas, tanks, and airplanes</strong> — made this war more destructive than any before it.</p>
-        <p style="margin:0;">Over 100,000 Americans died. The war ended in 1918, but it left Europe devastated and set the stage for an even larger conflict.</p>
+        <p style="margin:0;">Over 100,000 Americans died. The war ended in 1918, but it left Europe badly damaged and set the stage for an even larger conflict.</p>
       </div>
     </div>
 
@@ -2926,7 +2835,7 @@ html, body {
       <div style="font-family:'Playfair Display',serif; font-weight:800; color:#8B2D26; font-size:15px; margin-bottom:8px;">📉 The Great Depression (1929–1939)</div>
       <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
         <p style="margin:0 0 8px;">In 1929, the stock market crashed and the economy collapsed. Millions of Americans lost their jobs, homes, and savings. Families stood in bread lines. Children went hungry.</p>
-        <p style="margin:0;">President <strong>Franklin D. Roosevelt (FDR)</strong> responded with the <strong>New Deal</strong> — programs to create jobs, provide relief, and reform the banking system. The Depression tested the nation's resilience and changed the role of government in American life.</p>
+        <p style="margin:0;">President <strong>Franklin D. Roosevelt (FDR)</strong> responded with the <strong>New Deal</strong> — programs to create jobs, provide relief, and reform the banking system. The Depression tested the nation's ability to recover and changed the role of government in American life.</p>
       </div>
     </div>
 
@@ -2934,8 +2843,8 @@ html, body {
       <div style="font-family:'Playfair Display',serif; font-weight:800; color:#4A6FB5; font-size:15px; margin-bottom:8px;">🌎 World War II (1939–1945) and the Home Front</div>
       <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
         <p style="margin:0 0 8px;">WWII began in Europe in 1939. The United States entered after Japan attacked <strong>Pearl Harbor</strong> on December 7, 1941.</p>
-        <p style="margin:0 0 8px;">On the home front, <strong>women</strong> worked in factories building planes, ships, and ammunition. Families planted <strong>victory gardens</strong> and rationed food and fuel.</p>
-        <p style="margin:0;">Technology played a decisive role: <strong>radar, improved aircraft, and ultimately atomic weapons</strong> changed warfare forever.</p>
+        <p style="margin:0 0 8px;">On the home front, <strong>women</strong> worked in factories building planes, ships, and bullets and shells (ammunition). Families planted <strong>victory gardens</strong> (home vegetable gardens that left more food for soldiers) and rationed (shared out in small, fixed amounts) food and fuel.</p>
+        <p style="margin:0;">Technology played a big role: <strong>radar, improved aircraft, and ultimately atomic weapons</strong> changed warfare forever.</p>
       </div>
     </div>
 
@@ -2943,13 +2852,13 @@ html, body {
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #B8923E;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#B8923E; font-size:15px; margin-bottom:8px;">✈️ The Tuskegee Airmen</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0;">The <strong>Tuskegee Airmen</strong> were the first Black military pilots in U.S. history. Despite facing segregation and discrimination, they served with extraordinary skill and bravery, flying over 15,000 combat missions. They proved that courage has nothing to do with the color of your skin.</p>
+          <p style="margin:0;">The <strong>Tuskegee Airmen</strong> were the first Black military pilots in U.S. history. Despite facing segregation (keeping people apart by race) and discrimination, they served with extraordinary skill and bravery, flying more than 15,000 combat sorties (one plane's flight) in about 1,500 missions. They proved that courage has nothing to do with the color of your skin.</p>
         </div>
       </div>
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #B8923E;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#B8923E; font-size:15px; margin-bottom:8px;">🎖️ The 442nd Regimental Combat Team</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0;">The <strong>442nd RCT</strong> was a unit of Japanese American soldiers who served in Europe during WWII — even while their families were imprisoned in internment camps back home. They became the most decorated unit in U.S. military history, proving their loyalty to a country that had questioned it.</p>
+          <p style="margin:0;">The <strong>442nd RCT</strong> (Regimental Combat Team: an Army fighting unit) was a unit of Japanese American soldiers who served in Europe during WWII — even while many of their families were held in camps back home. In 1942, about 120,000 Japanese Americans, most of them U.S. citizens, were forced from their West Coast homes into prison camps (Executive Order 9066). The 442nd was given the most medals of any unit its size and length of service, proving their loyalty to a country that had questioned it.</p>
         </div>
       </div>
     </div>
@@ -2957,7 +2866,7 @@ html, body {
     <div class="owl-buddy">
       <div class="owl-icon">🦉📰</div>
       <div class="owl-bubble">
-        The Herald says America "just stepped up and won." But the Tuskegee Airmen fought for a country that segregated them. The 442nd fought while their families were behind barbed wire. "Stepping up" doesn't begin to describe their courage. A good editor gives credit where it's due.
+        The Herald says America "just stepped up and won." But the Tuskegee Airmen fought for a country that segregated them. The 442nd fought while many of their families were behind barbed wire. "Stepping up" doesn't begin to describe their courage. A good editor gives credit where it's due.
       </div>
     </div>
 
@@ -2970,6 +2879,24 @@ html, body {
     </div>
   </div>
 
+  <div class="content-section">
+    <h2>🖼️ A Real Photo from the 1940s</h2>
+    <p>Look closely at this photo. Who is in it, and what can it tell you?</p>
+    <div class="source-image-frame">
+  <div class="source-image-placeholder" data-image="source-5-14-03-world-wars-depression">
+        🖼️ <strong>Tuskegee Airmen</strong> (U.S. Air Force photo, 1940s): eight pilots in flight gear in front of a P-40 fighter plane. The photo is loading.
+      </div>
+      <div class="source-image-caption">
+        <em>How did ordinary Americans contribute to the war effort — and what did they sacrifice?</em><br>Tuskegee Airmen in front of a P-40 fighter. U.S. Air Force photo, 1940s. The exact date, the place and the men’s names were not recorded.
+      </div>
+    </div>
+  </div>
+
+  <div class="word-desk">
+    <h3>🔎 The Word Desk: <em>greg</em></h3>
+    <p><strong>greg</strong> means <em>flock</em> or <em>group</em>. To <strong>segregate</strong> is to set a group apart from the flock (<em>se</em> means apart). To <strong>congregate</strong> is to gather together as a group. A <strong>gregarious</strong> person likes being with the group.</p>
+    <p>Write one sentence about what the Tuskegee Airmen faced, using the word <strong>segregated</strong>.</p>
+  </div>
   <div class="reflection-block">
     <h3>📓 Editor's Notebook</h3>
     <p style="font-family:'Crimson Text',Georgia,serif;font-size:14px;color:var(--ink-soft);font-style:italic;margin-bottom:10px;">Write a few sentences for each. These notes will help you write your Front Page Brief on the next tab.</p>
@@ -3019,17 +2946,17 @@ html, body {
       <span class="factcheck-q-text">When did the United States enter World War II?</span>
     </div>
     <div class="factcheck-options">
-      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
-        <span class="factcheck-option-letter">A</span>
-        <span>1917, after German submarine attacks</span>
-      </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
-        <span class="factcheck-option-letter">B</span>
+        <span class="factcheck-option-letter">A</span>
         <span>1941, after Japan attacked Pearl Harbor</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
+        <span class="factcheck-option-letter">B</span>
+        <span>1917, after German submarines attacked ships</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>1929, after the stock market crashed</span>
+        <span>1929, after the stock market crashed on Wall Street</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q1"></div>
@@ -3040,17 +2967,17 @@ html, body {
       <span class="factcheck-q-text">Who were the Tuskegee Airmen?</span>
     </div>
     <div class="factcheck-options">
-      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
+      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>The first Black military pilots in U.S. history, who served with distinction despite segregation</span>
+        <span>A group of scientists who worked in a secret lab in the desert to build the first atomic bomb</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">B</span>
-        <span>A group of scientists who built the atomic bomb</span>
+        <span>European pilots who flew for the American army during World War I</span>
       </div>
-      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
+      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
         <span class="factcheck-option-letter">C</span>
-        <span>European pilots who helped America during WWI</span>
+        <span>The first Black military pilots in U.S. history, who flew with skill despite segregation</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q2"></div>
@@ -3063,15 +2990,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>Because America didn't participate in the wars</span>
+        <span>Because America didn't take part in either of the two world wars at all</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
         <span class="factcheck-option-letter">B</span>
-        <span>Because many Americans — including groups facing discrimination at home — served with extraordinary courage, and their stories deserve more than 'just stepped up'</span>
+        <span>Because many Americans served with great courage, some while treated unfairly at home, and their stories deserve more credit</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because America lost both wars</span>
+        <span>Because America lost both world wars, and the Herald is hiding that from its readers on purpose, so they never find out the truth</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q3"></div>
@@ -3129,9 +3056,9 @@ html, body {
       <div class="gazette-article-area">
         <div class="gazette-article-label">★ Front Page Brief — Junior Editor's Submission ★</div>
         <input class="gazette-headline-input" id="brief-headline" data-label="Headline" placeholder="Write your headline here..." />
-        <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="✏️ Type your name" /></div>
+        <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="Type your name" /></div>
         <div class="gazette-body-guidance"><strong>What goes in a Front Page Brief:</strong> <span>Write a brief (3–5 sentences) explaining America's role in the World Wars and the Great Depression. Include the contributions of the Tuskegee Airmen or the 442nd RCT. Correct the Herald's claim.</span></div>
-        <textarea class="gazette-body-input" id="brief-body" data-label="Front Page Brief" placeholder="FRONT PAGE BRIEF — World Wars & the Home Front\n\nThe 20th century brought... The Tuskegee Airmen... The Herald is wrong because..."></textarea>
+        <textarea class="gazette-body-input" id="brief-body" data-label="Front Page Brief" placeholder="Front Page Brief — World Wars & the Home Front\n\nThe 20th century brought... The Tuskegee Airmen... The Herald is wrong because..."></textarea>
       </div>
     </div>
   </div>
@@ -3345,7 +3272,7 @@ function refreshGathered() {
   lines.push('');
   const headline = document.getElementById('brief-headline').value.trim();
   const briefBody = document.getElementById('brief-body').value.trim();
-  lines.push('--- FRONT PAGE BRIEF ---');
+  lines.push('--- Front Page Brief ---');
   lines.push('Headline: ' + (headline || '(blank)'));
   lines.push('Byline: ' + (byname || '(blank)'));
   lines.push('');
@@ -3709,5 +3636,7 @@ window.addEventListener('load',function(){run();setTimeout(run,800);setTimeout(r
 })();
 </script>
 <!-- /OAO-STD-TIPS -->
+<script type="application/json" id="rg-data">{"lesson":"5.14.03","title":"World Wars, the Great Depression & the Home Front","issue":69,"quiet":false,"minWords":25,"keepCase":false,"pWho":"voice","place":"the Front Page Desk at The Republic Gazette","drawerSub":"<b>Evidence</b> is a detail that helps answer today’s question: <i>did America just “step up and win,” or did many different Americans hold up the victory, often while being treated unfairly?</i>","connector":"Last issue, factories and the people who worked in them. Today, two world wars and the hard years between them.","storySoFar":"You’re a Junior Editor at The Republic Gazette, a paper that checks before it prints. The Hasty Herald prints fast and checks little. This is the Texas Supplement: six special issues on the American story after 1850.","recordFoot":"(The Herald’s headline on the Dispatch is written for this lesson. The years it skipped and the links of the chain are facts from the lesson. The photo is real: Tuskegee Airmen, U.S. Air Force photo, 1940s; the exact date, place and names were not recorded.)","lens":"Courage means doing the right thing even when it’s hard or frightening. A courageous editor tells the whole story, including the people the headline left out.","stages":[{"tab":"dispatch","t":"Find the missing years","k":"The Dispatch","why":"The Herald jumped from 1917 to 1945. See what it skipped."},{"tab":"desk","t":"Build the chain","k":"The Front Page Desk","why":"Find who held up the victory, then read a real photo from the 1940s."},{"tab":"factcheck","t":"Check the claims","k":"The Fact-Check","why":"Test one claim at a time with evidence."},{"tab":"press","t":"Write your Front Page Brief","k":"Go to Press","why":"Tell the true story in your own words, with evidence."}],"steps":[{"t":"Plan your brief"},{"t":"Write your brief"},{"t":"Write your Archive Line"},{"t":"Check, then print"}],"scene1":{"type":"ghost","title":"The headline that skipped 28 years","heraldFrom":"The Hasty Herald’s story, written for this lesson. It is a claim to check, not a fact.","head":"AMERICA STEPS UP AND WINS!","heraldLine":"America won in 1918 and won again in 1945. Simple as that. Nothing else to report.","from":1917,"to":1945,"lightT":"Hold it to the light","litT":"All lit up","steps":["1929–1933: The stock market crashed. Banks closed and people lost their savings. By 1933, about 1 in 4 workers had no job. Families stood in bread lines.","The 1930s: Dust storms blew away farm soil on the Great Plains, the Texas Panhandle too (the Dust Bowl). President Franklin D. Roosevelt’s New Deal gave jobs and help. It helped, but hard times lasted about ten years.","1941–1942: Japan attacked Pearl Harbor. The U.S. joined the Allies: Britain, the Soviet Union, China and others. In 1942, about 120,000 Japanese Americans were forced from their homes into camps."],"ghosts":["crash","Dust Bowl","Allies","camps"],"close":"The Herald jumped from 1917 to 1945 and called it simple. It skipped the Depression, the Allies, and the Americans sent to camps.","todoT":"Tap Hold it to the light until all three skipped stretches are lit.","seal":{"q":"Your gut call: did America just “step up and win”?","opts":["Yes, it just stepped up","Many people held it up, some while treated unfairly","Not sure yet"],"reveal":["That was the Herald’s answer too. The chain shows how many hands it took.","The chain backs you up: pull any link and the plaque sags.","Fair. You built the chain; now you can decide."]},"sealed":"It opens again when you finish the chain on the Desk tab.","opts":["Yes, it just stepped up","Many people held it up, some while treated unfairly","Not sure yet"],"srcLabel":"Fact from the lesson","job":{"do":"1. Read the Herald’s headline. 2. Hold it to the light three times. 3. Make your gut call and seal it.","why":"The Herald skipped 28 years. Seeing what it left out sets up today’s question.","use":"Your sealed answer opens again on the Desk tab.","words":[["Depression","years when many businesses failed and many people had no work"],["Allies","the countries that fought together against Germany, Italy and Japan"]]}},"broadsheet":{"tab":"desk","kicker":"The Texas Supplement · Front Page Desk","head":"Who Stepped Up?","deck":"The Herald names no one. Find who held up the victory, then read a real 1940s photo.","dateline":"Vol. I · No. 69 · Price: One Penny","ears":["Issue 69 · The Texas Supplement","🖼️ A real photo, 1940s"],"fold":"Below the fold","place":"THE FRONT PAGE DESK","lede":"Six links and one real photo.","evIntro":"Evidence is a detail that helps answer today’s question: did America just step up and win? Tap 🧰 Tools, then 🖍 Highlight, drag across a line on a link’s card, then ＋ Save as evidence. Save 2.","steps":[{"key":"sun","t":"Build the chain"},{"key":"picture","t":"Read a real photo from the 1940s","fold":true},{"key":"word","t":"Crack the word"},{"key":"notebook","t":"Write in your notebook"}]},"explore":{"reading":{"type":"chain","keepReading":false,"title":"Six links, one plaque","readWho":"The Desk reading","readFrom":"Fact from the lesson","plaque":"VICTORY, 1945","chainL":"The chain that held up the victory","trayL":"The people who served","roles":[{"k":"air","t":"In the air","icon":"✈️","say":"Yes. They flew."},{"k":"ground","t":"On the ground","icon":"🎖️","say":"Yes. They fought on the ground."},{"k":"build","t":"Building","icon":"🔧","say":"Yes. They built what the troops used."},{"k":"save","t":"Saving and growing","icon":"🥕","say":"Yes. They grew food and saved."},{"k":"sea","t":"At sea","icon":"⚓","say":"Yes. He served in the Navy."},{"k":"code","t":"Secret messages","icon":"📻","say":"Yes. They sent messages no one could read."}],"figures":[{"id":"tusk","who":"The Tuskegee Airmen","short":"Tuskegee Airmen","role":"air","give":"The first Black military pilots in U.S. history. The Army kept them in separate (segregated) units. They flew more than 15,000 combat sorties (one plane’s flight) over Europe and North Africa.","no":"Read it again. They were pilots."},{"id":"nisei","who":"The 442nd Regimental Combat Team","short":"The 442nd","role":"ground","give":"Japanese American soldiers who fought in Italy and France, while many of their families were held in prison camps at home. The 442nd was given the most medals of any unit its size and length of service.","no":"Read it again. They fought as soldiers on the ground."},{"id":"women","who":"Women in war factories","short":"Women in war factories","role":"build","give":"Millions of women took factory jobs, building planes, ships, and bullets and shells. Many had never been allowed in those jobs before.","no":"Read it again. They built things."},{"id":"garden","who":"Families with victory gardens","short":"Home-front families","role":"save","give":"Families grew vegetables in victory gardens and lived with rationing (food, gas and tires shared out in small, fixed amounts), so more went to the troops. Children collected scrap metal.","no":"Read it again. They grew and saved."},{"id":"miller","who":"Doris “Dorie” Miller of Waco, Texas","short":"Dorie Miller of Waco","role":"sea","give":"A Black Navy cook on the USS West Virginia. On December 7, 1941, at Pearl Harbor, he carried wounded sailors and fired an anti-aircraft gun he had never been trained to use. He was the first Black American to receive the Navy Cross.","no":"Read it again. He served on a ship."},{"id":"code","who":"Navajo code talkers","short":"Navajo code talkers","role":"code","give":"Marines who sent battle messages in a code built on the Navajo language. The enemy never broke it. Years earlier, many had been punished at school for speaking Navajo.","no":"Read it again. They sent messages."}],"times":["Who","How they served"],"cols":[{"id":"tusk","who":"The Tuskegee Airmen","short":"Tuskegee Airmen","icon":"✈️","lines":["Black pilots in segregated units; more than 15,000 sorties","In the air"]},{"id":"nisei","who":"The 442nd Regimental Combat Team","short":"The 442nd","icon":"🎖️","lines":["Japanese American soldiers; many families held in camps","On the ground"]},{"id":"women","who":"Women in war factories","short":"Women in war factories","icon":"🔧","lines":["Millions of women built planes, ships and ammunition","Building"]},{"id":"garden","who":"Families with victory gardens","short":"Home-front families","icon":"🥕","lines":["Victory gardens, rationing, scrap drives","Saving and growing"]},{"id":"miller","who":"Doris “Dorie” Miller of Waco, Texas","short":"Dorie Miller of Waco","icon":"⚓","lines":["Black Navy cook from Waco; first Black American to receive the Navy Cross","At sea"]},{"id":"code","who":"Navajo code talkers","short":"Navajo code talkers","icon":"📻","lines":["Marines who sent messages in an unbroken Navajo code","Secret messages"]}],"pickT":"Tap a link to read who they were.","askT":"How did they serve?","nextT":"Next link →","pullT":"⛓️ Pull out one link","againT":"⛓️ Pull a link again","fallT":"The plaque sags. Take away any one group, and the victory can’t hold. No one “just stepped up” alone.","close":"Six links, and there were many more. Some served a country that kept them apart or locked up their families.","reveal":["The Herald’s answer. The chain shows it took many hands.","The chain agrees: every link held weight, and some were treated unfairly.","Fair. The chain is the evidence; now you can decide."],"then":{"title":"Then and later","who":"Then and later","lines":["During the war, the military kept Black and white troops apart, and about 120,000 Japanese Americans were held in camps."],"ask":"Tap each year to see what changed.","taps":[{"yr":"1948","who":"Military desegregated","t":"President Harry Truman ordered equal treatment in the armed forces, ending segregated units over the next years."},{"yr":"1988","who":"An apology","t":"Congress passed the Civil Liberties Act. The U.S. formally apologized and paid $20,000 to each surviving Japanese American who had been held in the camps."}],"close":"The country changed, because people kept pushing."},"job":{"do":"1. Tap a link. 2. Read the card. 3. Pick how they served. 4. Pull one link, then tap the two years.","why":"The Herald names no one. Building the chain shows who held up the victory.","use":"Every card is evidence for your Front Page Brief.","words":[["segregated","kept apart by race"],["sortie","one plane’s flight on a combat mission"],["rationing","sharing out food and supplies in small, fixed amounts"],["code","a secret way of writing or speaking"]]}},"closeups":{"title":"Look closer at the photo","who":"U.S. Air Force photo","when":"1940s","where":"Not recorded","from":"Real source from the past: photograph, U.S. Air Force, 1940s (exact date and place not recorded)","items":[{"img":"close-5-14-03-knobby","btn":"Read the plane","alt":"Close-up of the plane’s nose, enlarged: the word KNOBBY painted in white letters, with exhaust pipes below it.","cap":"Pilots often gave their planes names. This one says “KNOBBY.” A name can help historians match a photo to a pilot’s records."},{"img":"close-5-14-03-gear","btn":"Look at the gear","alt":"Close-up of one pilot: a leather flight cap and goggles, a leather jacket, and the straps and buckle of a parachute harness.","cap":"A leather cap, goggles, a heavy jacket for the cold up high, and a parachute harness. They are dressed to fly."}],"close":"A real plane, real flight gear, eight real men. Now mark it up like an editor.","job":{"do":"1. Tap each button. 2. Read what each close-up shows. 3. Look for anything that names a person or a date.","why":"Small details tell you what a photo can and can’t show.","use":"You’ll use them when you mark up the photo next."}},"evidence":{"type":"redpen","title":"Mark up the photo","img":"source-5-14-03-world-wars-depression","alt":"A black-and-white photo of eight Black pilots standing in a row in front of a fighter plane. They wear leather flight caps with goggles, leather jackets and parachute harnesses. The word KNOBBY is painted on the plane’s nose, and its propeller points up.","srcWho":"U.S. Air Force photo","srcName":"the 1940s photo","srcCant":"This photo","showsWord":"The photo shows ","need":3,"why":{"icon":"🖍️","q":"Why mark it up?","t":"Editors mark pages in colored pencil so their notes stand out. Do the same here."},"lookQ":"Before the editor’s marks appear, look closely. Write one thing you notice about these men.","spots":[{"x":50,"y":62,"rx":46,"ry":30,"lx":50,"ly":96,"label":"Eight pilots","t":"Eight Tuskegee Airmen. In the 1940s the Army kept Black pilots in their own units, apart from white pilots."},{"x":25,"y":28,"rx":9,"ry":5,"lx":40,"ly":22,"label":"A named plane","t":"“KNOBBY” is painted on the nose. Planes like this P-40 were what the first Tuskegee pilots flew in combat."},{"x":45,"y":50,"rx":7,"ry":12,"lx":62,"ly":14,"label":"Dressed to fly","t":"Goggles, a leather cap and a parachute harness. These men are pilots, not passengers."},{"x":8,"y":22,"rx":7,"ry":7,"lx":8,"ly":6,"label":"The hangar","t":"A hangar, the building where planes were kept and fixed. It tells us this is an airfield, but not which one."}],"date":{"tapT":"Now tap the 📅 mark in the sky to see what we know about the date.","x":80,"y":4,"w":16,"h":7,"year":1943,"shows":1943,"yearT":"1940s","showsT":"not recorded","gapT":"no date was written down","madeT":"photographed in the 1940s","text":"Nothing on the photo gives a date. The U.S. Air Force lists it only as “1940s.” Some websites guess 1942 or 1943, but no record we found says for sure.","madeBy":"Made by a U.S. military photographer","showsWhy":"It shows Tuskegee pilots during World War II. The place and the men’s names were not recorded.","cmp":"Now explain what the missing date means.","q":"In your own words: no one wrote down the date or the men’s names. What can this photo still tell us, and what can’t it?","check":["say the date and names weren’t recorded?","say what the photo still shows?","say what you would need another source for?"],"model":"The photo still shows eight Black pilots in flight gear in front of a fighter plane during the war. But nobody wrote down the date, the place or their names, so we’d need other records to know who they were.","card":"This photo shows eight Tuskegee pilots during the war, but the date, place and names were not recorded."},"missing":{"q":"What can this photo tell us, and what can’t it?","todo":"Tap a card, then tap the box where it belongs.","cats":[{"k":"shown","t":"Shown in the photo","icon":"🖼"},{"k":"notshown","t":"Not shown in this scene","icon":"🚫"},{"k":"cant","t":"Can’t tell from this source alone","icon":"❓"}],"cards":[{"t":"Eight pilots in flight gear","k":"shown","say":"Yes. Count them, and look at the goggles and harnesses.","hint":"Count the men."},{"t":"A fighter plane with a propeller","k":"shown","say":"Yes. It fills the back of the photo.","hint":"Look behind the men."},{"t":"A combat mission in the air","k":"notshown","say":"Right. They are standing on the ground, not flying.","hint":"Where are they standing?"},{"t":"How they were treated off the airfield","k":"notshown","say":"Right. The photo can’t show segregation in towns, clubs or trains.","hint":"What’s outside the frame?","calm":true},{"t":"The men’s names","k":"cant","say":"Right. No names were written down with this photo.","hint":"Is any name written on it?"},{"t":"The exact date","k":"cant","say":"Right. The record says only “1940s.”","hint":"Is a date on the photo?"}]},"followup":{"q":"You can’t tell from this photo who these men were. Which other source could help?","opts":[{"t":"Another photo of the same plane on a different day","ok":false,"say":"That has the same problem. A photo doesn’t name anyone."},{"t":"The unit’s records, which list each pilot’s name and the planes they flew","ok":true,"say":"Yes. Military records name pilots and their planes, and many are kept by the Air Force’s historians."},{"t":"The Hasty Herald’s headline","ok":false,"say":"The Herald is the claim you are checking. It can’t be the proof as well."}],"limQ":"Now write it in your own words: what is one thing this photo can’t show? (This is called a limitation.)","limPh":"This photo can’t show…"},"from":"Real source from the past: Tuskegee Airmen in front of a P-40, photograph, U.S. Air Force, 1940s (date, place and names not recorded).","zoomCap":"Tuskegee Airmen. U.S. Air Force photo, 1940s.","close":"One photo from the war: real pilots, real courage. It can’t tell us their names.","job":{"do":"1. Write one thing you notice. 2. Tap each red number. 3. Tap 📅 and explain the date. 4. Sort the cards. 5. Write the limitation.","why":"This photo shows real pilots. Check what it can and can’t prove.","use":"Your notes save themselves and help you write your brief.","words":[["limitation","something a source cannot tell you"],["P-40","a U.S. fighter plane with one propeller"]]}}},"almanac":{"mini":{"img":false,"k":"fact","title":"Did you know? Legend vs. record","who":"Air Force Historical Research Agency","when":"1944–1945","where":"Over Europe","from":"Fact from the lesson","t":"A famous story says the Tuskegee Airmen “never lost a bomber.” That’s a legend. The Air Force’s historians found 27 bombers they guarded were shot down, fewer than the 46 average of the other escort groups. The record: about 15,500 sorties and 96 Distinguished Flying Crosses.","q":"Why might a true record be better than a legend?","cap":"Fact from the lesson"}},"vocab":{"type":"worddesk","title":"The Word Desk: greg","root":"greg","meaning":"flock, group","words":[{"parts":["se","greg","ate"],"root":1,"m":"to set a group apart (se means apart)"},{"parts":["con","greg","ate"],"root":1,"m":"to gather together as a group"},{"parts":["greg","arious"],"root":0,"m":"liking to be with the group"}],"factQ":"Discovery:","fact":"greg means flock or group. To segregate is to set people apart from the group, the way the military kept Black and white troops apart.","claim":{"prompt":"Use the word segregated in a sentence about what the Tuskegee Airmen faced.","starter":"The Tuskegee Airmen","must":"segregat","word":"segregated","min":8},"job":{"do":"1. Tap the root greg in each word. 2. Read what each word means. 3. Use segregated in one sentence.","why":"Spotting greg shows that segregation means setting a group apart.","use":"You can use the word in your Front Page Brief."}},"redpencil":{"why":{"icon":"✏️","q":"Why a correction?","t":"Honest papers fix their mistakes. Strike the Herald’s claim, and your correction prints in its place."},"win":"Printed. Your front page and correction are on the record, and Issue 69 is filed in the Morgue.","claim":"America Steps Up and Wins! America just stepped up and won both World Wars, simple as that."},"claimIntro":{"title":"Two harder claims","todo":"The Herald printed its claim, and a reader wrote in. For each one: make your call (Supported, Misleading, or Not enough evidence), pick the detail that helps you decide, then explain the connection in your own words."},"claimChecks":[{"id":"stepped","claim":"America Steps Up and Wins! America just stepped up and won both World Wars, simple as that.","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"America was on the winning side, but “just stepped up” and “simple” leave out the people and the costs."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. America did win with its allies, but “simple as that” skips the Depression and the people who held it up."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: the missing years and the chain."}],"details":[{"from":"The Herald:","t":"“America Steps Up and Wins!”","ok":false,"say":"That is the claim you are checking, not evidence for it."},{"from":"The Desk:","t":"The Tuskegee Airmen flew more than 15,000 sorties in segregated units.","ok":true,"say":"Yes — real people served, while being kept apart."},{"from":"The Dispatch:","t":"By 1933, about 1 in 4 workers had no job.","ok":true,"say":"Yes — the Herald skipped the Depression completely."}],"whyQ":"How does it show that?"},{"id":"alone","by":"A reader writes in","claim":"America won World War II all by itself.","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"Look at the 1941–1942 stretch on the Dispatch. America had partners."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. America was on the winning side, but it fought with the Allies."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"The lesson has this. Read the 1941–1942 stretch."}],"details":[{"from":"The Dispatch:","t":"The U.S. joined the Allies: Britain, the Soviet Union, China and others.","ok":true,"say":"Yes — many countries fought together."},{"from":"The Herald:","t":"“America Steps Up and Wins!”","ok":false,"say":"That is the Herald’s claim, not evidence."},{"from":"The reading:","t":"WWII began in Europe in 1939. The U.S. entered in 1941.","ok":true,"say":"Yes — others had been fighting for two years before the U.S. joined."}],"whyQ":"How does it show that?"}],"quizMiss":[{"B":"That was World War I, in 1917. The U.S. entered World War II in 1941.","C":"1929 was the stock market crash that began the Great Depression, not a war."},{"A":"The Tuskegee Airmen were pilots, not scientists.","B":"They flew in World War II, and they were Americans."},{"A":"America did take part, in both wars.","C":"America and its allies won both wars. The Herald’s claim is too simple, not backwards."}],"planner":{"type":"layout","title":"Plan your Front Page Brief","why":{"icon":"🗞️","q":"Why plan first?","t":"A brief is short. Editors decide the one point it makes, and the two facts that prove it, before they write."},"todo":"1. Pick your angle. 2. Pick two links. 3. Pick what the Herald leaves out.","head":{"label":"Your angle: what will your brief say?","own":"Or write your own:","choices":[{"t":"Who stepped up?","ok":true,"tip":"Any two links carry this.","fit":["tusk","nisei","women","garden","miller","code"],"fitTip":"Good fits: any two links, like the Tuskegee Airmen and women in war factories.","ideas":["Who Stepped Up?","Many Hands Held Up the Victory"]},{"t":"Legend vs. record","ok":true,"tip":"The Tuskegee Airmen link and the legend card carry this.","fit":["tusk","miller","nisei"],"fitTip":"Good fits: the Tuskegee Airmen and Dorie Miller, or the 442nd.","ideas":["Better Than the Legend","The Real Record of the Tuskegee Airmen"]}]},"p1Label":"Link 1 from the chain","p2Label":"Link 2 from the chain","cmpHd":"Compare the two links. These are your notes from the Desk tab.","cmpQ":"How did each one serve, and what did they face?","whyLabel":"What the Herald leaves out","factors":["Many different Americans served","Some served while treated unfairly","The Depression came first","America fought with allies"],"close":"Good plan. Now write it in your own words in the newsroom below.","job":{"do":"1. Pick an angle. 2. Pick two links. 3. Pick what the Herald leaves out.","why":"A brief needs one clear point, not every fact.","use":"Your plan fills the headline and the first part below."}},"newsroom":{"title":"Your Front Page Brief","todo":"A Front Page Brief is a short news story: 3 to 5 sentences that tell readers what really happened. Write each part in your own words. Attach evidence.","trayFoot":"A line from a link in the chain, a skipped year from the Dispatch, or a note from the 1940s photo is evidence you can use.","trayEmpty":"Nothing saved yet. On the Desk tab: 🧰 Tools, 🖍 Highlight, then <b>＋ Save as evidence</b>.","evMin":2,"whyMin":6,"corMin":15,"corAsk":"The Herald printed “America Steps Up and Wins! … simple as that.” Write one or two sentences saying what is true instead.","ideas":["Who Stepped Up?","Better Than the Legend"],"paras":[{"k":"cmp","t":"Tell the story","short":"Who served (at least 25 words)","kick":"The story","ask":"Tell how two groups from the chain served, and what they faced at home.","ph":"During World War II…","rows":5,"min":25,"ev":true,"notes":["journal1","journal2","cardnotes"],"starters":["During World War II,","The Tuskegee Airmen"]},{"k":"exp","t":"Why the Herald is wrong","short":"What “stepped up” leaves out (at least 15 words)","kick":"The reason","ask":"Explain what “just stepped up and won” leaves out.","ph":"The Herald leaves out…","rows":4,"min":15,"ev":true,"notes":["journal3","claims","cardnotes"],"starters":["The Herald leaves out","Before the war,"]}],"job":{"do":"1. Write each part. 2. Tap ＋ Add evidence and say what it proves.","why":"A brief tells the true story and backs it with evidence.","use":"Your brief prints on the front page when you go to press."}},"evHints":{"nudges":[{"after":240,"below":1,"t":"{name,}your drawer is empty. Try a line on a link’s card.","choice":"evnudge1"},{"after":540,"below":2,"t":"{name,}one more? Try another link, or a note from the 1940s photo.","choice":"evnudge2"}],"check":{"rx":"\\b(war\\w*|ww[12i]+|world|depression|crash\\w*|stock|bank\\w*|bread|jobs?|dust|bowl|new deal|roosevelt|fdr|pearl harbor|allies|britain|soviet|china|japan\\w*|camps?|120,000|tuskegee|pilots?|airmen|sorties?|missions?|segregat\\w*|442nd|nisei|medals?|women|factor\\w*|gardens?|ration\\w*|scrap|miller|waco|navy|cross|navajo|code\\w*|marines?|bombers?|legend|record|27|46|1917|1918|1929|1933|1941|1942|1945|1948|1988|knobby|p-40|plane\\w*|photo)\\b","off":"Does this help answer today’s question? Try a line on a link’s card.","herald":"That’s the Herald’s own claim. Save a fact that answers it instead.","direction":"That’s a direction, not evidence. Highlight a line on a link’s card."},"find":{"cmp":{"t":"Try two links from the chain.","go":[{"l":"The chain","tab":"desk","sel":"#rg-bs-sun"},{"l":"The 1940s photo","tab":"desk","sel":"#rg-bs-picture"}]},"exp":{"t":"Try the skipped years on the Dispatch, or the then-and-later card.","go":[{"l":"The missing years","tab":"dispatch","sel":".rg-ghost"},{"l":"The chain","tab":"desk","sel":"#rg-bs-sun"}]}}},"readyGroups":[{"t":"Finish the Desk and Fact-Check","k":["notebook","fact"]},{"t":"Write your Front Page Brief","k":["head","by","cmp","exp","cor","rev","arch"]},{"t":"Add evidence (at least 2, each with your reason)","k":["ev"]},{"t":"Check your own work","k":["self"]}],"selfIntro":"Before you print, check your own work.","selfCheck":["I named who served.","I said what they faced.","I used at least one fact from the Desk.","I corrected the Herald’s claim."],"hlCoach":{"title":"Highlight like an editor","tips":[["🟩","Save evidence first.","Drag across a line on a link’s card, then tap ＋ Save as evidence. It turns green and goes in your drawer."],["🔑","Key words carry the idea.","Mark who served and what they faced: pilots, camps, segregated."],["✂️","Skip the glue words.","Leave the, a, and, of plain — they don’t carry the idea."]],"practice":"Try it on the first link."},"camera":{"missions":["Snap something near you that helps people work together: a team jersey, a class job chart, a garden. Say who it needs."],"how":"Tap 🧰 Tools at the bottom right, then 📷 Snap, then drag a box around anything. You can put your photo in your evidence drawer.","onPage":false},"flags":{"journal-q1":[{"t":"Says what the Depression was","rx":"job|work|bank|money|poor|crash|bread|lost|hungry|economy","n":1},{"t":"Says how FDR responded","rx":"new deal|jobs|help|relief|program|ccc|roosevelt|fdr","n":1}],"journal-q2":[{"t":"Names a group","rx":"tuskegee|442|pilot|japanese|airmen","n":1},{"t":"Says why they matter","rx":"segregat|camp|unfair|discriminat|brave|courage|medal|first|while|despite","n":1}],"journal-q3":[{"t":"Names what the Herald leaves out","rx":"depression|allies|camp|segregat|tuskegee|442|women|people|many","n":1},{"t":"Uses evidence","rx":"\\d|pilot|sortie|medal|jobless|bread|navy|code|garden|factor","n":1}]},"hints":{"journal-q1":["Read the first two skipped stretches on the Dispatch.","What happened to jobs and banks? What did FDR do?","Try: “The Great Depression was ___. FDR responded with ___.”"],"journal-q2":["Read the Tuskegee Airmen and 442nd links.","What did they face at home while they served?","Try: “The Tuskegee Airmen matter because ___.”"],"journal-q3":["What did the Herald skip?","Think about the chain: who held it up?","Try: “The Herald is wrong because ___.”"]},"texts":{"hello":"Good morning, Junior Editor. It’s Ms. Avery.","toast":"Ms. Avery has a new story for you. Tap my picture at the top.","opening":[{"t":"The Herald printed “America Steps Up and Wins!” It jumps from 1917 to 1945 in one line."},{"t":"Let’s see what it skipped. Start on tab 1 and hold the headline up to the light.","choice":"start"}],"choices":{"start":{"scene":"open","list":[{"t":"What did it skip?","reply":"Twenty-eight years. A depression, a world at war, and a lot of people. Hold it to the light."},{"t":"Didn’t America win?","reply":"It was on the winning side. Today’s question is who held up that win."},{"t":"I’m ready.","end":true,"reply":"Good. Some of today is hard history. Take your time."}]},"evnudge1":{"scene":"desk","list":[{"t":"Show me where.","reply":"Highlight a line on the link’s card you have open.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’ve got it.","end":true,"reply":"Good."}]},"evnudge2":{"scene":"desk","list":[{"t":"Show me another.","reply":"Try another link, or the 1940s photo.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’m okay.","end":true,"reply":"All right."}]}},"beats":{"spyLocked":[{"t":"Sealed. Now go to the Desk tab (tab 2). Your answer opens when the chain is done.","scene":"dispatch"}],"sunDone":[{"t":"The chain is done. Next: the 1940s photo, just below.","scene":"desk"}],"quizDone":[{"t":"Claims checked. Now the Go to Press tab (tab 4). Plan your brief first, then write.","scene":"factcheck"}]}},"voice":[{"at":"dispatch","slot":"v1","label":"The missing years","script":"Good morning, Junior Editor. The Herald jumped from 1917 to 1945 and called it simple. That's twenty-eight years in one line. Hold the headline up to the light, and write down what it skipped."},{"at":"desk","slot":"v2","label":"Then and later","script":"Pull any link and the plaque sags. Some of these Americans served while their country kept them apart, or locked up their families. In 1948 and 1988, the country began to make that right. Both parts belong in your story."}],"cues":{},"cueWords":{},"audioBudget":{"hold":"Q4 audio hold: scripts only, nothing recorded, 0 credits used","perLesson":1050,"target":998,"rows":[{"clip":"v1-memo-dispatch","allot":275,"chars":192},{"clip":"v2-memo-desk","allot":275,"chars":220},{"clip":"text-open-1","allot":125,"chars":87},{"clip":"text-open-2","allot":125,"chars":80},{"clip":"text-spyLocked","allot":125,"chars":81},{"clip":"text-quizDone","allot":125,"chars":83}],"used":0,"ledgerTotal":39112}}</script>
+<script src="assets/sparkle/rg-sparkle.js"></script>
 </body>
 </html>
