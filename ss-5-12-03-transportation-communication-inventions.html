@@ -2258,6 +2258,7 @@ html, body {
 </style>
 <!-- OAO-VIDEO-HIDE v1: empty video slots stay hidden; the manifest loader reveals a slot only when a ready video is placed in it -->
 <style>.video-ratio:not(.has-video){display:none !important;}</style>
+<link rel="stylesheet" href="assets/sparkle/rg-sparkle.css">
 </head>
 <body>
 
@@ -2489,11 +2490,6 @@ html, body {
   <span class="progress-pct" id="progressPct">0%</span>
 </div>
 
-<!-- ═══ HERO — NEWSPAPER MASTHEAD WITH STANDARD ILLUSTRATION ═══
-     ✏️ MASTHEAD: keep "The Republic Gazette" title and Honest Reporting tagline static.
-     ✏️ FLAGS: update Vol. (academic year), Issue # (count up across the year), and date.
-     HERO SVG: the "historian's desk" scene below is STANDARD across all G5 lessons.
-     Do NOT rebuild it. Only change the hero-headline-strip text (lesson title). -->
 <div class="hero-newspaper">
   <div class="masthead-overlay">
     <div class="masthead-flags">
@@ -2505,167 +2501,80 @@ html, body {
   </div>
 
   <div class="hero-illustration-wrap">
-    <!-- STANDARD G5 HERO — Historian's Desk scene. Same on every G5 lesson.
-         Do NOT rebuild per lesson. The desk (letter, textbook, framed photo,
-         magnifying glass, gazette pages, quill + inkwell) represents the
-         Republic Gazette editorial workspace year-round. -->
-    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <linearGradient id="deskGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#A67B45"/>
-        </linearGradient>
-        <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FFE5A0" stop-opacity="0.7"/>
-          <stop offset="1" stop-color="#FFE5A0" stop-opacity="0"/>
-        </radialGradient>
-        <linearGradient id="paperGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#FAF0E0"/>
-          <stop offset="1" stop-color="#F0E0C0"/>
-        </linearGradient>
-        <linearGradient id="lensGrad" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stop-color="#B8E5FF" stop-opacity="0.45"/>
-          <stop offset="1" stop-color="#E5F4FF" stop-opacity="0.25"/>
-        </linearGradient>
-        <linearGradient id="bookGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#7B3A2A"/>
-          <stop offset="1" stop-color="#5C2818"/>
-        </linearGradient>
-        <linearGradient id="photoFrameGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#8B5A2E"/>
-        </linearGradient>
-        <pattern id="newsprint" patternUnits="userSpaceOnUse" width="60" height="6">
-          <rect width="60" height="1.5" fill="#1A2138" opacity="0.18"/>
-          <rect y="3" width="50" height="1.2" fill="#1A2138" opacity="0.15"/>
-        </pattern>
-      </defs>
-
-      <!-- Desk surface -->
-      <rect x="0" y="160" width="920" height="100" fill="url(#deskGrad)"/>
-      <line x1="0" y1="180" x2="920" y2="180" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-      <line x1="0" y1="210" x2="920" y2="210" stroke="#8B5A2E" stroke-width="0.5" opacity="0.3"/>
-      <line x1="0" y1="240" x2="920" y2="240" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-
-      <!-- Wall behind desk -->
-      <rect x="0" y="0" width="920" height="160" fill="#F4ECD8"/>
-
-      <!-- Lamp glow -->
-      <circle cx="180" cy="40" r="120" fill="url(#lampGlow)"/>
-
-      <!-- Floating Gazette newsprint pages -->
-      <g transform="translate(720, 30)">
-        <g style="animation: heroDrift1 7s ease-in-out infinite;">
-          <rect x="0" y="0" width="80" height="100" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(8)"/>
-          <rect x="6" y="10" width="68" height="3" fill="#1A2138" opacity="0.6" transform="rotate(8)"/>
-          <rect x="6" y="20" width="68" height="80" fill="url(#newsprint)" transform="rotate(8)"/>
-        </g>
-      </g>
-      <g transform="translate(800, 60)">
-        <g style="animation: heroDrift2 9s ease-in-out infinite 0.5s;">
-          <rect x="0" y="0" width="70" height="90" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(-6)"/>
-          <rect x="6" y="10" width="58" height="3" fill="#1A2138" opacity="0.6" transform="rotate(-6)"/>
-          <rect x="6" y="20" width="58" height="70" fill="url(#newsprint)" transform="rotate(-6)"/>
-        </g>
-      </g>
-
-      <!-- Quill + inkwell -->
-      <g transform="translate(50, 150)">
-        <ellipse cx="0" cy="40" rx="22" ry="6" fill="#5C2818" opacity="0.4"/>
-        <path d="M -18 36 L -22 5 L 22 5 L 18 36 Z" fill="#3D1F12"/>
-        <ellipse cx="0" cy="5" rx="22" ry="6" fill="#1A1F2E"/>
-        <ellipse cx="0" cy="5" rx="14" ry="3" fill="#0E1426"/>
-        <line x1="5" y1="0" x2="55" y2="-80" stroke="#8B5A2E" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 50 -75 Q 60 -82 65 -85 Q 70 -80 60 -70 Q 55 -65 48 -68 Z" fill="#FAF3E0" stroke="#D4C9A8" stroke-width="0.8"/>
-        <path d="M 52 -75 Q 58 -78 62 -80" stroke="#D4A574" stroke-width="0.6" fill="none"/>
-      </g>
-
-      <!-- Source 1: Handwritten letter -->
-      <g transform="translate(180, 70) rotate(-4)">
-        <rect x="0" y="0" width="160" height="180" fill="url(#paperGrad)" stroke="#8B7355" stroke-width="1.5"/>
-        <line x1="12" y1="22" x2="148" y2="22" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="34" x2="135" y2="34" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="46" x2="142" y2="46" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="58" x2="120" y2="58" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="70" x2="145" y2="70" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="82" x2="128" y2="82" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="94" x2="140" y2="94" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="106" x2="115" y2="106" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="118" x2="138" y2="118" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="130" x2="100" y2="130" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <path d="M 90 155 Q 100 150 110 155 T 130 158" stroke="#5C3D24" stroke-width="1.4" fill="none"/>
-        <circle cx="135" cy="155" r="14" fill="none" stroke="#8B2D26" stroke-width="1.5" opacity="0.5"/>
-        <circle cx="135" cy="155" r="9" fill="none" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-        <path d="M 128 155 L 142 155 M 135 148 L 135 162" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-      </g>
-
-      <!-- Source 2: History textbook -->
-      <g transform="translate(360, 90) rotate(3)">
-        <rect x="0" y="0" width="140" height="170" fill="url(#bookGrad)" rx="3"/>
-        <rect x="0" y="0" width="6" height="170" fill="#4A1E10"/>
-        <rect x="20" y="20" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="28" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="35" y="50" width="70" height="50" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <circle cx="70" cy="75" r="14" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <path d="M 60 75 L 80 75 M 70 65 L 70 85" stroke="#D4A574" stroke-width="1" opacity="0.7"/>
-        <rect x="20" y="115" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="123" width="80" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="150" width="60" height="2" fill="#D4A574" opacity="0.5"/>
-      </g>
-
-      <!-- Source 3: Photograph in frame -->
-      <g transform="translate(520, 105) rotate(-2)">
-        <rect x="0" y="0" width="130" height="120" fill="url(#photoFrameGrad)"/>
-        <rect x="8" y="8" width="114" height="104" fill="#3D2A1C"/>
-        <rect x="14" y="14" width="102" height="92" fill="#E8C088"/>
-        <rect x="14" y="14" width="102" height="40" fill="#A8C4D4"/>
-        <circle cx="90" cy="30" r="8" fill="#FAE5A0"/>
-        <path d="M 14 54 L 30 38 L 50 50 L 75 32 L 100 48 L 116 42 L 116 54 Z" fill="#7B5C40"/>
-        <rect x="14" y="54" width="102" height="52" fill="#9D7A50"/>
-        <ellipse cx="30" cy="78" rx="10" ry="14" fill="#5C7A4A"/>
-        <ellipse cx="90" cy="82" rx="11" ry="15" fill="#4A6238"/>
-        <path d="M 0 0 L 18 0 L 0 18 Z" fill="#8B5A2E" opacity="0.4"/>
-      </g>
-
-      <!-- Magnifying lens (floating animation) -->
-      <g transform="translate(440, 60)" style="animation: heroLensFloat 4.5s ease-in-out infinite;">
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#8B5A2E" transform="rotate(35 55 60)"/>
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#5C3D24" opacity="0.5" transform="rotate(35 55 60)"/>
-        <circle cx="40" cy="40" r="38" fill="none" stroke="#B8923E" stroke-width="6"/>
-        <circle cx="40" cy="40" r="38" fill="url(#lensGrad)"/>
-        <ellipse cx="30" cy="30" rx="14" ry="8" fill="#FFFFFF" opacity="0.35"/>
-        <path d="M 12 38 Q 18 22 30 18" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.6"/>
-      </g>
-
-      <!-- Ink sparkles (pulsing animation) -->
-      <g transform="translate(55, 105)" style="animation: heroSparkle 2.5s ease-in-out infinite;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-      <g transform="translate(675, 95)" style="animation: heroSparkle 3.2s ease-in-out infinite 1s;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-
-      <style>
-        @keyframes heroLensFloat {
-          0%, 100% { transform: translate(440px, 60px) rotate(0deg); }
-          50% { transform: translate(445px, 55px) rotate(-3deg); }
-        }
-        @keyframes heroDrift1 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(-4px) rotate(2deg); }
-        }
-        @keyframes heroDrift2 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(3px) rotate(-2deg); }
-        }
-        @keyframes heroSparkle {
-          0%, 100% { opacity: 0.4; transform: scale(1); }
-          50% { opacity: 1; transform: scale(1.4); }
-        }
-      </style>
-    </svg>
+<svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="A paddle-wheel steamboat on a wide river at dusk, smoke drifting from its two tall stacks and cotton bales stacked on its deck. Telegraph poles and a wire run along the far bank.">
+  <defs>
+    <linearGradient id="sb-sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5B5F86"/><stop offset=".55" stop-color="#C98A6B"/><stop offset="1" stop-color="#EDC08A"/></linearGradient>
+    <linearGradient id="sb-water" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8A7A78"/><stop offset="1" stop-color="#4A4E5E"/></linearGradient>
+  </defs>
+  <style>
+    .sb-smoke{animation:sbSmoke 7s ease-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+    .sb-smoke.b{animation-delay:-3.5s}
+    .sb-wheel{animation:sbTurn 6s linear infinite;transform-box:fill-box;transform-origin:50% 50%}
+    .sb-wave{animation:sbDrift 12s linear infinite}
+    .sb-boat{animation:sbBob 5s ease-in-out infinite}
+    @keyframes sbSmoke{0%{transform:translate(0,0) scale(.6);opacity:.75}100%{transform:translate(-70px,-50px) scale(1.6);opacity:0}}
+    @keyframes sbTurn{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes sbDrift{from{transform:translateX(0)}to{transform:translateX(-60px)}}
+    @keyframes sbBob{0%,100%{transform:translateY(0)}50%{transform:translateY(1.5px)}}
+    @media (prefers-reduced-motion: reduce){.sb-smoke,.sb-wheel,.sb-wave,.sb-boat{animation:none}}
+  </style>
+  <rect width="920" height="260" fill="url(#sb-sky)"/>
+  <circle cx="760" cy="150" r="26" fill="#F6D9A0" opacity=".85"/>
+  <!-- far bank and telegraph line -->
+  <path d="M0 150 Q120 138 240 146 T480 144 T720 148 T920 142 V172 H0 Z" fill="#4E4A52"/>
+  <g stroke="#2E2A30" stroke-width="2.2">
+    <line x1="60" y1="148" x2="60" y2="112"/><line x1="52" y1="116" x2="68" y2="116"/>
+    <line x1="230" y1="146" x2="230" y2="110"/><line x1="222" y1="114" x2="238" y2="114"/>
+    <line x1="400" y1="145" x2="400" y2="111"/><line x1="392" y1="115" x2="408" y2="115"/>
+    <line x1="570" y1="146" x2="570" y2="112"/><line x1="562" y1="116" x2="578" y2="116"/>
+    <line x1="740" y1="148" x2="740" y2="114"/><line x1="732" y1="118" x2="748" y2="118"/>
+    <line x1="890" y1="144" x2="890" y2="110"/><line x1="882" y1="114" x2="898" y2="114"/>
+  </g>
+  <path d="M0 118 Q30 121 60 116 Q145 124 230 114 Q315 123 400 115 Q485 124 570 116 Q655 125 740 118 Q815 124 890 114 L920 116" fill="none" stroke="#2E2A30" stroke-width="1.2"/>
+  <!-- river -->
+  <rect y="168" width="920" height="92" fill="url(#sb-water)"/>
+  <g class="sb-wave" stroke="#E9C79A" stroke-width="1.5" opacity=".45" fill="none">
+    <path d="M0 190 q15 -4 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>
+    <path d="M10 222 q15 -4 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>
+  </g>
+  <!-- smoke (behind stacks) -->
+  <g fill="#6E6870">
+    <ellipse class="sb-smoke" cx="366" cy="66" rx="16" ry="11"/>
+    <ellipse class="sb-smoke b" cx="398" cy="66" rx="16" ry="11"/>
+  </g>
+  <!-- steamboat -->
+  <g class="sb-boat">
+    <path d="M250 196 L600 196 L580 214 L268 214 Z" fill="#3A2B26"/>
+    <rect x="270" y="170" width="300" height="26" fill="#EFE3CC"/>
+    <rect x="290" y="150" width="230" height="20" fill="#E4D6BB"/>
+    <rect x="330" y="134" width="120" height="16" fill="#D8C8A8"/>
+    <g fill="#5A4A3E">
+      <rect x="282" y="176" width="10" height="12"/><rect x="302" y="176" width="10" height="12"/><rect x="322" y="176" width="10" height="12"/>
+      <rect x="300" y="155" width="8" height="10"/><rect x="318" y="155" width="8" height="10"/><rect x="336" y="155" width="8" height="10"/>
+    </g>
+    <line x1="270" y1="170" x2="570" y2="170" stroke="#9A8566" stroke-width="2"/>
+    <line x1="290" y1="150" x2="520" y2="150" stroke="#9A8566" stroke-width="2"/>
+    <!-- stacks -->
+    <rect x="360" y="70" width="12" height="64" fill="#2B2422"/><rect x="392" y="70" width="12" height="64" fill="#2B2422"/>
+    <path d="M356 70 h20 l-3 -6 h-14 Z" fill="#2B2422"/><path d="M388 70 h20 l-3 -6 h-14 Z" fill="#2B2422"/>
+    <!-- cotton bales on the deck -->
+    <g fill="#F7F2E6" stroke="#B9AC92" stroke-width="1">
+      <rect x="440" y="174" width="22" height="18" rx="3"/><rect x="464" y="174" width="22" height="18" rx="3"/><rect x="488" y="174" width="22" height="18" rx="3"/><rect x="512" y="174" width="22" height="18" rx="3"/><rect x="536" y="174" width="22" height="18" rx="3"/>
+      <rect x="452" y="156" width="22" height="18" rx="3"/><rect x="476" y="156" width="22" height="18" rx="3"/><rect x="500" y="156" width="22" height="18" rx="3"/><rect x="524" y="156" width="22" height="18" rx="3"/>
+    </g>
+    <g stroke="#B9AC92" stroke-width=".8"><line x1="440" y1="183" x2="558" y2="183"/><line x1="452" y1="165" x2="546" y2="165"/></g>
+    <!-- side paddle wheel -->
+    <circle cx="300" cy="200" r="24" fill="#7A2E24"/>
+    <g class="sb-wheel" stroke="#E9D9B8" stroke-width="2.4">
+      <circle cx="300" cy="200" r="20" fill="none"/>
+      <line x1="280" y1="200" x2="320" y2="200"/><line x1="300" y1="180" x2="300" y2="220"/>
+      <line x1="286" y1="186" x2="314" y2="214"/><line x1="314" y1="186" x2="286" y2="214"/>
+    </g>
+    <path d="M274 200 a26 26 0 0 1 52 0 Z" fill="#8F3A2E"/>
+  </g>
+  <!-- reflection -->
+  <rect x="270" y="216" width="300" height="5" fill="#EFE3CC" opacity=".18"/>
+</svg>
   </div>
 
   <div class="hero-headline-strip serif">Transportation, Communication, and Inventions</div>
@@ -2677,7 +2586,6 @@ html, body {
     <div class="info-icon">📅</div>
     <div>
       <div class="info-label">Week</div>
-      <!-- ✏️ Week comes from planning table Week column. Q1=W1-8, Q2=W9-16, Q3=W17-24, Q4=W25+ -->
       <div class="info-value">Week 32 · Q4</div>
     </div>
   </div>
@@ -2692,7 +2600,6 @@ html, body {
     <div class="info-icon" style="background:#E8DCC0;">🌿</div>
     <div>
       <div class="info-label">Virtue Lens</div>
-      <!-- ✏️ Virtue rotates per lesson per planning table. Use the lesson's row's Virtue Lens column. -->
       <div class="info-value">Courage</div>
     </div>
   </div>
@@ -2700,7 +2607,6 @@ html, body {
     <div class="info-icon" style="background:#F0E8FF;">📋</div>
     <div>
       <div class="info-label">Standards</div>
-      <!-- ✏️ Standards from planning table. Use the lesson's row's Standards Focus column. -->
       <div class="info-value" style="font-size:12px;">SS.5.A.6.3 · SS.5.E.1.3 · TEKS 4(G), 22(B)–(C)</div>
     </div>
   </div>
@@ -2720,7 +2626,7 @@ html, body {
     <span class="story-block-icon">🗞️</span>
     <span class="story-block-label">Newsroom Status</span>
     <span class="story-block-summary">
-      Vol. 1 · Issue 63 · Circulation ~4,060 · <em>Investigating transportation, communication, and inventions.</em>
+      Vol. 1 · Issue 63 · Readers about 4,080 · <em>Investigating transportation, communication, and inventions.</em>
     </span>
     <span class="story-block-toggle">▼</span>
   </div>
@@ -2732,10 +2638,10 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Circulation</span>
+      <span class="ns-row-label">Readers</span>
       <span class="ns-row-value">
         <span class="circulation-meter">
-          <span class="circulation-number">~4,060</span>
+          <span class="circulation-number">about 4,080</span>
           <span class="circulation-unit">readers</span>
         </span>
         — Almost at full circulation. The community trusts your reporting.
@@ -2744,8 +2650,6 @@ html, body {
     <div class="ns-row">
       <span class="ns-row-label">Open Desks</span>
       <span class="ns-row-value">
-        <!-- ✏️ Mark each desk as open (regular .desk-chip) or .desk-chip.locked.
-             Add "opens X.XX.XX" hint to locked desks for student anticipation. -->
         <span class="desk-chip">🗞️ Front Page Desk</span>
         <span class="desk-chip">🔍 Source Desk</span>
         <span class="desk-chip">🗺️ Map Room</span>
@@ -2759,20 +2663,15 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Rival Watch</span>
+      <span class="ns-row-label">Rival paper</span>
       <span class="ns-row-value">
-        <span class="threat-meter">📢 The Hasty Herald · Aggressive</span>
+        <span class="threat-meter">📢 The Hasty Herald · pushy</span>
         <span style="margin-left:8px;font-family:'Crimson Text',serif;font-size:14px;color:var(--ink-soft);font-style:italic;">— prints fast, checks little.</span>
       </span>
     </div>
   </div>
 </div>
 
-<!-- ═══ LAST EDITION BLOCK (Grade 5 — REQUIRED on every lesson EXCEPT year opener 5.01.01) ═══
-     ✏️ DELETE this entire block on lesson 5.01.01 ONLY.
-     ✏️ ON EVERY OTHER LESSON: keep this block and fill in the callback.
-     Story callback to the prior lesson. Default collapsed. Quote the prior
-     lesson's Archive Line when possible to stitch lessons together. -->
 <div class="story-block last-edition collapsed" id="lastEditionBlock">
   <div class="story-block-bar" onclick="toggleStoryBlock('lastEditionBlock')">
     <span class="story-block-icon">⏪</span>
@@ -2784,7 +2683,7 @@ html, body {
   </div>
   <div class="story-block-body">
     <div style="font-family:'Crimson Text',Georgia,serif;font-size:15px;color:var(--ink);line-height:1.6;padding:4px 0;">
-      Last issue’s Archive Line read: <em>“A map read with courage reveals strategy, timing, and turning points — not just lines on paper.”</em> We closed out the Revolution unit by reading evidence like historians. Now we open a new chapter: the Constitution.
+      Last issue showed that the War of 1812 was more than battles on a map: it had causes, and it left consequences. Now: the inventions that changed how Americans moved, talked and worked.
     </div>
   </div>
 </div>
@@ -2793,24 +2692,17 @@ html, body {
 <div class="intro-section" id="introSection">
   <div class="intro-collapsed-bar" onclick="toggleIntro()">
     <div class="intro-collapsed-icon">🗞️</div>
-    <div class="intro-collapsed-text">Today's Dispatch &amp; Beat</div>
+    <div class="intro-collapsed-text">Today's Dispatch &amp; Question</div>
     <div class="intro-collapsed-toggle">▼ Open</div>
   </div>
 
   <!-- The Dispatch (Tab 1 opener — every lesson) -->
   <div class="dispatch-card">
     <div class="dispatch-header">
-      <!-- ✏️ Dispatch label includes lesson code -->
       <span class="dispatch-label">▶ Dispatch · 5.12.03</span>
       <span class="dispatch-stamp">From the Editor's Desk</span>
     </div>
     <div class="dispatch-body">
-      <!-- ✏️ DISPATCH BODY — Use the planning table's Dispatch / Callback Prompt column.
-           Pattern: 2-3 short paragraphs.
-           Paragraph 1: callback to prior lesson (skip on 5.01.01).
-           Paragraph 2: today's file arrives at the [Desk]. Mention The Hasty Herald
-           has already rushed its own version into print.
-           Keep tone warm, fifth-grade reading level, evidence-first stance. -->
       <p>A new file arrives at the Front Page Desk: <em>5.12.03 — Transportation, Communication, and Inventions</em>. Last issue, the Map Room traced the War of 1812. Now we investigate the innovations that changed America. The Hasty Herald has already rushed its version to print, claiming inventions "helped the whole country in the same way."</p>
     </div>
   </div>
@@ -2821,14 +2713,11 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">📝</div>
         <div>
-          <div class="intro-card-head-label">Today's Beat</div>
+          <div class="intro-card-head-label">Today's Question</div>
           <div class="intro-card-head-title">Junior Editor's Question</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S BEAT — One open-ended question that frames the day's investigation.
-             5th-grade reading level. Connected to the lesson's content AND to the
-             Hasty Herald's incomplete claim. -->
         <p>Did inventions like the steamboat, railroad, and cotton gin simply make life easier — or did they create consequences that America is still dealing with today?</p>
       </div>
     </div>
@@ -2837,13 +2726,11 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">🎯</div>
         <div>
-          <div class="intro-card-head-label">Today's Coverage</div>
+          <div class="intro-card-head-label">Today's Goals</div>
           <div class="intro-card-head-title">What You'll Learn</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S COVERAGE — 2-3 student-facing objectives. Concrete verbs.
-             Aligned to standards in the info strip. -->
         <div class="obj-line"><span class="obj-icon">▸</span> I can identify key inventions in transportation, communication, and manufacturing from this era.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> I can explain how these inventions changed daily life, trade, and the economy.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> I can describe why the effects of new technology were not the same for everyone.</div>
@@ -2874,7 +2761,6 @@ html, body {
      ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel active" id="panel-dispatch">
 
-  <!-- ✏️ WELCOME VIDEO PLACEHOLDER -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-12-03-welcome -->
@@ -2892,23 +2778,18 @@ html, body {
     <div class="todays-path-title">🗺️ Today's Path</div>
     <div class="todays-path-steps">
       <!-- Understand the problem — usually "Read the Hasty Herald's claim" or similar opening -->
-      <span class="todays-path-step"><span class="todays-path-step-num">1</span>Understand the problem</span>
+      <span class="todays-path-step"><span class="todays-path-step-num">1</span>Follow the bale</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 2 — varies by desk: "Work the Front Page Desk" / "Study the source" / "Read the map" / "Hear the perspectives" -->
-      <span class="todays-path-step"><span class="todays-path-step-num">2</span>Examine the inventions and their effects</span>
+      <span class="todays-path-step"><span class="todays-path-step-num">2</span>Weigh the inventions</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 3 — varies by assignment type: "Publish your Front Page Brief" / "Print the Correction" / "File your Map Note" / "Send your Recommendation" -->
-      <span class="todays-path-step"><span class="todays-path-step-num">3</span>Write your Front Page Brief</span>
+      <span class="todays-path-step"><span class="todays-path-step-num">3</span>File your Front Page Brief</span>
     </div>
   </div>
 
   <!-- VIRTUE LENS — connects today's virtue to honest editorial practice -->
   <div class="virtue-lens">
-    <!-- ✏️ Replace "Honesty" with today's virtue from planning table (capitalized). -->
     <div class="virtue-lens-label">★ Editor's Lens · Courage ★</div>
     <div class="virtue-lens-text">
-      <!-- ✏️ 1-2 sentences connecting the virtue to careful journalism / careful history.
-           Pattern: "A [virtue] editor [does what]... it's tempting to [shortcut], but [virtue] means [careful action]." -->
       Courage means reporting uneven effects — not just celebrating progress. The Herald says inventions helped everyone the same way. A courageous editor asks: did they?
     </div>
   </div>
@@ -2919,18 +2800,12 @@ html, body {
     <div class="herald-clipping">
       <div class="herald-masthead">The Hasty Herald</div>
       <div class="herald-tagline">Today's News · Yesterday · Maybe</div>
-      <!-- ✏️ HERALD HEADLINE — a snappy headline-style version of the Herald's claim.
-           Should sound exaggerated, certain, or oversimplified. -->
       <div class="herald-headline">Inventions Help Everyone!</div>
-      <!-- ✏️ HERALD CLAIM — EXACT quote from planning table's Hasty Herald Claim column.
-           Will be wrapped in quotation marks automatically by CSS. -->
       <p class="herald-claim">The Hasty Herald says new inventions helped the whole country in the same way.</p>
       <div class="herald-byline">— Filed by The Herald, minutes ago</div>
       <div class="herald-stamp">Rushed to Print!</div>
     </div>
     <div class="herald-task">
-      <!-- ✏️ TASK PROMPT — invite the student to figure out what's wrong with the claim.
-           Keep it short. Reference "junior editor" and the day's investigation. -->
       <strong>Your job, junior editor:</strong> You'll investigate how new technology changed the nation — and why the effects weren't the same for everyone.
     </div>
   </div>
@@ -2950,19 +2825,11 @@ html, body {
       <span class="editors-desk-from">— from Ms. Avery, Editor-in-Chief</span>
     </div>
     <div class="editors-desk-body">
-      <!-- ✏️ Virtue tag matches the lesson's virtue from planning table. -->
       <span class="editors-desk-virtue-tag">Courage</span>
       <div class="editors-desk-question">
-        <!-- ✏️ SOCRATIC QUESTION — pulled from planning table's Editor's Desk Prompt column,
-             specifically the "Socratic focus:" line embedded in it.
-             Examples: "Which event changed what came next — and how do we know?"
-                       "What does this source say, what can we infer, what must we still question?"
-                       "What does this map show, and what choice or pattern does it help us explain?" -->
         "Which event changed what came next, and how do we know?"
       </div>
       <div class="editors-desk-prompt">
-        <!-- ✏️ FOLLOW-UP — 1-2 sentences explaining how an editor practicing the day's virtue
-             should approach the question. Use phrases from planning table verbatim where helpful. -->
         Keep this question on your desk. Inventions don't just appear — they change what comes next. Your job is to trace cause and effect, and to ask who benefited and who didn't.
       </div>
     </div>
@@ -2973,18 +2840,8 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 2 — 🔍 THE DESK
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ DESK VARIANT — choose ONE based on the planning table's Planning Routine:
-       • Enter the Scene             → use `desk-header front-page`     (gold accent)
-       • Source Study                → use `desk-header source-desk`     (blue accent)
-       • Map Quest                   → use `desk-header map-room`        (green accent)
-       • Socratic Seminar + Notebook → use `desk-header editorial-board` (wood accent)
-     The desk identity in the header text changes accordingly. -->
 <div class="tab-panel" id="panel-desk">
 
-  <!-- ✏️ EXPLORE VIDEO PLACEHOLDER -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-12-03-explore-explainer -->
@@ -2997,19 +2854,11 @@ html, body {
   </div>
 </div>
 
-  <!-- DESK HEADER — ✏️ swap variant class + icon + title to match today's desk -->
   <div class="desk-header front-page">
-    <!-- ✏️ Icon options by desk: 🗞️ front-page · 🔍 source-desk · 🗺️ map-room · ⚖️ editorial-board -->
     <div class="desk-icon-wrap">🗞️</div>
     <div class="desk-meta">
-      <div class="desk-label">Today's Workstation</div>
-      <!-- ✏️ Title options: Front Page Desk · Source Desk · Map Room · Editorial Board -->
+      <div class="desk-label">Today's Desk</div>
       <div class="desk-title">Front Page Desk</div>
-      <!-- ✏️ Subtitle reflects what the desk does:
-           Front Page Desk: "Where junior editors gather the facts and write the brief."
-           Source Desk:     "Where one source is examined for what it says — and leaves out."
-           Map Room:        "Where map evidence helps explain patterns and choices."
-           Editorial Board: "Where the team weighs perspectives before recommending." -->
       <div class="desk-subtitle">Where the biggest stories get their final check before print.</div>
     </div>
   </div>
@@ -3023,7 +2872,7 @@ html, body {
   -->
     <div class="content-section">
     <h2>🗞️ Inventions That Changed America — But Not Equally</h2>
-    <p>The Hasty Herald says "new inventions helped the whole country in the same way." But did they? Today at the Front Page Desk, you'll examine four key innovations and discover that progress didn't look the same for everyone.</p>
+    <p>The Hasty Herald says "new inventions helped the whole country in the same way." But did they? Today at the Front Page Desk, you'll examine key innovations and discover that progress didn't look the same for everyone.</p>
 
     <div class="callout callout-info" style="border-left-color: var(--gazette-gold);">
       <div class="callout-icon">🗞️</div>
@@ -3037,8 +2886,9 @@ html, body {
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #4A6FB5;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#4A6FB5; font-size:15px; margin-bottom:8px;">🚂 Steamboats and Railroads</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0 0 8px;"><strong>Steamboats</strong> (early 1800s) made river travel faster and cheaper. Goods could move upstream for the first time.</p>
-          <p style="margin:0;"><strong>Railroads</strong> (1830s onward) connected cities and territories. They moved people and products faster than ever — and created new jobs and industries.</p>
+          <p style="margin:0 0 8px;"><strong>Steamboats</strong> (early 1800s) made river travel faster and cheaper. Boats had always been poled or rowed upstream; steam engines pushed them against the current much faster. In 1807, Robert Fulton’s steamboat went 150 miles up the Hudson River in 32 hours of travel.</p>
+          <p style="margin:0 0 8px;"><strong>Canals</strong> joined rivers and lakes. The <strong>Erie Canal</strong> (1825) linked the Great Lakes to New York City. Shipping a ton of wheat from Buffalo to New York City fell from about $100 to about $10. Thousands of laborers, including many Irish immigrants (people who move to a new country), dug it by hand.</p>
+          <p style="margin:0;"><strong>Railroads</strong> (1830s onward) connected cities and territories. They moved people and products faster than ever — and created new jobs and industries. Before the Civil War, nearly every railroad in the South was built using the labor of enslaved people.</p>
         </div>
       </div>
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #2E6B4A;">
@@ -3054,7 +2904,7 @@ html, body {
       <div style="font-family:'Playfair Display',serif; font-weight:800; color:#8B2D26; font-size:15px; margin-bottom:8px;">⚠️ The Cotton Gin: Progress with a Dark Side</div>
       <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
         <p style="margin:0 0 8px;">Eli Whitney's <strong>cotton gin</strong> (1793) could clean cotton 50 times faster than by hand. It made cotton enormously profitable.</p>
-        <p style="margin:0 0 8px;">But because cotton was now so profitable, the demand for <strong>enslaved labor increased dramatically</strong>. More cotton meant more plantations, and more plantations meant more enslaved people.</p>
+        <p style="margin:0 0 8px;">But because cotton was now so profitable, the demand for <strong>enslaved labor increased dramatically</strong>. More cotton meant more plantations, and more plantations meant more enslaved people. In 1790, about 700,000 people were enslaved in the United States. By 1860, nearly 4 million were.</p>
         <p style="margin:0;">The cotton gin helped some get wealthy — but it deepened the suffering of enslaved African Americans. That's not "helping the whole country in the same way."</p>
       </div>
     </div>
@@ -3077,6 +2927,26 @@ html, body {
 
   
 
+  <div class="content-section">
+    <h2>🖼️ A Real Picture: Trains in 1874</h2>
+    <p>Look closely at this print. What does it show about railroads? Who is in the picture, and who did the work you can’t see?</p>
+
+    <div class="source-image-frame">
+      <div class="source-image-placeholder" data-image="source-5-12-03-american-inventions">
+        🖼️ Loading the picture: “American Railroad Scene,” a Currier &amp; Ives print, 1874.
+      </div>
+      <div class="source-image-caption">
+        <strong>Real source:</strong> Currier &amp; Ives, <em>American Railroad Scene: Lightning Express Trains Leaving the Junction</em>, 1874. Library of Congress. Made about 30 years after the first railroads in this lesson; a print made to sell, showing trains at their most exciting.
+      </div>
+    </div>
+  </div>
+
+  <div class="word-desk">
+    <h3>🔎 The Word Desk: <em>port</em></h3>
+    <p><strong>port</strong> means <em>carry</em>. To <strong>transport</strong> is to carry people or goods from one place to another. To <strong>export</strong> is to send goods out of a country to sell. Something <strong>portable</strong> is easy to carry.</p>
+    <p>Write one sentence about one invention, using the word <strong>transport</strong>.</p>
+  </div>
+
   <div class="reflection-block">
     <h3>📓 Editor's Notebook</h3>
     <p style="font-family:'Crimson Text',Georgia,serif;font-size:14px;color:var(--ink-soft);font-style:italic;margin-bottom:10px;">Write a few sentences for each. These notes will help you write your Front Page Brief on the next tab.</p>
@@ -3087,7 +2957,7 @@ html, body {
         Name two inventions from this era and explain how each one changed life or trade.
         <span class="reflection-save-dot" id="dot-q1"></span>
       </div>
-      <textarea class="reflection-textarea" id="journal-q1" data-label="Q1 — Why freedom wasn't enough" placeholder="Two inventions were... They changed life by..." oninput="autoSave(this, 'dot-q1')"></textarea>
+      <textarea class="reflection-textarea" id="journal-q1" data-label="Q1 — Two inventions and what they changed" placeholder="Two inventions were... They changed life by..." oninput="autoSave(this, 'dot-q1')"></textarea>
     </div>
 
     <div class="reflection-q">
@@ -3096,7 +2966,7 @@ html, body {
         How did the cotton gin have both positive and negative consequences?
         <span class="reflection-save-dot" id="dot-q2"></span>
       </div>
-      <textarea class="reflection-textarea" id="journal-q2" data-label="Q2 — Preamble goals" placeholder="The cotton gin helped... but it also..." oninput="autoSave(this, 'dot-q2')"></textarea>
+      <textarea class="reflection-textarea" id="journal-q2" data-label="Q2 — The cotton gin: good and harmful effects" placeholder="The cotton gin helped... but it also..." oninput="autoSave(this, 'dot-q2')"></textarea>
     </div>
 
     <div class="reflection-q">
@@ -3105,7 +2975,7 @@ html, body {
         Why is the Herald wrong to say inventions 'helped the whole country in the same way'?
         <span class="reflection-save-dot" id="dot-q3"></span>
       </div>
-      <textarea class="reflection-textarea" id="journal-q3" data-label="Q3 — Herald misleading" placeholder="The Herald is wrong because..." oninput="autoSave(this, 'dot-q3')"></textarea>
+      <textarea class="reflection-textarea" id="journal-q3" data-label="Q3 — Why the Herald is wrong" placeholder="The Herald is wrong because..." oninput="autoSave(this, 'dot-q3')"></textarea>
     </div>
   </div>
 
@@ -3116,10 +2986,6 @@ html, body {
 </div>
 
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 3 — ✏️ FACT-CHECK
-     "Before the Gazette goes to print, fact-check the claims"
-     ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel" id="panel-factcheck">
 
   <div class="factcheck-intro">
@@ -3128,14 +2994,6 @@ html, body {
     <div class="factcheck-intro-sub">Check each claim carefully. An honest paper publishes only what holds up.</div>
   </div>
 
-  <!-- ═══ 3 MULTIPLE-CHOICE QUESTIONS ═══
-       ✏️ Question structure: each MC has 3 options, exactly ONE correct.
-       Mark correctness with the second parameter of checkAnswer(qId, this, true|false).
-       Question types to vary:
-       Q1 — identification/categorization (apply definitions)
-       Q2 — application to a new example
-       Q3 — editor's-judgment question (often "what would an honest editor do?")
-  -->
 
   <!-- QUESTION 1 -->
   <div class="factcheck-q" id="fc-q1">
@@ -3144,17 +3002,17 @@ html, body {
       <span class="factcheck-q-text">How did the telegraph change communication in the United States?</span>
     </div>
     <div class="factcheck-options">
-      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
-        <span class="factcheck-option-letter">A</span>
-        <span>It allowed people to send packages overnight</span>
-      </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
-        <span class="factcheck-option-letter">B</span>
+        <span class="factcheck-option-letter">A</span>
         <span>It sent messages instantly over long distances using electrical signals, changing how news and business worked</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
+        <span class="factcheck-option-letter">B</span>
+        <span>It let people send heavy packages from one city to another overnight, using a new kind of fast mail train on the tracks</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>It replaced all newspapers with telegraph offices</span>
+        <span>It replaced every newspaper in the country with telegraph offices, so people stopped printing any news on paper at all</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q1"></div>
@@ -3169,15 +3027,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>It ended slavery because machines could do the work</span>
-      </div>
-      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
-        <span class="factcheck-option-letter">B</span>
-        <span>It made cotton very profitable, which dramatically increased the demand for enslaved labor</span>
+        <span>It ended slavery in the South, because the new machines could now do all of the work that people had done by hand</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
+        <span class="factcheck-option-letter">B</span>
+        <span>It helped farmers in the North grow far more wheat and corn, because it worked on every kind of crop they planted</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
         <span class="factcheck-option-letter">C</span>
-        <span>It helped farmers in the North grow more wheat</span>
+        <span>It made cotton very profitable, which dramatically increased the demand for enslaved labor</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q2"></div>
@@ -3192,7 +3050,7 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>Because only people in cities used inventions</span>
+        <span>Because only people who lived in big cities ever used the new inventions, so farms and small towns never saw any of them</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
         <span class="factcheck-option-letter">B</span>
@@ -3200,7 +3058,7 @@ html, body {
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because no inventions were actually created during this period</span>
+        <span>Because no new inventions were actually created during this period, so there was nothing new for anyone to report on</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q3"></div>
@@ -3212,7 +3070,6 @@ html, body {
     <div class="factcheck-score-meta" id="factcheckScoreMeta"></div>
   </div>
 
-  <!-- ✏️ CONDITIONAL VIDEOS -->
   <div id="quizPerfectVideo" style="display:none;">
     <div class="video-placeholder">
       <span class="video-placeholder-icon">🎉</span>
@@ -3234,21 +3091,8 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 4 — 📰 GO TO PRESS
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ ASSIGNMENT ARTIFACT — choose ONE based on the planning table's routine:
-       • Enter the Scene    → Front Page Brief        (mini-masthead + headline + brief body)
-       • Source Study       → Gazette Correction      (mini-masthead + "CORRECTION NOTICE" + struck-through Herald wording + corrected text)
-       • Map Quest          → Gazette Map Note        (mini-masthead + "MAP NOTE" + map evidence callouts)
-       • Socratic Seminar   → Editorial Board Rec.    (mini-masthead + "lines.push('--- FRONT PAGE BRIEF ---')" + perspectives + final rec)
-     The template below shows the Front Page Brief variant. Adapt the label and body
-     guidance per the routine. The structural shell (mini-masthead, headline input,
-     editable byline, body area, Archive Line, gathered answers, checklist, certificate)
-     is identical across all four. -->
 <div class="tab-panel" id="panel-press">
 
-  <!-- ✏️ ASSIGNMENT EXPLAINER VIDEO -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-12-03-assignment-explainer -->
@@ -3268,8 +3112,6 @@ html, body {
       <div class="gazette-masthead-mini">
         <div class="gazette-masthead-mini-flags">
           <span>Vol. 1 · Issue 63</span>
-          <!-- ✏️ Label varies by assignment type:
-               "Front Page Brief" / "Gazette Correction" / "Map Note" / "Editorial Board" -->
           <span>Front Page Brief</span>
         </div>
         <div class="gazette-masthead-mini-title">The Republic Gazette</div>
@@ -3277,17 +3119,13 @@ html, body {
       </div>
 
       <div class="gazette-article-area">
-        <!-- ✏️ Article label — match the artifact type -->
         <div class="gazette-article-label">★ Front Page Brief — Junior Editor's Submission ★</div>
 
         <input class="gazette-headline-input" id="brief-headline" data-label="Headline" placeholder="Write your headline here..." />
         <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="✏️ Type your name" /></div>
 
         <div class="gazette-body-guidance">
-          <!-- ✏️ Guidance content varies by assignment type. Use the planning table's
-               "Gazette Assignment Prompt" column for the exact wording.
-               General pattern: 3-part structure with numbered items. -->
-          <strong>What goes in a Front Page Brief:</strong>
+          <strong>What goes in a Front Page Brief</strong> (a short news story with evidence):
           <span>Write a short brief (3-5 sentences) explaining key inventions and their effects. Include at least one invention with unequal consequences.</span>
         </div>
 
@@ -3304,9 +3142,6 @@ New inventions changed America by... The cotton gin... Not everyone was affected
     <div class="archive-line-label">★ For the Archive ★</div>
     <div class="archive-line-title">Today's Archive Line</div>
     <div class="archive-line-desc">
-      <!-- ✏️ Use planning table's Archive Line Prompt column. Pattern is consistent:
-           "Some sentences are too important to lose. In one careful sentence,
-           write what future citizens should remember about [today's topic]." -->
       Some sentences are too important to lose. In one careful sentence, write what <strong>future citizens</strong> should remember about transportation, communication, and inventions in early America.
     </div>
     <textarea class="archive-line-input" id="archive-line" data-label="Archive Line" placeholder="Future citizens should remember..."></textarea>
@@ -3335,8 +3170,6 @@ New inventions changed America by... The cotton gin... Not everyone was affected
   <!-- TURN-IN CHECKLIST — above Next Issue. Certificate unlocks when ALL checked. -->
   <div class="checklist-card">
     <h3>✓ Before You Submit</h3>
-    <!-- ✏️ 5-6 checklist items. Adjust to match the lesson's actual deliverables.
-         Recommended pattern: Notebook → Fact-Check → Headline+Brief → Byline → Archive Line → Copy/Download -->
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Answered all 3 questions in the Editor's Notebook</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Completed the Fact-Check questions</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Wrote a headline and front page brief</span></div>
@@ -3351,32 +3184,21 @@ New inventions changed America by... The cotton gin... Not everyone was affected
   <!-- CERTIFICATE — locked by default. Reveals + fires confetti when checklist complete. -->
   <div class="cert-card locked" id="certCard">
     <div class="cert-label">★ The Republic Gazette Certifies ★</div>
-    <!-- ✏️ Certificate headline can vary per lesson:
-         General: "Issue 63 Published"
-         Synthesis lessons: "Special Edition Published"
-         Unit closers: "Volume ✏️ Issue ✏️ — Closed and Archived" -->
     <div class="cert-headline">Issue 63 Published</div>
     <div class="cert-message">
-      <!-- ✏️ 2-sentence celebration. Reference the day's accomplishment and tie back to virtue/the Herald. -->
       <strong>Well done, Junior Editor.</strong> You reported innovation with courage — including the consequences the Herald left out.
     </div>
   </div>
 
   <!-- NEXT ISSUE TEASER — points at the next lesson with a hook -->
   <div class="next-issue-teaser">
-    <!-- ✏️ Label includes the next lesson code. -->
     <div class="next-issue-label">★ In the Next Issue (5.12.04) ★</div>
-    <!-- ✏️ Title is the next lesson's exact title from the planning table. -->
     <div class="next-issue-title">Manifest Destiny, Trails, Native American Responses, and Compromise</div>
     <div class="next-issue-tease">
-      <!-- ✏️ Pull from planning table's Next-Issue Cliffhanger column.
-           Pattern: name the desk where the dispatch will arrive, mention the Herald has
-           already rushed to print a related claim. -->
-      A new dispatch arrives at the <em>Map Room</em> — and <strong>The Hasty Herald has already rushed to print</strong>. Next issue, the Herald claims Manifest Destiny was just progress moving west. You'll investigate the trails, the Native American responses, and the compromises. Editors, sharpen your pencils.
+      <strong>The Hasty Herald has already rushed to print</strong>, claiming Manifest Destiny was just progress moving west.
     </div>
   </div>
 
-  <!-- ✏️ CLOSING VIDEO -->
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-12-03-closing -->
@@ -3650,7 +3472,7 @@ function checklistCheck() {
   } else {
     cert.classList.add('locked');
     cert.classList.remove('unlocked');
-    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 1 and certify the edition. (' + checked + ' of ' + rows.length + ')';
+    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 63 and certify the edition. (' + checked + ' of ' + rows.length + ')';
     hint.style.borderLeftColor = 'var(--gazette-gold)';
     hint.style.background = 'var(--paper-cream)';
     confettiFired = false; // allow re-fire if user unchecks and re-completes
@@ -4007,5 +3829,7 @@ window.addEventListener('load',function(){run();setTimeout(run,800);setTimeout(r
 })();
 </script>
 <!-- /OAO-STD-TIPS -->
+<script type="application/json" id="rg-data">{"lesson":"5.12.03","title":"Transportation, Communication, and Inventions","issue":63,"quiet":false,"minWords":25,"keepCase":false,"pWho":"voice","place":"the Front Page Desk at The Republic Gazette","drawerSub":"<b>Evidence<\/b> is a detail that helps answer today’s question: <i>did inventions like the steamboat, railroad and cotton gin simply make life easier, or did they create consequences America is still dealing with today?<\/i>","connector":"Last issue traced the War of 1812. Now: the inventions that changed how Americans moved, talked and worked.","storySoFar":"You’re a Junior Editor at The Republic Gazette, a newspaper that checks before it prints. Our rival, The Hasty Herald, prints fast and checks little. Every issue you publish gets filed in the Morgue.","recordFoot":"(The Herald’s clipping and the bale’s trail were written for this lesson from real history. The picture is a real source: Currier & Ives, “American Railroad Scene: Lightning Express Trains Leaving the Junction,” 1874, Library of Congress.)","lens":"Courage means reporting uneven effects, not just celebrating progress. The Herald says inventions helped everyone the same way. A courageous editor asks: did they?","stages":[{"tab":"dispatch","t":"Follow one bale","k":"The Dispatch","why":"Follow one bale of cotton and see who did the work at each stop."},{"tab":"desk","t":"Weigh the inventions","k":"The Front Page Desk","why":"Put each invention’s effect on a pan: who gained, or who paid the price."},{"tab":"factcheck","t":"Check the claims","k":"The Fact-Check","why":"Test one claim at a time with evidence."},{"tab":"press","t":"File your Front Page Brief","k":"Go to Press","why":"Tell readers how inventions changed America, and who paid."}],"steps":[{"t":"Plan your brief"},{"t":"Write your brief"},{"t":"Write your Archive Line"},{"t":"Check, then print"}],"scene1":{"type":"trail","title":"Follow one bale of cotton","kicker":"Dispatch · follow the bale","icon":"📦","nextT":"Move the bale to the next stop","trailT":"The bale’s trail","srcLabel":"Fact from the lesson (the bale’s trail)","q":"Mississippi, the 1840s. Cotton was the South’s biggest crop. Follow one bale (a big, tightly packed bundle) from the field to the mill.","lockedT":"Answer the question to move on","ledger":{"title":"The bale’s account book","stop":"Stop","work":"Who did the work","paid":"Who got paid","close":"Look down the account book. The people who did the hardest work got nothing. That’s what the Herald’s “everyone” leaves out."},"stops":[{"id":"field","icon":"🌱","short":"Field","place":"A cotton field in Mississippi","when":"1840s, fall","kind":"work","calm":true,"t":"Cotton was picked by hand from sunrise to sunset. An overseer, a boss, forced the pickers to keep working.","ask":"Who picked this cotton?","opts":[{"t":"Hired farm workers from the North, paid by the day","ok":false,"say":"Not on a cotton plantation. The answer is:"},{"t":"Enslaved African Americans","ok":true,"say":"Yes. Enslaved people did the field work."},{"t":"The planter and his own family, side by side","ok":false,"say":"Planters owned the land but didn’t pick the cotton. The answer is:"}],"fact":"Enslaved people were never paid and could not quit.","work":"Enslaved people","paid":"Nobody yet"},{"id":"gin","icon":"⚙️","short":"Gin","place":"The gin house","when":"Fall","kind":"work","t":"The gin pulled the seeds out of the cotton, far faster than hands could.","ask":"The gin cleaned cotton much faster. What did planters do next?","opts":[{"t":"Planted more cotton and forced more people to grow it","ok":true,"say":"Yes. Planters wanted more cotton."},{"t":"Freed their enslaved workers, since the machine could now do all the work","ok":false,"say":"The opposite happened. The answer is:"},{"t":"Stopped growing cotton and went back to growing only tobacco and rice","ok":false,"say":"Cotton became the South’s biggest crop. The answer is:"}],"fact":"Picking still took many hands, so slavery grew.","work":"Enslaved workers ran the gin","paid":"Nobody yet"},{"id":"boat","icon":"🚢","short":"Steamboat","place":"A Mississippi River steamboat","when":"Winter","kind":"move","t":"A steamboat carried the bale down the Mississippi River to New Orleans.","ask":"What did steamboats change for cotton?","opts":[{"t":"Nothing much, since cotton boats were still pulled by horses on the bank","ok":false,"say":"Steam engines turned the paddle wheels. The answer is:"},{"t":"Getting it to the port was faster and cheaper","ok":true,"say":"Yes. Faster and cheaper."},{"t":"Every bale now had to go by railroad instead of by water","ok":false,"say":"Rivers carried most Southern cotton. The answer is:"}],"work":"Deckhands and dockworkers, some enslaved","paid":"Steamboat owners, paid to carry the bale"},{"id":"port","icon":"⚓","short":"Port","place":"The port of New Orleans","when":"Winter","kind":"money","t":"Merchants sold the bale, and a ship carried it to a cloth mill in Britain or New England.","ask":"Who made money at the port?","opts":[{"t":"The enslaved people who picked it","ok":false,"say":"They were never paid. The answer is:"},{"t":"Nobody; it was given away free","ok":false,"say":"Cotton was sold for a lot of money. The answer is:"},{"t":"Cotton merchants and shippers","ok":true,"say":"Yes. And the planter who sold it."}],"fact":"After 1844, the telegraph let merchants learn prices in minutes.","work":"Dockworkers and sailors","paid":"The planter, merchants and shippers"},{"id":"mill","icon":"🏭","short":"Mill","place":"A cloth mill in Lowell, Massachusetts","when":"Spring","kind":"work","t":"Machines spun the cotton and wove cloth. Many workers were young women from New England farms.","ask":"How were the mill workers in Lowell paid?","opts":[{"t":"They earned wages, for long days at loud machines","ok":true,"say":"Yes. Long days, but paid."},{"t":"They were enslaved, so they were never paid anything at all","ok":false,"say":"Lowell’s mill workers were free and earned wages. The answer is:"},{"t":"They were paid in cloth instead of money","ok":false,"say":"They were paid in money. The answer is:"}],"work":"Mill workers, many of them young women","paid":"Mill owners; the workers earned wages"}],"seal":{"q":"Did these inventions help everyone in the same way?","opts":["They helped everyone the same","They helped some people and hurt others","Not sure yet"],"reveal":["That was the Herald’s answer too. The scale shows who sat on each side.","The scale backs you up: the gains and the costs fell on different people.","Fair. You weighed the evidence; now you can decide."]},"sealed":"It opens again on the Desk tab.","job":{"do":"1. Read the stop. 2. Answer the question. 3. Move the bale on. 4. After stop 5, answer and seal it.","why":"The Herald says inventions helped everyone the same way. Following one bale shows who did the work and who got paid.","use":"Your account book and your sealed answer come back on the Desk tab.","words":[["bale","a big, tightly packed bundle of cotton"],["gin","short for engine: a machine that pulls the seeds out of cotton"],["overseer","a boss who watched enslaved workers and forced them to keep working"],["mill","a factory where machines spin thread and weave cloth"]]}},"broadsheet":{"tab":"desk","kicker":"Inventions · Front Page Desk","head":"Faster, but Not for Everyone","deck":"Weigh each invention: who gained, and who paid the price?","dateline":"Vol. I · No. 63 · Price: One Penny","ears":["Issue 63 · Front Page Desk","🚂 1793 to 1844"],"fold":"Below the fold","place":"THE FRONT PAGE DESK","lede":"Five inventions, two pans, one honest answer.","evIntro":"Evidence is a detail that helps answer today’s question: did inventions simply make life easier? Tap 🧰 Tools, then 🖍 Highlight, drag across a line on a weight card or a row in the bale’s account book, then ＋ Save as evidence. Save 2.","steps":[{"key":"sun","t":"Weigh the inventions"},{"key":"word","t":"Crack the word"},{"key":"notebook","t":"Write in your notebook"}]},"explore":{"reading":{"type":"scale","title":"Who gained, and who paid the price?","srcLabel":"Fact from the lesson","pans":[{"k":"gain","side":"l","icon":"🪙","t":"Who gained","d":"faster trips, cheaper shipping, fast news, money"},{"k":"paid","side":"r","icon":"⚖️","t":"Who paid the price","d":"the hardest work, the risks, the losses"}],"times":["What changed","Who it touched"],"sortQ":"Which pan does this weight go on? Tap it, then tap a pan.","deskEmpty":"Tap the button to read the first weight.","prefNote":"The Herald is right about this part: some people really did gain.","readT":"Who gained: {l} · Who paid the price: {r}","tiltL":"The beam tips toward the gains. Now look at who sits on each pan.","tiltR":"The beam tips toward the price paid, for now.","tiltE":"The beam is level, for now.","cols":[{"id":"steam","short":"Steamboats","who":"Steamboats, from 1807","icon":"🚢","pan":"gain","lines":["In 1807, Robert Fulton’s steamboat went 150 miles up the Hudson River in 32 hours.","Goods moved up and down rivers faster and cheaper."],"say":"Yes. They gained.","hint":"Is this about people who gained, or people who paid the price?"},{"id":"canal","short":"The Erie Canal","who":"The Erie Canal, 1825","icon":"🛶","pan":"gain","lines":["The Erie Canal (1825) linked the Great Lakes to New York City.","Shipping a ton of wheat from Buffalo to New York City fell from about $100 to about $10."],"say":"Yes. Shippers saved money.","hint":"Who saved money here? Is that a gain or a price?"},{"id":"diggers","short":"Canal diggers","who":"Canal workers","icon":"⛏️","pan":"paid","lines":["Thousands of laborers, including many immigrants (people who move to a new country) from Ireland, dug the canal.","The work was dangerous, and many caught fevers. They were paid, but took the risks."],"say":"Right. They took the risks.","hint":"Who took the risks here?"},{"id":"rail","short":"Railroads","who":"Railroads, from the 1830s","icon":"🚂","pan":"gain","lines":["Railroads spread from the 1830s on.","People and goods moved faster, and new towns grew along the tracks."],"say":"Yes. They gained.","hint":"Is this about people who gained, or people who paid the price?"},{"id":"builders","short":"Southern track builders","who":"Southern railroad builders","icon":"🛤️","pan":"paid","calm":true,"lines":["Before the Civil War, nearly every railroad in the South was built using the labor of enslaved people.","Companies rented enslaved workers from their enslavers, who kept the pay."],"say":"Right. Never paid.","hint":"Who did this work, and were they paid?"},{"id":"tele","short":"The telegraph","who":"The telegraph, 1844","icon":"📡","pan":"gain","lines":["In 1844, Samuel Morse sent a telegraph message from Washington, D.C., to Baltimore.","News that moved as fast as a horse now arrived in minutes."],"say":"Yes. Fast news helped business.","hint":"Who did fast news help?"},{"id":"gin","short":"The cotton gin","who":"Eli Whitney’s cotton gin, 1793","icon":"⚙️","pan":"gain","pref":true,"lines":["Eli Whitney’s cotton gin (1793) pulled seeds out of cotton fast.","Cotton became profitable (it made a lot of money). Planters, merchants and mill owners grew rich."],"say":"Yes. Some grew rich.","hint":"Who made money here?"},{"id":"gincost","short":"Slavery grew","who":"People forced to grow cotton","icon":"🧺","pan":"paid","calm":true,"lines":["Planters wanted more land and more enslaved people to grow cotton.","Slavery spread west. Enslaved families were torn apart and forced to move. They were never paid."],"say":"Right. The heaviest price of all.","hint":"Who paid for the cotton boom?"}],"myths":[{"after":6,"calm":true,"claim":"Machines like the cotton gin made slavery fade away, because machines did the work.","fact":"The opposite. Cotton still had to be picked by hand. Planters wanted more cotton, so slavery grew.","stop":"Hold the presses. A careful paper checks a claim before it prints it. Tap Fact-check it."}],"miniAfter":5,"flip":{"title":"Then and later: cotton and slavery","q":"Read the card, then flip it.","front":{"k":"1790","t":"Before the gin","p":["About 700,000 people were enslaved in the United States.","There were 6 slave states."]},"back":{"k":"1860","t":"After the gin","p":["Nearly 4 million people were enslaved.","There were 15 slave states."]},"done":"The gin made cotton pay, and slavery grew instead of fading."},"close":"The beam tips toward the gains: that is all the Herald saw. Now look at who sits on each pan. The gains and the heaviest costs fell on different people.","job":{"do":"1. Read each weight. 2. Put it on a pan. 3. Fact-check the Herald when it prints. 4. Flip the last card.","why":"The Herald saw only the gains. Weighing both shows who paid.","use":"The weights you read are evidence for your Front Page Brief.","words":[["consequence","what happens because of something"],["telegraph","a machine that sent messages along a wire as dots and dashes"],["profitable","making a lot of money"],["immigrant","a person who moves to a new country to live"]]}}},"almanac":{"mini":{"img":false,"k":"source","title":"Did you know?","who":"Samuel F. B. Morse","when":"24 May 1844","from":"Real source from the past","t":"On 24 May 1844, Samuel Morse tapped out a message in the U.S. Capitol. In Baltimore, about 40 miles away, his partner Alfred Vail read it moments later: “What hath God wrought?” (a line from the Bible: “Look what God has done!”). The paper tape with its dots and dashes is kept at the Library of Congress.","q":"Why would people in 1844 be amazed by a message that crossed 40 miles in moments?","cap":"Real source from the past: the first telegraph message, 24 May 1844. Library of Congress, Samuel F. B. Morse Papers."}},"vocab":{"type":"worddesk","title":"The Word Desk: port","root":"port","meaning":"carry","words":[{"parts":["trans","port"],"root":1,"m":"to carry people or goods from one place to another"},{"parts":["ex","port"],"root":1,"m":"to send goods out of a country to sell"},{"parts":["port","able"],"root":0,"m":"easy to carry"}],"factQ":"Discovery:","fact":"port means carry. Steamboats and railroads transported cotton, and much of it was exported to mills in Britain.","claim":{"prompt":"Use the word transport in a sentence about one invention.","starter":"Steamboats…","must":"transport","word":"transport","min":8},"job":{"do":"1. Tap the root port in each word. 2. Read what each word means. 3. Use transport in one sentence.","why":"Spotting port shows that transportation is all about carrying.","use":"You can use the word in your brief."}},"claimIntro":{"title":"Two harder claims","todo":"The Herald printed its claim, and a reader wrote in. For each one: make your call (Supported, Misleading, or Not enough evidence), pick the detail that helps you decide, then explain the connection in your own words."},"claimChecks":[{"id":"all","claim":"The Hasty Herald says: “Inventions Help Everyone! New inventions helped the whole country in the same way.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"Look at the pan called Who paid the price. Not everyone gained."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. Many people did gain, but “the same way” leaves out who did the work and who paid."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: the bale’s account book and the scale."}],"details":[{"from":"The Herald:","t":"“Inventions Help Everyone!”","ok":false,"say":"That is the claim you are checking, not evidence for it."},{"from":"The Desk:","t":"Shipping a ton of wheat from Buffalo to New York City fell from about $100 to about $10.","ok":true,"say":"Yes — the true part: some people gained."},{"from":"The Desk:","t":"Planters wanted more land and more enslaved people to grow cotton.","ok":true,"say":"Yes — the part the Herald left out."}],"whyQ":"How does it show that?"},{"id":"tele","claim":"A reader writes in: “After the telegraph, news could travel between cities in minutes instead of days.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":true,"say":"Yes. The telegraph weight says so."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":false,"say":"It doesn’t point anywhere wrong. Read the telegraph weight again."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"The telegraph weight is the evidence. Read it again."}],"details":[{"from":"The Desk:","t":"News that moved as fast as a horse now arrived in minutes.","ok":true,"say":"Yes — the weight says it plainly."},{"from":"The Herald:","t":"“Inventions Help Everyone!”","ok":false,"say":"That is the Herald’s claim, not evidence."},{"from":"The Desk:","t":"In 1844, Samuel Morse sent a telegraph message from Washington, D.C., to Baltimore.","ok":true,"say":"Yes — the first long message, in moments."}],"whyQ":"How does it show that?"}],"quizMiss":[{"B":"The telegraph carried messages, not packages.","C":"Newspapers kept printing, and they used the telegraph to get news faster."},{"A":"The opposite. The gin made cotton pay, so slavery grew.","B":"The gin cleaned cotton, a Southern crop, not Northern wheat."},{"A":"Railroads, canals and the gin reached far beyond the cities.","C":"Steamboats, canals, railroads, the telegraph and the gin all came in this period."}],"planner":{"type":"layout","title":"Plan your Front Page Brief","why":{"icon":"📰","q":"Why plan first?","t":"Before writing a brief, an editor decides the point and picks the evidence that proves it."},"todo":"1. Pick your angle. 2. Pick two weights. 3. Pick what you will show.","head":{"label":"Your angle: what will your brief say?","own":"Or write your own:","choices":[{"t":"Faster, but not fairer","ok":true,"tip":"One weight from each pan carries this.","fit":["canal","diggers","rail","builders","steam","tele"],"fitTip":"Good fits: the Erie Canal and Canal diggers, or Railroads and Southern track builders.","ideas":["Faster, but Not Fairer","Who Paid for Progress?"]},{"t":"The cotton gin made slavery grow","ok":true,"tip":"The cotton gin and Slavery grew carry this.","fit":["gin","gincost"],"fitTip":"Good fits: The cotton gin and Slavery grew.","ideas":["The Machine That Grew Slavery","Cotton’s Hidden Cost"]},{"t":"Inventions helped everyone the same way","ok":false,"hint":"That is the Herald’s headline. Look at who sits on the pan called Who paid the price."}]},"p1Label":"Weight 1","p2Label":"Weight 2","cmpHd":"Compare the two weights. These are your notes from the Desk tab.","cmpQ":"Who did each one help, and who paid?","whyLabel":"What will your brief show?","factors":["What an invention changed","Who gained","Who paid the price"],"close":"Good plan. Now write it in your own words in the newsroom below.","job":{"do":"1. Pick an angle. 2. Pick two weights. 3. Pick what you will show.","why":"A brief needs a point, not just a list of inventions.","use":"Your plan fills the headline and the first part below."}},"newsroom":{"title":"Your Front Page Brief","todo":"A Front Page Brief is a short news story (3 to 5 sentences) with evidence. Write each part in your own words. Attach evidence.","trayFoot":"A line on a weight card or a row in the bale’s account book is evidence you can use.","trayEmpty":"Nothing saved yet. On the Desk tab: 🧰 Tools, 🖍 Highlight, then <b>＋ Save as evidence<\/b>.","evMin":2,"whyMin":6,"corMin":15,"corAsk":"The Herald printed “Inventions Help Everyone!” Write one or two sentences saying what is true instead.","ideas":["Faster, but Not Fairer","Who Paid for Progress?"],"paras":[{"k":"cmp","t":"How inventions changed America","short":"Your brief (at least 25 words)","kick":"The brief","ask":"Explain how two inventions changed travel, news or trade. Use at least two details.","ph":"New inventions changed America…","rows":5,"min":25,"ev":true,"notes":["journal1","journal2","cardnotes"],"starters":["New inventions changed America","For example,"]},{"k":"exp","t":"Who paid the price","short":"Who paid the price (at least 15 words)","kick":"The cost","ask":"Name one invention whose effects were not equal. Who gained, and who paid?","ph":"Not everyone gained…","rows":4,"min":15,"ev":true,"notes":["journal2","journal3","claims","cardnotes"],"starters":["Not everyone gained.","The cotton gin"]}],"job":{"do":"1. Write each part. 2. Tap ＋ Add evidence and say what it proves.","why":"A brief reports what happened and backs it with evidence.","use":"Your brief prints on the front page when you go to press."}},"evHints":{"nudges":[{"after":240,"below":1,"t":"{name,}your drawer is empty. Try a line on a weight card.","choice":"evnudge1"},{"after":540,"below":2,"t":"{name,}one more? Try a row in the bale’s account book.","choice":"evnudge2"}],"check":{"rx":"\\b(steam\\w*|boat\\w*|fulton|hudson|canal\\w*|erie|buffalo|wheat|digg\\w*|irish|immigra\\w*|rail\\w*|track\\w*|telegraph\\w*|morse|message\\w*|news|baltimore|gin|whitney|cotton|bale\\w*|mill\\w*|lowell|merchant\\w*|planter\\w*|enslav\\w*|slaver\\w*|slave\\w*|paid|pay|wages?|profit\\w*|price|cost\\w*|gain\\w*|field|port|ship\\w*|transport\\w*|1793|1807|1825|1830s|1844|1790|1860|\\$\\d+|million|700,000)\\b","off":"Does this help answer today’s question? Try a weight card or the bale’s account book.","herald":"That’s the Herald’s own claim. Save a fact that answers it instead.","direction":"That’s a direction, not evidence. Highlight a line on a weight card."},"find":{"cmp":{"t":"Try a weight card from the pan called Who gained.","go":[{"l":"The scale","tab":"desk","sel":"#rg-bs-sun"}]},"exp":{"t":"Try a weight from the pan called Who paid the price, or a row in the bale’s account book.","go":[{"l":"The scale","tab":"desk","sel":"#rg-bs-sun"},{"l":"The bale’s trail","tab":"dispatch","sel":".rg-trail"}]}}},"readyGroups":[{"t":"Finish the Desk and Fact-Check","k":["notebook","fact"]},{"t":"Write your Front Page Brief","k":["head","by","cmp","exp","cor","rev","arch"]},{"t":"Add evidence (at least 2, each with your reason)","k":["ev"]},{"t":"Check your own work","k":["self"]}],"selfIntro":"Before you print, check your own work.","selfCheck":["I explained how two inventions changed America.","I named who gained and who paid the price.","I used at least two details as evidence.","I wrote an honest Archive Line sentence."],"hlCoach":{"title":"Highlight like an editor","tips":[["🟩","Save evidence first.","Drag across a line on a weight card, then tap ＋ Save as evidence. It turns green and goes in your drawer."],["🔑","Key words carry the idea.","Mark the invention, the year, the number, and who gained or paid."],["✂️","Skip the glue words.","Leave the, a, and, of plain — they don’t carry the idea."]],"practice":"Try it on the steamboat weight."},"camera":{"missions":["Snap something near you that traveled a long way to reach you, and ask: who did the work to bring it here?"],"how":"Tap 🧰 Tools at the bottom right, then 📷 Snap, then drag a box around anything. You can put your photo in your evidence drawer.","onPage":false},"flags":{"journal-q1":[{"t":"Names two inventions","rx":"steam|canal|rail|train|telegraph|gin","n":2},{"t":"Says what changed","rx":"faster|cheaper|minutes|travel|trade|ship|news|money|profit","n":1}],"journal-q2":[{"t":"Names a good effect","rx":"profit|money|rich|faster|clean|wealth","n":1},{"t":"Names the harm","rx":"slave|enslav|forced|never paid|families|spread","n":1}],"journal-q3":[{"t":"Names who paid","rx":"slave|enslav|digg|worker|immigra|irish|builder","n":1},{"t":"Uses evidence","rx":"because|scale|bale|account|gin|canal|rail|1790|1860|million","n":1}]},"hints":{"journal-q1":["Look at the pan called Who gained.","Pick two inventions. What did each one make faster or cheaper?","Try: “The ___ changed ___ because ___. The ___ changed ___.”"],"journal-q2":["Look at the cotton gin and Slavery grew weights.","Who gained from the gin? Who paid?","Try: “The gin helped ___ by ___, but it ___.”"],"journal-q3":["Look at the pan called Who paid the price.","Who did the work and got nothing, or took the risks?","Try: “The Herald is wrong because ___.”"]},"texts":{"hello":"Good morning, Junior Editor. It’s Ms. Avery.","toast":"A clipping from the Herald just came in. Tap my picture at the top.","opening":[{"t":"Welcome to the Front Page Desk. The Herald says new inventions helped everyone the same way."},{"t":"Before you read, follow one bale of cotton from the field to the mill.","choice":"start"}],"choices":{"start":{"scene":"open","list":[{"t":"Why cotton?","reply":"Cotton touched almost every invention in this lesson: the gin, steamboats, ships and mills."},{"t":"I’m ready.","end":true,"reply":"Good. At each stop, say who did the work."}]},"evnudge1":{"scene":"desk","list":[{"t":"Show me where.","reply":"Highlight a line on any weight card you have read.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’ve got it.","end":true,"reply":"Good."}]},"evnudge2":{"scene":"desk","list":[{"t":"Show me another.","reply":"Try a row in the bale’s account book.","go":{"tab":"dispatch","sel":".rg-trail"}},{"t":"I’m okay.","end":true,"reply":"All right."}]}},"beats":{"spyLocked":[{"t":"Sealed. Now go to the Desk tab (tab 2).","scene":"dispatch"}],"sunDone":[{"t":"Every weight is on the scale. Next: the Fact-Check tab (tab 3).","scene":"desk"}],"quizDone":[{"t":"Claims checked. Now the Go to Press tab (tab 4). Plan your brief first, then write.","scene":"factcheck"}]}},"voice":[{"at":"desk","slot":"v1","label":"Who gained, who paid","script":"The Herald saw only the gains. Your job is to weigh both. Put each weight on a pan: who gained, or who paid the price. When you finish, the beam tips toward the gains. Then look at who sits on each pan."},{"at":"press","slot":"v2","label":"Faster, but not fairer","script":"Inventions really did make America faster. That's the part the Herald printed. Your brief tells the rest: who did the work, and who paid the price. Use one weight from each pan."}],"cues":{"v1":[{"at":"^scale","sel":"#panel-desk .rg-sc-scale","fx":"glow","scroll":true},{"at":"^beam","sel":"#panel-desk .rg-sc-beam","fx":"glow"}],"v2":[{"at":"^brief","sel":"#panel-press .rg-nd-sec","fx":"glow","scroll":true}]},"cueWords":{},"audioBudget":{"hold":"Q4 audio hold: scripts only, nothing recorded, 0 credits used","perLesson":1050,"target":800,"rows":[{"clip":"v1-memo-desk","allot":275,"chars":202},{"clip":"v2-memo-press","allot":275,"chars":177},{"clip":"text-open-1","allot":125,"chars":92},{"clip":"text-open-2","allot":125,"chars":70}],"used":0,"ledgerTotal":39112}}</script>
+<script src="assets/sparkle/rg-sparkle.js"></script>
 </body>
 </html>

@@ -615,9 +615,9 @@
       people:function(){ return L.map(function(x){ return x.who; }); }}; };
 
   /* ---------------------------------------------------------------- trail: follow one thing (a tobacco barrel) stop by stop; at each stop guess who did the work, then a work/money ledger fills in; then seal a guess
-     DATA.scene1 = {type:'trail', title, job, item, q, stops:[{id,icon,place,when,t,ask,opts:[{t,ok,say}],fact,work,paid}], ledger:{work,paid}, seal:{q,opts,reveal}, sealed} */
+     DATA.scene1 = {type:'trail', title, kicker, icon, nextT, trailT, job, item, q, stops:[{id,icon,place,when,t,ask,opts:[{t,ok,say}],fact,work,paid}], ledger:{work,paid}, seal:{q,opts,reveal}, sealed} */
   MOD.trail=function(c,anchor){ var st=mstate('trail',{stop:0,ans:{}}); if(!st.ans) st.ans={}; var SP=c.stops||[], N=SP.length, LG=c.ledger||{};
-    var g=gameShell('rg-trail','Dispatch · follow the barrel',c.title||'Follow the barrel',c);
+    var TI=c.icon||'🛢', g=gameShell('rg-trail',c.kicker||'Dispatch · follow the barrel',c.title||'Follow the barrel',c);
     g.innerHTML+=(c.q?'<p class="rg-trail-q">'+esc(c.q)+'</p>':'')+'<ol class="rg-trail-route" aria-label="The stops on the trail"></ol><div class="rg-trail-stop" aria-live="polite"></div>'+
       '<div class="rg-trail-nav"><button type="button" class="rg-btn rg-trail-next"></button></div>'+
       '<div class="rg-trail-ledwrap rg-hide"><div class="hd">📒 '+esc(LG.title||'The barrel’s account book')+'</div><table class="rg-trail-led"><thead><tr><th scope="col">'+esc(LG.stop||'Stop')+'</th><th scope="col">'+esc(LG.work||'Who did the work')+'</th><th scope="col">'+esc(LG.paid||'Who got paid')+'</th></tr></thead><tbody></tbody></table></div>'+
@@ -636,10 +636,10 @@
       box.innerHTML=stopHTML(view);
       $$('input[type=radio]',box).forEach(function(r){ r.addEventListener('change',function(){ var i=+box.firstChild.dataset.i; if(answered(i)) return; st.ans[i]=+r.value; save(); ((SP[i].opts||[])[+r.value]||{}).ok?SFX.chime():SFX.soft(); paint(); refreshPress(); var nb=!nextB.disabled?nextB:$('input[name="rg-trail-q"]',g); if(nb) nb.focus({preventScroll:true}); }); });
       var cur=answered(st.stop); nextB.disabled=!cur||st.stop>=N-1; nextB.classList.toggle('rg-hide',st.stop>=N-1&&cur);
-      nextB.textContent=!cur?(c.lockedT||'Answer the question to move on'):view<st.stop?'Back to stop '+(st.stop+1)+' ▸':'🛢 Roll on to the next stop ▸';
+      nextB.textContent=!cur?(c.lockedT||'Answer the question to move on'):view<st.stop?'Back to stop '+(st.stop+1)+' ▸':TI+' '+(c.nextT||'Roll on to the next stop')+' ▸';
       var rows=SP.map(function(s,i){ return answered(i)?'<tr><th scope="row">'+esc(s.icon||'')+' '+esc(s.short||s.place)+'</th><td>'+esc(s.work||'')+'</td><td>'+esc(s.paid||'')+'</td></tr>':''; }).join('');
       $('tbody',g).innerHTML=rows; $('.rg-trail-ledwrap',g).classList.toggle('rg-hide',!n);
-      $('.rg-trail-count',g).innerHTML=n<N?'<p class="rg-todo">🛢 <b>'+n+' of '+N+'</b> stops done.</p>':(LG.close?'<p class="rg-trail-close">'+esc(LG.close)+'</p>':'');
+      $('.rg-trail-count',g).innerHTML=n<N?'<p class="rg-todo">'+TI+' <b>'+n+' of '+N+'</b> stops done.</p>':(LG.close?'<p class="rg-trail-close">'+esc(LG.close)+'</p>':'');
       var sb=$('.rg-trail-seal',g), S1=c.seal||{};
       if(n<N){ sb.innerHTML=''; delete sb.dataset.on; g.classList.remove('finished'); return; }
       if(!sb.dataset.on){ sb.dataset.on='1'; sb.innerHTML=(S1.img?'<figure class="rg-trail-fig"><div class="pic"></div>'+(S1.cap?'<figcaption>'+esc(S1.cap)+'</figcaption>':'')+'</figure>':'')+'<fieldset class="rg-ad-q"><legend>'+esc(S1.q||'')+'</legend>'+(S1.opts||[]).map(function(o,i){ return '<label class="rg-radio"><input type="radio" name="rg-trail-q" value="'+i+'"'+(st.guess===i?' checked':'')+'> '+esc(o)+'</label>'; }).join('')+'</fieldset><button type="button" class="rg-btn rg-ads-lock">🔒 Seal my answer</button><div class="rg-ads-env"></div>';
@@ -655,7 +655,7 @@
     paint();
     function line(){ var S1=c.seal||{}; return st.locked?'Before the Desk, I sealed this answer: “'+((S1.opts||[])[st.guess]||'')+'”':''; }
     return {el:g,done:function(){ return !!st.locked; },sealed:function(){ return st.locked?st.guess:null; },stop:function(i){ return SP[i]; },
-      journal:function(e,NA){ if(!nDone()) return NA; return '<p class="a"><b>The barrel trail:</b> '+e(SP.filter(function(s,i){ return answered(i); }).map(function(s){ return (s.short||s.place)+': '+(s.work||''); }).join(' · '))+(st.locked?'<br>'+e(line()):'')+'</p>'; },
+      journal:function(e,NA){ if(!nDone()) return NA; return '<p class="a"><b>'+e(c.trailT||'The barrel trail')+':</b> '+e(SP.filter(function(s,i){ return answered(i); }).map(function(s){ return (s.short||s.place)+': '+(s.work||''); }).join(' · '))+(st.locked?'<br>'+e(line()):'')+'</p>'; },
       state:function(){ var S1=c.seal||{}; return {locked:!!st.locked, line:line(), guess:st.locked?(S1.opts||[])[st.guess]:'', built:SP.filter(function(s,i){ return answered(i); }).map(function(s){ return s.short||s.place; }), vetoed:[]}; }}; };
 
   /* ---------------------------------------------------------------- grid: 100 people stand for a whole colony; read one group at a time and tap where it belongs on the grid; the dots fill in; then compare other colonies
@@ -2502,7 +2502,7 @@
     if(block.closest('.rg-tr-clerk')) return m({k:'routine', who:(TRD.a||{}).label||'A clerk’s ledger line', from:'Example written for this lesson', ctx:'A business record: it lists people as cargo.', tags:['ledger','clerk','highlight']});
     if(block.closest('.rg-tr-note, .rg-tworec')) return m({k:'lesson', who:'About Equiano’s book', from:'Fact from the lesson', tags:['equiano','highlight']});
     var trc=block.closest('.rg-trail-card'); if(trc&&R.scene1&&R.scene1.stop){ var T0=R.scene1.stop(+trc.dataset.i)||{}; return m({k:'lesson', who:T0.place||'', when:T0.when||'', from:(DATA.scene1||{}).srcLabel||'Fact from the lesson', tags:['trail',T0.id||'',T0.kind||'','highlight']}); }
-    var trl=block.closest('.rg-trail-led'); if(trl){ var row=block.closest('tr'), ri=row?[].indexOf.call(row.parentNode.children,row):-1, SPs=((DATA.scene1||{}).stops||[]).filter(function(x,i){ return R.scene1&&R.scene1.state&&R.scene1.state().built.indexOf(x.short||x.place)>-1; }), T1=SPs[ri]||{}; return m({k:'lesson', who:'The barrel’s account book'+(T1.place?': '+T1.place:''), when:T1.when||'', from:(DATA.scene1||{}).srcLabel||'Fact from the lesson', tags:['trail','ledger',T1.id||'','highlight']}); }
+    var trl=block.closest('.rg-trail-led'); if(trl){ var row=block.closest('tr'), ri=row?[].indexOf.call(row.parentNode.children,row):-1, SPs=((DATA.scene1||{}).stops||[]).filter(function(x,i){ return R.scene1&&R.scene1.state&&R.scene1.state().built.indexOf(x.short||x.place)>-1; }), T1=SPs[ri]||{}; return m({k:'lesson', who:(((DATA.scene1||{}).ledger||{}).title||'The barrel’s account book')+(T1.place?': '+T1.place:''), when:T1.when||'', from:(DATA.scene1||{}).srcLabel||'Fact from the lesson', tags:['trail','ledger',T1.id||'','highlight']}); }
     if(block.closest('.rg-gr-method, .rg-gr-cmp')){ return m({k:'lesson', who:rd.methodWho||'Counting the people', when:rd.when||'', from:rd.methodFrom||'Fact from the lesson', tags:['count','grid','highlight']}); }
     var scq=block.closest('.rg-sc-quote'); if(scq){ var q0=((rd.cols||[]).filter(function(x){ return x.quote&&scq.closest('.rg-link')&&x.id===scq.closest('.rg-link').dataset.id; })[0]||{}).quote||{}; return m({k:'source', quote:true, who:q0.who||'', when:q0.when||'', where:q0.where||'', from:'Real source from the past: '+(q0.cite||''), tags:['quote','highlight']}); }
     var flp=block.closest('.rg-sc-flip'); if(flp){ var FL0=rd.flip||{}; return m({k:'lesson', who:FL0.who||FL0.title||'Then and later', when:flp.classList.contains('flipped')?(FL0.back||{}).k||'':(FL0.front||{}).k||'', from:rd.srcLabel||'Fact from the lesson', tags:['flip','native','highlight']}); }
