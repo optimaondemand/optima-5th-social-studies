@@ -2258,6 +2258,7 @@ html, body {
 </style>
 <!-- OAO-VIDEO-HIDE v1: empty video slots stay hidden; the manifest loader reveals a slot only when a ready video is placed in it -->
 <style>.video-ratio:not(.has-video){display:none !important;}</style>
+<link rel="stylesheet" href="assets/sparkle/rg-sparkle.css">
 </head>
 <body>
 
@@ -2489,11 +2490,7 @@ html, body {
   <span class="progress-pct" id="progressPct">0%</span>
 </div>
 
-<!-- ═══ HERO — NEWSPAPER MASTHEAD WITH STANDARD ILLUSTRATION ═══
-     ✏️ MASTHEAD: keep "The Republic Gazette" title and Honest Reporting tagline static.
-     ✏️ FLAGS: update Vol. (academic year), Issue # (count up across the year), and date.
-     HERO SVG: the "historian's desk" scene below is STANDARD across all G5 lessons.
-     Do NOT rebuild it. Only change the hero-headline-strip text (lesson title). -->
+
 <div class="hero-newspaper">
   <div class="masthead-overlay">
     <div class="masthead-flags">
@@ -2505,167 +2502,30 @@ html, body {
   </div>
 
   <div class="hero-illustration-wrap">
-    <!-- STANDARD G5 HERO — Historian's Desk scene. Same on every G5 lesson.
-         Do NOT rebuild per lesson. The desk (letter, textbook, framed photo,
-         magnifying glass, gazette pages, quill + inkwell) represents the
-         Republic Gazette editorial workspace year-round. -->
-    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <linearGradient id="deskGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#A67B45"/>
-        </linearGradient>
-        <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FFE5A0" stop-opacity="0.7"/>
-          <stop offset="1" stop-color="#FFE5A0" stop-opacity="0"/>
-        </radialGradient>
-        <linearGradient id="paperGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#FAF0E0"/>
-          <stop offset="1" stop-color="#F0E0C0"/>
-        </linearGradient>
-        <linearGradient id="lensGrad" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stop-color="#B8E5FF" stop-opacity="0.45"/>
-          <stop offset="1" stop-color="#E5F4FF" stop-opacity="0.25"/>
-        </linearGradient>
-        <linearGradient id="bookGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#7B3A2A"/>
-          <stop offset="1" stop-color="#5C2818"/>
-        </linearGradient>
-        <linearGradient id="photoFrameGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#8B5A2E"/>
-        </linearGradient>
-        <pattern id="newsprint" patternUnits="userSpaceOnUse" width="60" height="6">
-          <rect width="60" height="1.5" fill="#1A2138" opacity="0.18"/>
-          <rect y="3" width="50" height="1.2" fill="#1A2138" opacity="0.15"/>
-        </pattern>
-      </defs>
-
-      <!-- Desk surface -->
-      <rect x="0" y="160" width="920" height="100" fill="url(#deskGrad)"/>
-      <line x1="0" y1="180" x2="920" y2="180" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-      <line x1="0" y1="210" x2="920" y2="210" stroke="#8B5A2E" stroke-width="0.5" opacity="0.3"/>
-      <line x1="0" y1="240" x2="920" y2="240" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-
-      <!-- Wall behind desk -->
-      <rect x="0" y="0" width="920" height="160" fill="#F4ECD8"/>
-
-      <!-- Lamp glow -->
-      <circle cx="180" cy="40" r="120" fill="url(#lampGlow)"/>
-
-      <!-- Floating Gazette newsprint pages -->
-      <g transform="translate(720, 30)">
-        <g style="animation: heroDrift1 7s ease-in-out infinite;">
-          <rect x="0" y="0" width="80" height="100" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(8)"/>
-          <rect x="6" y="10" width="68" height="3" fill="#1A2138" opacity="0.6" transform="rotate(8)"/>
-          <rect x="6" y="20" width="68" height="80" fill="url(#newsprint)" transform="rotate(8)"/>
-        </g>
-      </g>
-      <g transform="translate(800, 60)">
-        <g style="animation: heroDrift2 9s ease-in-out infinite 0.5s;">
-          <rect x="0" y="0" width="70" height="90" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(-6)"/>
-          <rect x="6" y="10" width="58" height="3" fill="#1A2138" opacity="0.6" transform="rotate(-6)"/>
-          <rect x="6" y="20" width="58" height="70" fill="url(#newsprint)" transform="rotate(-6)"/>
-        </g>
-      </g>
-
-      <!-- Quill + inkwell -->
-      <g transform="translate(50, 150)">
-        <ellipse cx="0" cy="40" rx="22" ry="6" fill="#5C2818" opacity="0.4"/>
-        <path d="M -18 36 L -22 5 L 22 5 L 18 36 Z" fill="#3D1F12"/>
-        <ellipse cx="0" cy="5" rx="22" ry="6" fill="#1A1F2E"/>
-        <ellipse cx="0" cy="5" rx="14" ry="3" fill="#0E1426"/>
-        <line x1="5" y1="0" x2="55" y2="-80" stroke="#8B5A2E" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 50 -75 Q 60 -82 65 -85 Q 70 -80 60 -70 Q 55 -65 48 -68 Z" fill="#FAF3E0" stroke="#D4C9A8" stroke-width="0.8"/>
-        <path d="M 52 -75 Q 58 -78 62 -80" stroke="#D4A574" stroke-width="0.6" fill="none"/>
-      </g>
-
-      <!-- Source 1: Handwritten letter -->
-      <g transform="translate(180, 70) rotate(-4)">
-        <rect x="0" y="0" width="160" height="180" fill="url(#paperGrad)" stroke="#8B7355" stroke-width="1.5"/>
-        <line x1="12" y1="22" x2="148" y2="22" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="34" x2="135" y2="34" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="46" x2="142" y2="46" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="58" x2="120" y2="58" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="70" x2="145" y2="70" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="82" x2="128" y2="82" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="94" x2="140" y2="94" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="106" x2="115" y2="106" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="118" x2="138" y2="118" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="130" x2="100" y2="130" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <path d="M 90 155 Q 100 150 110 155 T 130 158" stroke="#5C3D24" stroke-width="1.4" fill="none"/>
-        <circle cx="135" cy="155" r="14" fill="none" stroke="#8B2D26" stroke-width="1.5" opacity="0.5"/>
-        <circle cx="135" cy="155" r="9" fill="none" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-        <path d="M 128 155 L 142 155 M 135 148 L 135 162" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-      </g>
-
-      <!-- Source 2: History textbook -->
-      <g transform="translate(360, 90) rotate(3)">
-        <rect x="0" y="0" width="140" height="170" fill="url(#bookGrad)" rx="3"/>
-        <rect x="0" y="0" width="6" height="170" fill="#4A1E10"/>
-        <rect x="20" y="20" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="28" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="35" y="50" width="70" height="50" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <circle cx="70" cy="75" r="14" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <path d="M 60 75 L 80 75 M 70 65 L 70 85" stroke="#D4A574" stroke-width="1" opacity="0.7"/>
-        <rect x="20" y="115" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="123" width="80" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="150" width="60" height="2" fill="#D4A574" opacity="0.5"/>
-      </g>
-
-      <!-- Source 3: Photograph in frame -->
-      <g transform="translate(520, 105) rotate(-2)">
-        <rect x="0" y="0" width="130" height="120" fill="url(#photoFrameGrad)"/>
-        <rect x="8" y="8" width="114" height="104" fill="#3D2A1C"/>
-        <rect x="14" y="14" width="102" height="92" fill="#E8C088"/>
-        <rect x="14" y="14" width="102" height="40" fill="#A8C4D4"/>
-        <circle cx="90" cy="30" r="8" fill="#FAE5A0"/>
-        <path d="M 14 54 L 30 38 L 50 50 L 75 32 L 100 48 L 116 42 L 116 54 Z" fill="#7B5C40"/>
-        <rect x="14" y="54" width="102" height="52" fill="#9D7A50"/>
-        <ellipse cx="30" cy="78" rx="10" ry="14" fill="#5C7A4A"/>
-        <ellipse cx="90" cy="82" rx="11" ry="15" fill="#4A6238"/>
-        <path d="M 0 0 L 18 0 L 0 18 Z" fill="#8B5A2E" opacity="0.4"/>
-      </g>
-
-      <!-- Magnifying lens (floating animation) -->
-      <g transform="translate(440, 60)" style="animation: heroLensFloat 4.5s ease-in-out infinite;">
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#8B5A2E" transform="rotate(35 55 60)"/>
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#5C3D24" opacity="0.5" transform="rotate(35 55 60)"/>
-        <circle cx="40" cy="40" r="38" fill="none" stroke="#B8923E" stroke-width="6"/>
-        <circle cx="40" cy="40" r="38" fill="url(#lensGrad)"/>
-        <ellipse cx="30" cy="30" rx="14" ry="8" fill="#FFFFFF" opacity="0.35"/>
-        <path d="M 12 38 Q 18 22 30 18" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.6"/>
-      </g>
-
-      <!-- Ink sparkles (pulsing animation) -->
-      <g transform="translate(55, 105)" style="animation: heroSparkle 2.5s ease-in-out infinite;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-      <g transform="translate(675, 95)" style="animation: heroSparkle 3.2s ease-in-out infinite 1s;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-
-      <style>
-        @keyframes heroLensFloat {
-          0%, 100% { transform: translate(440px, 60px) rotate(0deg); }
-          50% { transform: translate(445px, 55px) rotate(-3deg); }
-        }
-        @keyframes heroDrift1 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(-4px) rotate(2deg); }
-        }
-        @keyframes heroDrift2 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(3px) rotate(-2deg); }
-        }
-        @keyframes heroSparkle {
-          0%, 100% { opacity: 0.4; transform: scale(1); }
-          50% { opacity: 1; transform: scale(1.4); }
-        }
-      </style>
-    </svg>
+<svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Thirteen colored threads start far apart on the left side of an old parchment page. They bend toward each other and twist together into one strong rope on the right.">
+  <defs>
+    <linearGradient id="tr-paper" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#F1E3C2"/><stop offset=".6" stop-color="#E7D3A8"/><stop offset="1" stop-color="#D8BE8C"/></linearGradient>
+    <radialGradient id="tr-vig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#5A3E1E" stop-opacity=".35"/></radialGradient>
+    <clipPath id="tr-clip"><rect width="920" height="260"/></clipPath>
+  </defs>
+  <g clip-path="url(#tr-clip)">
+  <rect width="920" height="260" fill="url(#tr-paper)"/>
+  <g stroke="#B08E5C" stroke-width=".6" opacity=".35"><path d="M0,65 H920 M0,130 H920 M0,195 H920"/></g>
+  <g fill="none" stroke-width="2.6" stroke-linecap="round"><path class="tr-th" style="animation-delay:0.00s" d="M30,22 C200,22 300,60 420,95 S540,124 590,130" stroke="#8B2D26"/><circle cx="30" cy="22" r="3.2" fill="#8B2D26"/><path class="tr-th" style="animation-delay:0.25s" d="M30,40 C200,40 300,72 420,101 S540,125 590,130" stroke="#2E4A6B"/><circle cx="30" cy="40" r="3.2" fill="#2E4A6B"/><path class="tr-th" style="animation-delay:0.50s" d="M30,58 C200,58 300,83 420,107 S540,126 590,130" stroke="#B08E5C"/><circle cx="30" cy="58" r="3.2" fill="#B08E5C"/><path class="tr-th" style="animation-delay:0.75s" d="M30,76 C200,76 300,95 420,113 S540,127 590,130" stroke="#5B4A36"/><circle cx="30" cy="76" r="3.2" fill="#5B4A36"/><path class="tr-th" style="animation-delay:1.00s" d="M30,94 C200,94 300,107 420,118 S540,128 590,130" stroke="#2E6B4A"/><circle cx="30" cy="94" r="3.2" fill="#2E6B4A"/><path class="tr-th" style="animation-delay:1.25s" d="M30,112 C200,112 300,118 420,124 S540,129 590,130" stroke="#A0522D"/><circle cx="30" cy="112" r="3.2" fill="#A0522D"/><path class="tr-th" style="animation-delay:1.50s" d="M30,130 C200,130 300,130 420,130 S540,130 590,130" stroke="#4A6FB5"/><circle cx="30" cy="130" r="3.2" fill="#4A6FB5"/><path class="tr-th" style="animation-delay:1.75s" d="M30,148 C200,148 300,142 420,136 S540,131 590,130" stroke="#7A5A33"/><circle cx="30" cy="148" r="3.2" fill="#7A5A33"/><path class="tr-th" style="animation-delay:2.00s" d="M30,166 C200,166 300,153 420,142 S540,132 590,130" stroke="#9C3D2E"/><circle cx="30" cy="166" r="3.2" fill="#9C3D2E"/><path class="tr-th" style="animation-delay:2.25s" d="M30,184 C200,184 300,165 420,147 S540,133 590,130" stroke="#3E5C4A"/><circle cx="30" cy="184" r="3.2" fill="#3E5C4A"/><path class="tr-th" style="animation-delay:2.50s" d="M30,202 C200,202 300,177 420,153 S540,134 590,130" stroke="#C49A3A"/><circle cx="30" cy="202" r="3.2" fill="#C49A3A"/><path class="tr-th" style="animation-delay:2.75s" d="M30,220 C200,220 300,188 420,159 S540,135 590,130" stroke="#6B4A6B"/><circle cx="30" cy="220" r="3.2" fill="#6B4A6B"/><path class="tr-th" style="animation-delay:3.00s" d="M30,238 C200,238 300,200 420,165 S540,136 590,130" stroke="#2F3E58"/><circle cx="30" cy="238" r="3.2" fill="#2F3E58"/></g>
+  <g class="tr-rope"><polyline points="590,130.0 595,131.3 600,132.6 605,133.8 610,135.0 615,136.0 620,137.0 625,137.7 630,138.3 635,138.7 640,139.0 645,139.0 650,138.8 655,138.5 660,137.9 665,137.2 670,136.4 675,135.4 680,134.3 685,133.1 690,131.8 695,130.5 700,129.2 705,127.9 710,126.6 715,125.4 720,124.3 725,123.4 730,122.5 735,121.9 740,121.4 745,121.1 750,121.0 755,121.1 760,121.4 765,121.8 770,122.5 775,123.3 780,124.2 785,125.3 790,126.5 795,127.7 800,129.0 805,130.4 810,131.7 815,133.0 820,134.2 825,135.3 830,136.3 835,137.2 840,137.9 845,138.4 850,138.8 855,139.0 860,139.0 865,138.8 870,138.4 875,137.8 880,137.0 885,136.1 890,135.1 895,133.9 900,132.7" fill="none" stroke="#8B6A3E" stroke-width="7" stroke-linecap="round"/><polyline points="590,137.8 595,137.1 600,136.2 605,135.1 610,134.0 615,132.8 620,131.5 625,130.2 630,128.8 635,127.5 640,126.3 645,125.1 650,124.1 655,123.2 660,122.4 665,121.8 670,121.3 675,121.1 680,121.0 685,121.1 690,121.5 695,122.0 700,122.7 705,123.5 710,124.5 715,125.6 720,126.8 725,128.0 730,129.4 735,130.7 740,132.0 745,133.3 750,134.4 755,135.5 760,136.5 765,137.4 770,138.0 775,138.5 780,138.9 785,139.0 790,138.9 795,138.7 800,138.2 805,137.6 810,136.8 815,135.9 820,134.8 825,133.7 830,132.4 835,131.1 840,129.8 845,128.5 850,127.2 855,126.0 860,124.8 865,123.8 870,122.9 875,122.2 880,121.6 885,121.2 890,121.0 895,121.0 900,121.2" fill="none" stroke="#A9875A" stroke-width="7" stroke-linecap="round"/><polyline points="590,122.2 595,121.6 600,121.2 605,121.0 610,121.0 615,121.2 620,121.6 625,122.1 630,122.8 635,123.7 640,124.7 645,125.9 650,127.1 655,128.4 660,129.7 665,131.0 670,132.3 675,133.5 680,134.7 685,135.8 690,136.7 695,137.5 700,138.2 705,138.6 710,138.9 715,139.0 720,138.9 725,138.6 730,138.1 735,137.4 740,136.6 745,135.6 750,134.6 755,133.4 760,132.1 765,130.8 770,129.5 775,128.2 780,126.9 785,125.7 790,124.6 795,123.6 800,122.7 805,122.0 810,121.5 815,121.2 820,121.0 825,121.0 830,121.3 835,121.7 840,122.3 845,123.1 850,124.0 855,125.0 860,126.2 865,127.4 870,128.7 875,130.0 880,131.4 885,132.6 890,133.9 895,135.0 900,136.1" fill="none" stroke="#6E5232" stroke-width="7" stroke-linecap="round"/></g>
+  <g stroke="#5B4A36" stroke-width="1.4" fill="#C9A86A"><rect x="580" y="116" width="14" height="28" rx="3"/><rect x="890" y="118" width="12" height="24" rx="3"/></g>
+  <text x="745" y="190" text-anchor="middle" font-family="'Playfair Display',Georgia,serif" font-size="22" font-weight="700" fill="#5B4A36" letter-spacing="3">E PLURIBUS UNUM</text>
+  <text x="745" y="212" text-anchor="middle" font-family="'Crimson Text',Georgia,serif" font-size="14" font-style="italic" fill="#7A5A33">out of many, one</text>
+  <rect width="920" height="260" fill="url(#tr-vig)"/>
+  </g>
+  <style>
+    .tr-th { stroke-dasharray: 700; stroke-dashoffset: 0; animation: trPull 10s ease-in-out infinite; }
+    @keyframes trPull { 0% { stroke-dashoffset: 700; } 45% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 0; } }
+    .tr-rope { animation: trGlow 10s ease-in-out infinite; }
+    @keyframes trGlow { 0%,40% { opacity: .35; } 60%,100% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .tr-th, .tr-rope { animation: none !important; } }
+  </style>
+</svg>
   </div>
 
   <div class="hero-headline-strip serif">How and Why the U.S. Government Was Created by the Constitution</div>
@@ -2677,7 +2537,7 @@ html, body {
     <div class="info-icon">📅</div>
     <div>
       <div class="info-label">Week</div>
-      <!-- ✏️ Week comes from planning table Week column. Q1=W1-8, Q2=W9-16, Q3=W17-24, Q4=W25+ -->
+      
       <div class="info-value">Week 28 · Q4</div>
     </div>
   </div>
@@ -2692,7 +2552,7 @@ html, body {
     <div class="info-icon" style="background:#E8DCC0;">🌿</div>
     <div>
       <div class="info-label">Virtue Lens</div>
-      <!-- ✏️ Virtue rotates per lesson per planning table. Use the lesson's row's Virtue Lens column. -->
+      
       <div class="info-value">Honesty</div>
     </div>
   </div>
@@ -2700,7 +2560,7 @@ html, body {
     <div class="info-icon" style="background:#F0E8FF;">📋</div>
     <div>
       <div class="info-label">Standards</div>
-      <!-- ✏️ Standards from planning table. Use the lesson's row's Standards Focus column. -->
+      
       <div class="info-value" style="font-size:12px;">SS.5.CG.1.2 · SS.5.CG.1.3 · SS.5.CG.1.4 · SS.5.CG.2.3 · SS.5.CG.2.4 · SS.5.CG.2.5 · SS.5.CG.3.1 · SS.5.CG.3.2 · TEKS 3(A)–(B), 14(A)–(B), 15(A)–(C)</div>
     </div>
   </div>
@@ -2720,7 +2580,7 @@ html, body {
     <span class="story-block-icon">🗞️</span>
     <span class="story-block-label">Newsroom Status</span>
     <span class="story-block-summary">
-      Vol. 1 · Issue 55 · Circulation ~3,920 · <em>New unit, new questions — why did the founders create the Constitution?</em>
+      Vol. 1 · Issue 55 · Readers about 3,920 · <em>New unit, new questions — why did the founders create the Constitution?</em>
     </span>
     <span class="story-block-toggle">▼</span>
   </div>
@@ -2732,10 +2592,10 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Circulation</span>
+      <span class="ns-row-label">Readers</span>
       <span class="ns-row-value">
         <span class="circulation-meter">
-          <span class="circulation-number">~3,920</span>
+          <span class="circulation-number">about 3,920</span>
           <span class="circulation-unit">readers</span>
         </span>
         — A new unit means new readers. Keep earning their trust with honest reporting.
@@ -2744,8 +2604,7 @@ html, body {
     <div class="ns-row">
       <span class="ns-row-label">Open Desks</span>
       <span class="ns-row-value">
-        <!-- ✏️ Mark each desk as open (regular .desk-chip) or .desk-chip.locked.
-             Add "opens X.XX.XX" hint to locked desks for student anticipation. -->
+        
         <span class="desk-chip">🗞️ Front Page Desk</span>
         <span class="desk-chip">🔍 Source Desk</span>
         <span class="desk-chip">🗺️ Map Room</span>
@@ -2759,20 +2618,16 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Rival Watch</span>
+      <span class="ns-row-label">Rival paper</span>
       <span class="ns-row-value">
-        <span class="threat-meter">📢 The Hasty Herald · Aggressive</span>
+        <span class="threat-meter">📢 The Hasty Herald · pushy</span>
         <span style="margin-left:8px;font-family:'Crimson Text',serif;font-size:14px;color:var(--ink-soft);font-style:italic;">— prints fast, checks little.</span>
       </span>
     </div>
   </div>
 </div>
 
-<!-- ═══ LAST EDITION BLOCK (Grade 5 — REQUIRED on every lesson EXCEPT year opener 5.01.01) ═══
-     ✏️ DELETE this entire block on lesson 5.01.01 ONLY.
-     ✏️ ON EVERY OTHER LESSON: keep this block and fill in the callback.
-     Story callback to the prior lesson. Default collapsed. Quote the prior
-     lesson's Archive Line when possible to stitch lessons together. -->
+
 <div class="story-block last-edition collapsed" id="lastEditionBlock">
   <div class="story-block-bar" onclick="toggleStoryBlock('lastEditionBlock')">
     <span class="story-block-icon">⏪</span>
@@ -2784,7 +2639,7 @@ html, body {
   </div>
   <div class="story-block-body">
     <div style="font-family:'Crimson Text',Georgia,serif;font-size:15px;color:var(--ink);line-height:1.6;padding:4px 0;">
-      Last issue’s Archive Line read: <em>“A map read with courage reveals strategy, timing, and turning points — not just lines on paper.”</em> We closed out the Revolution unit by reading evidence like historians. Now we open a new chapter: the Constitution.
+      Last issue closed Unit 10 by reading a 1911 map of the war. Now we open a new chapter: the Constitution.
     </div>
   </div>
 </div>
@@ -2793,25 +2648,20 @@ html, body {
 <div class="intro-section" id="introSection">
   <div class="intro-collapsed-bar" onclick="toggleIntro()">
     <div class="intro-collapsed-icon">🗞️</div>
-    <div class="intro-collapsed-text">Today's Dispatch &amp; Beat</div>
+    <div class="intro-collapsed-text">Today's Dispatch &amp; Question</div>
     <div class="intro-collapsed-toggle">▼ Open</div>
   </div>
 
   <!-- The Dispatch (Tab 1 opener — every lesson) -->
   <div class="dispatch-card">
     <div class="dispatch-header">
-      <!-- ✏️ Dispatch label includes lesson code -->
+      
       <span class="dispatch-label">▶ Dispatch · 5.11.01</span>
       <span class="dispatch-stamp">From the Editor's Desk</span>
     </div>
     <div class="dispatch-body">
-      <!-- ✏️ DISPATCH BODY — Use the planning table's Dispatch / Callback Prompt column.
-           Pattern: 2-3 short paragraphs.
-           Paragraph 1: callback to prior lesson (skip on 5.01.01).
-           Paragraph 2: today's file arrives at the [Desk]. Mention The Hasty Herald
-           has already rushed its own version into print.
-           Keep tone warm, fifth-grade reading level, evidence-first stance. -->
-      <p>A new unit begins, and a new file arrives at the Front Page Desk: <em>5.11.01 — How and Why the U.S. Government Was Created by the Constitution</em>. The founders had won independence — but freedom without a framework led to chaos under the Articles of Confederation. The Hasty Herald has already rushed its version to print, claiming Americans “only needed freedom, not a stronger government.”</p>
+      
+      <p>A new unit begins, and a new file arrives at the Front Page Desk: <em>5.11.01 — How and Why the U.S. Government Was Created by the Constitution</em>. The founders had won independence — but freedom without a framework (a plan that holds a government together) led to chaos, or total disorder, under the Articles of Confederation. The Hasty Herald has already rushed its version to print, claiming Americans “only needed freedom, not a stronger government.”</p>
     </div>
   </div>
 
@@ -2821,14 +2671,12 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">📝</div>
         <div>
-          <div class="intro-card-head-label">Today's Beat</div>
+          <div class="intro-card-head-label">Today's Question</div>
           <div class="intro-card-head-title">Junior Editor's Question</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S BEAT — One open-ended question that frames the day's investigation.
-             5th-grade reading level. Connected to the lesson's content AND to the
-             Hasty Herald's incomplete claim. -->
+        
         <p>If the Americans had already won their independence, why did they need to scrap their first plan of government and write an entirely new Constitution?</p>
       </div>
     </div>
@@ -2837,13 +2685,12 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">🎯</div>
         <div>
-          <div class="intro-card-head-label">Today's Coverage</div>
+          <div class="intro-card-head-label">Today's Goals</div>
           <div class="intro-card-head-title">What You'll Learn</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S COVERAGE — 2-3 student-facing objectives. Concrete verbs.
-             Aligned to standards in the info strip. -->
+        
         <div class="obj-line"><span class="obj-icon">▸</span> I can explain why the Articles of Confederation failed and why the founders created the Constitution.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> I can identify key purposes of the Constitution as stated in the Preamble.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> I can explain why the founders believed freedom required a governing framework.</div>
@@ -2874,7 +2721,7 @@ html, body {
      ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel active" id="panel-dispatch">
 
-  <!-- ✏️ WELCOME VIDEO PLACEHOLDER -->
+  
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-11-01-welcome -->
@@ -2895,21 +2742,20 @@ html, body {
       <!-- Understand the problem — usually "Read the Hasty Herald's claim" or similar opening -->
       <span class="todays-path-step"><span class="todays-path-step-num">1</span>Understand the problem</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 2 — varies by desk: "Work the Front Page Desk" / "Study the source" / "Read the map" / "Hear the perspectives" -->
+      
       <span class="todays-path-step"><span class="todays-path-step-num">2</span>Read the Preamble</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 3 — varies by assignment type: "Publish your Front Page Brief" / "Print the Correction" / "File your Map Note" / "Send your Recommendation" -->
+      
       <span class="todays-path-step"><span class="todays-path-step-num">3</span>Write your Front Page Brief</span>
     </div>
   </div>
 
   <!-- VIRTUE LENS — connects today's virtue to honest editorial practice -->
   <div class="virtue-lens">
-    <!-- ✏️ Replace "Honesty" with today's virtue from planning table (capitalized). -->
+    
     <div class="virtue-lens-label">★ Editor's Lens · Honesty ★</div>
     <div class="virtue-lens-text">
-      <!-- ✏️ 1-2 sentences connecting the virtue to careful journalism / careful history.
-           Pattern: "A [virtue] editor [does what]... it's tempting to [shortcut], but [virtue] means [careful action]." -->
+      
       Honesty means reporting the full story — even when it’s more complicated than a simple headline. The Herald says freedom was enough. An honest editor asks: was it? What evidence do we have?
     </div>
   </div>
@@ -2920,18 +2766,15 @@ html, body {
     <div class="herald-clipping">
       <div class="herald-masthead">The Hasty Herald</div>
       <div class="herald-tagline">Today's News · Yesterday · Maybe</div>
-      <!-- ✏️ HERALD HEADLINE — a snappy headline-style version of the Herald's claim.
-           Should sound exaggerated, certain, or oversimplified. -->
+      
       <div class="herald-headline">Freedom Is All You Need!</div>
-      <!-- ✏️ HERALD CLAIM — EXACT quote from planning table's Hasty Herald Claim column.
-           Will be wrapped in quotation marks automatically by CSS. -->
+      
       <p class="herald-claim">The Hasty Herald says that after independence, Americans only needed freedom — a stronger government was unnecessary and unwanted.</p>
       <div class="herald-byline">— Filed by The Herald, minutes ago</div>
       <div class="herald-stamp">Rushed to Print!</div>
     </div>
     <div class="herald-task">
-      <!-- ✏️ TASK PROMPT — invite the student to figure out what's wrong with the claim.
-           Keep it short. Reference "junior editor" and the day's investigation. -->
+      
       <strong>Your job, junior editor:</strong> You’ll investigate why the founders created the Constitution and whether freedom alone was really enough to hold the nation together.
     </div>
   </div>
@@ -2940,10 +2783,8 @@ html, body {
   <div class="role-callout">
     <div class="role-icon">✒️</div>
     <div class="role-text">
-      <!-- ✏️ ROLE TEXT — name the specific desk and what the team's been asked to do today.
-           Pattern: "You are a Junior Editor on the [Desk Name] at The Republic Gazette.
-           The Editor-in-Chief has asked the team to [verb] [today's topic]." -->
-      <strong>Your role today:</strong> You are a <strong>Junior Editor</strong> on the <strong>Front Page Desk</strong> at The Republic Gazette. The Editor-in-Chief has asked the team to You’ll read about the failure of the Articles of Confederation and the Preamble to the Constitution, then explain why the founders believed freedom required a framework. — and a Front Page Brief explaining why the Constitution was created.
+      
+      <strong>Your role today:</strong> You are a <strong>Junior Editor</strong> on the <strong>Front Page Desk</strong> at The Republic Gazette. The Editor-in-Chief has asked the team to find out why the founders wrote the Constitution and what its Preamble says it is for, then write a Front Page Brief.
     </div>
   </div>
 
@@ -2954,19 +2795,14 @@ html, body {
       <span class="editors-desk-from">— from Ms. Avery, Editor-in-Chief</span>
     </div>
     <div class="editors-desk-body">
-      <!-- ✏️ Virtue tag matches the lesson's virtue from planning table. -->
+      
       <span class="editors-desk-virtue-tag">Honesty</span>
       <div class="editors-desk-question">
-        <!-- ✏️ SOCRATIC QUESTION — pulled from planning table's Editor's Desk Prompt column,
-             specifically the "Socratic focus:" line embedded in it.
-             Examples: "Which event changed what came next — and how do we know?"
-                       "What does this source say, what can we infer, what must we still question?"
-                       "What does this map show, and what choice or pattern does it help us explain?" -->
+        
         "What decision would serve the common good, and what evidence supports that judgment?"
       </div>
       <div class="editors-desk-prompt">
-        <!-- ✏️ FOLLOW-UP — 1-2 sentences explaining how an editor practicing the day's virtue
-             should approach the question. Use phrases from planning table verbatim where helpful. -->
+        
         Keep this question on your desk as you investigate. The founders faced a real choice: keep the weak Articles or build something stronger. Your job is to explain what problem they were solving and why their solution mattered.
       </div>
     </div>
@@ -2977,18 +2813,10 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 2 — 🔍 THE DESK
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ DESK VARIANT — choose ONE based on the planning table's Planning Routine:
-       • Enter the Scene             → use `desk-header front-page`     (gold accent)
-       • Source Study                → use `desk-header source-desk`     (blue accent)
-       • Map Quest                   → use `desk-header map-room`        (green accent)
-       • Socratic Seminar + Notebook → use `desk-header editorial-board` (wood accent)
-     The desk identity in the header text changes accordingly. -->
+
 <div class="tab-panel" id="panel-desk">
 
-  <!-- ✏️ EXPLORE VIDEO PLACEHOLDER -->
+  
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-11-01-explore-explainer -->
@@ -3002,19 +2830,15 @@ html, body {
   </div>
 </div>
 
-  <!-- DESK HEADER — ✏️ swap variant class + icon + title to match today's desk -->
+  
   <div class="desk-header front-page">
-    <!-- ✏️ Icon options by desk: 🗞️ front-page · 🔍 source-desk · 🗺️ map-room · ⚖️ editorial-board -->
+    
     <div class="desk-icon-wrap">🗞️</div>
     <div class="desk-meta">
-      <div class="desk-label">Today's Workstation</div>
-      <!-- ✏️ Title options: Front Page Desk · Source Desk · Map Room · Editorial Board -->
+      <div class="desk-label">Today's Desk</div>
+      
       <div class="desk-title">Front Page Desk</div>
-      <!-- ✏️ Subtitle reflects what the desk does:
-           Front Page Desk: "Where junior editors gather the facts and write the brief."
-           Source Desk:     "Where one source is examined for what it says — and leaves out."
-           Map Room:        "Where map evidence helps explain patterns and choices."
-           Editorial Board: "Where the team weighs perspectives before recommending." -->
+      
       <div class="desk-subtitle">Where the biggest stories get their final check before print.</div>
     </div>
   </div>
@@ -3028,7 +2852,7 @@ html, body {
   -->
     <div class="content-section">
     <h2>🗞️ Why Did the Founders Create a New Government?</h2>
-    <p>The Hasty Herald says "After independence, Americans only needed freedom, not a stronger government." But freedom without a plan for governing is chaos — and the founders knew it. They'd already tried weak government under the Articles of Confederation. Now they had to answer a harder question: <em>What kind of government should free people create?</em></p>
+    <p>The Hasty Herald says "After independence, Americans only needed freedom, not a stronger government." But freedom without a plan for governing is chaos — total disorder — and the founders knew it. They'd already tried weak government under the Articles of Confederation. Now they had to answer a harder question: <em>What kind of government should free people create?</em></p>
 
     <div class="callout callout-info" style="border-left-color: var(--gazette-gold);">
       <div class="callout-icon">🗞️</div>
@@ -3038,12 +2862,12 @@ html, body {
       </div>
     </div>
 
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:16px 0;">
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin:16px 0;">
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #8B2D26;">
-        <div style="font-family:'Playfair Display',serif; font-weight:800; color:#8B2D26; font-size:15px; margin-bottom:8px;">📜 The Problem</div>
+        <div style="font-family:'Playfair Display',serif; font-weight:800; color:#8B2D26; font-size:15px; margin-bottom:8px;">📜 Quick Recap: The Problem</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0 0 8px;">After the Revolution, the states were loosely connected under the Articles of Confederation. There was no president, no national courts, and Congress couldn't collect taxes or regulate trade. States acted like independent countries — printing their own money, ignoring federal requests, and squabbling over borders.</p>
-          <p style="margin:0;">Shays' Rebellion (1786–87) showed that the government couldn't even protect its own citizens from armed uprisings. The founders concluded: freedom alone wasn't enough. They needed a system.</p>
+          <p style="margin:0 0 8px;"><em>You met the Articles of Confederation in Unit 10. Here is the short version.</em> After the Revolution, the states were loosely connected under the Articles of Confederation. There was no president, no national courts, and Congress couldn't collect taxes or regulate trade. States acted like independent countries — printing their own money, ignoring federal requests, and squabbling over borders.</p>
+          <p style="margin:0;">Shays' Rebellion (1786–87) showed that the government couldn't even protect its own citizens from armed uprisings (groups fighting against their own government). The founders concluded: freedom alone wasn't enough. They needed a system.</p>
         </div>
       </div>
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #2E6B4A;">
@@ -3062,6 +2886,7 @@ html, body {
         "We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America."
       </blockquote>
       <p style="font-family:'Crimson Text',serif; font-size:13px; color:var(--ink-soft); margin-top:8px; text-align:center;"><em>— Preamble to the U.S. Constitution, 1787</em></p>
+      <p style="font-family:'Crimson Text',serif; font-size:14px; color:var(--ink); margin:10px 0 0; line-height:1.6;"><strong>Words to know:</strong> <strong>Preamble</strong> — the opening part that says what the Constitution is for. <strong>domestic Tranquility</strong> — peace at home, inside the country. <strong>common defence</strong> — protecting the whole country together (defence is the old spelling of defense). <strong>general Welfare</strong> — the good of all the people. <strong>Posterity</strong> — the people born in the future. <strong>ordain</strong> — to officially set up.</p>
     </div>
 
     <div class="callout callout-think">
@@ -3077,7 +2902,7 @@ html, body {
     <div class="owl-buddy">
       <div class="owl-icon">🦉🗞️</div>
       <div class="owl-bubble">
-        Notice those words: "a more perfect Union." Not "a perfect Union" — a <em>more</em> perfect one. The founders knew the Articles weren't working. They weren't starting over — they were improving. An honest editor reports that nuance.
+        Notice those words: "a more perfect Union." Not "a perfect Union" — a <em>more</em> perfect one. The founders knew the Articles weren't working. They wrote a brand-new plan, but kept the same goal: one union of states — a more perfect one, not a perfect one. An honest editor reports that small but important difference.
       </div>
     </div>
 
@@ -3088,6 +2913,12 @@ html, body {
         <p>The Constitution was created because freedom alone — without a governing framework — led to disorder under the Articles of Confederation. The founders built a stronger government not to limit freedom, but to protect it.</p>
       </div>
     </div>
+  </div>
+
+  <div class="word-desk">
+    <h3>🔎 The Word Desk: <em>stit</em></h3>
+    <p><strong>stit</strong> means <em>to stand, or to set up</em>. A <strong>constitution</strong> is the plan that sets up a government and makes it stand. An <strong>institution</strong> is a group set up for a purpose, like a court or a school. A <strong>substitute</strong> is set in someone else’s place, and a <strong>superstition</strong> is a belief in luck or magic that is not based on facts.</p>
+    <p>Write one sentence about why the founders wrote one, using the word <strong>constitution</strong>.</p>
   </div>
 
   <div class="reflection-block">
@@ -3131,10 +2962,7 @@ html, body {
 </div>
 
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 3 — ✏️ FACT-CHECK
-     "Before the Gazette goes to print, fact-check the claims"
-     ═══════════════════════════════════════════════════════════════════════ -->
+
 <div class="tab-panel" id="panel-factcheck">
 
   <div class="factcheck-intro">
@@ -3143,14 +2971,7 @@ html, body {
     <div class="factcheck-intro-sub">Check each claim carefully. An honest paper publishes only what holds up.</div>
   </div>
 
-  <!-- ═══ 3 MULTIPLE-CHOICE QUESTIONS ═══
-       ✏️ Question structure: each MC has 3 options, exactly ONE correct.
-       Mark correctness with the second parameter of checkAnswer(qId, this, true|false).
-       Question types to vary:
-       Q1 — identification/categorization (apply definitions)
-       Q2 — application to a new example
-       Q3 — editor's-judgment question (often "what would an honest editor do?")
-  -->
+  
 
   <!-- QUESTION 1 -->
   <div class="factcheck-q" id="fc-q1">
@@ -3161,15 +2982,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>Because the king of England demanded a new government</span>
+        <span>Because the king of England had ordered the states to write a whole new plan of government</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
         <span class="factcheck-option-letter">B</span>
-        <span>Because the Articles were too weak — Congress couldn’t collect taxes, there were no national courts, and the government couldn’t handle crises like Shays’ Rebellion</span>
+        <span>Because the Articles were too weak to tax, to judge cases, or to stop Shays’ Rebellion</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because the states wanted to combine into one large state</span>
+        <span>Because all thirteen states wanted to join together into one single, very large state</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q1"></div>
@@ -3184,15 +3005,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>That the founders believed the Articles of Confederation were already perfect</span>
-      </div>
-      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
-        <span class="factcheck-option-letter">B</span>
-        <span>That the founders knew the Articles weren’t working and were trying to improve on them</span>
+        <span>That the founders believed the Articles of Confederation were already perfect and complete</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
+        <span class="factcheck-option-letter">B</span>
+        <span>That the founders wanted to copy the British system of government exactly, part for part</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
         <span class="factcheck-option-letter">C</span>
-        <span>That the founders wanted to copy the British system exactly</span>
+        <span>That the founders knew the Articles weren’t working and were trying to improve on them</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q2"></div>
@@ -3205,17 +3026,17 @@ html, body {
       <span class="factcheck-q-text">Why is the Herald’s claim that Americans “only needed freedom, not a stronger government” misleading?</span>
     </div>
     <div class="factcheck-options">
-      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
-        <span class="factcheck-option-letter">A</span>
-        <span>Because the founders wanted a monarchy instead of freedom</span>
-      </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
+        <span class="factcheck-option-letter">A</span>
+        <span>Because freedom without a plan led to disorder, and the Constitution protects freedom</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">B</span>
-        <span>Because freedom without a governing framework led to disorder, and the Constitution was created to protect freedom — not replace it</span>
+        <span>Because the founders really wanted to have a king again instead of keeping their freedom</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because the states had already agreed on a strong government before the Revolution</span>
+        <span>Because the states had already agreed on a strong government long before the Revolution</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q3"></div>
@@ -3227,7 +3048,7 @@ html, body {
     <div class="factcheck-score-meta" id="factcheckScoreMeta"></div>
   </div>
 
-  <!-- ✏️ CONDITIONAL VIDEOS -->
+  
   <div id="quizPerfectVideo" style="display:none;">
     <div class="video-placeholder">
       <span class="video-placeholder-icon">🎉</span>
@@ -3249,21 +3070,10 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 4 — 📰 GO TO PRESS
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ ASSIGNMENT ARTIFACT — choose ONE based on the planning table's routine:
-       • Enter the Scene    → Front Page Brief        (mini-masthead + headline + brief body)
-       • Source Study       → Gazette Correction      (mini-masthead + "CORRECTION NOTICE" + struck-through Herald wording + corrected text)
-       • Map Quest          → Gazette Map Note        (mini-masthead + "MAP NOTE" + map evidence callouts)
-       • Socratic Seminar   → Editorial Board Rec.    (mini-masthead + "EDITORIAL BOARD RECOMMENDATION" + perspectives + final rec)
-     The template below shows the Front Page Brief variant. Adapt the label and body
-     guidance per the routine. The structural shell (mini-masthead, headline input,
-     editable byline, body area, Archive Line, gathered answers, checklist, certificate)
-     is identical across all four. -->
+
 <div class="tab-panel" id="panel-press">
 
-  <!-- ✏️ ASSIGNMENT EXPLAINER VIDEO -->
+  
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-11-01-assignment-explainer -->
@@ -3284,8 +3094,7 @@ html, body {
       <div class="gazette-masthead-mini">
         <div class="gazette-masthead-mini-flags">
           <span>Vol. 1 · Issue 55</span>
-          <!-- ✏️ Label varies by assignment type:
-               "Front Page Brief" / "Gazette Correction" / "Map Note" / "Editorial Board" -->
+          
           <span>Front Page Brief</span>
         </div>
         <div class="gazette-masthead-mini-title">The Republic Gazette</div>
@@ -3293,16 +3102,14 @@ html, body {
       </div>
 
       <div class="gazette-article-area">
-        <!-- ✏️ Article label — match the artifact type -->
+        
         <div class="gazette-article-label">★ Front Page Brief — Junior Editor's Submission ★</div>
 
         <input class="gazette-headline-input" id="brief-headline" data-label="Headline" placeholder="Write your headline here..." />
         <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="✏️ Type your name" /></div>
 
         <div class="gazette-body-guidance">
-          <!-- ✏️ Guidance content varies by assignment type. Use the planning table's
-               "Gazette Assignment Prompt" column for the exact wording.
-               General pattern: 3-part structure with numbered items. -->
+          
           <strong>What goes in a Front Page Brief:</strong>
           <span>Write a short brief (3–5 sentences) explaining why the founders created the Constitution. Name at least one problem with the Articles of Confederation and connect it to a goal from the Preamble.</span>
         </div>
@@ -3320,10 +3127,8 @@ After independence, the Articles of Confederation... The founders created the Co
     <div class="archive-line-label">★ For the Archive ★</div>
     <div class="archive-line-title">Today's Archive Line</div>
     <div class="archive-line-desc">
-      <!-- ✏️ Use planning table's Archive Line Prompt column. Pattern is consistent:
-           "Some sentences are too important to lose. In one careful sentence,
-           write what future citizens should remember about [today's topic]." -->
-      Some sentences are too important to lose. In one careful sentence, write what <strong>future citizens</strong> should remember about how and why the u.s. government was created by the constitution.
+      
+      Some sentences are too important to lose. In one careful sentence, write what <strong>future citizens</strong> should remember about why the Constitution was written.
     </div>
     <textarea class="archive-line-input" id="archive-line" data-label="Archive Line" placeholder="Future citizens should remember..."></textarea>
   </div>
@@ -3351,8 +3156,7 @@ After independence, the Articles of Confederation... The founders created the Co
   <!-- TURN-IN CHECKLIST — above Next Issue. Certificate unlocks when ALL checked. -->
   <div class="checklist-card">
     <h3>✓ Before You Submit</h3>
-    <!-- ✏️ 5-6 checklist items. Adjust to match the lesson's actual deliverables.
-         Recommended pattern: Notebook → Fact-Check → Headline+Brief → Byline → Archive Line → Copy/Download -->
+    
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Answered all 3 questions in the Editor's Notebook</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Completed the Fact-Check questions</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Wrote a headline and front page brief</span></div>
@@ -3367,32 +3171,27 @@ After independence, the Articles of Confederation... The founders created the Co
   <!-- CERTIFICATE — locked by default. Reveals + fires confetti when checklist complete. -->
   <div class="cert-card locked" id="certCard">
     <div class="cert-label">★ The Republic Gazette Certifies ★</div>
-    <!-- ✏️ Certificate headline can vary per lesson:
-         General: "Issue 55 Published"
-         Synthesis lessons: "Special Edition Published"
-         Unit closers: "Volume ✏️ Issue ✏️ — Closed and Archived" -->
+    
     <div class="cert-headline">Issue 55 Published</div>
     <div class="cert-message">
-      <!-- ✏️ 2-sentence celebration. Reference the day's accomplishment and tie back to virtue/the Herald. -->
+      
       <strong>Well done, Junior Editor.</strong> You opened the civic editor’s desk with honesty — reporting why freedom needed a framework, not just a headline.
     </div>
   </div>
 
   <!-- NEXT ISSUE TEASER — points at the next lesson with a hook -->
   <div class="next-issue-teaser">
-    <!-- ✏️ Label includes the next lesson code. -->
+    
     <div class="next-issue-label">★ In the Next Issue (5.11.02) ★</div>
-    <!-- ✏️ Title is the next lesson's exact title from the planning table. -->
+    
     <div class="next-issue-title">Representative Government and the Constitutional Republic</div>
     <div class="next-issue-tease">
-      <!-- ✏️ Pull from planning table's Next-Issue Cliffhanger column.
-           Pattern: name the desk where the dispatch will arrive, mention the Herald has
-           already rushed to print a related claim. -->
-      A new dispatch arrives at the <em>Editorial Board</em> — and <strong>The Hasty Herald has already rushed to print</strong> Next issue, the Editorial Board convenes. The Herald says the majority can do whatever it wants. You’ll weigh the evidence and discover what representative government really means. Editors, sharpen your pencils.
+      
+      A new dispatch arrives at the <em>Editorial Board</em> — and <strong>The Hasty Herald has already rushed to print</strong>, saying the majority can do whatever it wants. You’ll weigh the evidence and discover what representative government really means. Editors, sharpen your pencils.
     </div>
   </div>
 
-  <!-- ✏️ CLOSING VIDEO -->
+  
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-11-01-closing -->
@@ -3667,7 +3466,7 @@ function checklistCheck() {
   } else {
     cert.classList.add('locked');
     cert.classList.remove('unlocked');
-    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 1 and certify the edition. (' + checked + ' of ' + rows.length + ')';
+    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 55 and certify the edition. (' + checked + ' of ' + rows.length + ')';
     hint.style.borderLeftColor = 'var(--gazette-gold)';
     hint.style.background = 'var(--paper-cream)';
     confettiFired = false; // allow re-fire if user unchecks and re-completes
@@ -4024,5 +3823,7 @@ window.addEventListener('load',function(){run();setTimeout(run,800);setTimeout(r
 })();
 </script>
 <!-- /OAO-STD-TIPS -->
+<script type="application/json" id="rg-data">{"lesson":"5.11.01","title":"How and Why the U.S. Government Was Created by the Constitution","issue":55,"quiet":false,"minWords":25,"keepCase":false,"pWho":"voice","place":"the Front Page Desk at The Republic Gazette","drawerSub":"<b>Evidence<\/b> is a detail that helps answer today’s question: <i>if Americans had already won their freedom, why did they write a whole new plan of government?<\/i>","connector":"Last issue closed Unit 10 with a map of the war. Today a new unit opens: the war is won, so why write a Constitution?","storySoFar":"You’re a Junior Editor at The Republic Gazette, a newspaper that checks before it prints. Our rival, The Hasty Herald, prints fast and checks little. Every issue you publish gets filed in the Morgue.","recordFoot":"(The Herald’s clipping was written for this lesson from facts the unit teaches. The words in quotation marks on the Desk cards are the Preamble’s own words, signed in Philadelphia on 17 September 1787.)","lens":"An honest editor doesn’t pick the easy version. Government and freedom were not enemies in 1787 — the founders built one to protect the other.","stages":[{"tab":"dispatch","t":"Hold the headline to the light","k":"The Dispatch","why":"The Herald jumps from 1783 to “all solved.” Light up the years it skipped."},{"tab":"desk","t":"Flip the six goals","k":"The Front Page Desk","why":"Read each goal in the Preamble’s own words, then flip it to find the problem it was written to fix."},{"tab":"factcheck","t":"Check the claims","k":"The Fact-Check","why":"Test one claim at a time with evidence."},{"tab":"press","t":"File your Front Page Brief","k":"Go to Press","why":"Make one claim about why the Constitution was written, and back it with evidence."}],"scene1":{"type":"ghost","title":"The headline that skipped four years","heraldFrom":"The Hasty Herald’s story, written for this lesson. It is a claim to check, not a fact.","head":"FREE AT LAST — ALL SOLVED!","heraldLine":"The war is won and the king is gone. Americans only needed freedom, not a stronger government. Nothing left to fix.","from":1783,"to":1787,"lightT":"Hold it to the light","litT":"All lit up","steps":["1784–1785: Congress had no power to tax. It could only ask the states for money, and they often sent little or none. Soldiers waited years for their pay, and the country could not pay its debts.","1785–1786: The states acted like thirteen separate countries. Some taxed goods from their neighbors. Some printed their own paper money, and some of it lost value. Congress could not make them work together.","1786–1787: In Massachusetts, farmers deep in debt took up weapons and closed the courts. This was Shays’ Rebellion. Congress had no army to send. In May 1787, delegates met in Philadelphia."],"ghosts":["taxes","debt","trade","Shays","courts"],"close":"The Herald jumped from 1783 to “all solved” and skipped four hard years. Freedom was won in 1783. Running a free country was the part nobody had solved yet.","todoT":"Tap Hold it to the light until all three skipped years are lit.","seal":{"q":"Your gut call, before the evidence — after 1783, was freedom enough?","opts":["Yes — once they were free, nothing else was needed","No — a free country still needed a plan to run it","Not sure yet"],"reveal":["That was the Herald’s answer too. Six goals on six cards say otherwise.","The six cards back you up: every goal answers a problem from those four years.","Fair. The six cards are the evidence — now you can decide."]},"sealed":"It opens again when you finish the six cards on the Desk tab.","srcLabel":"Fact from the lesson","job":{"do":"1. Read the Herald’s headline. 2. Hold it to the light three times. 3. Make your gut call and seal it.","why":"Seeing the years the Herald skipped sets up today’s question: why write a new plan of government?","use":"Your sealed answer opens again on the Desk tab.","words":[["Articles of Confederation","the first plan of government for the United States, used from 1781 to 1789"],["rebellion","a fight against the people in charge"]]}},"broadsheet":{"tab":"desk","kicker":"A New Government · Front Page Desk","head":"Six Goals, Six Problems","deck":"The Preamble names six goals. Every one was written because something went wrong.","dateline":"Vol. I · No. 55 · Price: One Penny","ears":["Issue 55 · Why a Constitution?","📜 We the People"],"fold":"Below the fold","place":"THE FRONT PAGE DESK","lede":"Read each goal in the Preamble’s own words. Then flip the card to find the problem behind it.","evIntro":"Evidence is a detail that helps answer today’s question: why did a free country need a new plan of government? Tap 🧰 Tools, then 🖍 Highlight, drag across a line on a card, then ＋ Save as evidence. Save 2.","steps":[{"key":"sun","t":"Flip the six cards"},{"key":"word","t":"Crack the word"},{"key":"notebook","t":"Write in your notebook"}]},"explore":{"reading":{"type":"flips","title":"The Preamble says. The problem behind it.","srcLabel":"Fact from the lesson","times":["The Preamble says","The problem behind it"],"flipT":"Flip the card: what went wrong in the 1780s?","lockedT":"Flip the card and answer its question to go on","mythT":"Fact-check the Herald below to go on","miniAfter":"union","cols":[{"id":"union","n":"1","icon":"🤝","short":"A more perfect Union","who":"Thirteen states pulling apart","year":"1787","place":"“to form a more perfect Union”","lawSrc":"Preamble to the Constitution","lines":["“…in Order to form a more perfect Union…” A union is a group joined together.","Under the Articles, the states acted like thirteen small countries. They argued over trade and borders, and Congress could not make them work together."],"fact":"“More perfect” means better, not perfect. The writers were fixing a union that already existed, not promising a flawless one.","ask":"Why does the Preamble say “more perfect” and not “perfect”?","opts":[{"t":"Because the founders believed the Articles were already perfect","ok":false,"say":"If the Articles were perfect, no one would have met in Philadelphia."},{"t":"Because they wanted a better union, not a flawless one","ok":true,"say":"Yes. Better than before — and still able to improve."},{"t":"Because the founders wanted to end the union of the states","ok":false,"say":"The opposite. They wanted the states joined more tightly."}]},{"id":"justice","n":"2","icon":"⚖️","short":"Justice","who":"No national courts","year":"1787","place":"“establish Justice”","lawSrc":"Preamble to the Constitution","lines":["“…establish Justice…” To establish something is to set it up so it lasts.","The Articles set up no national courts. When people from different states argued over money or land, there was no country-wide court to settle it fairly."],"fact":"The Constitution created the Supreme Court and let Congress add more national courts below it.","ask":"Which problem did “establish Justice” answer?","opts":[{"t":"There were no national courts to settle fights between states","ok":true,"say":"Yes. Fair rules need a fair place to settle them."},{"t":"A king across the ocean was still deciding every court case here","ok":false,"say":"The king was gone by 1783. The gap was that there were no national courts at all."},{"t":"Too many national courts were giving out very different answers","ok":false,"say":"There were none. That was the problem."}]},{"id":"peace","n":"3","icon":"🏠","short":"Peace at home","who":"Shays’ Rebellion, 1786–87","year":"1787","place":"“insure domestic Tranquility”","lawSrc":"Preamble to the Constitution","lines":["“…insure domestic Tranquility…” Domestic means at home, inside the country. Tranquility means peace and calm.","In 1786, farmers in Massachusetts who were deep in debt took up weapons and closed the courts. This uprising — a group fighting against its own government — was Shays’ Rebellion. Congress had no army to send."],"fact":"Massachusetts raised its own soldiers, paid for by Boston merchants, and ended the uprising in early 1787. Many leaders saw it as proof that the Articles were too weak.","ask":"What does “domestic Tranquility” mean?","opts":[{"t":"Peace with countries far across the ocean","ok":false,"say":"Domestic means at home. This goal is about peace inside the country."},{"t":"Peace at home, inside the country","ok":true,"say":"Yes. Shays’ Rebellion was trouble at home."},{"t":"A quiet time with no laws or courts at all","ok":false,"say":"Shays’ Rebellion shut the courts. That was the trouble, not the goal."}]},{"id":"defence","n":"4","icon":"🛡️","short":"Common defence","who":"An army of about 80","year":"1787","place":"“provide for the common defence”","lawSrc":"Preamble to the Constitution","lines":["“…provide for the common defence…” Common means shared by everyone. Defence is the old spelling of defense: protection.","Congress could ask the states for soldiers and money, but it could not make them give. In 1784 it sent the army home and kept about 80 soldiers. British soldiers stayed in forts on American land."],"fact":"Under the Constitution, Congress could raise an army and a navy and pay for them with taxes.","ask":"Why did the states need one shared defense?","opts":[{"t":"So each state could keep its own army to use against the others","ok":false,"say":"That was the danger, not the goal."},{"t":"So the country would never need soldiers or forts again","ok":false,"say":"A shared defense still needs soldiers. It just doesn’t leave each state alone."},{"t":"So one weak state was not left to defend itself","ok":true,"say":"Yes. Thirteen states together are stronger than one."}]},{"id":"welfare","n":"5","icon":"🌾","short":"General Welfare","who":"Money trouble everywhere","year":"1787","place":"“promote the general Welfare”","lawSrc":"Preamble to the Constitution","lines":["“…promote the general Welfare…” General means for everyone. Welfare means being well: safe, healthy and doing all right.","Congress could not collect taxes or control trade. States taxed each other’s goods and printed their own money, and some of it lost value. Business was hard, and debts went unpaid."],"fact":"Under the Constitution, Congress could collect taxes and control trade between the states.","ask":"What does “the general Welfare” mean?","opts":[{"t":"The good of the people in one state at a time","ok":false,"say":"General means for everyone, not one state."},{"t":"The good of all the people","ok":true,"say":"Yes. Everyone doing all right, not just a few."},{"t":"Extra money for the leaders of the government","ok":false,"say":"Welfare here means the people being well, not leaders getting paid."}]},{"id":"liberty","n":"6","icon":"🔔","short":"Blessings of Liberty","who":"Freedom that has to be kept","year":"1787","place":"“secure the Blessings of Liberty”","lawSrc":"Preamble to the Constitution","lines":["“…and secure the Blessings of Liberty to ourselves and our Posterity…” Secure means keep safe. Posterity means the people born later.","The Revolution was fought for liberty. But a government too weak to keep order, pay its debts or defend the country could not keep that liberty safe — not then, and not for the children born later."],"fact":"Honest history: in 1787 these blessings did not reach everyone. Enslaved people, Native nations and most women were left out. Over time, Americans used these same words to argue for including them.","ask":"Who does “our Posterity” mean?","opts":[{"t":"Only the men who wrote and signed the plan","ok":false,"say":"Posterity means the people who come later — that includes you."},{"t":"The king of Britain and his family","ok":false,"say":"The king was who they had just broken away from."},{"t":"The people born in the future","ok":true,"say":"Yes. The plan was written for people not yet born."}],"calm":true}],"myths":[{"after":"union","calm":true,"claim":"The Constitution was perfect from day one.","fact":"Its own words say “more perfect,” not perfect. In 1787 it allowed slavery to go on, and most people could not vote. Americans have changed it 27 times since, with amendments."},{"after":"liberty","claim":"A stronger government always means less freedom.","fact":"Not in this plan. Its last goal is to “secure the Blessings of Liberty” — to keep freedom safe. And the writers split its power into three branches with limits, so it could not grow too strong."}],"close":"Six goals, and every one answers a problem from the 1780s. The founders did not choose government over freedom. They built a government to keep freedom safe.","job":{"do":"1. Read the Preamble’s words. 2. Flip the card. 3. Answer its question. 4. Fact-check the Herald when it prints.","why":"Each goal was written to fix a real problem. Finding the problem shows why freedom alone was not enough.","use":"The cards you flip become evidence for your Front Page Brief.","words":[["Preamble","the opening part of the Constitution that says what it is for"],["domestic Tranquility","peace at home, inside the country"],["common defence","protecting the whole country together"],["general Welfare","the good of all the people"],["Posterity","the people born in the future"],["ordain","to officially set something up"],["framework","a plan that holds the parts of something together"]]}}},"almanac":{"mini":{"img":false,"title":"Did you know?","t":"The first full draft, printed on August 6, 1787, began “We the people of the States of New-Hampshire, Massachusetts, Rhode-Island…” and named all thirteen states. The final version, in September, said “We the People of the United States.” One reason: nobody knew yet which states would agree to it.","q":"What changes when the Constitution speaks for “the People of the United States” instead of a list of states?","cap":"Fact from the lesson"}},"vocab":{"type":"worddesk","title":"The Word Desk: stit","root":"stit","meaning":"to stand, or to set up","words":[{"parts":["con","stit","ution"],"root":1,"m":"the plan that sets up a government and its rules"},{"parts":["in","stit","ution"],"root":1,"m":"a group set up for a purpose, like a court or a school"},{"parts":["sub","stit","ute"],"root":1,"m":"someone or something set in another’s place"},{"parts":["super","stit","ion"],"root":1,"m":"a belief in luck or magic that is not based on facts"}],"factQ":"Discovery:","fact":"stit means to stand or set up. A constitution is what sets a government up and makes it stand. The Articles could not stand on their own.","claim":{"prompt":"Use the word constitution in a sentence about why the founders wrote one.","starter":"The founders wrote a constitution because…","must":"constitution","word":"constitution","min":8},"job":{"do":"1. Tap the root stit in each word. 2. Read what each word means. 3. Use constitution in one sentence.","why":"Spotting stit shows that a constitution is the thing that sets a government up.","use":"You can use the word in your Front Page Brief."}},"claimIntro":"The Herald printed two more claims. Check each one, one at a time: is it Supported, Misleading, or is there Not enough evidence?","claimChecks":[{"id":"over","claim":"The Hasty Herald says: “The war ended in 1783, so the country’s troubles were over.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"The skipped years on the Dispatch tab show the troubles kept coming."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. The war did end in 1783. But debts, quarrels between states and Shays’ Rebellion all came after."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: the years you lit up and the six cards."}],"details":[{"from":"The Herald:","t":"“Free at last — all solved!”","ok":false,"say":"That is the claim you are checking, not evidence for it."},{"from":"The Desk:","t":"Congress could not collect taxes, so debts went unpaid.","ok":true,"say":"Yes — a trouble that started after the war."},{"from":"The Desk:","t":"Shays’ Rebellion broke out in 1786, three years after the war.","ok":true,"say":"Yes — trouble at home, long after 1783."}],"whyQ":"How does it show that?"},{"id":"liberty","claim":"A reader writes in: “The Preamble says one reason for the new government is to keep liberty safe.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":true,"say":"Yes. The last goal reads “secure the Blessings of Liberty,” and secure means keep safe."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":false,"say":"It doesn’t point anywhere wrong. Read card 6 again."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"The Preamble’s own words are the evidence. Read card 6."}],"details":[{"from":"The Desk:","t":"Card 6: “secure the Blessings of Liberty to ourselves and our Posterity.”","ok":true,"say":"Yes — the Preamble’s own words."},{"from":"The Herald:","t":"“Government and freedom are enemies.”","ok":false,"say":"That is the Herald’s opinion, not evidence."},{"from":"The Desk:","t":"Secure means to keep something safe.","ok":true,"say":"Yes — that is what the goal asks the government to do."}],"whyQ":"How does it show that?"}],"quizMiss":[{"A":"The king had no say by then. The trouble was inside the country: the Articles were too weak.","C":"The states stayed separate states. They wanted a stronger union, not one big state."},{"A":"If the Articles were perfect, nobody would have met in Philadelphia to replace them.","B":"They had just fought a war to get away from the British system."},{"B":"The founders had just fought to get rid of a king.","C":"Before the Revolution there were no United States to agree on anything."}],"planner":{"type":"layout","title":"Plan your Front Page Brief","why":{"icon":"📰","q":"Why plan first?","t":"Before writing a brief, an editor decides what the claim is and which evidence carries it."},"todo":"1. Pick your angle. 2. Pick two goals. 3. Say what problem each one answered.","head":{"label":"Your angle: what will your brief argue?","own":"Or write your own:","choices":[{"t":"The founders built a government to protect freedom, not to replace it","ok":true,"tip":"Cards 3 and 6 carry this.","fit":["peace","liberty"],"fitTip":"Good fits: Peace at home and Blessings of Liberty.","ideas":["Built to Protect Freedom","Freedom Needed a Plan"]},{"t":"“We the People”: the new government spoke for the whole country, not thirteen states","ok":true,"tip":"Card 1 and the Did you know? box.","fit":["union","welfare"],"fitTip":"Good fits: A more perfect Union and General Welfare.","ideas":["We the People","One People, Not Thirteen"]},{"t":"After 1783, freedom was all Americans needed","ok":false,"hint":"That is the Herald’s headline. You lit up four years of trouble that say otherwise."}]},"p1Label":"Goal 1","p2Label":"Goal 2","cmpHd":"Compare the two goals you picked. These are your notes from the Desk tab.","cmpQ":"What problem from the 1780s did each goal answer?","whyLabel":"Why freedom alone was not enough","factors":["What the Preamble says","The problem behind it","How a stronger government helps"],"close":"Good plan. Now write it in your own words in the newsroom below.","job":{"do":"1. Pick an angle. 2. Pick two goals. 3. Pick what you will compare. 4. Write one line on why it matters.","why":"A brief needs a point, not just more facts.","use":"Your plan fills the headline and comparison below."}},"newsroom":{"title":"Your Front Page Brief","todo":"Write each part in your own words. Attach evidence.","trayFoot":"A line from one of the six cards is evidence you can use.","trayEmpty":"Nothing saved yet. On the Desk tab: 🧰 Tools, 🖍 Highlight, then <b>＋ Save as evidence<\/b>.","evMin":2,"whyMin":6,"corMin":15,"corAsk":"The Herald printed “Free at last — all solved!” Write one or two sentences saying what is true instead.","ideas":["Built to Protect Freedom","We the People"],"paras":[{"k":"cmp","t":"Make your claim","short":"Your Front Page Brief (at least 25 words)","kick":"The brief","ask":"Say why the founders wrote the Constitution, and use at least two goals from the Preamble as evidence.","ph":"The founders wrote the Constitution because…","rows":5,"min":25,"ev":true,"notes":["journal1","journal2","cardnotes"],"starters":["The founders wrote a new plan of government because","Two goals in the Preamble that answer real problems are"]},{"k":"exp","t":"Why “only freedom” does not hold","short":"Why the Herald is too simple (at least 15 words)","kick":"The reason","ask":"Explain what the Herald’s claim leaves out. Name one problem from the 1780s that freedom alone could not fix.","ph":"Freedom alone was not enough because…","rows":4,"min":15,"ev":true,"notes":["journal1","journal3","claims","cardnotes"],"starters":["Freedom alone was not enough because","One problem freedom could not fix was"]}],"job":{"do":"1. Write each part. 2. Tap ＋ Add evidence and say what it proves.","why":"A brief makes a claim and backs it, instead of just listing facts.","use":"Your brief prints on the front page when you go to press."}},"evHints":{"nudges":{"ev1":"evnudge1","ev2":"evnudge2"},"check":{"rx":"preamble|union|justice|court|tranquility|domestic|peace|defen|army|soldier|welfare|liberty|posterity|secure|tax|debt|trade|money|shays|rebellion|uprising|massachusetts|articles|confederation|congress|state|philadelphia|1781|1783|1784|1786|1787|we the people|perfect|enslav|women|native|amend|branch","off":"This looks like directions, not evidence. Try a line from one of the six cards.","herald":"That’s the Herald’s own claim. Save a fact that answers it instead.","direction":"That’s a direction, not evidence. Highlight a line on a card."},"find":{"cmp":{"t":"Try the back of one of the two goals you picked — the problem it answered.","go":[{"l":"The six cards","tab":"desk","sel":"#rg-bs-sun"}]},"exp":{"t":"Try card 3 (Shays’ Rebellion) or card 5 (taxes and money).","go":[{"l":"The six cards","tab":"desk","sel":"#rg-bs-sun"}]}}},"readyGroups":[{"t":"Finish the Desk and Fact-Check","k":["notebook","fact"]},{"t":"Write your Front Page Brief","k":["head","by","cmp","exp","cor","rev","arch"]},{"t":"Add evidence (at least 2, each with your reason)","k":["ev"]},{"t":"Check your own work","k":["self"]}],"selfIntro":"Before you print, check your own work.","selfCheck":["I said why the founders wrote the Constitution.","I used at least two goals from the Preamble as evidence.","I named one problem freedom alone could not fix.","I wrote an honest Archive Line sentence."],"hlCoach":{"title":"Highlight like an editor","tips":[["🟩","Save evidence first.","Drag across a line on a card, then tap ＋ Save as evidence. It turns green and goes in your drawer."],["🔑","Key words carry the idea.","Mark the goal or the problem — a year, a place, a word from the Preamble."],["✂️","Skip the glue words.","Leave the, a, and, of plain — they don’t carry the idea."]],"practice":"Try it on the Preamble’s words on card 1."},"camera":{"missions":["Snap a set of rules near you — on a sign, a game box or a classroom wall — and find what the rules are for"],"how":"Tap 🧰 Tools at the bottom right, then 📷 Snap, then drag a box around anything. You can put your photo in your evidence drawer.","onPage":false},"flags":{"journal-q1":[{"t":"Names a real problem","rx":"tax|debt|money|trade|court|army|soldier|shays|rebellion|uprising|weak|fight|argu|quarrel","n":1},{"t":"Says why freedom was not enough","rx":"because|so|without|couldn|could not|no power|order|protect|keep","n":1}],"journal-q2":[{"t":"Names two goals","rx":"union|justice|tranquility|peace|defen|welfare|liberty|blessings","n":2},{"t":"Says why they need government","rx":"because|so|need|court|army|tax|law|protect|keep|enforce","n":1}],"journal-q3":[{"t":"Names what the claim misses","rx":"problem|trouble|weak|order|chaos|disorder|plan|framework|protect|secure|shays|tax|debt","n":1},{"t":"Uses evidence","rx":"shays|1786|1787|tax|debt|court|army|preamble|liberty|union|because","n":1}]},"hints":{"journal-q1":["Look at the years you lit up on the Dispatch tab.","Pick one problem: taxes, trade, or Shays’ Rebellion.","Try: “Freedom alone wasn’t enough because ___. For example, ___.”"],"journal-q2":["Each card on the Desk is one goal.","Pick two cards and read the back of each.","Try: “Two goals are ___ and ___. They need a government because ___.”"],"journal-q3":["What did the Herald leave out between 1783 and 1787?","Use the last card: what does “secure” mean?","Try: “The claim is misleading because ___.”"]},"texts":{"hello":"Good morning, Junior Editor. It’s Ms. Avery.","toast":"A clipping from the Herald just came in. Tap my picture at the top.","opening":[{"t":"New unit, same rival. The Herald says once the war was won, nothing was left to fix. See its headline on tab 1."},{"t":"Look at the years it jumps over. Hold the page to the light and find what happened in between.","choice":"start"}],"choices":{"start":{"scene":"open","list":[{"t":"What did it skip?","reply":"Four years. Hold it to the light three times and you’ll see."},{"t":"I’m ready.","end":true,"reply":"Good. Light up all three, then seal your gut call."}]},"evnudge1":{"scene":"desk","list":[{"t":"Show me where.","reply":"Highlight a line on the back of any card you have flipped — the problem it answered.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’ve got it.","end":true,"reply":"Good."}]},"evnudge2":{"scene":"desk","list":[{"t":"Show me another.","reply":"Try a second card — a different goal and a different problem.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’m okay.","end":true,"reply":"All right."}]}},"beats":{"spyLocked":[{"t":"Sealed. Now go to the Desk tab (tab 2).","scene":"dispatch"}],"sunDone":[{"t":"Six goals, six problems. Next: the Fact-Check tab (tab 3).","scene":"desk"}],"quizDone":[{"t":"Claims checked. Now the Go to Press tab (tab 4). Plan your page first, then write.","scene":"factcheck"}]}},"voice":[{"at":"desk","slot":"v1","label":"Flip and find what","script":"Every goal on these cards was written because something went wrong. Somebody wasn't paid. Somebody's court was shut. Somebody's army went home. Flip each card and find what went wrong. That is why the goal is there."},{"at":"press","slot":"v2","label":"The harder version","script":"The Herald's version is easy: freedom good, government bad. The honest version is harder. In 1787, government and freedom were on the same side. Write the harder one, and back it with two cards."}],"cues":{"v1":[{"at":"^cards","sel":"#panel-desk .rg-fp-desk","fx":"glow","scroll":true},{"at":"^Flip","sel":"#panel-desk .rg-fp-ans","fx":"point"},{"at":"^goal","sel":"#panel-desk .rg-fp-law","fx":"glow"}],"v2":[{"at":"^easy","sel":"#panel-press .rg-nd-sec","fx":"glow","scroll":true},{"at":"^harder","sel":"#panel-press .rg-nd-sec.cor","fx":"glow"}]},"cueWords":{}}</script>
+<script src="assets/sparkle/rg-sparkle.js"></script>
 </body>
 </html>
