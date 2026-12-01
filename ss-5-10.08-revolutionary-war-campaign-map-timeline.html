@@ -2258,6 +2258,7 @@ html, body {
 </style>
 <!-- OAO-VIDEO-HIDE v1: empty video slots stay hidden; the manifest loader reveals a slot only when a ready video is placed in it -->
 <style>.video-ratio:not(.has-video){display:none !important;}</style>
+<link rel="stylesheet" href="assets/sparkle/rg-sparkle.css">
 </head>
 <body>
 
@@ -2489,11 +2490,7 @@ html, body {
   <span class="progress-pct" id="progressPct">0%</span>
 </div>
 
-<!-- ═══ HERO — NEWSPAPER MASTHEAD WITH STANDARD ILLUSTRATION ═══
-     ✏️ MASTHEAD: keep "The Republic Gazette" title and Honest Reporting tagline static.
-     ✏️ FLAGS: update Vol. (academic year), Issue # (count up across the year), and date.
-     HERO SVG: the "historian's desk" scene below is STANDARD across all G5 lessons.
-     Do NOT rebuild it. Only change the hero-headline-strip text (lesson title). -->
+
 <div class="hero-newspaper">
   <div class="masthead-overlay">
     <div class="masthead-flags">
@@ -2505,167 +2502,47 @@ html, body {
   </div>
 
   <div class="hero-illustration-wrap">
-    <!-- STANDARD G5 HERO — Historian's Desk scene. Same on every G5 lesson.
-         Do NOT rebuild per lesson. The desk (letter, textbook, framed photo,
-         magnifying glass, gazette pages, quill + inkwell) represents the
-         Republic Gazette editorial workspace year-round. -->
-    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <linearGradient id="deskGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#A67B45"/>
-        </linearGradient>
-        <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FFE5A0" stop-opacity="0.7"/>
-          <stop offset="1" stop-color="#FFE5A0" stop-opacity="0"/>
-        </radialGradient>
-        <linearGradient id="paperGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#FAF0E0"/>
-          <stop offset="1" stop-color="#F0E0C0"/>
-        </linearGradient>
-        <linearGradient id="lensGrad" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stop-color="#B8E5FF" stop-opacity="0.45"/>
-          <stop offset="1" stop-color="#E5F4FF" stop-opacity="0.25"/>
-        </linearGradient>
-        <linearGradient id="bookGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#7B3A2A"/>
-          <stop offset="1" stop-color="#5C2818"/>
-        </linearGradient>
-        <linearGradient id="photoFrameGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#8B5A2E"/>
-        </linearGradient>
-        <pattern id="newsprint" patternUnits="userSpaceOnUse" width="60" height="6">
-          <rect width="60" height="1.5" fill="#1A2138" opacity="0.18"/>
-          <rect y="3" width="50" height="1.2" fill="#1A2138" opacity="0.15"/>
-        </pattern>
-      </defs>
-
-      <!-- Desk surface -->
-      <rect x="0" y="160" width="920" height="100" fill="url(#deskGrad)"/>
-      <line x1="0" y1="180" x2="920" y2="180" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-      <line x1="0" y1="210" x2="920" y2="210" stroke="#8B5A2E" stroke-width="0.5" opacity="0.3"/>
-      <line x1="0" y1="240" x2="920" y2="240" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-
-      <!-- Wall behind desk -->
-      <rect x="0" y="0" width="920" height="160" fill="#F4ECD8"/>
-
-      <!-- Lamp glow -->
-      <circle cx="180" cy="40" r="120" fill="url(#lampGlow)"/>
-
-      <!-- Floating Gazette newsprint pages -->
-      <g transform="translate(720, 30)">
-        <g style="animation: heroDrift1 7s ease-in-out infinite;">
-          <rect x="0" y="0" width="80" height="100" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(8)"/>
-          <rect x="6" y="10" width="68" height="3" fill="#1A2138" opacity="0.6" transform="rotate(8)"/>
-          <rect x="6" y="20" width="68" height="80" fill="url(#newsprint)" transform="rotate(8)"/>
-        </g>
-      </g>
-      <g transform="translate(800, 60)">
-        <g style="animation: heroDrift2 9s ease-in-out infinite 0.5s;">
-          <rect x="0" y="0" width="70" height="90" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(-6)"/>
-          <rect x="6" y="10" width="58" height="3" fill="#1A2138" opacity="0.6" transform="rotate(-6)"/>
-          <rect x="6" y="20" width="58" height="70" fill="url(#newsprint)" transform="rotate(-6)"/>
-        </g>
-      </g>
-
-      <!-- Quill + inkwell -->
-      <g transform="translate(50, 150)">
-        <ellipse cx="0" cy="40" rx="22" ry="6" fill="#5C2818" opacity="0.4"/>
-        <path d="M -18 36 L -22 5 L 22 5 L 18 36 Z" fill="#3D1F12"/>
-        <ellipse cx="0" cy="5" rx="22" ry="6" fill="#1A1F2E"/>
-        <ellipse cx="0" cy="5" rx="14" ry="3" fill="#0E1426"/>
-        <line x1="5" y1="0" x2="55" y2="-80" stroke="#8B5A2E" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 50 -75 Q 60 -82 65 -85 Q 70 -80 60 -70 Q 55 -65 48 -68 Z" fill="#FAF3E0" stroke="#D4C9A8" stroke-width="0.8"/>
-        <path d="M 52 -75 Q 58 -78 62 -80" stroke="#D4A574" stroke-width="0.6" fill="none"/>
-      </g>
-
-      <!-- Source 1: Handwritten letter -->
-      <g transform="translate(180, 70) rotate(-4)">
-        <rect x="0" y="0" width="160" height="180" fill="url(#paperGrad)" stroke="#8B7355" stroke-width="1.5"/>
-        <line x1="12" y1="22" x2="148" y2="22" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="34" x2="135" y2="34" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="46" x2="142" y2="46" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="58" x2="120" y2="58" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="70" x2="145" y2="70" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="82" x2="128" y2="82" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="94" x2="140" y2="94" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="106" x2="115" y2="106" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="118" x2="138" y2="118" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="130" x2="100" y2="130" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <path d="M 90 155 Q 100 150 110 155 T 130 158" stroke="#5C3D24" stroke-width="1.4" fill="none"/>
-        <circle cx="135" cy="155" r="14" fill="none" stroke="#8B2D26" stroke-width="1.5" opacity="0.5"/>
-        <circle cx="135" cy="155" r="9" fill="none" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-        <path d="M 128 155 L 142 155 M 135 148 L 135 162" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-      </g>
-
-      <!-- Source 2: History textbook -->
-      <g transform="translate(360, 90) rotate(3)">
-        <rect x="0" y="0" width="140" height="170" fill="url(#bookGrad)" rx="3"/>
-        <rect x="0" y="0" width="6" height="170" fill="#4A1E10"/>
-        <rect x="20" y="20" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="28" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="35" y="50" width="70" height="50" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <circle cx="70" cy="75" r="14" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <path d="M 60 75 L 80 75 M 70 65 L 70 85" stroke="#D4A574" stroke-width="1" opacity="0.7"/>
-        <rect x="20" y="115" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="123" width="80" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="150" width="60" height="2" fill="#D4A574" opacity="0.5"/>
-      </g>
-
-      <!-- Source 3: Photograph in frame -->
-      <g transform="translate(520, 105) rotate(-2)">
-        <rect x="0" y="0" width="130" height="120" fill="url(#photoFrameGrad)"/>
-        <rect x="8" y="8" width="114" height="104" fill="#3D2A1C"/>
-        <rect x="14" y="14" width="102" height="92" fill="#E8C088"/>
-        <rect x="14" y="14" width="102" height="40" fill="#A8C4D4"/>
-        <circle cx="90" cy="30" r="8" fill="#FAE5A0"/>
-        <path d="M 14 54 L 30 38 L 50 50 L 75 32 L 100 48 L 116 42 L 116 54 Z" fill="#7B5C40"/>
-        <rect x="14" y="54" width="102" height="52" fill="#9D7A50"/>
-        <ellipse cx="30" cy="78" rx="10" ry="14" fill="#5C7A4A"/>
-        <ellipse cx="90" cy="82" rx="11" ry="15" fill="#4A6238"/>
-        <path d="M 0 0 L 18 0 L 0 18 Z" fill="#8B5A2E" opacity="0.4"/>
-      </g>
-
-      <!-- Magnifying lens (floating animation) -->
-      <g transform="translate(440, 60)" style="animation: heroLensFloat 4.5s ease-in-out infinite;">
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#8B5A2E" transform="rotate(35 55 60)"/>
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#5C3D24" opacity="0.5" transform="rotate(35 55 60)"/>
-        <circle cx="40" cy="40" r="38" fill="none" stroke="#B8923E" stroke-width="6"/>
-        <circle cx="40" cy="40" r="38" fill="url(#lensGrad)"/>
-        <ellipse cx="30" cy="30" rx="14" ry="8" fill="#FFFFFF" opacity="0.35"/>
-        <path d="M 12 38 Q 18 22 30 18" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.6"/>
-      </g>
-
-      <!-- Ink sparkles (pulsing animation) -->
-      <g transform="translate(55, 105)" style="animation: heroSparkle 2.5s ease-in-out infinite;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-      <g transform="translate(675, 95)" style="animation: heroSparkle 3.2s ease-in-out infinite 1s;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-
-      <style>
-        @keyframes heroLensFloat {
-          0%, 100% { transform: translate(440px, 60px) rotate(0deg); }
-          50% { transform: translate(445px, 55px) rotate(-3deg); }
-        }
-        @keyframes heroDrift1 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(-4px) rotate(2deg); }
-        }
-        @keyframes heroDrift2 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(3px) rotate(-2deg); }
-        }
-        @keyframes heroSparkle {
-          0%, 100% { opacity: 0.4; transform: scale(1); }
-          50% { opacity: 1; transform: scale(1.4); }
-        }
-      </style>
-    </svg>
+<svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="An old parchment map of a coastline running from the top right down to the lower left. A dotted red route draws itself down the coast from north to south, past a compass rose in the sea, toward a few small ships off a southern cape.">
+  <defs>
+    <linearGradient id="cm-paper" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#F1E3C2"/><stop offset=".6" stop-color="#E7D3A8"/><stop offset="1" stop-color="#D8BE8C"/></linearGradient>
+    <linearGradient id="cm-sea" x1="1" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#B9C8C0"/><stop offset="1" stop-color="#9FB4AE"/></linearGradient>
+    <radialGradient id="cm-vig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#5A3E1E" stop-opacity=".35"/></radialGradient>
+    <clipPath id="cm-clip"><rect width="920" height="260"/></clipPath>
+  </defs>
+  <g clip-path="url(#cm-clip)">
+  <rect width="920" height="260" fill="url(#cm-paper)"/>
+  <path d="M920,0 L920,260 L380,260 C420,236 452,222 470,204 C492,182 470,170 500,154 C530,138 560,150 588,126 C612,106 606,90 640,78 C676,66 690,82 716,60 C740,40 762,48 790,30 C812,16 840,22 860,0 Z" fill="url(#cm-sea)"/>
+  <g stroke="#7F968F" stroke-width=".8" fill="none" opacity=".55">
+    <path d="M520,190 q20,-6 40,0 M610,150 q18,-6 36,0 M700,110 q18,-6 36,0 M780,70 q16,-5 32,0 M560,230 q18,-6 36,0 M660,200 q18,-6 36,0 M760,160 q18,-6 36,0 M840,120 q16,-5 32,0"/>
+  </g>
+  <path d="M380,260 C420,236 452,222 470,204 C492,182 470,170 500,154 C530,138 560,150 588,126 C612,106 606,90 640,78 C676,66 690,82 716,60 C740,40 762,48 790,30 C812,16 840,22 860,0" fill="none" stroke="#7A5A33" stroke-width="2"/>
+  <g stroke="#9C8358" stroke-width="1.1" fill="none" opacity=".7">
+    <path d="M640,78 C620,70 600,56 586,30 M588,126 C560,118 540,98 520,70 M500,154 C470,150 440,132 410,118 M716,60 C700,44 690,26 684,0"/>
+  </g>
+  <g fill="#8A6A42" opacity=".55"><path d="M120,110 l10,-14 l10,14z M150,120 l10,-16 l10,16z M90,140 l9,-12 l9,12z M200,96 l10,-14 l10,14z M250,130 l9,-12 l9,12z M300,90 l10,-14 l10,14z"/></g>
+  <g stroke="#B08E5C" stroke-width=".6" opacity=".45"><path d="M0,65 H920 M0,130 H920 M0,195 H920 M230,0 V260 M460,0 V260 M690,0 V260"/></g>
+  <path class="cm-route" d="M806,40 C780,56 748,64 724,78 C700,92 672,96 650,108 C624,122 612,138 590,150 C566,164 540,166 516,176 C494,186 486,204 466,214 C446,224 430,236 410,246" fill="none" stroke="#A02A22" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+  <g fill="#A02A22"><circle cx="806" cy="40" r="4"/><circle cx="650" cy="108" r="3.2"/><circle cx="590" cy="150" r="3.2"/><circle class="cm-end" cx="410" cy="246" r="4.5"/></g>
+  <g transform="translate(700,190)">
+    <circle r="30" fill="#EADBB8" stroke="#7A5A33" stroke-width="1.4"/><circle r="22" fill="none" stroke="#7A5A33" stroke-width=".7"/>
+    <g class="cm-needle"><path d="M0,-27 L5,0 L0,27 L-5,0 Z" fill="#7A5A33"/><path d="M0,27 L5,0 L-5,0 Z" fill="#A02A22"/><path d="M-27,0 L0,4 L27,0 L0,-4 Z" fill="#9C8358"/></g>
+    <circle r="2.4" fill="#EADBB8" stroke="#7A5A33"/>
+  </g>
+  <g fill="#5B4A36">
+    <g transform="translate(470,232)"><path d="M0,6 L22,6 L18,11 L4,11 Z"/><path d="M10,6 V-10 M10,-9 L19,0 L10,1 Z" stroke="#5B4A36" stroke-width="1.2"/></g>
+    <g transform="translate(500,240)"><path d="M0,6 L22,6 L18,11 L4,11 Z"/><path d="M10,6 V-10 M10,-9 L19,0 L10,1 Z" stroke="#5B4A36" stroke-width="1.2"/></g>
+    <g transform="translate(532,228)"><path d="M0,6 L20,6 L16,10 L4,10 Z"/><path d="M9,6 V-8 M9,-7 L17,0 L9,1 Z" stroke="#5B4A36" stroke-width="1.2"/></g>
+  </g>
+  <rect width="920" height="260" fill="url(#cm-vig)"/>
+  </g>
+  <style>
+    .cm-route { stroke-dashoffset: 0; animation: cmDraw 9s ease-in-out infinite; }
+    @keyframes cmDraw { 0% { stroke-dasharray: 0 1200; } 70% { stroke-dasharray: 7 6; } 100% { stroke-dasharray: 7 6; } }
+    .cm-needle { animation: cmSway 7s ease-in-out infinite alternate; transform-origin: 0 0; }
+    @keyframes cmSway { from { transform: rotate(-12deg); } to { transform: rotate(14deg); } }
+    @media (prefers-reduced-motion: reduce) { .cm-route, .cm-needle { animation: none !important; } }
+  </style>
+</svg>
   </div>
 
   <div class="hero-headline-strip serif">Revolutionary War Campaign Map and Timeline</div>
@@ -2677,7 +2554,7 @@ html, body {
     <div class="info-icon">📅</div>
     <div>
       <div class="info-label">Week</div>
-      <!-- ✏️ Week comes from planning table Week column. Q1=W1-8, Q2=W9-16, Q3=W17-24, Q4=W25+ -->
+      
       <div class="info-value">Week 27 · Q4</div>
     </div>
   </div>
@@ -2692,7 +2569,7 @@ html, body {
     <div class="info-icon" style="background:#E8DCC0;">🌿</div>
     <div>
       <div class="info-label">Virtue Lens</div>
-      <!-- ✏️ Virtue rotates per lesson per planning table. Use the lesson's row's Virtue Lens column. -->
+      
       <div class="info-value">Courage</div>
     </div>
   </div>
@@ -2700,7 +2577,7 @@ html, body {
     <div class="info-icon" style="background:#F0E8FF;">📋</div>
     <div>
       <div class="info-label">Standards</div>
-      <!-- ✏️ Standards from planning table. Use the lesson's row's Standards Focus column. -->
+      
       <div class="info-value" style="font-size:12px;">SS.5.A.5.5 · SS.5.A.5.6 · SS.5.A.5.7 · SS.5.A.5.8 · SS.5.A.5.9 · SS.5.A.5.10 · TEKS 2(C), 24(A)–(B)</div>
     </div>
   </div>
@@ -2720,7 +2597,7 @@ html, body {
     <span class="story-block-icon">🗞️</span>
     <span class="story-block-label">Newsroom Status</span>
     <span class="story-block-summary">
-      Vol. 1 · Issue 54 · Circulation ~3,900 · <em>A campaign map just arrived — read it like a historian.</em>
+      Vol. 1 · Issue 54 · Readers about 3,900 · <em>A campaign map just arrived — read it like a historian.</em>
     </span>
     <span class="story-block-toggle">▼</span>
   </div>
@@ -2732,10 +2609,10 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Circulation</span>
+      <span class="ns-row-label">Readers</span>
       <span class="ns-row-value">
         <span class="circulation-meter">
-          <span class="circulation-number">~3,900</span>
+          <span class="circulation-number">about 3,900</span>
           <span class="circulation-unit">readers</span>
         </span>
         — The Gazette’s reputation grows with every well-sourced story.
@@ -2744,8 +2621,7 @@ html, body {
     <div class="ns-row">
       <span class="ns-row-label">Open Desks</span>
       <span class="ns-row-value">
-        <!-- ✏️ Mark each desk as open (regular .desk-chip) or .desk-chip.locked.
-             Add "opens X.XX.XX" hint to locked desks for student anticipation. -->
+        
         <span class="desk-chip">🗞️ Front Page Desk</span>
         <span class="desk-chip">🔍 Source Desk</span>
         <span class="desk-chip">🗺️ Map Room</span>
@@ -2759,20 +2635,16 @@ html, body {
       </span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Rival Watch</span>
+      <span class="ns-row-label">Rival paper</span>
       <span class="ns-row-value">
-        <span class="threat-meter">📢 The Hasty Herald · Aggressive</span>
+        <span class="threat-meter">📢 The Hasty Herald · pushy</span>
         <span style="margin-left:8px;font-family:'Crimson Text',serif;font-size:14px;color:var(--ink-soft);font-style:italic;">— prints fast, checks little.</span>
       </span>
     </div>
   </div>
 </div>
 
-<!-- ═══ LAST EDITION BLOCK (Grade 5 — REQUIRED on every lesson EXCEPT year opener 5.01.01) ═══
-     ✏️ DELETE this entire block on lesson 5.01.01 ONLY.
-     ✏️ ON EVERY OTHER LESSON: keep this block and fill in the callback.
-     Story callback to the prior lesson. Default collapsed. Quote the prior
-     lesson's Archive Line when possible to stitch lessons together. -->
+
 <div class="story-block last-edition collapsed" id="lastEditionBlock">
   <div class="story-block-bar" onclick="toggleStoryBlock('lastEditionBlock')">
     <span class="story-block-icon">⏪</span>
@@ -2784,7 +2656,7 @@ html, body {
   </div>
   <div class="story-block-body">
     <div style="font-family:'Crimson Text',Georgia,serif;font-size:15px;color:var(--ink);line-height:1.6;padding:4px 0;">
-      Last issue’s Archive Line read: <em>“A government built on ancient foundations isn’t invented from nothing — it’s built on the lessons of history.”</em> We traced the founders’ ideas to their ancient roots. Now we turn to a different kind of evidence: a campaign map of the Revolutionary War.
+      Last issue traced the founders’ ideas back to Athens and Rome. Now we turn to a different kind of evidence: a campaign map of the Revolutionary War.
     </div>
   </div>
 </div>
@@ -2793,24 +2665,19 @@ html, body {
 <div class="intro-section" id="introSection">
   <div class="intro-collapsed-bar" onclick="toggleIntro()">
     <div class="intro-collapsed-icon">🗞️</div>
-    <div class="intro-collapsed-text">Today's Dispatch &amp; Beat</div>
+    <div class="intro-collapsed-text">Today's Dispatch &amp; Question</div>
     <div class="intro-collapsed-toggle">▼ Open</div>
   </div>
 
   <!-- The Dispatch (Tab 1 opener — every lesson) -->
   <div class="dispatch-card">
     <div class="dispatch-header">
-      <!-- ✏️ Dispatch label includes lesson code -->
+      
       <span class="dispatch-label">▶ Dispatch · 5.10.08</span>
       <span class="dispatch-stamp">From the Editor's Desk</span>
     </div>
     <div class="dispatch-body">
-      <!-- ✏️ DISPATCH BODY — Use the planning table's Dispatch / Callback Prompt column.
-           Pattern: 2-3 short paragraphs.
-           Paragraph 1: callback to prior lesson (skip on 5.01.01).
-           Paragraph 2: today's file arrives at the [Desk]. Mention The Hasty Herald
-           has already rushed its own version into print.
-           Keep tone warm, fifth-grade reading level, evidence-first stance. -->
+      
       <p>From ancient roots to the battlefield — a new file arrives at the Source Desk: <em>5.10.08 — Revolutionary War Campaign Map and Timeline</em>. This map traces eight years of military campaigns across the colonies. But The Hasty Herald has already rushed its version to print, saying a campaign map “only shows where armies went.”</p>
     </div>
   </div>
@@ -2821,14 +2688,12 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">📝</div>
         <div>
-          <div class="intro-card-head-label">Today's Beat</div>
+          <div class="intro-card-head-label">Today's Question</div>
           <div class="intro-card-head-title">Junior Editor's Question</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S BEAT — One open-ended question that frames the day's investigation.
-             5th-grade reading level. Connected to the lesson's content AND to the
-             Hasty Herald's incomplete claim. -->
+        
         <p>Can a campaign map tell us something about the Revolution that a written account cannot — and what kind of evidence do maps actually provide?</p>
       </div>
     </div>
@@ -2837,13 +2702,12 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">🎯</div>
         <div>
-          <div class="intro-card-head-label">Today's Coverage</div>
+          <div class="intro-card-head-label">Today's Goals</div>
           <div class="intro-card-head-title">What You'll Learn</div>
         </div>
       </div>
       <div class="intro-card-body">
-        <!-- ✏️ TODAY'S COVERAGE — 2-3 student-facing objectives. Concrete verbs.
-             Aligned to standards in the info strip. -->
+        
         <div class="obj-line"><span class="obj-icon">▸</span> I can analyze a Revolutionary War campaign map for strategy, geography, and turning points.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> I can explain how the war’s theater shifted from North to South between 1775 and 1781.</div>
         <div class="obj-line"><span class="obj-icon">▸</span> I can use a map as historical evidence to support a claim about the war.</div>
@@ -2874,7 +2738,7 @@ html, body {
      ═══════════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel active" id="panel-dispatch">
 
-  <!-- ✏️ WELCOME VIDEO PLACEHOLDER -->
+  
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-10-08-welcome -->
@@ -2895,21 +2759,20 @@ html, body {
       <!-- Read the map as evidence — usually "Read the Hasty Herald's claim" or similar opening -->
       <span class="todays-path-step"><span class="todays-path-step-num">1</span>Read the map as evidence</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 2 — varies by desk: "Work the Front Page Desk" / "Study the source" / "Read the map" / "Hear the perspectives" -->
+      
       <span class="todays-path-step"><span class="todays-path-step-num">2</span>Trace patterns and turning points</span>
       <span class="todays-path-arrow">→</span>
-      <!-- ✏️ Step 3 — varies by assignment type: "Publish your Front Page Brief" / "Print the Correction" / "File your Map Note" / "Send your Recommendation" -->
+      
       <span class="todays-path-step"><span class="todays-path-step-num">3</span>Write your Gazette Correction</span>
     </div>
   </div>
 
   <!-- VIRTUE LENS — connects today's virtue to honest editorial practice -->
   <div class="virtue-lens">
-    <!-- ✏️ Replace "Honesty" with today's virtue from planning table (capitalized). -->
+    
     <div class="virtue-lens-label">★ Editor's Lens · Courage ★</div>
     <div class="virtue-lens-text">
-      <!-- ✏️ 1-2 sentences connecting the virtue to careful journalism / careful history.
-           Pattern: "A [virtue] editor [does what]... it's tempting to [shortcut], but [virtue] means [careful action]." -->
+      
       It takes courage to slow down and read a source carefully instead of glancing at it and moving on. A courageous editor treats every source — even a map — as evidence worth examining closely.
     </div>
   </div>
@@ -2920,18 +2783,15 @@ html, body {
     <div class="herald-clipping">
       <div class="herald-masthead">The Hasty Herald</div>
       <div class="herald-tagline">Today's News · Yesterday · Maybe</div>
-      <!-- ✏️ HERALD HEADLINE — a snappy headline-style version of the Herald's claim.
-           Should sound exaggerated, certain, or oversimplified. -->
+      
       <div class="herald-headline">Campaign Map: Just Lines on Paper!</div>
-      <!-- ✏️ HERALD CLAIM — EXACT quote from planning table's Hasty Herald Claim column.
-           Will be wrapped in quotation marks automatically by CSS. -->
+      
       <p class="herald-claim">The Hasty Herald says a campaign map only shows where armies went — just lines and arrows on a page, nothing more.</p>
       <div class="herald-byline">— Filed by The Herald, minutes ago</div>
       <div class="herald-stamp">Rushed to Print!</div>
     </div>
     <div class="herald-task">
-      <!-- ✏️ TASK PROMPT — invite the student to figure out what's wrong with the claim.
-           Keep it short. Reference "junior editor" and the day's investigation. -->
+      
       <strong>Your job, junior editor:</strong> You’ll analyze a Revolutionary War campaign map to discover what it really reveals about strategy, geography, and the war’s turning points.
     </div>
   </div>
@@ -2940,10 +2800,8 @@ html, body {
   <div class="role-callout">
     <div class="role-icon">✒️</div>
     <div class="role-text">
-      <!-- ✏️ ROLE TEXT — name the specific desk and what the team's been asked to do today.
-           Pattern: "You are a Junior Editor on the [Desk Name] at The Republic Gazette.
-           The Editor-in-Chief has asked the team to [verb] [today's topic]." -->
-      <strong>Your role today:</strong> You are a <strong>Junior Editor</strong> on the <strong>Source Desk</strong> at The Republic Gazette. The Editor-in-Chief has asked the team to You’ll examine a Revolutionary War campaign map as a primary source, looking for patterns in geography, timing, and strategy that the Herald missed. — and a Gazette Correction showing what the campaign map really reveals.
+      
+      <strong>Your role today:</strong> You are a <strong>Junior Editor</strong> on the <strong>Source Desk</strong> at The Republic Gazette. The Editor-in-Chief has asked the team to read a Revolutionary War campaign map as evidence, then write a Gazette Correction.
     </div>
   </div>
 
@@ -2954,19 +2812,14 @@ html, body {
       <span class="editors-desk-from">— from Ms. Avery, Editor-in-Chief</span>
     </div>
     <div class="editors-desk-body">
-      <!-- ✏️ Virtue tag matches the lesson's virtue from planning table. -->
+      
       <span class="editors-desk-virtue-tag">Courage</span>
       <div class="editors-desk-question">
-        <!-- ✏️ SOCRATIC QUESTION — pulled from planning table's Editor's Desk Prompt column,
-             specifically the "Socratic focus:" line embedded in it.
-             Examples: "Which event changed what came next — and how do we know?"
-                       "What does this source say, what can we infer, what must we still question?"
-                       "What does this map show, and what choice or pattern does it help us explain?" -->
+        
         "What does this source say, what can we infer, and what must we still question?"
       </div>
       <div class="editors-desk-prompt">
-        <!-- ✏️ FOLLOW-UP — 1-2 sentences explaining how an editor practicing the day's virtue
-             should approach the question. Use phrases from planning table verbatim where helpful. -->
+        
         Keep this question on your desk as you investigate. A campaign map holds more information than it seems at first glance. Your job is to read it like a historian — not just for movement, but for meaning.
       </div>
     </div>
@@ -2977,18 +2830,10 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 2 — 🔍 THE DESK
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ DESK VARIANT — choose ONE based on the planning table's Planning Routine:
-       • Enter the Scene             → use `desk-header front-page`     (gold accent)
-       • Source Study                → use `desk-header source-desk`     (blue accent)
-       • Map Quest                   → use `desk-header map-room`        (green accent)
-       • Socratic Seminar + Notebook → use `desk-header editorial-board` (wood accent)
-     The desk identity in the header text changes accordingly. -->
+
 <div class="tab-panel" id="panel-desk">
 
-  <!-- ✏️ EXPLORE VIDEO PLACEHOLDER -->
+  
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-10-08-explore-explainer -->
@@ -3002,19 +2847,15 @@ html, body {
   </div>
 </div>
 
-  <!-- DESK HEADER — ✏️ swap variant class + icon + title to match today's desk -->
+  
   <div class="desk-header source-desk">
-    <!-- ✏️ Icon options by desk: 🗞️ front-page · 🔍 source-desk · 🗺️ map-room · ⚖️ editorial-board -->
+    
     <div class="desk-icon-wrap">🔍</div>
     <div class="desk-meta">
-      <div class="desk-label">Today's Workstation</div>
-      <!-- ✏️ Title options: Front Page Desk · Source Desk · Map Room · Editorial Board -->
+      <div class="desk-label">Today's Desk</div>
+      
       <div class="desk-title">Source Desk</div>
-      <!-- ✏️ Subtitle reflects what the desk does:
-           Front Page Desk: "Where junior editors gather the facts and write the brief."
-           Source Desk:     "Where one source is examined for what it says — and leaves out."
-           Map Room:        "Where map evidence helps explain patterns and choices."
-           Editorial Board: "Where the team weighs perspectives before recommending." -->
+      
       <div class="desk-subtitle">Where primary sources get examined, questioned, and verified.</div>
     </div>
   </div>
@@ -3030,18 +2871,18 @@ html, body {
     <h2>🔍 Reading a Campaign Map Like a Historian</h2>
     <p>The Hasty Herald says "A campaign map only shows where armies went." But a courageous editor knows that maps are evidence — they reveal strategy, geography, timing, and turning points. Today at the Source Desk, you'll read a Revolutionary War campaign map the way a historian does.</p>
 
-    <div class="callout callout-info" style="border-left-color: #4A6FB5;">
+    <div class="callout callout-info rg-keep-off" style="border-left-color: #4A6FB5;">
       <div class="callout-icon">🔍</div>
       <div>
         <strong>Source Study: What a Map Can Tell Us</strong>
-        <p>A campaign map isn't just a picture of troop movements. Ask: <em>Why</em> did armies move where they did? What does the geography tell us? What do the dates reveal about timing and strategy?</p>
+        <p>A campaign map — a map of an army’s moves toward one goal — isn’t just a picture of troop movements. Ask: <em>Why</em> did armies move where they did? What does the geography tell us? What do the dates reveal about timing and strategy?</p>
       </div>
     </div>
 
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:16px 0;">
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin:16px 0;">
       <div style="background:var(--surface); border:1px solid var(--border-soft); border-radius:10px; padding:14px; border-left:4px solid #4A6FB5;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; font-size:14px; color:#4A6FB5; margin-bottom:4px;">🗺️ What the Map Shows</div>
-        <p style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; margin:0;">A Revolutionary War campaign map traces the major military movements from 1775 to 1783. It shows where battles happened (Lexington, Saratoga, Yorktown), how British and American forces moved through the colonies, and how the theater of war shifted from New England to the South over time.</p>
+        <p style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; margin:0;">A Revolutionary War campaign map traces the major military movements from 1775 to 1783. It shows where battles happened (Lexington, Saratoga, Yorktown), how British and American forces moved through the colonies, and how the theater of war — the area where the fighting happened — shifted from New England to the South over time. The map you will study was drawn in 1911, long after the war, from the records that survived.</p>
       </div>
       <div style="background:var(--surface); border:1px solid var(--border-soft); border-radius:10px; padding:14px; border-left:4px solid #2E6B4A;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; font-size:14px; color:#2E6B4A; margin-bottom:4px;">📊 What the Timeline Reveals</div>
@@ -3049,7 +2890,7 @@ html, body {
       </div>
       <div style="background:var(--surface); border:1px solid var(--border-soft); border-radius:10px; padding:14px; border-left:4px solid #8B2D26;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; font-size:14px; color:#8B2D26; margin-bottom:4px;">🔎 What Geography Tells Us</div>
-        <p style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; margin:0;">Geography shaped the war. The British controlled the coast and key cities (New York, Philadelphia, Charleston). The Americans used interior geography — mountains, rivers, vast distances — to their advantage. The French navy at Yorktown blocked the British fleet, proving that water routes mattered as much as land.</p>
+        <p style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.5; margin:0;">Geography shaped the war. The British held New York for most of the war, Philadelphia in 1777–78 and Charleston from 1780. The Americans used interior geography — mountains, rivers, vast distances — to their advantage. At Yorktown the French navy blocked the British fleet — a fleet is a group of warships — proving that water routes mattered as much as land.</p>
       </div>
       <div style="background:var(--surface); border:1px solid var(--border-soft); border-radius:10px; padding:14px; border-left:4px solid var(--gazette-gold);">
         <div style="font-family:'Playfair Display',serif; font-weight:800; font-size:14px; color:var(--gazette-gold); margin-bottom:4px;">⚖️ What the Herald Missed</div>
@@ -3057,7 +2898,7 @@ html, body {
       </div>
     </div>
 
-    <div class="callout callout-think">
+    <div class="callout callout-think rg-keep-off">
       <div class="callout-icon">⚖️</div>
       <div>
         <strong>The Courageous Editor's Question</strong>
@@ -3065,14 +2906,14 @@ html, body {
       </div>
     </div>
 
-    <div class="owl-buddy">
+    <div class="owl-buddy rg-keep-off">
       <div class="owl-icon">🦉🗞️</div>
       <div class="owl-bubble">
         Here's a historian's trick: when you look at a campaign map, ask three questions. <em>Where</em> are the armies going? <em>When</em> does the action shift? <em>Why</em> does the pattern change? Those three questions turn a picture into evidence.
       </div>
     </div>
 
-    <div class="callout callout-tip">
+    <div class="callout callout-tip rg-keep-off">
       <div class="callout-icon">💡</div>
       <div>
         <strong>Key Concept</strong>
@@ -3083,7 +2924,7 @@ html, body {
 
   <div class="content-section">
     <h2>🔎 Revolutionary War Campaign Map</h2>
-    <p>Examine this campaign map carefully. Look for patterns: where do battles cluster? How does the action shift over time? What does the geography tell you about strategy?</p>
+    <p>Look closely at this campaign map. Where do the battles bunch together? How does the fighting move over time? What do the coast and rivers tell you about each army’s plan (its strategy)?</p>
 
     <div class="source-image-frame">
       <div class="source-image-placeholder" data-image="source-5-10-08-revolution-campaign-map">
@@ -3095,6 +2936,12 @@ html, body {
         What patterns do you notice? Where do battles cluster? How does the action shift from North to South?
       </div>
     </div>
+  </div>
+
+  <div class="word-desk">
+    <h3>🔎 The Word Desk: <em>graph</em></h3>
+    <p><strong>graph</strong> means <em>to write or draw</em>. <strong>Geography</strong> is “earth-writing”: the study of the earth’s land, water and places. An <strong>autograph</strong> is your own written name, a <strong>paragraph</strong> is a group of sentences about one idea, and a <strong>biography</strong> is the written story of a life. A map is the earth drawn on paper.</p>
+    <p>Write one sentence about how the war was fought using the word <strong>geography</strong>.</p>
   </div>
 
   <div class="reflection-block">
@@ -3138,10 +2985,7 @@ html, body {
 </div>
 
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 3 — ✏️ FACT-CHECK
-     "Before the Gazette goes to print, fact-check the claims"
-     ═══════════════════════════════════════════════════════════════════════ -->
+
 <div class="tab-panel" id="panel-factcheck">
 
   <div class="factcheck-intro">
@@ -3150,14 +2994,7 @@ html, body {
     <div class="factcheck-intro-sub">Check each claim carefully. An honest paper publishes only what holds up.</div>
   </div>
 
-  <!-- ═══ 3 MULTIPLE-CHOICE QUESTIONS ═══
-       ✏️ Question structure: each MC has 3 options, exactly ONE correct.
-       Mark correctness with the second parameter of checkAnswer(qId, this, true|false).
-       Question types to vary:
-       Q1 — identification/categorization (apply definitions)
-       Q2 — application to a new example
-       Q3 — editor's-judgment question (often "what would an honest editor do?")
-  -->
+  
 
   <!-- QUESTION 1 -->
   <div class="factcheck-q" id="fc-q1">
@@ -3168,15 +3005,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>Only the names of generals who commanded each army</span>
-      </div>
-      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
-        <span class="factcheck-option-letter">B</span>
-        <span>Strategy, geography, timing, and turning points in the war</span>
+        <span>Only the names of the generals who commanded each army</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
+        <span class="factcheck-option-letter">B</span>
+        <span>The exact number of soldiers who fought in each battle</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
         <span class="factcheck-option-letter">C</span>
-        <span>The exact number of soldiers in each battle</span>
+        <span>Strategy, geography, timing and turning points</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q1"></div>
@@ -3189,17 +3026,17 @@ html, body {
       <span class="factcheck-q-text">How did the theater of the Revolutionary War change over time?</span>
     </div>
     <div class="factcheck-options">
-      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
-        <span class="factcheck-option-letter">A</span>
-        <span>The war started in the South and moved to New England</span>
-      </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
+        <span class="factcheck-option-letter">A</span>
+        <span>Early fighting was in the North, then it moved South (1780–81)</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">B</span>
-        <span>Early battles were in the North (1775–77), then the action shifted to the Southern Campaign (1780–81)</span>
+        <span>The war started in the South and then moved north to New England</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>The war stayed in the same region for all eight years</span>
+        <span>The war stayed in the very same region for all of the eight years</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q2"></div>
@@ -3214,15 +3051,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>Because campaign maps are always fictional</span>
+        <span>Because campaign maps are always made up and are never real</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
         <span class="factcheck-option-letter">B</span>
-        <span>Because maps also reveal strategy, geography, timing, and why the war’s patterns changed</span>
+        <span>Because maps also show strategy, geography and timing</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because maps only show battles, not troop movements</span>
+        <span>Because maps only show battles and never show troop movements</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q3"></div>
@@ -3234,7 +3071,7 @@ html, body {
     <div class="factcheck-score-meta" id="factcheckScoreMeta"></div>
   </div>
 
-  <!-- ✏️ CONDITIONAL VIDEOS -->
+  
   <div id="quizPerfectVideo" style="display:none;">
     <div class="video-placeholder">
       <span class="video-placeholder-icon">🎉</span>
@@ -3256,21 +3093,10 @@ html, body {
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════
-     TAB 4 — 📰 GO TO PRESS
-     ═══════════════════════════════════════════════════════════════════════
-     ✏️ ASSIGNMENT ARTIFACT — choose ONE based on the planning table's routine:
-       • Enter the Scene    → Front Page Brief        (mini-masthead + headline + brief body)
-       • Source Study       → Gazette Correction      (mini-masthead + "CORRECTION NOTICE" + struck-through Herald wording + corrected text)
-       • Map Quest          → Gazette Map Note        (mini-masthead + "MAP NOTE" + map evidence callouts)
-       • Socratic Seminar   → Editorial Board Rec.    (mini-masthead + "EDITORIAL BOARD RECOMMENDATION" + perspectives + final rec)
-     The template below shows the Front Page Brief variant. Adapt the label and body
-     guidance per the routine. The structural shell (mini-masthead, headline input,
-     editable byline, body area, Archive Line, gathered answers, checklist, certificate)
-     is identical across all four. -->
+
 <div class="tab-panel" id="panel-press">
 
-  <!-- ✏️ ASSIGNMENT EXPLAINER VIDEO -->
+  
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-10-08-assignment-explainer -->
@@ -3291,8 +3117,7 @@ html, body {
       <div class="gazette-masthead-mini">
         <div class="gazette-masthead-mini-flags">
           <span>Vol. 1 · Issue 54</span>
-          <!-- ✏️ Label varies by assignment type:
-               "Front Page Brief" / "Gazette Correction" / "Map Note" / "Editorial Board" -->
+          
           <span>Gazette Correction</span>
         </div>
         <div class="gazette-masthead-mini-title">The Republic Gazette</div>
@@ -3300,16 +3125,14 @@ html, body {
       </div>
 
       <div class="gazette-article-area">
-        <!-- ✏️ Article label — match the artifact type -->
+        
         <div class="gazette-article-label">★ Gazette Correction — Junior Editor's Submission ★</div>
 
         <input class="gazette-headline-input" id="brief-headline" data-label="Headline" placeholder="Write your headline here..." />
         <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="✏️ Type your name" /></div>
 
         <div class="gazette-body-guidance">
-          <!-- ✏️ Guidance content varies by assignment type. Use the planning table's
-               "Gazette Assignment Prompt" column for the exact wording.
-               General pattern: 3-part structure with numbered items. -->
+          
           <strong>What goes in a Gazette Correction:</strong>
           <span>Write a correction (3–5 sentences) explaining what a Revolutionary War campaign map actually reveals. Use specific evidence — name places, dates, or patterns. Your correction should show why the Herald’s claim was too simple.</span>
         </div>
@@ -3327,10 +3150,8 @@ The Hasty Herald claimed that a campaign map only shows where armies went. But t
     <div class="archive-line-label">★ For the Archive ★</div>
     <div class="archive-line-title">Today's Archive Line</div>
     <div class="archive-line-desc">
-      <!-- ✏️ Use planning table's Archive Line Prompt column. Pattern is consistent:
-           "Some sentences are too important to lose. In one careful sentence,
-           write what future citizens should remember about [today's topic]." -->
-      Some sentences are too important to lose. In one careful sentence, write what <strong>future citizens</strong> should remember about revolutionary war campaign map and timeline.
+      
+      Some sentences are too important to lose. In one careful sentence, write what <strong>future citizens</strong> should remember about what a map of the Revolution can show.
     </div>
     <textarea class="archive-line-input" id="archive-line" data-label="Archive Line" placeholder="Future citizens should remember..."></textarea>
   </div>
@@ -3358,8 +3179,7 @@ The Hasty Herald claimed that a campaign map only shows where armies went. But t
   <!-- TURN-IN CHECKLIST — above Next Issue. Certificate unlocks when ALL checked. -->
   <div class="checklist-card">
     <h3>✓ Before You Submit</h3>
-    <!-- ✏️ 5-6 checklist items. Adjust to match the lesson's actual deliverables.
-         Recommended pattern: Notebook → Fact-Check → Headline+Brief → Byline → Archive Line → Copy/Download -->
+    
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Answered all 3 questions in the Editor's Notebook</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Completed the Fact-Check questions</span></div>
     <div class="checklist-row" onclick="toggleCheck(this)"><div class="checklist-box"></div><span>Wrote a headline and gazette correction</span></div>
@@ -3374,32 +3194,27 @@ The Hasty Herald claimed that a campaign map only shows where armies went. But t
   <!-- CERTIFICATE — locked by default. Reveals + fires confetti when checklist complete. -->
   <div class="cert-card locked" id="certCard">
     <div class="cert-label">★ The Republic Gazette Certifies ★</div>
-    <!-- ✏️ Certificate headline can vary per lesson:
-         General: "Issue 54 Published"
-         Synthesis lessons: "Special Edition Published"
-         Unit closers: "Volume ✏️ Issue ✏️ — Closed and Archived" -->
+    
     <div class="cert-headline">Issue 54 Published</div>
     <div class="cert-message">
-      <!-- ✏️ 2-sentence celebration. Reference the day's accomplishment and tie back to virtue/the Herald. -->
+      
       <strong>Well done, Junior Editor.</strong> You read a campaign map the way a historian does — finding the strategy and turning points the Herald missed.
     </div>
   </div>
 
   <!-- NEXT ISSUE TEASER — points at the next lesson with a hook -->
   <div class="next-issue-teaser">
-    <!-- ✏️ Label includes the next lesson code. -->
+    
     <div class="next-issue-label">★ In the Next Issue (5.11.01) ★</div>
-    <!-- ✏️ Title is the next lesson's exact title from the planning table. -->
+    
     <div class="next-issue-title">How and Why the U.S. Government Was Created by the Constitution</div>
     <div class="next-issue-tease">
-      <!-- ✏️ Pull from planning table's Next-Issue Cliffhanger column.
-           Pattern: name the desk where the dispatch will arrive, mention the Herald has
-           already rushed to print a related claim. -->
+      
       A new dispatch arrives at the <em>Front Page Desk</em> — and <strong>The Hasty Herald has already rushed to print</strong> Next issue, we start a brand new unit — the Constitution. The Herald says Americans only needed freedom, not a stronger government. You’ll investigate why the founders disagreed. Editors, sharpen your pencils.
     </div>
   </div>
 
-  <!-- ✏️ CLOSING VIDEO -->
+  
   <div class="video-ratio">
 <div class="video-placeholder video-placeholder-id">
 <!-- slot: 5-10-08-closing -->
@@ -3674,7 +3489,7 @@ function checklistCheck() {
   } else {
     cert.classList.add('locked');
     cert.classList.remove('unlocked');
-    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 1 and certify the edition. (' + checked + ' of ' + rows.length + ')';
+    hint.innerHTML = '<strong>Almost there:</strong> Check every box above to publish Issue 54 and certify the edition. (' + checked + ' of ' + rows.length + ')';
     hint.style.borderLeftColor = 'var(--gazette-gold)';
     hint.style.background = 'var(--paper-cream)';
     confettiFired = false; // allow re-fire if user unchecks and re-completes
@@ -4031,5 +3846,7 @@ window.addEventListener('load',function(){run();setTimeout(run,800);setTimeout(r
 })();
 </script>
 <!-- /OAO-STD-TIPS -->
+<script type="application/json" id="rg-data">{"lesson":"5.10.08","title":"Revolutionary War Campaign Map and Timeline","issue":54,"quiet":false,"minWords":25,"keepCase":false,"pWho":"voice","place":"the Source Desk at The Republic Gazette","drawerSub":"<b>Evidence<\/b> is a detail that helps answer today’s question: <i>Is a campaign map just lines on paper — or can it tell the story of the war?<\/i>","connector":"Last issue: where the founders found their ideas. Today: one last look back at the war itself — eight years on a single page.","storySoFar":"You’re a Junior Editor at The Republic Gazette, a paper that checks before it prints. The Hasty Herald prints fast and checks little.","recordFoot":"(The Herald’s clipping and the chart’s short answers were written for this lesson from facts the unit teaches. The campaigns, places and dates are real. The source picture is a real map printed in William R. Shepherd’s Historical Atlas, New York, 1911.)","lens":"It takes courage to slow down. A courageous editor reads a map for what it shows, who made it, and what it leaves out.","steps":[{"t":"Plan your page"},{"t":"Write your correction"},{"t":"Write your Archive Line"},{"t":"Check, then print"}],"stages":[{"tab":"dispatch","t":"Pull back from Boston","k":"The Dispatch","why":"The Herald shows one town in one year. Pull back and see the whole war."},{"tab":"desk","t":"Ask four campaigns","k":"The Source Desk","why":"Ask where, when and why of four campaigns, then read the map itself."},{"tab":"factcheck","t":"Check the claims","k":"The Fact-Check","why":"Test one claim at a time with evidence."},{"tab":"press","t":"File the Gazette Correction","k":"Go to Press","why":"Quote the Herald, then correct it with evidence."}],"scene1":{"type":"zoom","title":"Pull back from Boston","srcLabel":"Fact from the lesson","sayWho":"Pulling back from the Herald’s clipping","heraldFrom":"The Hasty Herald’s story, written for this lesson. It is a claim to check, not a fact.","head":"Campaign Map: Just Lines on Paper!","heraldLine":"This little map shows you the Revolution. Lines, arrows, done.","heraldCap":"The war, says the Herald","q":"The Herald’s clipping is a small box cut from the corner of a bigger map: Boston, 1775–1776.","photo":{"img":"close-5-10-08-boston","alt":"A small old map of the towns around Boston, with Lexington, Concord, Cambridge and Boston, and a red dashed British route.","aspect":1.176},"map":{"img":"source-5-10-08-revolution-campaign-map","alt":"A colored map from an old atlas of the east coast of North America, from Canada down to Georgia. Blue lines show American routes, red dashed lines show British routes, and small marks show forts and battles. Two small boxes at the bottom show the area around Boston and the lands to the west and south.","aspect":0.6544},"pin":[85.4,24.0],"slideT":"Slide to pull back","todoT":"Slide the bar all the way to the right.","steps":[{"at":30,"t":"One town, one year: Boston, 1775."},{"at":65,"t":"New York, Philadelphia and Saratoga come into view: 1776 and 1777."},{"at":95,"t":"The red ring is the Herald’s clipping. The war ran more than 400 miles south, to Yorktown in 1781."}],"close":"Eight years, and the fighting kept moving. The lines on this page are a story with a direction.","seal":{"q":"Your gut call, before the evidence — is a campaign map just lines on paper?","opts":["Just lines — it only shows where armies went","A story — it shows how the war changed","Not sure yet"],"reveal":["That was the Herald’s answer too. The chart will test it, one campaign at a time.","Hold on to that. The chart shows where the story turns.","Fair. Ask the four campaigns, then decide."]},"sealed":"It opens again at the end of the chart on the Desk tab.","job":{"do":"1. Read the Herald’s headline. 2. Slide the bar all the way right. 3. Seal your gut call.","why":"Seeing how much the Herald’s little box leaves out sets up today’s question.","use":"Your sealed answer opens again on the Desk tab.","words":[["campaign","a series of moves by an army to reach one goal"]]}},"broadsheet":{"tab":"desk","kicker":"Revolution and a New Nation · Source Desk","head":"Lines on Paper — or the Story of a War?","deck":"Ask four campaigns the same three questions. Then read the map itself.","dateline":"Vol. I · No. 54 · Price: One Penny","ears":["Issue 54 · Eight Years on One Page","🧭 Where · when · why"],"fold":"Below the fold","place":"THE SOURCE DESK","lede":"From Boston in 1775 to Yorktown in 1781: four campaigns, three questions.","evIntro":"Evidence is a detail that helps answer today’s question: is a campaign map just lines, or a story? Tap 🧰 Tools, then 🖍 Highlight, drag across an answer in the chart, then ＋ Save as evidence. Save 2.","steps":[{"key":"sun","t":"Ask the four campaigns"},{"key":"picture","t":"Study the 1911 map"},{"key":"word","t":"Crack the word"},{"key":"notebook","t":"Write in your notebook"}]},"explore":{"reading":{"type":"ask","keepReading":false,"title":"Same three questions. Four campaigns.","srcLabel":"Fact from the lesson","times":["Where was the fighting?","When?","Why there?"],"cols":[{"id":"boston","who":"Boston, 1775–1776","head":"Boston","short":"Boston","icon":"⚓","lines":["Around Boston, Massachusetts: Lexington, Concord, Bunker Hill.","April 1775 to March 1776.","The war began where British soldiers were stationed, in a busy harbor town. When Americans put cannons on the hills, the British sailed away."]},{"id":"nyphl","who":"New York to Philadelphia, 1776–1778","head":"New York · Philadelphia","short":"NY · Philadelphia","icon":"🏙️","lines":["New York, New Jersey and Pennsylvania: Trenton, Brandywine, Valley Forge.","1776 to 1778.","Britain wanted the biggest port cities. New York had a harbor for its navy, and Philadelphia was where Congress met."]},{"id":"saratoga","who":"Saratoga, 1777","head":"Saratoga","short":"Saratoga","icon":"🏞️","lines":["Up the Hudson River valley in New York.","Summer and fall 1777.","Britain planned to march down the Hudson River and cut New England off from the other colonies. The plan failed at Saratoga."]},{"id":"south","who":"The South, 1778–1781","head":"The South","short":"The South","icon":"🌴","lines":["Georgia, the Carolinas and Virginia: Savannah, Charleston, Cowpens, Yorktown.","December 1778 to October 1781.","Britain had not won the North, and hoped Loyalists in the South would help. At Yorktown, the French navy closed the sea behind them."]}],"rows":[{"id":"water","n":1,"short":"Water","q":"Look at the four places. Did each campaign aim at a harbor, a big river or the sea — the same — or were they different?","ans":"same","ok":"Right — the same. Every campaign followed the water: harbors, rivers and the coast.","no":"Look again. Boston, New York, the Hudson River, Charleston, Yorktown — what do they all sit beside?"},{"id":"move","n":2,"short":"Moving","q":"Compare the four dates and places. Did the fighting stay in the same region, or move to a different one?","ans":"diff","ok":"Right — different. The war moved from New England, to the middle colonies, to the South.","no":"Look at the dates in order. Is the 1781 fighting in the same place as the 1775 fighting?"},{"id":"why","n":3,"short":"Why","q":"Were Britain’s reasons for each campaign the same, or different?","ans":"diff","ok":"Right — different, and this row is the story. Each move was a new plan after the last one failed.","no":"Read the four reasons again: ports, cutting off New England, Loyalists in the South. Are they the same plan?"}],"askT":"Ask","tapT":"Tap each campaign to read its answer.","lockedT":"Ask all four campaigns to go on","pickT":"Pick same or different to go on","mythT":"Fact-check the Herald below to go on","sameT":"The same","diffT":"Different","miniAfter":"why","myths":[],"close":"Three questions, four campaigns. The water stayed the same; the places and the plans kept changing. That is a story, not just lines.","job":{"do":"1. Tap each campaign to read its answer. 2. Decide: same or different? 3. Do all three questions.","why":"Asking every campaign the same questions shows whether the map tells a story.","use":"The answers are your evidence for the Gazette Correction.","words":[["theater of war","the area where the fighting happens"],["strategy","a plan to reach a big goal"],["Loyalist","an American who stayed on Britain’s side"]]}},"pins":{"title":"Pin four places on the map","who":"Shepherd’s 1911 map","when":"printed 1911","from":"Real source from the past: William R. Shepherd, Historical Atlas, New York, 1911","img":"source-5-10-08-revolution-campaign-map","alt":"A colored map from an old atlas of the east coast of North America, from Canada down to Georgia. Blue lines show American routes, red dashed lines show British routes, and small marks show forts and battles. Two small boxes at the bottom show the area around Boston and the lands to the west and south.","aspect":0.6544,"cap":"“Campaigns of the American Revolution, 1775–1781.” William R. Shepherd, Historical Atlas (1911).","regions":[{"k":"boston","t":"Boston, 1775","icon":"⚓","box":[80,20,91,28],"zone":"Near the top right","hint":"Find Massachusetts Bay, near the top right.","say":"✓ Boston, where it began."},{"k":"saratoga","t":"Saratoga, 1777","icon":"🏞️","box":[58,15,69,22],"zone":"Up the Hudson River","hint":"Follow the Hudson River north from New York.","say":"✓ Saratoga, the turning point."},{"k":"charleston","t":"Charleston, 1780","icon":"🌴","box":[10,80,22,86],"zone":"Low on the left","hint":"Look down the coast, in South Carolina.","say":"✓ Charleston, far to the south."},{"k":"yorktown","t":"Yorktown, 1781","icon":"🏁","box":[40,53,50,59],"zone":"The middle, by the big bay","hint":"Find Virginia’s big bay, the Chesapeake.","say":"✓ Yorktown, where the fighting ended."}],"close":"Four pins, top right to bottom left: the war walked south. Now mark the map up like an editor.","job":{"do":"1. Tap a place name. 2. Tap it on the map. 3. Pin all four.","why":"Pinning the places in time order shows which way the war moved.","use":"Keep the pattern in mind for the red pencil next."}},"evidence":{"type":"redpen","title":"Mark up the map","img":"source-5-10-08-revolution-campaign-map","alt":"A colored map from an old atlas of the east coast of North America, from Canada down to Georgia. Blue lines show American routes, red dashed lines show British routes, and small marks show forts and battles. Two small boxes at the bottom show the area around Boston and the lands to the west and south.","srcWho":"Shepherd’s map","srcName":"the 1911 map","srcCant":"This map","showsWord":"The map shows ","need":3,"why":{"icon":"🖍️","q":"Why mark it up?","t":"Editors mark pages in colored pencil so their notes stand out. Do the same here."},"lookQ":"Before the editor’s marks appear, look closely. Use 🔍 Look closer if you want. Write one thing you notice about the lines on this map.","spots":[{"x":63,"y":19,"rx":6,"ry":5,"lx":76,"ly":8,"label":"A plan that stopped","t":"A red British route comes down from Canada and stops near Saratoga in 1777. Britain’s plan to cut off New England failed here."},{"x":37,"y":80,"rx":8,"ry":6,"lx":50,"ly":72,"label":"By sea to the South","t":"This red line runs from New York down to Charleston, December 1779. Britain’s navy ruled the coast, so it could move an army by sea."},{"x":14,"y":69,"rx":8,"ry":7,"lx":26,"ly":62,"label":"A chase in the Carolinas","t":"Here the blue and red lines tangle. In 1780–81 the American general Nathanael Greene and the British general Cornwallis chased each other back and forth."},{"x":45,"y":56,"rx":5,"ry":4,"lx":30,"ly":50,"label":"The lines end","t":"The routes end near Yorktown, Virginia, in 1781 — on a river by the sea, where the French navy blocked the British way out."}],"date":{"x":8,"y":97,"w":12,"h":4,"year":1911,"shows":1781,"yearT":"1911","showsT":"1775–1781","gapT":"130 years","text":"Printed in the corner: ©V.&K., the printer’s mark. This map comes from William R. Shepherd’s Historical Atlas, first published in New York in 1911.","madeBy":"From William R. Shepherd’s Historical Atlas","showsWhy":"The title reads: Campaigns of the American Revolution, 1775–1781.","cmp":"Now explain the gap better than the Herald did.","q":"In your own words: what is the difference between when this map was made and the years it shows? Why does that gap matter?","check":[{"t":"Says the map was made long after the war","rx":"1911|130|hundred|century|later|after"},{"t":"Says the mapmaker was not there","rx":"not there|wasn.t there|was not present|never saw|not born|wasn.t alive|not alive|records"},{"t":"Says what that means for using it as proof","rx":"prove|proof|evidence|can.t|cannot|chose|choice|leave|left out|mistake"}],"model":"The map was made in 1911, but it shows the war from 1775 to 1781. The mapmaker was not there, so he worked from old records and chose what to draw. It is good evidence of where the armies went, but someone decided what it shows and what it leaves out.","card":"This map was printed in 1911 and shows the war of 1775–1781 — about 130 years earlier. The mapmaker was not there."},"missing":{"q":"What can this map tell us, and what can’t it?","todo":"Tap a card, then tap the box where it belongs.","cats":[{"k":"shown","t":"Shown on the map","icon":"🗺"},{"k":"notshown","t":"Not shown on this map","icon":"🚫"},{"k":"cant","t":"Can’t tell from this source alone","icon":"❓"}],"cards":[{"t":"Where battles happened","k":"shown","say":"Yes — each battle has a small mark.","hint":"Look for the small marks the legend calls Battle."},{"t":"Routes the British armies took","k":"shown","say":"Yes — the red dashed lines.","hint":"Check the legend: what are the red dashed lines?"},{"t":"The war moving from North to South","k":"shown","say":"Yes — follow the dates down the coast.","hint":"Where are the 1775 places? Where are the 1781 places?"},{"t":"The Treaty of Paris in 1783","k":"notshown","say":"Right — the map stops at 1781.","hint":"Read the years in the title."},{"t":"Enslaved people who escaped to British lines","k":"notshown","say":"Right. Thousands did, especially in the South, but they get no line on this map.","hint":"Do any lines belong to people who were not soldiers?","calm":true},{"t":"Women who traveled with the armies","k":"notshown","say":"Right. Women cooked, washed and nursed for both armies, and the map leaves them out.","hint":"Who besides soldiers moved with an army?"},{"t":"How many soldiers fought or died","k":"cant","say":"Right. A map has no numbers like that. For counts you need records from the time.","hint":"Does the map count anybody?"},{"t":"Why a general chose each route","k":"cant","say":"Right. A line shows where, not why. For why, you need letters and orders.","hint":"Can a line explain a choice?"},{"t":"Whether every line is exactly right","k":"cant","say":"Right. It was drawn 130 years later from old records, so you would have to check.","hint":"When was the map made?"}]},"followup":{"q":"You can’t tell from this map why Cornwallis marched to Yorktown. Which other source could help?","opts":[{"t":"Another map of the war, drawn even later in the 1950s","ok":false,"say":"That has the same problem, only worse — and a line still can’t explain a choice."},{"t":"Letters Cornwallis and his officers wrote in 1781","ok":true,"say":"Yes. Letters written at the time can tell you what a general was thinking."},{"t":"The Hasty Herald’s headline","ok":false,"say":"The Herald is the claim you are checking. It cannot be the proof as well."}],"limQ":"Now write it in your own words: what is one thing this map can’t show? (This is called a limitation.)","limPh":"This map can’t show…"},"from":"Historical source: “Campaigns of the American Revolution, 1775–1781,” William R. Shepherd, Historical Atlas (New York: Henry Holt, 1911; this copy from a 1923 printing), p. 195. Public domain.","zoomCap":"“Campaigns of the American Revolution, 1775–1781.” William R. Shepherd, Historical Atlas, 1911.","close":"Eight years of war, drawn 130 years later. Good evidence of where the armies went and how the war moved — and a reminder that a map has an author.","job":{"do":"1. Write one thing you notice. 2. Tap each red number. 3. Tap 📅 and explain the two dates. 4. Sort the cards. 5. Write the limitation.","why":"The Herald says a map is just lines. Check what this map shows, and what it leaves out.","use":"Your notes save themselves and help you write your correction.","words":[["legend","the box on a map that explains its lines and marks"],["limitation","something a source cannot tell you"]]}}},"almanac":{"mini":{"img":false,"title":"Did you know?","t":"Look near the middle of the map: it labels “Westsylvania: Proposed Fourteenth State, 1776.” Settlers in the west asked Congress to make it a state. It never became one. A map can show plans, not just things that happened.","q":"If a map can show a state that never existed, what else should a careful reader check?","cap":"Fact from the lesson"}},"vocab":{"type":"worddesk","title":"The Word Desk: graph","root":"graph","meaning":"to write or draw","words":[{"parts":["geo","graph","y"],"root":1,"m":"the study of the earth’s land, water and places"},{"parts":["auto","graph"],"root":1,"m":"a person’s own signature"},{"parts":["para","graph"],"root":1,"m":"a group of sentences about one idea"},{"parts":["bio","graph","y"],"root":1,"m":"the written story of a person’s life"}],"factQ":"Discovery:","fact":"graph means to write or draw. Geography is earth-writing — and a map is the earth drawn on paper. Every map has a writer, too.","claim":{"prompt":"Use the word geography in a sentence about how the war was fought.","starter":"Geography shaped the war because…","must":"geograph","word":"geography","min":8},"job":{"do":"1. Tap the root graph in each word. 2. Read what each word means. 3. Use geography in one sentence.","why":"Spotting graph shows that a map is something someone wrote down.","use":"You can use the word in your Gazette Correction."}},"claimIntro":"The Herald printed two more claims. Check each one, one at a time: is it Supported, Misleading, or is there Not enough evidence?","claimChecks":[{"id":"everything","claim":"The Hasty Herald says: “If it’s on the map, you know the whole story.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"Your sort found things the map can’t show at all."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. What is on the map is real evidence. But “the whole story” leaves out numbers, reasons, and the people who get no line."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: the sort you did on the Desk tab."}],"details":[{"from":"The Desk:","t":"The map shows routes and battles, but no numbers of soldiers.","ok":true,"say":"Yes — the map can’t count anybody."},{"from":"The Desk:","t":"The map draws no lines for enslaved people who escaped to the British.","ok":true,"say":"Yes — some people in the war get no line at all."},{"from":"The Herald:","t":"“Lines don’t lie.”","ok":false,"say":"That is the claim you are checking, not evidence for it."}],"whyQ":"How does it show that?"},{"id":"nochoice","claim":"The Herald says: “A map is just facts. Nobody decided anything.”","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"Someone made this map, long after the war, and chose what to draw."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. The map is built from real facts. But a mapmaker in 1911 decided what to show, and even drew a state that never existed."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: the date in the corner and the map’s own labels."}],"details":[{"from":"The Herald:","t":"“A map can’t have an opinion.”","ok":false,"say":"That is the claim you are checking, not evidence for it."},{"from":"The Desk:","t":"This map was printed in 1911, long after the war.","ok":true,"say":"Yes — someone worked from old records and made choices."},{"from":"The Desk:","t":"It labels Westsylvania, a state that was only proposed.","ok":true,"say":"Yes — the mapmaker chose to show a plan, not just a fact."}],"whyQ":"How does it show that?"}],"quizMiss":[{"A":"A map can show much more than names — and this question asks what else it reveals.","B":"Maps don’t give exact numbers of soldiers. You need records for that."},{"B":"It was the other way: the war began in New England and moved south.","C":"The war moved a long way in eight years, from Boston to Yorktown."},{"A":"Campaign maps show real places and events, even when they are drawn later.","C":"Campaign maps do show troop movements — that is what the route lines are."}],"planner":{"type":"layout","title":"Plan your Gazette Correction","why":{"icon":"📰","q":"Why plan first?","t":"Before printing a correction, an editor decides what the Herald got wrong and which evidence shows it."},"todo":"1. Pick your angle. 2. Pick two campaigns. 3. Pick what you will compare.","head":{"label":"Your angle: what will your correction argue?","own":"Or write your own:","choices":[{"t":"Geography decided where the armies went — and the sea decided Yorktown","ok":true,"tip":"The water row and the South.","fit":["south","nyphl","water","picture"],"fitTip":"Good fits: New York · Philadelphia and The South.","ideas":["The Sea Decided It","Follow the Water"]},{"t":"A campaign map is just lines on paper","ok":false,"hint":"That is the Herald’s headline. Your chart found a pattern, and your sort found what a line can’t show."},{"t":"This map shows a lot — but it has an author and leaves people out","ok":true,"tip":"The 1911 date and your sort.","fit":["boston","saratoga","picture","limitation"],"fitTip":"Good fits: Boston and Saratoga, plus your map notes.","ideas":["Every Map Has an Author","More Than Lines, Less Than Everything"]}]},"p1Label":"Campaign 1","p2Label":"Campaign 2","cmpHd":"Compare the two campaigns you picked. These are your notes from the Desk tab.","cmpQ":"How did the place, the time and the reason change between them?","whyLabel":"What the Herald leaves out","factors":["Where was the fighting?","When?","Why there?"],"close":"Good plan. Now write it in your own words in the newsroom below.","job":{"do":"1. Pick an angle. 2. Pick two campaigns. 3. Pick what you will compare.","why":"A correction needs a point, not just more facts.","use":"Your plan fills the headline and comparison below."}},"newsroom":{"title":"Your Gazette Correction","todo":"Write each part in your own words. Attach evidence.","trayFoot":"An answer from the chart, or a note on the map, is evidence you can use.","trayEmpty":"Nothing saved yet. On the Desk tab: 🧰 Tools, 🖍 Highlight, then <b>＋ Save as evidence<\/b>.","evMin":2,"whyMin":6,"corMin":15,"corAsk":"Rewrite the Herald’s “just lines on paper” headline so it tells the truth, in one or two sentences.","ideas":["The Sea Decided It","Every Map Has an Author"],"paras":[{"k":"cmp","t":"Correct the Herald","short":"Your correction (at least 25 words)","kick":"The correction","ask":"Quote the Herald’s claim, then use two campaigns from the chart as evidence that the map tells a story.","ph":"The Hasty Herald said… But the map shows…","rows":5,"min":25,"ev":true,"notes":["journal1","journal2","cardnotes"],"starters":["The Herald called the map just lines, but","Two campaigns that show the war moving are"]},{"k":"exp","t":"What shaped the war","short":"How geography mattered (at least 15 words)","kick":"The reason","ask":"Explain how water — a harbor, a river or the sea — shaped one campaign.","ph":"Geography mattered because…","rows":4,"min":15,"ev":true,"notes":["journal2","journal3","claims","cardnotes"],"starters":["Geography mattered at Yorktown because","The British could move by sea, so"]}],"job":{"do":"1. Write each part. 2. Tap ＋ Add evidence and say what it proves.","why":"Correct the Herald with evidence, not opinion.","use":"Your correction prints on the front page when you go to press."}},"evHints":{"nudges":{"ev1":"evnudge1","ev2":"evnudge2"},"check":{"rx":"boston|lexington|concord|bunker|new york|philadelphia|trenton|brandywine|valley forge|saratoga|hudson|charleston|savannah|cowpens|yorktown|carolina|georgia|virginia|south|north|harbor|river|sea|coast|navy|fleet|french|british|loyalist|route|line|battle|map|1775|1776|1777|1778|1780|1781|1783|1911|cornwallis|greene|washington|westsylvania|enslav|women|geograph|strategy|campaign","off":"This looks like directions, not evidence. Try an answer from the chart or a note on the map.","herald":"That’s the Herald’s own claim. Save a fact that answers it instead.","direction":"That’s a direction, not evidence. Highlight an answer in the chart."},"find":{"cmp":{"t":"Try an answer from the chart for one of the two campaigns you picked.","go":[{"l":"The chart","tab":"desk","sel":"#rg-bs-sun"},{"l":"The map","tab":"desk","sel":"#rg-bs-picture"}]},"exp":{"t":"Try the water row, or the South’s “why there?” answer.","go":[{"l":"The chart","tab":"desk","sel":"#rg-bs-sun"}]}}},"readyGroups":[{"t":"Finish the Desk and Fact-Check","k":["notebook","fact"]},{"t":"Write your Gazette Correction","k":["head","by","cmp","exp","cor","rev","arch"]},{"t":"Add evidence (at least 2, each with your reason)","k":["ev"]},{"t":"Check your own work","k":["self"]}],"selfIntro":"Before you print, check your own work.","selfCheck":["I quoted the Herald’s claim and corrected it.","I used two campaigns from the chart as evidence.","I said how geography shaped the war.","I said what my map can’t show.","I wrote an honest Archive Line sentence."],"hlCoach":{"title":"Highlight like an editor","tips":[["🟩","Save evidence first.","Drag across an answer in the chart, then tap ＋ Save as evidence. It turns green and goes in your drawer."],["🔑","Key words carry the idea.","Mark the place, the year or the reason — Yorktown, 1781, the French navy."],["✂️","Skip the glue words.","Leave the, a, and, of plain — they don’t carry the idea."]],"practice":"Try it on an answer in the chart at the Source Desk."},"camera":{"missions":["Snap a map near you — on a phone, a wall, a box or a sign — and find its legend"],"how":"Tap 🧰 Tools at the bottom right, then 📷 Snap, then drag a box around anything. You can put your photo in your evidence drawer.","onPage":false},"flags":{"journal-q1":[{"t":"Names something beyond “where”","rx":"strategy|geograph|time|timing|turning|when|why|plan|water|river|sea|coast|south|north|changed|moved","n":1},{"t":"Gives a specific example","rx":"boston|new york|philadelphia|saratoga|charleston|savannah|yorktown|hudson|1775|1777|1780|1781","n":1}],"journal-q2":[{"t":"Says where it moved","rx":"south|north|new england|carolina|virginia|georgia|yorktown|charleston|moved|shift","n":1},{"t":"Says why it matters","rx":"because|so|plan|strategy|loyalist|navy|sea|won|lost|ended|turning","n":1}],"journal-q3":[{"t":"Names what the claim misses","rx":"strategy|geograph|timing|why|story|pattern|moved|leaves out|left out|author|1911","n":1},{"t":"Uses evidence","rx":"boston|saratoga|yorktown|charleston|south|north|1775|1781|1911|navy|sea|because","n":1}]},"hints":{"journal-q1":["Look at the “why there?” row of the chart.","Pick one campaign and one thing it shows besides where.","Try: “A campaign map can also show ___. For example, ___.”"],"journal-q2":["Where was the fighting in 1775? Where in 1781?","Use the pins you placed on the map.","Try: “The war moved from ___ to ___, which matters because ___.”"],"journal-q3":["What did the chart and the map show besides lines?","Name one pattern or one reason.","Try: “The claim is too simple because ___.”"]},"texts":{"hello":"Good morning, Junior Editor. It’s Ms. Avery.","toast":"A clipping from the Herald just came in. Tap my picture at the top.","opening":[{"t":"The Herald printed one tiny map of Boston and called it the whole war. See it on tab 1."},{"t":"Pull back from that little box, slowly. Watch how far the war really went.","choice":"start"}],"choices":{"start":{"scene":"open","list":[{"t":"How far did it go?","reply":"From Boston to Virginia, and down to the Carolinas. Slide the bar and see."},{"t":"I’m ready.","end":true,"reply":"Good. Pull back all the way, then seal your gut call."}]},"evnudge1":{"scene":"desk","list":[{"t":"Show me where.","reply":"Highlight an answer in the chart — any campaign you have asked.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’ve got it.","end":true,"reply":"Good."}]},"evnudge2":{"scene":"desk","list":[{"t":"Show me another.","reply":"Try a “why there?” answer from a different campaign.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’m okay.","end":true,"reply":"All right."}]}},"beats":{"spyLocked":[{"t":"Sealed. Now go to the Desk tab (tab 2).","scene":"dispatch"}],"sunDone":[{"t":"Four campaigns, three questions. Next: the 1911 map itself.","scene":"desk"}],"quizDone":[{"t":"Claims checked. Now go to the Go to Press tab (tab 4). Plan your page first, then write.","scene":"factcheck"}]}},"voice":[{"at":"desk","slot":"v1","label":"Watch the why","script":"Ask every campaign the same three questions. Where, when, and why there. The first two answers are easy. Watch the third. The reason changes every time Britain's last plan fails. That is the story the Herald missed."},{"at":"press","slot":"v2","label":"A map has an author","script":"Now write the correction. Give the map credit for what it shows: the routes, the battles, the war walking south. Then say plainly who made it, and when, and who it leaves out."}],"cues":{"v1":[{"at":"^campaign","sel":"#panel-desk .rg-ask-tbl","fx":"glow","scroll":true},{"at":"^third","sel":"#panel-desk .rg-ask-tbl","fx":"point"}],"v2":[{"at":"^correction","sel":"#panel-press .rg-nd-sec","fx":"glow","scroll":true},{"at":"^plainly","sel":"#panel-press .rg-nd-sec.cor","fx":"glow"}]},"cueWords":{}}</script>
+<script src="assets/sparkle/rg-sparkle.js"></script>
 </body>
 </html>

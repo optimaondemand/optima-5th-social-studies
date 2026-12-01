@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 10 Family Guide · Revolution and Birth of a New Nation · The Republic Gazette</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=UnifrakturMaguntia&family=Special+Elite&family=Nunito:wght@400;600;700;800;900&display=swap');
+:root{
+  --navy:#1A2138; --navy2:#0E1426; --ink:#2A3142; --soft:#4A5568;
+  --gold:#B8923E; --gold2:#8B6F2E; --gold-bg:#F6ECD3;
+  --red:#8B2D26; --red2:#B83D2C; --red-bg:#F7E4E0;
+  --green:#5C7A4A; --green-bg:#E8EFE0;
+  --cream:#FAF3E0; --news:#F5F2EC; --edge:#D4C9A8; --paper:#FFFDF8;
+  --head:'Playfair Display',Georgia,serif; --type:'Special Elite','Courier New',monospace;
+  --black:'UnifrakturMaguntia','Playfair Display',Georgia,serif;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:var(--news);color:var(--ink);font-family:"Nunito",system-ui,sans-serif;font-size:18px;line-height:1.6;}
+.wrap{max-width:920px;margin:0 auto;padding:24px 16px 48px;}
+h1,h2,h3{font-family:var(--head);color:var(--navy);margin:0;}
+p{margin:0 0 10px;}
+strong{color:var(--navy);}
+a{color:var(--red);font-weight:800;}
+img{max-width:100%;}
+
+/* masthead */
+.mast{background:var(--cream);border:1px solid var(--edge);border-radius:6px;padding:18px 24px 22px;position:relative;}
+.mast-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--type);font-size:14px;color:var(--soft);border-bottom:1px solid var(--edge);padding-bottom:8px;}
+.brand{display:flex;align-items:center;gap:8px;}
+.brand img{width:30px;height:30px;border-radius:50%;background:#fff;border:1px solid var(--edge);}
+.paper-name{font-family:var(--black);font-weight:400;font-size:52px;line-height:1.05;text-align:center;color:var(--navy2);margin:14px 0 2px;}
+.motto{text-align:center;font-family:var(--type);font-size:14px;letter-spacing:.06em;color:var(--soft);}
+.rule{border:0;border-top:3px double var(--navy);margin:12px 0 0;}
+.mast-body{display:grid;grid-template-columns:1.5fr 1fr;gap:22px;margin-top:16px;align-items:start;}
+.kicker{font-family:var(--type);font-size:15px;color:var(--red);letter-spacing:.04em;}
+.mast h1{font-size:38px;line-height:1.15;margin:4px 0 6px;font-weight:900;}
+.deck{font-size:19px;color:var(--soft);margin-bottom:14px;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{background:#fff;border:1px solid var(--edge);border-radius:4px;padding:4px 11px;font-size:15px;font-weight:800;color:var(--navy);}
+.print-btn{display:inline-block;margin-top:16px;background:var(--navy);color:#fff;border:none;border-radius:4px;padding:9px 18px;font-family:"Nunito",sans-serif;font-weight:800;font-size:16px;cursor:pointer;}
+.print-btn:hover{background:var(--red);}
+.avery{background:#fff;border:1px solid var(--edge);border-top:4px solid var(--gold);border-radius:4px;padding:16px;text-align:center;}
+.avery img{width:116px;height:116px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);display:block;margin:0 auto 8px;}
+.avery b{display:block;font-family:var(--head);font-size:21px;color:var(--navy);}
+.avery .role{font-family:var(--type);font-size:14px;color:var(--red);}
+.avery p{font-size:16px;margin:8px 0 0;color:var(--soft);}
+
+/* cards */
+.card{background:var(--paper);border:1px solid var(--edge);border-radius:6px;padding:22px 24px;margin-top:18px;}
+.card-head{display:flex;align-items:baseline;gap:12px;margin-bottom:12px;flex-wrap:wrap;border-bottom:1px solid var(--edge);padding-bottom:8px;}
+.card-head .ico{font-size:24px;line-height:1;}
+.card-head h2{font-size:26px;font-weight:800;}
+.card-head .tag{margin-left:auto;font-family:var(--type);font-size:14px;color:var(--soft);}
+.small{font-size:16px;color:var(--soft);}
+
+.glance{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px;}
+.box{border-radius:4px;padding:14px 16px;font-size:17px;}
+.box-label{font-family:var(--type);font-size:14px;letter-spacing:.04em;margin-bottom:4px;}
+.b-gold{background:var(--gold-bg);} .b-gold .box-label{color:var(--gold2);}
+.b-green{background:var(--green-bg);} .b-green .box-label{color:#3F5A31;}
+.b-red{background:var(--red-bg);} .b-red .box-label{color:var(--red);}
+.quote{font-family:var(--head);font-style:italic;font-weight:700;font-size:21px;color:var(--navy);border-left:4px solid var(--red);padding:4px 0 4px 16px;margin:16px 0 0;}
+.quote small{display:block;font-family:"Nunito",sans-serif;font-style:normal;font-weight:600;font-size:15px;color:var(--soft);margin-top:4px;}
+.virtues{list-style:none;margin:6px 0 0;padding:0;}
+.virtues li{padding:3px 0;}
+
+/* how-to */
+.howto{background:var(--cream);border:1px solid var(--edge);border-radius:6px;padding:18px 22px;margin-top:18px;}
+.howto h2{font-size:23px;font-weight:800;margin-bottom:10px;}
+.howto ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;}
+.howto li{position:relative;padding-left:32px;font-size:17px;line-height:1.5;}
+.howto li span{position:absolute;left:0;top:0;font-size:20px;}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:4px;}
+.tabs b{font-family:var(--type);font-weight:400;font-size:14px;background:#fff;border:1px solid var(--edge);border-radius:3px;padding:1px 7px;color:var(--navy);}
+
+/* story */
+.story{background:var(--navy);color:#DCE2F0;border:none;}
+.story .card-head{border-bottom-color:rgba(255,255,255,.2);}
+.story h2,.story strong{color:#fff;}
+.story .card-head .tag{color:#C9B37A;}
+.cast{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0;}
+.cast div{background:rgba(255,255,255,.07);border-radius:4px;padding:12px 14px;font-size:16px;}
+.cast b{display:block;font-family:var(--head);font-size:19px;color:#fff;}
+.cast i{font-style:normal;font-family:var(--type);font-size:13px;color:#E4C77E;display:block;margin-bottom:4px;}
+.herald{display:grid;gap:8px;margin-top:10px;}
+.herald div{background:rgba(255,255,255,.07);border-left:4px solid var(--red2);border-radius:3px;padding:8px 12px;font-size:16px;}
+.herald em{font-family:var(--head);font-style:italic;color:#fff;font-size:17px;}
+.herald span{display:block;font-family:var(--type);font-size:13px;color:#C9B37A;}
+
+/* lessons */
+.issue{border:1px solid var(--edge);border-radius:6px;overflow:hidden;margin-top:14px;background:#fff;}
+.issue:first-of-type{margin-top:4px;}
+.issue-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;background:var(--cream);border-bottom:3px double var(--navy);padding:10px 16px;}
+.issue-top .num{font-family:var(--type);font-size:14px;color:var(--red);}
+.issue-top h3{font-size:22px;font-weight:800;}
+.issue-top .virtue{margin-left:auto;font-size:14px;font-weight:800;color:#3F5A31;background:var(--green-bg);border-radius:3px;padding:2px 9px;}
+.issue-body{display:grid;grid-template-columns:1.6fr 1fr;}
+.issue-body > div{padding:14px 16px;}
+.issue-body > div + div{border-left:1px solid var(--edge);background:var(--paper);}
+.lab{font-family:var(--type);font-size:13px;color:var(--soft);display:block;margin-bottom:2px;}
+.claim{font-family:var(--head);font-style:italic;color:var(--red);}
+.steps{margin:8px 0 0;padding-left:22px;font-size:17px;}
+.steps li{margin-bottom:5px;}
+.pill{display:inline-block;font-size:14px;font-weight:800;border-radius:3px;padding:2px 9px;margin:6px 6px 0 0;}
+.p-source{background:var(--gold-bg);color:var(--gold2);}
+.p-word{background:var(--red-bg);color:var(--red);}
+
+/* sources */
+.sources{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.src{border:1px solid var(--edge);border-radius:4px;background:#fff;overflow:hidden;display:flex;flex-direction:column;}
+.src img{display:block;width:100%;height:170px;object-fit:cover;object-position:center top;background:var(--cream);border-bottom:1px solid var(--edge);}
+.src div{padding:10px 12px;font-size:15px;}
+.src b{display:block;font-family:var(--head);font-size:17px;color:var(--navy);line-height:1.3;}
+.src .yr{font-family:var(--type);font-size:13px;color:var(--red);}
+.src q{display:block;font-family:var(--head);font-style:italic;color:var(--navy);margin-top:6px;quotes:"“" "”";}
+.src .cite{display:block;font-size:13px;color:var(--soft);margin-top:6px;}
+
+/* words */
+.words{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;}
+.word{border:1px solid var(--edge);border-radius:4px;padding:10px 14px;background:#fff;}
+.word b{font-family:var(--head);font-size:20px;color:var(--navy);}
+.word .from{font-family:var(--type);font-size:12px;color:var(--soft);margin-left:6px;}
+.word span{display:block;font-size:17px;}
+.roots{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;}
+.roots div{background:var(--red-bg);border-radius:4px;padding:10px 14px;font-size:16px;}
+.roots b{font-family:var(--type);font-weight:400;color:var(--red);font-size:16px;}
+
+/* ask */
+.ask{list-style:none;margin:0;padding:0;counter-reset:q;}
+.ask li{counter-increment:q;position:relative;padding:12px 0 12px 50px;border-bottom:1px dashed var(--edge);}
+.ask li:last-child{border-bottom:none;}
+.ask li::before{content:counter(q);position:absolute;left:0;top:11px;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--head);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:17px;}
+.ask .q{font-weight:800;color:var(--navy);display:block;}
+.ask .listen{font-size:16px;color:var(--soft);}
+
+/* lists */
+.check{list-style:none;margin:0;padding:0;}
+.check li{padding:7px 0 7px 32px;position:relative;}
+.check li::before{content:"✓";position:absolute;left:4px;top:6px;color:var(--green);font-weight:900;font-size:19px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.two > .card{margin-top:18px;}
+
+.next{background:var(--navy);color:#DCE2F0;border:none;}
+.next .card-head{border-bottom-color:rgba(255,255,255,.2);}
+.next h2,.next strong{color:#fff;}
+.next .claim{color:#F0B9AE;}
+.foot{text-align:center;font-size:15px;color:var(--soft);margin-top:26px;}
+.foot .end{font-family:var(--type);letter-spacing:.2em;color:var(--gold2);display:block;margin-bottom:8px;}
+
+@media (max-width:760px){
+  .paper-name{font-size:36px;}
+  .mast{padding:14px 16px 18px;}
+  .mast h1{font-size:30px;}
+  .mast-body,.glance,.howto ul,.cast,.issue-body,.sources,.words,.roots,.two{grid-template-columns:1fr;}
+  .issue-body > div + div{border-left:none;border-top:1px solid var(--edge);}
+  .issue-top .virtue{margin-left:0;}
+  .card{padding:18px 16px;}
+  .card-head .tag{margin-left:0;}
+  .src img{height:200px;}
+}
+@media print{
+  body{background:#fff;font-size:15px;}
+  .wrap{padding:0;}
+  .print-btn{display:none;}
+  .card,.issue,.howto,.src,.word{break-inside:avoid;}
+  .card{margin-top:12px;padding:14px 16px;}
+  .story,.next,.mast,.issue-top{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- MASTHEAD -->
+<header class="mast">
+<div class="mast-top">
+<span class="brand"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy Online">Family Guide · 5th Grade Social Studies</span>
+<span>Revolution and Birth of a New Nation Edition</span>
+</div>
+<div class="paper-name">The Republic Gazette</div>
+<div class="motto">Honest Reporting · Evidence First · For Every Citizen</div>
+<hr class="rule">
+<div class="mast-body">
+<div>
+<div class="kicker">Unit 10 · Revolution and Birth of a New Nation</div>
+<h1>From the Battlefield to the Constitution</h1>
+<div class="deck">Eight lessons follow the war from Lexington to Yorktown, then ask what kind of country came next: the Articles of Confederation, the Northwest Ordinance, the Constitution and the ideas behind it. The unit ends by reading a real campaign map of the war.</div>
+<div class="chips">
+<span class="chip">8 lessons</span>
+<span class="chip">Issues 47 to 54</span>
+<span class="chip">1775 to 1787</span>
+</div>
+<button class="print-btn" type="button" onclick="window.print()">🖨️ Print this guide</button>
+</div>
+<aside class="avery">
+<img src="images/rg/ms-avery-320.jpg" alt="Ms. Avery, Editor-in-Chief of The Republic Gazette">
+<b>Ms. Avery</b>
+<span class="role">Editor-in-Chief</span>
+<p>Careful, encouraging, and asks questions before answering them. She guides your student through every lesson.</p>
+</aside>
+</div>
+</header>
+
+<!-- HOW THE LESSON PAGES WORK -->
+<section class="howto">
+    <h2>🧭 How the Lesson Pages Work</h2>
+    <ul>
+      <li><span>🗂️</span><strong>Four tabs, in order:</strong><span class="tabs" style="position:static;font-size:inherit;"><b>The Dispatch</b>→<b>The Desk</b>→<b>Fact-Check</b>→<b>Go to Press</b></span>A button at the bottom of each tab moves to the next.</li>
+      <li><span>💬</span><strong>Ms. Avery sends messages.</strong> Your student taps her picture at the top to start. Her messages play in her voice, and she leaves short voice notes with tips along the way.</li>
+      <li><span>🖍️</span><strong>Saving evidence.</strong> Tap 🧰 Tools (bottom right), then Highlight, drag across a detail, and tap Save as evidence. It goes into an evidence drawer. Each lesson needs at least two.</li>
+      <li><span>✅</span><strong>Fact-Check has two parts:</strong> three quick questions, then a harder “editor’s call” where your student decides if a claim is Supported, Misleading, or Not enough evidence, and explains why.</li>
+      <li><span>💾</span><strong>Work saves as your student goes</strong>, but only in that browser on that computer. Switching computers or clearing the browser loses it.</li>
+      <li><span>📄</span><strong>Everything lands in one submission.</strong> At the end of Go to Press: Copy, Download a text file, or Print or save as PDF. Use that to <strong>submit in Canvas</strong>.</li>
+      <li><span>🔊</span><strong>Read aloud</strong> at the top reads the page aloud, with a speed control.</li>
+      <li><span>📓</span><strong>Reporter’s Notebook</strong> is a button that prints the notebook, or saves it as a PDF.</li>
+    </ul>
+  </section>
+
+<!-- THE STORY -->
+<section class="card story">
+<div class="card-head"><span class="ico">🗞️</span><h2>In the Republic Gazette</h2><span class="tag">The story in every lesson</span></div>
+<p>Your student is a <strong>Junior Editor</strong> at The Republic Gazette, a newspaper that checks before it prints. Each lesson is a new issue of the paper.</p>
+<div class="cast">
+<div><i>Editor-in-Chief</i><b>Ms. Avery</b>Sends the day’s story, gives tips, and asks good questions.</div>
+<div><i>The rival paper</i><b>The Hasty Herald</b>Prints fast and checks little. Every lesson, it has already printed a claim that’s too simple.</div>
+<div><i>The archive</i><b>The Morgue</b>The newspaper’s archive. Every issue your student publishes gets filed there. (“Morgue” is a real newsroom word for the clippings file.)</div>
+</div>
+<p>Each lesson goes the same way. Your student makes a first guess and locks it, tests the Herald’s rushed claim against real evidence, sees how the guess held up, then writes a front page and “strikes” the Herald’s claim with a red pencil so an honest correction prints in its place. The Herald’s headlines this unit:</p>
+<div class="herald">
+<div><span>5.10.01 · The Herald printed:</span><em>“Two Big Battles Won It All!”</em></div>
+<div><span>5.10.02 · The Herald printed:</span><em>“We Won It All Ourselves!”</em></div>
+<div><span>5.10.03 · The Herald printed:</span><em>“War Won by Stronger Army!”</em></div>
+<div><span>5.10.04 · The Herald printed:</span><em>“Hardship: Just Part of War!”</em></div>
+<div><span>5.10.05 · The Herald printed:</span><em>“Northwest Ordinance: Just a Land Grab!”</em></div>
+<div><span>5.10.06 · The Herald printed:</span><em>“Founders’ Careless First Try Flops!”</em></div>
+<div><span>5.10.07 · The Herald printed:</span><em>“American Government: Invented from Nothing!”</em></div>
+<div><span>5.10.08 · The Herald printed:</span><em>“Campaign Map: Just Lines on Paper!”</em></div>
+</div>
+</section>
+
+<!-- AT A GLANCE -->
+<section class="card">
+<div class="card-head"><span class="ico">🧭</span><h2>At a Glance</h2></div>
+<p>Unit 10 is the longest unit of the year. The first half follows the Revolutionary War itself: the campaigns, the allies, the hardships and how it ended. The second half asks what the new country built next, and where its ideas came from. Each lesson gives your student a real source to read carefully: a battle print, a 1940 painting, the Constitution’s own words, a 1911 atlas map.</p>
+<div class="glance">
+<div class="box b-gold"><div class="box-label">History skill</div><strong>Check what a source can prove.</strong> Your student asks who made a source, when, and what it leaves out. A picture made 100 years later, or a map drawn long after a war, is good evidence of some things and not of others.</div>
+<div class="box b-green"><div class="box-label">Virtues</div>
+<ul class="virtues">
+<li><strong>Courage</strong> (most of the unit): printing the hard parts, giving credit where it is due, and slowing down to read a source carefully.</li>
+<li><strong>Honesty</strong> (5.10.06): naming plainly what the 1787 deals cost, not letting the word “compromise” hide it.</li>
+</ul>
+</div>
+</div>
+<p class="quote">“A tidy story and a true one are not always the same thing.”<small>Ms. Avery, in 5.10.04</small></p>
+</section>
+
+<!-- GOOD TO KNOW -->
+<section class="card">
+<div class="card-head"><span class="ico">🤝</span><h2>Good to Know Ahead of Time</h2><span class="tag">Hard history, told plainly</span></div>
+<p>This unit is honest about who paid for this history, and it tells the hard parts calmly, with no graphic detail. A few things your student will meet:</p>
+<ul class="check">
+<li><strong>The cost of the war.</strong> About 2,000 of the 12,000 soldiers at Valley Forge died in one winter, of cold, hunger and disease. Families at home lost farms and towns (5.10.04).</li>
+<li><strong>Independence did not free everyone.</strong> Enslaved people faced impossible choices, and most stayed enslaved after the war. Native nations lost land whichever side they helped (5.10.04).</li>
+<li><strong>A promise that was broken.</strong> The Northwest Ordinance promised Native nations their land would not be taken without their consent; it was taken anyway, through war and treaties (5.10.05).</li>
+<li><strong>The deals of 1787.</strong> The Constitution counted three of every five enslaved people to give slaveholding states more seats in Congress, and stopped Congress from banning the slave trade until 1808. Your student reads the real words and learns that enslaved people had no vote and no say (5.10.06).</li>
+<li><strong>Who was left out.</strong> In Athens, only some men could vote (5.10.07). The 1940 painting of the Constitution’s signing shows no women, no Black Americans and no Native people (5.10.06).</li>
+</ul>
+<p class="small" style="margin-top:10px;"><strong>Written vs. real:</strong> The Hasty Herald’s headlines, Congress’s letter at the door, and the short chart and card lines were written for these lessons, and the pages say so. The battles, laws, dates and quotations from the Constitution and the Northwest Ordinance are real, and so are the pictures and the 1911 map.</p>
+</section>
+
+<!-- UNIT TIMELINE -->
+<section class="card">
+<div class="card-head"><span class="ico">🗓️</span><h2>Unit 10 Timeline</h2><span class="tag">Dates from the lessons</span></div>
+<ul class="check tl">
+<li><strong>1775</strong> Fighting begins at Lexington and Concord, near Boston (5.10.01, 5.10.08)</li>
+<li><strong>1777</strong> The Americans win at Saratoga, and France joins the war. Congress writes the Articles of Confederation (5.10.01, 5.10.02, 5.10.06)</li>
+<li><strong>1777–78</strong> The winter at Valley Forge (5.10.04)</li>
+<li><strong>1780–81</strong> The war moves south: Charleston, Cowpens, and finally Yorktown (5.10.08)</li>
+<li><strong>1781</strong> The Articles take effect. In October, the British army surrenders at Yorktown (5.10.03, 5.10.06)</li>
+<li><strong>1783</strong> The Treaty of Paris officially ends the war (5.10.03)</li>
+<li><strong>1786–87</strong> Shays’ Rebellion in Massachusetts (5.10.06)</li>
+<li><strong>1787</strong> The Northwest Ordinance (July) and the Constitution signed in Philadelphia (September 17) (5.10.05, 5.10.06)</li>
+</ul>
+</section>
+
+<!-- LESSON BY LESSON -->
+<section class="card">
+<div class="card-head"><span class="ico">📅</span><h2>Lesson by Lesson</h2></div>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 47 · 5.10.01</span><h3>Major Battles and Military Campaigns</h3><span class="virtue">Courage</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Can a war really be won by one big battle — or was the Revolution decided by a long chain of campaigns, setbacks and turning points?</p>
+<ol class="steps">
+<li><strong>When was this picture made?</strong> Your student guesses when a famous battle picture was made, and seals the guess until the Desk.</li>
+<li><strong>Walk the war, year by year.</strong> A year slider walks from Lexington and Concord (1775) through Trenton, Saratoga and the hard years to Yorktown (1781).</li>
+<li><strong>Read the picture.</strong> Close-ups and a red-pencil look at a Bunker Hill print made years after the battle, including a Black soldier many later stories left out.</li>
+</ol>
+<span class="pill p-word">Word root: vict / vinc = conquer (victory, convince, invincible)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">The war was won through many campaigns over eight years, with losses along the way. Saratoga (1777) was the turning point because it brought France into the war.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Front Page Brief</strong> that describes the war as a series of campaigns, not one or two famous battles.</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 48 · 5.10.02</span><h3>Foreign Alliances and Individuals</h3><span class="virtue">Courage</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Could the colonies have won alone — or were other nations and people from abroad essential to victory?</p>
+<ol class="steps">
+<li><strong>The empty frames.</strong> The Herald’s front page shows only George Washington. Your student fills in six “nobody important” frames: France, Spain, Lafayette, von Steuben, Pulaski and Kosciuszko.</li>
+<li><strong>Weigh the help.</strong> Each helper goes on a shelf: essential to victory, or important help.</li>
+</ol>
+<span class="pill p-word">Word root: lig / ly = bind (ally, alliance, rely, obligation)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">France’s soldiers, money and navy made victory possible; von Steuben trained the army at Valley Forge; help came from many nations, not just one.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Gazette Correction</strong> answering the Herald’s “We won it all ourselves.”</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 49 · 5.10.03</span><h3>Economic, Military, and Political Factors that Ended the War</h3><span class="virtue">Courage</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Did the war end for one simple reason — or did money, fighting and politics work together?</p>
+<ol class="steps">
+<li><strong>The skipped years.</strong> The Herald’s headline jumps from Yorktown (1781) to 1783. Your student lights up the years it skipped.</li>
+<li><strong>Build three chains.</strong> Cause-and-effect chains for money (Britain’s war costs), the military (Yorktown) and politics (Parliament and the Treaty of Paris).</li>
+</ol>
+<span class="pill p-word">Word root: fin = end (final, finish, finale, infinite)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">Yorktown in 1781 was the last big battle, but the war officially ended with the Treaty of Paris in 1783, after Britain decided the war cost too much.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Front Page Brief</strong> showing that several factors ended the war together.</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 50 · 5.10.04</span><h3>Hardships of the American Revolution</h3><span class="virtue">Courage</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Does hardship change the historical story — or is it just part of any war?</p>
+<ol class="steps">
+<li><strong>What did the Herald cut?</strong> Your student puts four true pieces back into a story the Herald trimmed: Valley Forge, unpaid soldiers, families at home, and the people the promise of liberty left out.</li>
+<li><strong>Same questions, four groups.</strong> Soldiers, families, enslaved people and Native nations each answer: Did they choose this war? What did it cost? Did independence end their hardship?</li>
+<li><strong>Who drew this, and when?</strong> A Valley Forge picture turns out to be printed in 1877, about 100 years later.</li>
+</ol>
+<span class="pill p-word">Word root: dur = harden, last (endure, endurance, durable)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">Everyone paid a heavy cost, but not equally. For enslaved people and Native nations the hardship did not end in 1783.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Gazette Correction</strong> that puts the people back into the Herald’s story.</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 51 · 5.10.05</span><h3>Northwest Ordinance of 1787</h3><span class="virtue">Courage</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Was the Northwest Ordinance only about land — or did it decide what kind of country this would be?</p>
+<ol class="steps">
+<li><strong>The land office ledger.</strong> Four true but businesslike lines, from the war debt to “Indian title extinguished”; your student picks the honest way to say each one.</li>
+<li><strong>The law said. People answered.</strong> Five flip cards: what the law promised, and what happened — equal new states, schools and rights, a ban on slavery in the territory, and a promise to Native nations that was broken.</li>
+</ol>
+<span class="pill p-word">Word root: ordin = order (ordinance, ordinary, extraordinary)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">The Ordinance set up how new states join as equals, promised basic rights and banned slavery in the territory. Its promise that Native land would not be taken without consent was broken again and again.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Front Page Brief</strong> showing the law was about more than land.</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 52 · 5.10.06</span><h3>Articles of Confederation and the Constitutional Convention</h3><span class="virtue">Honesty</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Were the Articles’ weaknesses careless mistakes — or a first plan made weak on purpose?</p>
+<ol class="steps">
+<li><strong>A knock from Congress.</strong> Congress asks your student’s state for money — and can only ask. In 1782–83 it asked for $10 million and got less than $1.5 million.</li>
+<li><strong>Set the missing middle.</strong> From 1776 to 1787, one block at a time: the Articles, the empty treasury, Shays’ Rebellion, Philadelphia, and the deals.</li>
+<li><strong>Read the real words.</strong> Your student decodes the Constitution’s three-fifths sentence phrase by phrase, then studies a 1940 painting of the signing and who is missing from it.</li>
+</ol>
+<span class="pill p-word">Word root: fed = trust, a promise between partners (federal, confederation)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">The founders kept the first government weak on purpose, because they feared a king, then rebuilt it in 1787. Some of the 1787 deals were paid for by people who had no say.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Gazette Correction</strong> answering the Herald’s “careless first try.”</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 53 · 5.10.07</span><h3>Ancient Influences on Current Government Structures</h3><span class="virtue">Courage</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Did the founders invent a brand-new government — or borrow their biggest ideas from Athens and Rome?</p>
+<ol class="steps">
+<li><strong>The empty frames.</strong> Athens, Rome, Rome’s written laws, the Senate, Magna Carta and the French writer Montesquieu fill the frames the Herald left blank.</li>
+<li><strong>Kept, changed, or new?</strong> Eight ideas go on three shelves: borrowed as is, borrowed and changed, or new in 1787.</li>
+</ol>
+<span class="pill p-word">Word root: publ = the people (republic, public, publish)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">The founders borrowed rule by the people from Athens and the republic, Senate and written laws from Rome, then changed what didn’t fit and added protections like separation of powers.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Front Page Brief</strong> answering “Invented from nothing.”</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 54 · 5.10.08</span><h3>Revolutionary War Campaign Map and Timeline</h3><span class="virtue">Courage</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Is a campaign map just lines on paper — or can it tell the story of the war?</p>
+<ol class="steps">
+<li><strong>Pull back from Boston.</strong> The Herald shows one small map of Boston in 1775. A slider pulls back until Boston is one pin on a map of the whole war.</li>
+<li><strong>Where, when, why?</strong> Four campaigns — Boston, New York to Philadelphia, Saratoga, the South — answer the same three questions.</li>
+<li><strong>Read the map.</strong> Your student pins four places, marks up a real 1911 atlas map, and sorts what a map can and can’t show.</li>
+</ol>
+<span class="pill p-word">Word root: graph = write or draw (geography, autograph, paragraph)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">The fighting moved from New England to the South, following harbors, rivers and the coast. A map is real evidence, and it also has an author who chose what to show.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Gazette Correction</strong> answering “Just lines on paper.”</p>
+</div>
+</div>
+</article>
+</section>
+
+<!-- WORDS TO KNOW -->
+<section class="card">
+<div class="card-head"><span class="ico">🔤</span><h2>Words to Know</h2><span class="tag">Use them at home!</span></div>
+<div class="words">
+<div class="word"><b>campaign</b><span>a series of moves by an army to reach one goal.</span></div>
+<div class="word"><b>alliance</b><span>an agreement between nations to fight on the same side.</span></div>
+<div class="word"><b>treaty</b><span>a written agreement between nations.</span></div>
+<div class="word"><b>ordinance</b><span>a law that puts something in order.</span></div>
+<div class="word"><b>compromise</b><span>a deal where each side gives something up.</span></div>
+<div class="word"><b>republic</b><span>a government where citizens choose leaders to make decisions for them.</span></div>
+<div class="word"><b>limitation</b><span>something a source cannot tell you.</span></div>
+<div class="word"><b>legend</b><span>the box on a map that explains its lines and marks.</span></div>
+</div>
+<div class="roots">
+<div><b>vict / vinc</b> (5.10.01), <b>lig / ly</b> (5.10.02), <b>fin</b> (5.10.03), <b>dur</b> (5.10.04), <b>ordin</b> (5.10.05), <b>fed</b> (5.10.06), <b>publ</b> (5.10.07) and <b>graph</b> (5.10.08): one word root per lesson, each cracking a word from that lesson.</div>
+</div>
+</section>
+
+<!-- ASK AT HOME -->
+<section class="card">
+<div class="card-head"><span class="ico">💬</span><h2>Ask at Home</h2><span class="tag">Better than “How was school?”</span></div>
+<ol class="ask">
+<li><span class="q">Was the Revolution won by one big battle? What would you tell someone who thinks so?</span><span class="listen">Listen for many campaigns, Saratoga as a turning point, and help from France.</span></li>
+<li><span class="q">Who paid the biggest price in the war, and did it end for everyone in 1783?</span><span class="listen">Listen for soldiers and families, and that for enslaved people and Native nations it did not end.</span></li>
+<li><span class="q">Why did the founders make their first government so weak on purpose?</span><span class="listen">Listen for “they feared a king,” and that Congress could only ask for money.</span></li>
+<li><span class="q">A map from 1911 shows the war. What can it tell you, and what can’t it?</span><span class="listen">Listen for routes and the war moving south — and for numbers, reasons and people it leaves out.</span></li>
+</ol>
+</section>
+
+<!-- HOW LEARNING IS CHECKED -->
+<section class="card">
+<div class="card-head"><span class="ico">✅</span><h2>How Learning Is Checked</h2></div>
+<p>At the end of the unit, your student takes the <strong>Unit 10 Check</strong>, a short quiz of ten questions drawn from all eight lessons — the turning point at Saratoga, who helped, how the war ended, Valley Forge, the Northwest Ordinance, the Articles, the Three-Fifths Compromise, Rome’s republic, and reading a campaign map. A few questions ask your student to reason about a source, not just remember a fact. The writing in each lesson’s Go to Press tab is the main writing task.</p>
+</section>
+
+<div class="two">
+<section class="card">
+<div class="card-head"><span class="ico">📬</span><h2>What Gets Turned In</h2></div>
+<ul class="check">
+<li>A <strong>Front Page Brief</strong> or <strong>Gazette Correction</strong> for each lesson, with at least two pieces of evidence.</li>
+<li>Three short <strong>Editor’s Notebook</strong> answers per lesson.</li>
+<li>One careful <strong>Archive Line</strong> per lesson — the sentence future citizens should remember.</li>
+<li>The whole packet is copied, downloaded, or printed and <strong>submitted in Canvas</strong>.</li>
+</ul>
+</section>
+<section class="card">
+<div class="card-head"><span class="ico">🏡</span><h2>Try at Home</h2><span class="tag">5 minutes</span></div>
+<p>Find any map at home — on a phone, a cereal box, a sign. Ask your student the Gazette questions: <strong>Who made it? When? What does it show, and what does it leave out?</strong> Then find its legend, the box that explains its lines.</p>
+</section>
+</div>
+
+<!-- COMING UP -->
+<section class="card next">
+<div class="card-head"><span class="ico">🔭</span><h2>Coming Up</h2></div>
+<p>Unit 11 turns to the Constitution itself. In <strong>5.11.01, How and Why the U.S. Government Was Created by the Constitution</strong>, a new dispatch arrives at the Front Page Desk — and <strong>The Hasty Herald</strong> has already rushed to print a claim that Americans only needed freedom, not a stronger government.</p>
+</section>
+
+<div class="foot">
+<span class="end">— 30 —</span>
+The Republic Gazette · Family Guide to Unit 10 · Optima Academy Online · 5th Grade Social Studies
+</div>
+
+</div>
+</body>
+</html>
