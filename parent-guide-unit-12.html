@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 12 Family Guide · Expansion, Innovation, and Consequences · The Republic Gazette</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=UnifrakturMaguntia&family=Special+Elite&family=Nunito:wght@400;600;700;800;900&display=swap');
+:root{
+  --navy:#1A2138; --navy2:#0E1426; --ink:#2A3142; --soft:#4A5568;
+  --gold:#B8923E; --gold2:#8B6F2E; --gold-bg:#F6ECD3;
+  --red:#8B2D26; --red2:#B83D2C; --red-bg:#F7E4E0;
+  --green:#5C7A4A; --green-bg:#E8EFE0;
+  --cream:#FAF3E0; --news:#F5F2EC; --edge:#D4C9A8; --paper:#FFFDF8;
+  --head:'Playfair Display',Georgia,serif; --type:'Special Elite','Courier New',monospace;
+  --black:'UnifrakturMaguntia','Playfair Display',Georgia,serif;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:var(--news);color:var(--ink);font-family:"Nunito",system-ui,sans-serif;font-size:18px;line-height:1.6;}
+.wrap{max-width:920px;margin:0 auto;padding:24px 16px 48px;}
+h1,h2,h3{font-family:var(--head);color:var(--navy);margin:0;}
+p{margin:0 0 10px;}
+strong{color:var(--navy);}
+a{color:var(--red);font-weight:800;}
+img{max-width:100%;}
+
+/* masthead */
+.mast{background:var(--cream);border:1px solid var(--edge);border-radius:6px;padding:18px 24px 22px;position:relative;}
+.mast-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--type);font-size:14px;color:var(--soft);border-bottom:1px solid var(--edge);padding-bottom:8px;}
+.brand{display:flex;align-items:center;gap:8px;}
+.brand img{width:30px;height:30px;border-radius:50%;background:#fff;border:1px solid var(--edge);}
+.paper-name{font-family:var(--black);font-weight:400;font-size:52px;line-height:1.05;text-align:center;color:var(--navy2);margin:14px 0 2px;}
+.motto{text-align:center;font-family:var(--type);font-size:14px;letter-spacing:.06em;color:var(--soft);}
+.rule{border:0;border-top:3px double var(--navy);margin:12px 0 0;}
+.mast-body{display:grid;grid-template-columns:1.5fr 1fr;gap:22px;margin-top:16px;align-items:start;}
+.kicker{font-family:var(--type);font-size:15px;color:var(--red);letter-spacing:.04em;}
+.mast h1{font-size:38px;line-height:1.15;margin:4px 0 6px;font-weight:900;}
+.deck{font-size:19px;color:var(--soft);margin-bottom:14px;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{background:#fff;border:1px solid var(--edge);border-radius:4px;padding:4px 11px;font-size:15px;font-weight:800;color:var(--navy);}
+.print-btn{display:inline-block;margin-top:16px;background:var(--navy);color:#fff;border:none;border-radius:4px;padding:9px 18px;font-family:"Nunito",sans-serif;font-weight:800;font-size:16px;cursor:pointer;}
+.print-btn:hover{background:var(--red);}
+.avery{background:#fff;border:1px solid var(--edge);border-top:4px solid var(--gold);border-radius:4px;padding:16px;text-align:center;}
+.avery img{width:116px;height:116px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);display:block;margin:0 auto 8px;}
+.avery b{display:block;font-family:var(--head);font-size:21px;color:var(--navy);}
+.avery .role{font-family:var(--type);font-size:14px;color:var(--red);}
+.avery p{font-size:16px;margin:8px 0 0;color:var(--soft);}
+
+/* cards */
+.card{background:var(--paper);border:1px solid var(--edge);border-radius:6px;padding:22px 24px;margin-top:18px;}
+.card-head{display:flex;align-items:baseline;gap:12px;margin-bottom:12px;flex-wrap:wrap;border-bottom:1px solid var(--edge);padding-bottom:8px;}
+.card-head .ico{font-size:24px;line-height:1;}
+.card-head h2{font-size:26px;font-weight:800;}
+.card-head .tag{margin-left:auto;font-family:var(--type);font-size:14px;color:var(--soft);}
+.small{font-size:16px;color:var(--soft);}
+
+.glance{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px;}
+.box{border-radius:4px;padding:14px 16px;font-size:17px;}
+.box-label{font-family:var(--type);font-size:14px;letter-spacing:.04em;margin-bottom:4px;}
+.b-gold{background:var(--gold-bg);} .b-gold .box-label{color:var(--gold2);}
+.b-green{background:var(--green-bg);} .b-green .box-label{color:#3F5A31;}
+.b-red{background:var(--red-bg);} .b-red .box-label{color:var(--red);}
+.quote{font-family:var(--head);font-style:italic;font-weight:700;font-size:21px;color:var(--navy);border-left:4px solid var(--red);padding:4px 0 4px 16px;margin:16px 0 0;}
+.quote small{display:block;font-family:"Nunito",sans-serif;font-style:normal;font-weight:600;font-size:15px;color:var(--soft);margin-top:4px;}
+.virtues{list-style:none;margin:6px 0 0;padding:0;}
+.virtues li{padding:3px 0;}
+
+/* how-to */
+.howto{background:var(--cream);border:1px solid var(--edge);border-radius:6px;padding:18px 22px;margin-top:18px;}
+.howto h2{font-size:23px;font-weight:800;margin-bottom:10px;}
+.howto ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;}
+.howto li{position:relative;padding-left:32px;font-size:17px;line-height:1.5;}
+.howto li span{position:absolute;left:0;top:0;font-size:20px;}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:4px;}
+.tabs b{font-family:var(--type);font-weight:400;font-size:14px;background:#fff;border:1px solid var(--edge);border-radius:3px;padding:1px 7px;color:var(--navy);}
+
+/* story */
+.story{background:var(--navy);color:#DCE2F0;border:none;}
+.story .card-head{border-bottom-color:rgba(255,255,255,.2);}
+.story h2,.story strong{color:#fff;}
+.story .card-head .tag{color:#C9B37A;}
+.cast{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0;}
+.cast div{background:rgba(255,255,255,.07);border-radius:4px;padding:12px 14px;font-size:16px;}
+.cast b{display:block;font-family:var(--head);font-size:19px;color:#fff;}
+.cast i{font-style:normal;font-family:var(--type);font-size:13px;color:#E4C77E;display:block;margin-bottom:4px;}
+.herald{display:grid;gap:8px;margin-top:10px;}
+.herald div{background:rgba(255,255,255,.07);border-left:4px solid var(--red2);border-radius:3px;padding:8px 12px;font-size:16px;}
+.herald em{font-family:var(--head);font-style:italic;color:#fff;font-size:17px;}
+.herald span{display:block;font-family:var(--type);font-size:13px;color:#C9B37A;}
+
+/* lessons */
+.issue{border:1px solid var(--edge);border-radius:6px;overflow:hidden;margin-top:14px;background:#fff;}
+.issue:first-of-type{margin-top:4px;}
+.issue-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;background:var(--cream);border-bottom:3px double var(--navy);padding:10px 16px;}
+.issue-top .num{font-family:var(--type);font-size:14px;color:var(--red);}
+.issue-top h3{font-size:22px;font-weight:800;}
+.issue-top .virtue{margin-left:auto;font-size:14px;font-weight:800;color:#3F5A31;background:var(--green-bg);border-radius:3px;padding:2px 9px;}
+.issue-body{display:grid;grid-template-columns:1.6fr 1fr;}
+.issue-body > div{padding:14px 16px;}
+.issue-body > div + div{border-left:1px solid var(--edge);background:var(--paper);}
+.lab{font-family:var(--type);font-size:13px;color:var(--soft);display:block;margin-bottom:2px;}
+.claim{font-family:var(--head);font-style:italic;color:var(--red);}
+.steps{margin:8px 0 0;padding-left:22px;font-size:17px;}
+.steps li{margin-bottom:5px;}
+.pill{display:inline-block;font-size:14px;font-weight:800;border-radius:3px;padding:2px 9px;margin:6px 6px 0 0;}
+.p-source{background:var(--gold-bg);color:var(--gold2);}
+.p-word{background:var(--red-bg);color:var(--red);}
+
+/* sources */
+.sources{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.src{border:1px solid var(--edge);border-radius:4px;background:#fff;overflow:hidden;display:flex;flex-direction:column;}
+.src img{display:block;width:100%;height:170px;object-fit:cover;object-position:center top;background:var(--cream);border-bottom:1px solid var(--edge);}
+.src div{padding:10px 12px;font-size:15px;}
+.src b{display:block;font-family:var(--head);font-size:17px;color:var(--navy);line-height:1.3;}
+.src .yr{font-family:var(--type);font-size:13px;color:var(--red);}
+.src q{display:block;font-family:var(--head);font-style:italic;color:var(--navy);margin-top:6px;quotes:"“" "”";}
+.src .cite{display:block;font-size:13px;color:var(--soft);margin-top:6px;}
+
+/* words */
+.words{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;}
+.word{border:1px solid var(--edge);border-radius:4px;padding:10px 14px;background:#fff;}
+.word b{font-family:var(--head);font-size:20px;color:var(--navy);}
+.word .from{font-family:var(--type);font-size:12px;color:var(--soft);margin-left:6px;}
+.word span{display:block;font-size:17px;}
+.roots{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;}
+.roots div{background:var(--red-bg);border-radius:4px;padding:10px 14px;font-size:16px;}
+.roots b{font-family:var(--type);font-weight:400;color:var(--red);font-size:16px;}
+
+/* ask */
+.ask{list-style:none;margin:0;padding:0;counter-reset:q;}
+.ask li{counter-increment:q;position:relative;padding:12px 0 12px 50px;border-bottom:1px dashed var(--edge);}
+.ask li:last-child{border-bottom:none;}
+.ask li::before{content:counter(q);position:absolute;left:0;top:11px;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--head);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:17px;}
+.ask .q{font-weight:800;color:var(--navy);display:block;}
+.ask .listen{font-size:16px;color:var(--soft);}
+
+/* lists */
+.check{list-style:none;margin:0;padding:0;}
+.check li{padding:7px 0 7px 32px;position:relative;}
+.check li::before{content:"✓";position:absolute;left:4px;top:6px;color:var(--green);font-weight:900;font-size:19px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.two > .card{margin-top:18px;}
+
+.next{background:var(--navy);color:#DCE2F0;border:none;}
+.next .card-head{border-bottom-color:rgba(255,255,255,.2);}
+.next h2,.next strong{color:#fff;}
+.next .claim{color:#F0B9AE;}
+.foot{text-align:center;font-size:15px;color:var(--soft);margin-top:26px;}
+.foot .end{font-family:var(--type);letter-spacing:.2em;color:var(--gold2);display:block;margin-bottom:8px;}
+
+@media (max-width:760px){
+  .paper-name{font-size:36px;}
+  .mast{padding:14px 16px 18px;}
+  .mast h1{font-size:30px;}
+  .mast-body,.glance,.howto ul,.cast,.issue-body,.sources,.words,.roots,.two{grid-template-columns:1fr;}
+  .issue-body > div + div{border-left:none;border-top:1px solid var(--edge);}
+  .issue-top .virtue{margin-left:0;}
+  .card{padding:18px 16px;}
+  .card-head .tag{margin-left:0;}
+  .src img{height:200px;}
+}
+@media print{
+  body{background:#fff;font-size:15px;}
+  .wrap{padding:0;}
+  .print-btn{display:none;}
+  .card,.issue,.howto,.src,.word{break-inside:avoid;}
+  .card{margin-top:12px;padding:14px 16px;}
+  .story,.next,.mast,.issue-top{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- MASTHEAD -->
+<header class="mast">
+<div class="mast-top">
+<span class="brand"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy Online">Family Guide · 5th Grade Social Studies</span>
+<span>Expansion, Innovation, and Consequences Edition</span>
+</div>
+<div class="paper-name">The Republic Gazette</div>
+<div class="motto">Honest Reporting · Evidence First · For Every Citizen</div>
+<hr class="rule">
+<div class="mast-body">
+<div>
+<div class="kicker">Unit 12 · Expansion, Innovation, and Consequences</div>
+<h1>A Bigger Country, and Who Paid for It</h1>
+<div class="deck">Four lessons follow the young nation as it grows: the Louisiana Purchase, the War of 1812, the inventions that sped everything up, and the push west. Each lesson asks the same careful question: who gained, and who paid the price?</div>
+<div class="chips">
+<span class="chip">4 lessons</span>
+<span class="chip">Issues 61 to 64</span>
+<span class="chip">1793 to 1860</span>
+</div>
+<button class="print-btn" type="button" onclick="window.print()">🖨️ Print this guide</button>
+</div>
+<aside class="avery">
+<img src="images/rg/ms-avery-320.jpg" alt="Ms. Avery, Editor-in-Chief of The Republic Gazette">
+<b>Ms. Avery</b>
+<span class="role">Editor-in-Chief</span>
+<p>Careful, encouraging, and asks questions before answering them. She guides your student through every lesson.</p>
+</aside>
+</div>
+</header>
+
+<!-- HOW THE LESSON PAGES WORK -->
+<section class="howto">
+    <h2>🧭 How the Lesson Pages Work</h2>
+    <ul>
+      <li><span>🗂️</span><strong>Four tabs, in order:</strong><span class="tabs" style="position:static;font-size:inherit;"><b>The Dispatch</b>→<b>The Desk</b>→<b>Fact-Check</b>→<b>Go to Press</b></span>A button at the bottom of each tab moves to the next.</li>
+      <li><span>💬</span><strong>Ms. Avery sends messages.</strong> Your student taps her picture at the top to start. Her messages give tips and ask good questions. Some lessons also have short voice notes from her.</li>
+      <li><span>🖍️</span><strong>Saving evidence.</strong> Tap 🧰 Tools (bottom right), then Highlight, drag across a detail, and tap Save as evidence. It goes into an evidence drawer. Each lesson needs at least two.</li>
+      <li><span>✅</span><strong>Fact-Check has two parts:</strong> three quick questions, then a harder “editor’s call” where your student decides if a claim is Supported, Misleading, or Not enough evidence, and explains why.</li>
+      <li><span>💾</span><strong>Work saves as your student goes</strong>, but only in that browser on that computer. Switching computers or clearing the browser loses it.</li>
+      <li><span>📄</span><strong>Everything lands in one submission.</strong> At the end of Go to Press: Copy, Download a text file, or Print or save as PDF. Use that to <strong>submit in Canvas</strong>.</li>
+      <li><span>🔊</span><strong>Read aloud</strong> at the top reads the page aloud, with a speed control.</li>
+      <li><span>📓</span><strong>Reporter’s Notebook</strong> is a button that prints the notebook, or saves it as a PDF.</li>
+    </ul>
+  </section>
+
+<!-- THE STORY -->
+<section class="card story">
+<div class="card-head"><span class="ico">🗞️</span><h2>In the Republic Gazette</h2><span class="tag">The story in every lesson</span></div>
+<p>Your student is a <strong>Junior Editor</strong> at The Republic Gazette, a newspaper that checks before it prints. Each lesson is a new issue of the paper.</p>
+<div class="cast">
+<div><i>Editor-in-Chief</i><b>Ms. Avery</b>Sends the day’s story, gives tips, and asks good questions.</div>
+<div><i>The rival paper</i><b>The Hasty Herald</b>Prints fast and checks little. Every lesson, it has already printed a claim that’s too simple.</div>
+<div><i>The archive</i><b>The Morgue</b>The newspaper’s archive. Every issue your student publishes gets filed there. (“Morgue” is a real newsroom word for the clippings file.)</div>
+</div>
+<p>Each lesson goes the same way. Your student makes a first guess and locks it, tests the Herald’s rushed claim against real evidence, sees how the guess held up, then writes for the front page and “strikes” the Herald’s claim with a red pencil so an honest correction prints in its place. The Herald’s headlines this unit:</p>
+<div class="herald">
+<div><span>5.12.01 · The Herald printed:</span><em>“Best Bargain in History!”</em></div>
+<div><span>5.12.02 · The Herald printed:</span><em>“Just Battles on a Map!”</em></div>
+<div><span>5.12.03 · The Herald printed:</span><em>“Inventions Help Everyone!”</em></div>
+<div><span>5.12.04 · The Herald printed:</span><em>“Progress Moves West!”</em></div>
+</div>
+</section>
+
+<!-- AT A GLANCE -->
+<section class="card">
+<div class="card-head"><span class="ico">🧭</span><h2>At a Glance</h2></div>
+<p>Unit 12 covers about seventy years of growth. Every Herald headline in this unit is a story of pure progress, and every lesson asks your student to finish the story: who did the work, whose land it was, and who paid the price. Two lessons are built around maps, so your student also practices reading a map carefully: what it shows, who made it, and what it can’t show.</p>
+<div class="glance">
+<div class="box b-gold"><div class="box-label">History skill</div><strong>Tell the whole story.</strong> Your student weighs who gained and who paid, sorts causes from consequences, and checks what a source can honestly show before using it as evidence.</div>
+<div class="box b-green"><div class="box-label">Virtues</div>
+<ul class="virtues">
+<li><strong>Courage</strong> (5.12.01–5.12.03): telling the full story, including the uncomfortable parts.</li>
+<li><strong>Courtesy</strong> (5.12.04): telling every group’s story with respect and accuracy.</li>
+</ul>
+</div>
+</div>
+<p class="quote">“The Herald counted only the money; a courageous editor counts everyone.”<small>The Editor’s Lens, in 5.12.01</small></p>
+</section>
+
+<!-- GOOD TO KNOW -->
+<section class="card">
+<div class="card-head"><span class="ico">🤝</span><h2>Good to Know Ahead of Time</h2><span class="tag">Hard history, told plainly</span></div>
+<p>Two hard parts of American history run through this unit. The lessons name them plainly and calmly, and it helps to know they are coming.</p>
+<ul class="check">
+<li><strong>Slavery grew (5.12.01, 5.12.03, 5.12.04).</strong> The cotton gin (1793) cleaned cotton much faster, so growing cotton paid much more, and planters forced more enslaved people to grow it. About 700,000 people were enslaved in the United States in 1790; by 1860, nearly 4 million were. The lessons also say that nearly every railroad in the South before the Civil War was built with enslaved labor, and that York, an enslaved man, made the whole Lewis and Clark journey and was not freed when it ended.</li>
+<li><strong>Native nations were forced off their land (5.12.01, 5.12.02, 5.12.04).</strong> The Indian Removal Act (1830) let the government trade western land for Native homelands, and nations that refused were later forced out by soldiers. On the Trail of Tears, in 1838 and 1839, about 16,000 Cherokee were removed and an estimated 4,000 died from cold, disease and hunger.</li>
+<li><strong>Native nations responded.</strong> The lessons don’t show Native people only as victims. The Cherokee printed their own newspaper (1828) and won their case in the Supreme Court (1832), though Georgia and President Jackson ignored the ruling. In Florida, the Seminole fought removal for years.</li>
+<li><strong>How it is taught.</strong> These parts are short, calm cards, with no pictures of suffering and only quiet sounds. The 5.12.04 banner shows people walking west wrapped in blankets, drawn small and without faces. The lessons give the facts and numbers and leave room for your student’s questions.</li>
+</ul>
+<p><strong>How you can help.</strong> Ask what your student read and what surprised them. It’s okay for these parts to feel sad or unfair. Answer questions simply and honestly, and it’s fine to say “I don’t know. Let’s look it up together.” The National Park Service has family-friendly pages on the Trail of Tears National Historic Trail.</p>
+<p class="small" style="margin-top:10px;"><strong>Written vs. real:</strong> The Hasty Herald’s headlines, the receipt in 5.12.01, and the map in 5.12.04 (a simple sketch with approximate routes) were made for these lessons, and the pages say so. The National Park Service map in 5.12.02, the 1874 Currier &amp; Ives print in 5.12.03, and the dates, numbers and quotations are real.</p>
+</section>
+
+<!-- UNIT TIMELINE -->
+<section class="card">
+<div class="card-head"><span class="ico">🗓️</span><h2>Unit 12 Timeline</h2><span class="tag">Dates from the lessons</span></div>
+<ul class="check tl">
+<li><strong>1793</strong> Eli Whitney’s cotton gin (5.12.03)</li>
+<li><strong>1803</strong> The Louisiana Purchase: about $15 million paid to France (5.12.01)</li>
+<li><strong>1804–1806</strong> Lewis and Clark’s Corps of Discovery reaches the Pacific and returns (5.12.01)</li>
+<li><strong>1807</strong> Robert Fulton’s steamboat goes 150 miles up the Hudson River (5.12.03)</li>
+<li><strong>1812–1815</strong> The War of 1812. Washington is burned (1814); the Creek lose more than 20 million acres after Horseshoe Bend (1814); the Battle of New Orleans comes after the peace treaty (5.12.02)</li>
+<li><strong>1820</strong> The Missouri Compromise (5.12.04)</li>
+<li><strong>1821</strong> The Santa Fe Trail opens to Mexican Santa Fe (5.12.04)</li>
+<li><strong>1825</strong> The Erie Canal opens (5.12.03)</li>
+<li><strong>1828</strong> The Cherokee Phoenix, the first Native American newspaper (5.12.04)</li>
+<li><strong>1830</strong> The Indian Removal Act (5.12.04)</li>
+<li><strong>1832</strong> Worcester v. Georgia: the Supreme Court sides with the Cherokee (5.12.04)</li>
+<li><strong>1838–1839</strong> The Trail of Tears (5.12.04)</li>
+<li><strong>1844</strong> Samuel Morse’s telegraph message, Washington to Baltimore (5.12.03)</li>
+<li><strong>1845</strong> The phrase “manifest destiny” is first printed (5.12.04)</li>
+<li><strong>1860</strong> Nearly 4 million people are enslaved in the United States (5.12.03)</li>
+</ul>
+</section>
+
+<!-- LESSON BY LESSON -->
+<section class="card">
+<div class="card-head"><span class="ico">📅</span><h2>Lesson by Lesson</h2></div>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 61 · 5.12.01</span><h3>Louisiana Purchase and Western Exploration</h3><span class="virtue">Courage</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Did the Louisiana Purchase simply add land to the map — or did it change what the United States believed it could become?</p>
+<ol class="steps">
+<li><strong>Check the receipt.</strong> A receipt written for the lesson says the land was “vacant,” bought from “the owner,” and “paid in full.” Your student picks the honest version of each line.</li>
+<li><strong>Six cards, flipped one at a time.</strong> The deal, Jefferson’s doubt about whether buying land was allowed, the Lewis and Clark journey, Sacagawea, York, and what came after for the Native nations who lived on the land.</li>
+</ol>
+<span class="pill p-word">Word root: terr = land (territory, terrain, Mediterranean)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">In 1803 the United States paid France about $15 million and nearly doubled in size. France sold only its claim: Native nations already lived on the land, and the U.S. later took most of it through treaties and wars.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Front Page Brief</strong>: a claim about the Purchase and who it affected.</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 62 · 5.12.02</span><h3>War of 1812</h3><span class="virtue">Courage</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Was the War of 1812 really just a series of battles on a map — or can those maps reveal the causes, consequences, and choices behind the conflict?</p>
+<ol class="steps">
+<li><strong>When was this map made?</strong> Your student guesses when a National Park Service map of the war was made, then finds out it was drawn about two hundred years later, from records.</li>
+<li><strong>Two chains.</strong> Six real events go into “Why it started” (impressment, trade cut off, Tecumseh’s confederacy) or “What it led to” (national pride, new factories, Native nations’ loss of land).</li>
+</ol>
+<span class="pill p-word">Word root: press = push or force (impressment, impress, pressure)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">The war grew out of impressment, trade fights and the struggle over western land. It ended with Americans prouder and making more of their own goods, while Native nations lost their British ally and millions of acres.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Gazette Map Note</strong>: what the map shows, and who the war changed.</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 63 · 5.12.03</span><h3>Transportation, Communication, and Inventions</h3><span class="virtue">Courage</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Did inventions like the steamboat, railroad, and cotton gin simply make life easier — or did they create consequences that America is still dealing with today?</p>
+<ol class="steps">
+<li><strong>Follow one bale of cotton.</strong> Five stops, from the field to the cotton gin, the steamboat, the port and the mill, with an account book of who did the work and who got paid.</li>
+<li><strong>Weigh the inventions.</strong> Steamboats, the Erie Canal, railroads, the telegraph and the cotton gin go on a scale: who gained, and who paid the price.</li>
+</ol>
+<span class="pill p-word">Word root: port = carry (transport, export, portable)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">Steamboats, canals, railroads and the telegraph made travel and news much faster. The cotton gin made cotton very profitable, and that made slavery grow. Progress did not reach everyone the same way.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Front Page Brief</strong> on how inventions changed America, and who paid the price.</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 64 · 5.12.04</span><h3>Manifest Destiny, Trails, Native American Responses, and Compromise</h3><span class="virtue">Courtesy</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Was Manifest Destiny a noble mission to spread liberty from coast to coast — or did the belief that expansion was “destined” come at a cost the nation tried to ignore?</p>
+<ol class="steps">
+<li><strong>The headline that skipped fifteen years.</strong> The Herald’s “Progress Moves West!” leaves out 1830 to 1845. Your student lights up the years it skipped.</li>
+<li><strong>One map, three stories.</strong> On a map drawn for the lesson, your student follows the Oregon and Santa Fe Trails, the Trail of Tears and other removals, and the Missouri Compromise line.</li>
+</ol>
+<span class="pill p-word">Word root: migr = move (migrate, migration, emigrant)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">Many Americans believed the country was meant to spread to the Pacific. But the West was not empty, the Indian Removal Act forced Native nations from their homelands, and every new state raised the question of slavery.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Gazette Map Note</strong>: what the map shows, and the slavery line.</p>
+</div>
+</div>
+</article>
+</section>
+
+<!-- WORDS TO KNOW -->
+<section class="card">
+<div class="card-head"><span class="ico">🔤</span><h2>Words to Know</h2><span class="tag">Use them at home!</span></div>
+<div class="words">
+<div class="word"><b>territory</b><span>a large area of land under one government’s control.</span></div>
+<div class="word"><b>claim</b><span>a right a country says it has to land (in 5.12.01).</span></div>
+<div class="word"><b>expedition</b><span>a long trip made for a purpose.</span></div>
+<div class="word"><b>impressment</b><span>forcing sailors to serve in another country’s navy.</span></div>
+<div class="word"><b>blockade</b><span>ships blocking a coast so trade can’t get in or out.</span></div>
+<div class="word"><b>cotton gin</b><span>a machine that pulls the seeds out of cotton.</span></div>
+<div class="word"><b>Manifest Destiny</b><span>the belief that the United States was meant to spread to the Pacific.</span></div>
+<div class="word"><b>removal</b><span>forcing Native nations off their homelands.</span></div>
+</div>
+<div class="roots">
+<div><b>terr</b> (5.12.01), <b>press</b> (5.12.02), <b>port</b> (5.12.03) and <b>migr</b> (5.12.04): one word root per lesson, each cracking a word from that lesson.</div>
+</div>
+</section>
+
+<!-- ASK AT HOME -->
+<section class="card">
+<div class="card-head"><span class="ico">💬</span><h2>Ask at Home</h2><span class="tag">Better than “How was school?”</span></div>
+<ol class="ask">
+<li><span class="q">The Herald called the Louisiana Purchase a great bargain. A bargain for whom?</span><span class="listen">Listen for the low price, and for the Native nations already living on the land.</span></li>
+<li><span class="q">What can a map of a war show you? What can’t it show?</span><span class="listen">Listen for where battles happened, and for who made the map and when.</span></li>
+<li><span class="q">Pick one invention. Who did it help, and who paid the price?</span><span class="listen">Listen for faster travel and news, and for the cotton gin making slavery grow.</span></li>
+<li><span class="q">Was moving west “just progress”?</span><span class="listen">Listen for both paths: settlers on the Oregon Trail, and Native nations forced west on the Trail of Tears.</span></li>
+</ol>
+</section>
+
+<!-- HOW LEARNING IS CHECKED -->
+<section class="card">
+<div class="card-head"><span class="ico">✅</span><h2>How Learning Is Checked</h2></div>
+<p>At the end of the unit, your student takes the <strong>Unit 12 Check</strong>, a short quiz of ten questions drawn from all four lessons: what the United States really bought in 1803, Jefferson’s risk, York’s journey, causes and results of the War of 1812, what a later-made map can show, the Erie Canal, the cotton gin and slavery, the Cherokee’s court case, the Missouri Compromise, and a word match from the unit’s Word Desks. Three questions ask your student to reason with evidence, not just remember a fact. The writing in each lesson’s Go to Press tab is the main writing task.</p>
+</section>
+
+<div class="two">
+<section class="card">
+<div class="card-head"><span class="ico">📬</span><h2>What Gets Turned In</h2></div>
+<ul class="check">
+<li>A <strong>Front Page Brief</strong> or a <strong>Gazette Map Note</strong> for each lesson, with at least two pieces of evidence.</li>
+<li>Three short <strong>Editor’s Notebook</strong> answers per lesson.</li>
+<li>One careful <strong>Archive Line</strong> per lesson — the sentence future citizens should remember.</li>
+<li>The whole packet is copied, downloaded, or printed and <strong>submitted in Canvas</strong>.</li>
+</ul>
+</section>
+<section class="card">
+<div class="card-head"><span class="ico">🏡</span><h2>Try at Home</h2><span class="tag">5 minutes</span></div>
+<p>Pick one new thing in your own life: a phone, a delivery app, a new road. Ask your student the Gazette question from 5.12.03: <strong>Who gained from it, and did anyone pay a price?</strong> Then ask how they know.</p>
+</section>
+</div>
+
+<!-- COMING UP -->
+<section class="card next">
+<div class="card-head"><span class="ico">🔭</span><h2>Coming Up</h2></div>
+<p>Unit 13 is a capstone. In <strong>5.13.01, Build the American Historian-Citizen Exhibit</strong>, <strong>The Hasty Herald</strong> says a final exhibit is just a wall of favorite facts. Your student picks a topic from the year and starts an exhibit piece that makes a claim and backs it with evidence.</p>
+</section>
+
+<div class="foot">
+<span class="end">— 30 —</span>
+The Republic Gazette · Family Guide to Unit 12 · Optima Academy Online · 5th Grade Social Studies
+</div>
+
+</div>
+</body>
+</html>

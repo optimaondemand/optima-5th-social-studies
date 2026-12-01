@@ -1441,8 +1441,8 @@
      Tap each empty frame: a real contributor appears. Then a sealed guess (radios + lock). The chain's close card reveals the guess later.
      DATA.scene1 = {type:'frames', title, job, bigWho, bigCap, emptyT, frames:[{icon,who,t}], doneT, q, opts:[t], close, todoT} */
   MOD.frames=function(c,anchor){ var st=mstate('frames',{open:{}}); if(!st.open) st.open={}; var FR=c.frames||[], OP=c.opts||[];
-    var g=gameShell('rg-frames','Dispatch · tap the empty frames',c.title||'Who made the Herald’s front page?',c);
-    g.innerHTML+='<div class="rg-fr-wall" role="group" aria-label="The Herald’s front page">'+
+    var g=gameShell('rg-frames',c.kicker||'Dispatch · tap the empty frames',c.title||'Who made the Herald’s front page?',c);
+    g.innerHTML+='<div class="rg-fr-wall" role="group" aria-label="'+esc(c.wallL||'The Herald’s front page')+'">'+
       '<div class="rg-fr-box big"><div class="rg-fr-pic" aria-hidden="true">🖼️</div><b class="rg-fr-who">'+esc(c.bigWho||'')+'</b><p class="rg-fr-cap">'+esc(c.bigCap||'')+'</p></div>'+
       FR.map(function(f,i){ return '<button type="button" class="rg-fr-box rg-fr-tap" data-i="'+i+'" aria-expanded="false"><span class="rg-fr-empty">'+esc(c.emptyT||'nobody important')+'</span><span class="rg-fr-in rg-hide"><span class="rg-fr-ic" aria-hidden="true">'+esc(f.icon||'')+'</span><b class="rg-fr-who">'+esc(f.who)+'</b><span class="rg-fr-cap">'+esc(f.t||'')+'</span></span></button>'; }).join('')+
       '</div><p class="rg-fr-say" aria-live="polite"></p><div class="rg-zm-close rg-fr-todo"></div><div class="rg-ads-seal rg-fr-seal"></div><p class="rg-fr-close"></p>';
@@ -1463,9 +1463,9 @@
       g.classList.toggle('finished',!!st.locked); }
     g.addEventListener('click',function(e){ var b=e.target.closest('.rg-fr-tap'); if(!b) return; if(st.open[+b.dataset.i]) return; st.open[+b.dataset.i]=true; save(); SFX.paper(); paint(); refreshPress(); });
     paint();
-    function line(){ return st.locked?'Before reading, I said the Herald prints only famous names because: “'+(OP[st.guess]||'')+'”':''; }
+    function line(){ return st.locked?(c.lineT||'Before reading, I said the Herald prints only famous names because:')+' “'+(OP[st.guess]||'')+'”':''; }
     return {el:g,done:function(){ return !!st.locked; },sealed:function(){ return st.locked?st.guess:null; },
-      journal:function(e,NA){ if(!Object.keys(st.open).length) return NA; return '<p class="a"><b>The empty frames:</b> '+FR.filter(function(f,i){ return st.open[i]; }).map(function(f){ return e(f.who); }).join(', ')+(st.locked?'.<br>'+e(line()):'.')+'</p>'; },
+      journal:function(e,NA){ if(!Object.keys(st.open).length) return NA; return '<p class="a"><b>'+e(c.journalT||'The empty frames:')+'</b> '+FR.filter(function(f,i){ return st.open[i]; }).map(function(f){ return e(f.who); }).join(', ')+(st.locked?'.<br>'+e(line()):'.')+'</p>'; },
       state:function(){ return {locked:!!st.locked, line:line(), guess:st.locked?OP[st.guess]||'':'', built:[], vetoed:[]}; }}; };
 
   /* ---------------------------------------------------------------- chain: the lesson's reading stays on the page; each contributor becomes a link in a chain holding one plaque.
