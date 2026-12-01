@@ -2257,6 +2257,7 @@ html, body {
 </style>
 <!-- OAO-VIDEO-HIDE v1: empty video slots stay hidden; the manifest loader reveals a slot only when a ready video is placed in it -->
 <style>.video-ratio:not(.has-video){display:none !important;}</style>
+<link rel="stylesheet" href="assets/sparkle/rg-sparkle.css">
 </head>
 <body>
 
@@ -2496,163 +2497,79 @@ html, body {
     <div class="masthead-tagline">Honest Reporting · Evidence First · For Every Citizen</div>
   </div>
   <div class="hero-illustration-wrap">
-    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <linearGradient id="deskGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#A67B45"/>
-        </linearGradient>
-        <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FFE5A0" stop-opacity="0.7"/>
-          <stop offset="1" stop-color="#FFE5A0" stop-opacity="0"/>
-        </radialGradient>
-        <linearGradient id="paperGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#FAF0E0"/>
-          <stop offset="1" stop-color="#F0E0C0"/>
-        </linearGradient>
-        <linearGradient id="lensGrad" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stop-color="#B8E5FF" stop-opacity="0.45"/>
-          <stop offset="1" stop-color="#E5F4FF" stop-opacity="0.25"/>
-        </linearGradient>
-        <linearGradient id="bookGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#7B3A2A"/>
-          <stop offset="1" stop-color="#5C2818"/>
-        </linearGradient>
-        <linearGradient id="photoFrameGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#8B5A2E"/>
-        </linearGradient>
-        <pattern id="newsprint" patternUnits="userSpaceOnUse" width="60" height="6">
-          <rect width="60" height="1.5" fill="#1A2138" opacity="0.18"/>
-          <rect y="3" width="50" height="1.2" fill="#1A2138" opacity="0.15"/>
-        </pattern>
-      </defs>
-
-      <!-- Desk surface -->
-      <rect x="0" y="160" width="920" height="100" fill="url(#deskGrad)"/>
-      <line x1="0" y1="180" x2="920" y2="180" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-      <line x1="0" y1="210" x2="920" y2="210" stroke="#8B5A2E" stroke-width="0.5" opacity="0.3"/>
-      <line x1="0" y1="240" x2="920" y2="240" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-
-      <!-- Wall behind desk -->
-      <rect x="0" y="0" width="920" height="160" fill="#F4ECD8"/>
-
-      <!-- Lamp glow -->
-      <circle cx="180" cy="40" r="120" fill="url(#lampGlow)"/>
-
-      <!-- Floating Gazette newsprint pages -->
-      <g transform="translate(720, 30)">
-        <g style="animation: heroDrift1 7s ease-in-out infinite;">
-          <rect x="0" y="0" width="80" height="100" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(8)"/>
-          <rect x="6" y="10" width="68" height="3" fill="#1A2138" opacity="0.6" transform="rotate(8)"/>
-          <rect x="6" y="20" width="68" height="80" fill="url(#newsprint)" transform="rotate(8)"/>
-        </g>
-      </g>
-      <g transform="translate(800, 60)">
-        <g style="animation: heroDrift2 9s ease-in-out infinite 0.5s;">
-          <rect x="0" y="0" width="70" height="90" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(-6)"/>
-          <rect x="6" y="10" width="58" height="3" fill="#1A2138" opacity="0.6" transform="rotate(-6)"/>
-          <rect x="6" y="20" width="58" height="70" fill="url(#newsprint)" transform="rotate(-6)"/>
-        </g>
-      </g>
-
-      <!-- Quill + inkwell -->
-      <g transform="translate(50, 150)">
-        <ellipse cx="0" cy="40" rx="22" ry="6" fill="#5C2818" opacity="0.4"/>
-        <path d="M -18 36 L -22 5 L 22 5 L 18 36 Z" fill="#3D1F12"/>
-        <ellipse cx="0" cy="5" rx="22" ry="6" fill="#1A1F2E"/>
-        <ellipse cx="0" cy="5" rx="14" ry="3" fill="#0E1426"/>
-        <line x1="5" y1="0" x2="55" y2="-80" stroke="#8B5A2E" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 50 -75 Q 60 -82 65 -85 Q 70 -80 60 -70 Q 55 -65 48 -68 Z" fill="#FAF3E0" stroke="#D4C9A8" stroke-width="0.8"/>
-        <path d="M 52 -75 Q 58 -78 62 -80" stroke="#D4A574" stroke-width="0.6" fill="none"/>
-      </g>
-
-      <!-- Source 1: Handwritten letter -->
-      <g transform="translate(180, 70) rotate(-4)">
-        <rect x="0" y="0" width="160" height="180" fill="url(#paperGrad)" stroke="#8B7355" stroke-width="1.5"/>
-        <line x1="12" y1="22" x2="148" y2="22" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="34" x2="135" y2="34" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="46" x2="142" y2="46" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="58" x2="120" y2="58" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="70" x2="145" y2="70" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="82" x2="128" y2="82" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="94" x2="140" y2="94" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="106" x2="115" y2="106" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="118" x2="138" y2="118" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="130" x2="100" y2="130" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <path d="M 90 155 Q 100 150 110 155 T 130 158" stroke="#5C3D24" stroke-width="1.4" fill="none"/>
-        <circle cx="135" cy="155" r="14" fill="none" stroke="#8B2D26" stroke-width="1.5" opacity="0.5"/>
-        <circle cx="135" cy="155" r="9" fill="none" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-        <path d="M 128 155 L 142 155 M 135 148 L 135 162" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-      </g>
-
-      <!-- Source 2: History textbook -->
-      <g transform="translate(360, 90) rotate(3)">
-        <rect x="0" y="0" width="140" height="170" fill="url(#bookGrad)" rx="3"/>
-        <rect x="0" y="0" width="6" height="170" fill="#4A1E10"/>
-        <rect x="20" y="20" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="28" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="35" y="50" width="70" height="50" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <circle cx="70" cy="75" r="14" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <path d="M 60 75 L 80 75 M 70 65 L 70 85" stroke="#D4A574" stroke-width="1" opacity="0.7"/>
-        <rect x="20" y="115" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="123" width="80" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="150" width="60" height="2" fill="#D4A574" opacity="0.5"/>
-      </g>
-
-      <!-- Source 3: Photograph in frame -->
-      <g transform="translate(520, 105) rotate(-2)">
-        <rect x="0" y="0" width="130" height="120" fill="url(#photoFrameGrad)"/>
-        <rect x="8" y="8" width="114" height="104" fill="#3D2A1C"/>
-        <rect x="14" y="14" width="102" height="92" fill="#E8C088"/>
-        <rect x="14" y="14" width="102" height="40" fill="#A8C4D4"/>
-        <circle cx="90" cy="30" r="8" fill="#FAE5A0"/>
-        <path d="M 14 54 L 30 38 L 50 50 L 75 32 L 100 48 L 116 42 L 116 54 Z" fill="#7B5C40"/>
-        <rect x="14" y="54" width="102" height="52" fill="#9D7A50"/>
-        <ellipse cx="30" cy="78" rx="10" ry="14" fill="#5C7A4A"/>
-        <ellipse cx="90" cy="82" rx="11" ry="15" fill="#4A6238"/>
-        <path d="M 0 0 L 18 0 L 0 18 Z" fill="#8B5A2E" opacity="0.4"/>
-      </g>
-
-      <!-- Magnifying lens (floating animation) -->
-      <g transform="translate(440, 60)" style="animation: heroLensFloat 4.5s ease-in-out infinite;">
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#8B5A2E" transform="rotate(35 55 60)"/>
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#5C3D24" opacity="0.5" transform="rotate(35 55 60)"/>
-        <circle cx="40" cy="40" r="38" fill="none" stroke="#B8923E" stroke-width="6"/>
-        <circle cx="40" cy="40" r="38" fill="url(#lensGrad)"/>
-        <ellipse cx="30" cy="30" rx="14" ry="8" fill="#FFFFFF" opacity="0.35"/>
-        <path d="M 12 38 Q 18 22 30 18" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.6"/>
-      </g>
-
-      <!-- Ink sparkles (pulsing animation) -->
-      <g transform="translate(55, 105)" style="animation: heroSparkle 2.5s ease-in-out infinite;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-      <g transform="translate(675, 95)" style="animation: heroSparkle 3.2s ease-in-out infinite 1s;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-
-      <style>
-        @keyframes heroLensFloat {
-          0%, 100% { transform: translate(440px, 60px) rotate(0deg); }
-          50% { transform: translate(445px, 55px) rotate(-3deg); }
-        }
-        @keyframes heroDrift1 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(-4px) rotate(2deg); }
-        }
-        @keyframes heroDrift2 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(3px) rotate(-2deg); }
-        }
-        @keyframes heroSparkle {
-          0%, 100% { opacity: 0.4; transform: scale(1); }
-          50% { opacity: 1; transform: scale(1.4); }
-        }
-      </style>
-    </svg>
+    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="The U.S. Capitol at dawn with its new iron dome still being built: scaffolding and a tall crane rise around the dome as its ribs fill in one by one.">
+  <defs>
+    <linearGradient id="cd-sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2E3A5C"/><stop offset=".55" stop-color="#8C7A8E"/><stop offset="1" stop-color="#E9B98A"/></linearGradient>
+    <radialGradient id="cd-sun" cx=".18" cy=".95" r=".45"><stop offset="0" stop-color="#FFE3A3" stop-opacity=".75"/><stop offset="1" stop-color="#FFE3A3" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cd-stone" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F3ECDF"/><stop offset="1" stop-color="#CFC3AE"/></linearGradient>
+    <linearGradient id="cd-iron" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#C9C2B4"/><stop offset=".5" stop-color="#EDE7DA"/><stop offset="1" stop-color="#B3AB9C"/></linearGradient>
+  </defs>
+  <style>
+    .cd-rib{opacity:.15;animation:cdRib 12s ease-in-out infinite}
+    .cd-r2{animation-delay:1.5s}.cd-r3{animation-delay:3s}.cd-r4{animation-delay:4.5s}.cd-r5{animation-delay:6s}.cd-r6{animation-delay:7.5s}.cd-r7{animation-delay:9s}
+    .cd-crane{transform-origin:618px 72px;animation:cdSwing 9s ease-in-out infinite alternate}
+    .cd-hook{animation:cdHook 9s ease-in-out infinite alternate}
+    .cd-glow{animation:cdGlow 10s ease-in-out infinite alternate}
+    .cd-bird{animation:cdBird 26s linear infinite}
+    @keyframes cdRib{0%,8%{opacity:.15}22%,85%{opacity:1}100%{opacity:.15}}
+    @keyframes cdSwing{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+    @keyframes cdHook{from{transform:translateY(0)}to{transform:translateY(14px)}}
+    @keyframes cdGlow{from{opacity:.55}to{opacity:1}}
+    @keyframes cdBird{from{transform:translateX(-80px)}to{transform:translateX(1000px)}}
+    @media (prefers-reduced-motion: reduce){.cd-rib,.cd-crane,.cd-hook,.cd-glow,.cd-bird{animation:none}.cd-rib{opacity:1}}
+  </style>
+  <rect width="920" height="260" fill="url(#cd-sky)"/>
+  <rect class="cd-glow" width="920" height="260" fill="url(#cd-sun)"/>
+  <g fill="#FFF6E0" opacity=".5"><circle cx="760" cy="30" r="1.2"/><circle cx="820" cy="52" r="1"/><circle cx="700" cy="18" r="1"/><circle cx="880" cy="24" r="1.3"/><circle cx="120" cy="22" r="1"/><circle cx="60" cy="48" r="1.2"/></g>
+  <g class="cd-bird" fill="none" stroke="#2A2F45" stroke-width="1.6" stroke-linecap="round"><path d="M40 62 q6 -6 12 0 q6 -6 12 0"/><path d="M70 74 q5 -5 10 0 q5 -5 10 0"/></g>
+  <!-- ground and trees -->
+  <path d="M0 232 Q460 214 920 232 L920 260 L0 260 Z" fill="#4E5A3C"/>
+  <g fill="#36432C"><ellipse cx="70" cy="226" rx="46" ry="20"/><ellipse cx="130" cy="230" rx="34" ry="15"/><ellipse cx="830" cy="226" rx="50" ry="20"/><ellipse cx="770" cy="231" rx="32" ry="14"/></g>
+  <!-- wings -->
+  <g fill="url(#cd-stone)" stroke="#A89A82" stroke-width="1">
+    <rect x="180" y="176" width="200" height="54"/><rect x="540" y="176" width="200" height="54"/>
+    <rect x="370" y="160" width="180" height="70"/>
+    <path d="M410 160 L460 136 L510 160 Z"/>
+  </g>
+  <g stroke="#B9AC93" stroke-width="3">
+    <path d="M196 184 v40 M216 184 v40 M236 184 v40 M256 184 v40 M276 184 v40 M296 184 v40 M316 184 v40 M336 184 v40 M356 184 v40"/>
+    <path d="M564 184 v40 M584 184 v40 M604 184 v40 M624 184 v40 M644 184 v40 M664 184 v40 M684 184 v40 M704 184 v40 M724 184 v40"/>
+    <path d="M392 168 v58 M412 168 v58 M432 168 v58 M452 168 v58 M472 168 v58 M492 168 v58 M512 168 v58 M532 168 v58"/>
+  </g>
+  <rect x="176" y="172" width="208" height="6" fill="#E7DDCB"/><rect x="536" y="172" width="208" height="6" fill="#E7DDCB"/><rect x="366" y="156" width="188" height="6" fill="#E7DDCB"/>
+  <!-- drum -->
+  <rect x="404" y="112" width="112" height="46" fill="url(#cd-iron)" stroke="#9D9584"/>
+  <g stroke="#A69E8E" stroke-width="2"><path d="M414 116 v38 M426 116 v38 M438 116 v38 M450 116 v38 M462 116 v38 M474 116 v38 M486 116 v38 M498 116 v38 M508 116 v38"/></g>
+  <rect x="398" y="108" width="124" height="6" fill="#DDD5C6"/>
+  <!-- dome shell (faint) and ribs that fill in -->
+  <path d="M410 108 Q410 52 460 44 Q510 52 510 108 Z" fill="#E9E2D3" opacity=".25" stroke="#CFC6B4" stroke-dasharray="3 4"/>
+  <g stroke="#F1EBDE" stroke-width="4" fill="none" stroke-linecap="round">
+    <path class="cd-rib" d="M412 108 Q414 70 440 52"/>
+    <path class="cd-rib cd-r2" d="M422 108 Q424 68 446 48"/>
+    <path class="cd-rib cd-r3" d="M440 108 Q442 64 454 45"/>
+    <path class="cd-rib cd-r4" d="M460 108 L460 44"/>
+    <path class="cd-rib cd-r5" d="M480 108 Q478 64 466 45"/>
+    <path class="cd-rib cd-r6" d="M498 108 Q496 68 474 48"/>
+    <path class="cd-rib cd-r7" d="M508 108 Q506 70 480 52"/>
+  </g>
+  <g stroke="#E4DCCB" stroke-width="2" fill="none" opacity=".8"><path d="M414 92 Q460 82 506 92"/><path d="M420 74 Q460 64 500 74"/><path d="M434 58 Q460 50 486 58"/></g>
+  <!-- scaffolding -->
+  <g stroke="#6B4E33" stroke-width="2" opacity=".85">
+    <path d="M396 158 V40 M524 158 V40 M396 40 H524"/>
+    <path d="M396 130 H524 M396 100 H524 M396 70 H524"/>
+    <path d="M396 130 L420 100 M524 130 L500 100 M396 70 L420 40 M524 70 L500 40" stroke-width="1.4"/>
+  </g>
+  <!-- crane -->
+  <g class="cd-crane">
+    <path d="M618 72 L618 158" stroke="#3F3324" stroke-width="5"/>
+    <path d="M618 72 L700 60 M618 72 L540 82" stroke="#3F3324" stroke-width="4" stroke-linecap="round"/>
+    <path d="M618 78 L700 60 M618 66 L540 82" stroke="#3F3324" stroke-width="1.4"/>
+    <g class="cd-hook"><path d="M690 61 V104" stroke="#2A2218" stroke-width="1.4"/><rect x="682" y="104" width="16" height="10" fill="#C9C2B4" stroke="#7A7262"/></g>
+  </g>
+  <rect x="604" y="154" width="28" height="6" fill="#3F3324"/>
+  <!-- lantern on top -->
+  <rect x="453" y="34" width="14" height="12" fill="#D9D1C1" stroke="#9D9584"/><path d="M451 34 L460 26 L469 34 Z" fill="#CFC6B4"/>
+</svg>
   </div>
   <div class="hero-headline-strip serif">Civil War, Reconstruction & the Amendments</div>
 </div>
@@ -2693,7 +2610,7 @@ html, body {
     <span class="story-block-icon">🗞️</span>
     <span class="story-block-label">Newsroom Status</span>
     <span class="story-block-summary">
-      Vol. 1 · Issue 67 · Circulation ~4,200 · <em>Investigating civil war, reconstruction & the amendments.</em>
+      Vol. 1 · Issue 67 · Readers ~4,200 · <em>Investigating civil war, reconstruction & the amendments.</em>
     </span>
     <span class="story-block-toggle">▼</span>
   </div>
@@ -2703,19 +2620,18 @@ html, body {
       <span class="ns-row-value"><strong>Vol. 1 · Issue 67</strong> — <em>The Texas Supplement: covering the American story from 1850 to today.</em></span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Circulation</span>
+      <span class="ns-row-label">Readers</span>
       <span class="ns-row-value">
         <span class="circulation-meter"><span class="circulation-number">~4,200</span> <span class="circulation-unit">readers</span></span>
-        — Full circulation. The Gazette is the paper of record.
+        — The Gazette is the paper people trust.
       </span>
     </div>
     <div class="ns-row">
       <span class="ns-row-label">Open Desks</span>
       <span class="ns-row-value">
         <span class="desk-chip">🗞️ Front Page Desk</span>
-        <span class="desk-chip">🔍 Map Room</span>
         <span class="desk-chip">🗺️ Map Room</span>
-        <span class="desk-chip">⚖️ Editorial Board</span>
+        <span class="desk-chip">⚖️ The editors</span>
       </span>
     </div>
     <div class="ns-row">
@@ -2723,9 +2639,9 @@ html, body {
       <span class="ns-row-value"><strong>Ms. Avery</strong> — investigating civil war, reconstruction & the amendments.</span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Rival Watch</span>
+      <span class="ns-row-label">Rival paper</span>
       <span class="ns-row-value">
-        <span class="threat-meter">📢 The Hasty Herald · Aggressive</span>
+        <span class="threat-meter">📢 The Hasty Herald · pushy</span>
         <span style="margin-left:8px;font-family:'Crimson Text',serif;font-size:14px;color:var(--ink-soft);font-style:italic;">— prints fast, checks little.</span>
       </span>
     </div>
@@ -2736,12 +2652,12 @@ html, body {
   <div class="story-block-bar" onclick="toggleStoryBlock('lastEditionBlock')">
     <span class="story-block-icon">⏪</span>
     <span class="story-block-label">Last Edition</span>
-    <span class="story-block-summary">Last issue, we built a capstone exhibit of the American story through the 1840s. Now we cross the line the Missouri Compromise drew — and face the conflict that compromise could not prevent.</span>
+    <span class="story-block-summary">Last issue, we said goodbye with our Final Claim about what shaped the United States. Now Ms. Avery has called us back for a special Texas Supplement, because the story didn't stop in 1850. First: the conflict that compromise could not prevent.</span>
     <span class="story-block-toggle">▼</span>
   </div>
   <div class="story-block-body">
     <div style="font-family:'Crimson Text',Georgia,serif;font-size:15px;color:var(--ink);line-height:1.6;padding:4px 0;">
-      Last issue, we built a capstone exhibit of the American story through the 1840s. Now we cross the line the Missouri Compromise drew — and face the conflict that compromise could not prevent.
+      Last issue, we said goodbye with our Final Claim about what shaped the United States. Now Ms. Avery has called us back for a special Texas Supplement, because the story didn't stop in 1850. First: the conflict that compromise could not prevent.
     </div>
   </div>
 </div>
@@ -2749,7 +2665,7 @@ html, body {
 <div class="intro-section" id="introSection">
   <div class="intro-collapsed-bar" onclick="toggleIntro()">
     <div class="intro-collapsed-icon">🗞️</div>
-    <div class="intro-collapsed-text">Today's Dispatch &amp; Beat</div>
+    <div class="intro-collapsed-text">Today's Dispatch &amp; Question</div>
     <div class="intro-collapsed-toggle">▼ Open</div>
   </div>
 
@@ -2768,7 +2684,7 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">📝</div>
         <div>
-          <div class="intro-card-head-label">Today's Beat</div>
+          <div class="intro-card-head-label">Today's Question</div>
           <div class="intro-card-head-title">Junior Editor's Question</div>
         </div>
       </div>
@@ -2781,7 +2697,7 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">🎯</div>
         <div>
-          <div class="intro-card-head-label">Today's Coverage</div>
+          <div class="intro-card-head-label">Today's Goals</div>
           <div class="intro-card-head-title">What You'll Learn</div>
         </div>
       </div>
@@ -2894,7 +2810,7 @@ html, body {
   <div class="desk-header front-page">
     <div class="desk-icon-wrap">🗞️</div>
     <div class="desk-meta">
-      <div class="desk-label">Today's Workstation</div>
+      <div class="desk-label">Today's Desk</div>
       <div class="desk-title">Front Page Desk</div>
       <div class="desk-subtitle">Where junior editors gather the facts and write the brief.</div>
     </div>
@@ -2905,30 +2821,23 @@ html, body {
     <h2>🗞️ A Nation Divided: What Really Caused the Civil War?</h2>
     <p>The Hasty Herald says the Civil War was "just a disagreement between two regions." But the evidence tells a much deeper story. Today at the Front Page Desk, you'll investigate what actually tore the nation apart — and what it took to put it back together.</p>
 
-    <div class="source-image-placeholder" data-image="source-5-14-01-civil-war-reconstruction">
-        🖼️ <strong>Image placeholder:</strong> Photograph or illustration depicting the divided nation — Union and Confederate soldiers, or a scene from Reconstruction showing formerly enslaved people exercising new rights.<br><br>
-        <strong>Save your image as:</strong>
-        <code>source-5-14-01-civil-war-reconstruction.jpg</code>
-      </div>
-      <div class="source-image-caption">
-        <em>What did the war settle — and what questions did it leave unanswered?</em>
-      </div>
+
 
     <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:16px 0;">
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #1A2138;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#1A2138; font-size:15px; margin-bottom:8px;">⚡ Causes of the Civil War</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0 0 8px;"><strong>Slavery</strong> was the central cause. Southern states depended on enslaved labor for their cotton economy. Northern states had largely abolished slavery and opposed its expansion into new territories.</p>
+          <p style="margin:0 0 8px;"><strong>Slavery</strong> was the central cause. Southern states depended on enslaved labor for their cotton economy. Northern states had mostly ended slavery and opposed its spread into new territories.</p>
           <p style="margin:0 0 8px;"><strong>Sectionalism</strong> — loyalty to one's region over the nation — deepened the divide. The North industrialized while the South remained agricultural.</p>
-          <p style="margin:0;"><strong>States' rights</strong> — Southern leaders argued that states had the right to make their own laws, including laws about slavery. When Abraham Lincoln was elected in 1860, Southern states seceded, forming the Confederate States of America.</p>
+          <p style="margin:0;"><strong>States' rights</strong> — Southern leaders argued that states had the right to make their own laws, above all the right to keep slavery and spread it into new territories. When Abraham Lincoln was elected in 1860, Southern states voted to leave the United States (seceded) and formed the Confederacy, the 11 Southern states that left.</p>
         </div>
       </div>
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #8B2D26;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#8B2D26; font-size:15px; margin-bottom:8px;">⚔️ The War and Its Toll</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0 0 8px;">The Civil War lasted from <strong>1861 to 1865</strong> and was the deadliest conflict in American history — over 600,000 soldiers died.</p>
-          <p style="margin:0 0 8px;">Key events: <strong>Fort Sumter</strong> (first shots), the <strong>Emancipation Proclamation</strong> (Lincoln freed enslaved people in Confederate states, 1863), the <strong>Battle of Gettysburg</strong> (turning point), and <strong>Lee's surrender at Appomattox</strong> (1865).</p>
-          <p style="margin:0;"><strong>Frederick Douglass</strong>, a formerly enslaved man, was a powerful voice for abolition and equality throughout the war.</p>
+          <p style="margin:0 0 8px;">The Civil War lasted from <strong>1861 to 1865</strong> and was the deadliest conflict in American history — over 600,000 soldiers died. Historians now think it may be about 750,000.</p>
+          <p style="margin:0 0 8px;">Key events: <strong>Fort Sumter</strong> (first shots), the <strong>Emancipation Proclamation</strong> (1863: Lincoln declared enslaved people in the Confederate states free; freedom came as Union armies arrived), the <strong>Battle of Gettysburg</strong> (turning point), and <strong>Lee's surrender at Appomattox</strong> (1865).</p>
+          <p style="margin:0;"><strong>Frederick Douglass</strong>, a formerly enslaved man, was a powerful voice for ending slavery (abolition) and for equality throughout the war.</p>
         </div>
       </div>
     </div>
@@ -2936,12 +2845,12 @@ html, body {
     <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; margin:16px 0; border-top:4px solid #5C7A4A;">
       <div style="font-family:'Playfair Display',serif; font-weight:800; color:#5C7A4A; font-size:15px; margin-bottom:8px;">🏛️ Reconstruction and the Amendments</div>
       <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-        <p style="margin:0 0 8px;">After the war, <strong>Reconstruction</strong> (1865–1877) was the effort to rebuild the South and integrate formerly enslaved people into American society. The <strong>Freedmen's Bureau</strong> helped with food, housing, schools, and employment.</p>
+        <p style="margin:0 0 8px;">After the war, <strong>Reconstruction</strong> (1865–1877) was the effort to rebuild the South and help formerly enslaved people live as free citizens. The <strong>Freedmen's Bureau</strong>, a government office for freed people, helped with food, housing, schools, and jobs.</p>
         <p style="margin:0 0 8px;">Three Constitutional amendments transformed the nation:</p>
-        <p style="margin:0 0 6px;">• The <strong>13th Amendment</strong> (1865) abolished slavery throughout the United States.</p>
-        <p style="margin:0 0 6px;">• The <strong>14th Amendment</strong> (1868) granted citizenship to all persons born in the U.S. and guaranteed equal protection under the law.</p>
-        <p style="margin:0 0 8px;">• The <strong>15th Amendment</strong> (1870) protected the right to vote regardless of race.</p>
-        <p style="margin:0;">These amendments were enormous steps — but in practice, Southern states found ways to limit Black citizens' rights for nearly another century through Black Codes, Jim Crow laws, and voter suppression.</p>
+        <p style="margin:0 0 6px;">• The <strong>13th Amendment</strong> (1865) ended (abolished) slavery throughout the United States.</p>
+        <p style="margin:0 0 6px;">• The <strong>14th Amendment</strong> (1868) granted citizenship to all persons born in the U.S. and promised equal protection of the laws: the law must treat everyone equally.</p>
+        <p style="margin:0 0 8px;">• The <strong>15th Amendment</strong> (1870) protected the right of men to vote, whatever their race. Most women could not vote until the 19th Amendment (1920).</p>
+        <p style="margin:0;">These amendments were enormous steps — but in practice, Southern states found ways to limit Black citizens' rights for nearly another century through Black Codes (Southern laws that limited what Black people could do), Jim Crow laws (laws that kept Black and white people apart), and tricks and threats that kept Black men from voting.</p>
       </div>
     </div>
 
@@ -2961,6 +2870,24 @@ html, body {
     </div>
   </div>
 
+  <div class="content-section">
+    <h2>🖼️ A Real Picture from 1872</h2>
+    <p>Look closely at this print. Who is in it, and when was it made?</p>
+    <div class="source-image-frame">
+  <div class="source-image-placeholder" data-image="source-5-14-01-civil-war-reconstruction">
+        🖼️ <strong>The First Colored Senator and Representatives</strong> (Currier &amp; Ives, 1872): seven Black men who served in Congress during Reconstruction. The picture is loading.
+      </div>
+      <div class="source-image-caption">
+        <em>What did the war settle — and what questions did it leave unanswered?</em><br>“The First Colored Senator and Representatives, in the 41st and 42nd Congress of the United States.” Currier &amp; Ives, New York, 1872. Library of Congress. (“Colored” was a word used for Black Americans in 1872. Today we say Black or African American.)
+      </div>
+    </div>
+  </div>
+
+  <div class="word-desk">
+    <h3>🔎 The Word Desk: <em>struct</em></h3>
+    <p><strong>struct</strong> means <em>build</em>. To <strong>construct</strong> is to build something by putting parts together. <strong>Destruction</strong> is the opposite: tearing down. <strong>Reconstruction</strong> means building again: after the war, the nation had to rebuild.</p>
+    <p>Write one sentence about what changed after the war, using the word <strong>Reconstruction</strong>.</p>
+  </div>
   <div class="reflection-block">
     <h3>📓 Editor's Notebook</h3>
     <p style="font-family:'Crimson Text',Georgia,serif;font-size:14px;color:var(--ink-soft);font-style:italic;margin-bottom:10px;">Write a few sentences for each. These notes will help you write your Front Page Brief on the next tab.</p>
@@ -3012,7 +2939,7 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>A disagreement about trade routes</span>
+        <span>A disagreement about trade routes between Northern and Southern ports</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
         <span class="factcheck-option-letter">B</span>
@@ -3020,7 +2947,7 @@ html, body {
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>A conflict between France and Britain on American soil</span>
+        <span>A war between France and Britain that was fought on American soil</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q1"></div>
@@ -3033,15 +2960,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>It gave women the right to vote</span>
-      </div>
-      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
-        <span class="factcheck-option-letter">B</span>
-        <span>It abolished slavery throughout the United States</span>
+        <span>It gave women in every state the right to vote in elections</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
+        <span class="factcheck-option-letter">B</span>
+        <span>It set up the first national bank for the whole United States</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
         <span class="factcheck-option-letter">C</span>
-        <span>It established the national bank</span>
+        <span>It ended (abolished) slavery throughout the United States</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q2"></div>
@@ -3052,17 +2979,17 @@ html, body {
       <span class="factcheck-q-text">Why is calling the Civil War 'just a disagreement' misleading?</span>
     </div>
     <div class="factcheck-options">
-      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
-        <span class="factcheck-option-letter">A</span>
-        <span>Because no one actually fought</span>
-      </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
+        <span class="factcheck-option-letter">A</span>
+        <span>Because it was about whether millions of people could be owned as property — a deep moral crisis, not a simple dispute</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">B</span>
-        <span>Because the war was about whether millions of people could be held as property — a fundamental moral crisis, not a simple dispute</span>
+        <span>Because no one actually fought: for four years the two sides only argued in Congress and wrote angry newspaper articles</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because the North and South agreed on everything</span>
+        <span>Because the North and South agreed on everything, and the fighting started over a simple misunderstanding about borders</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q3"></div>
@@ -3120,9 +3047,9 @@ html, body {
       <div class="gazette-article-area">
         <div class="gazette-article-label">★ Front Page Brief — Junior Editor's Submission ★</div>
         <input class="gazette-headline-input" id="brief-headline" data-label="Headline" placeholder="Write your headline here..." />
-        <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="✏️ Type your name" /></div>
+        <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="Type your name" /></div>
         <div class="gazette-body-guidance"><strong>What goes in a Front Page Brief:</strong> <span>Write a brief (3–5 sentences) explaining the causes of the Civil War, the key Reconstruction Amendments, and why the Herald's claim that it was "just a disagreement" is wrong. Use specific evidence.</span></div>
-        <textarea class="gazette-body-input" id="brief-body" data-label="Front Page Brief" placeholder="FRONT PAGE BRIEF — Civil War & Reconstruction\n\nThe Civil War was caused by... The 13th Amendment... The Herald is wrong because..."></textarea>
+        <textarea class="gazette-body-input" id="brief-body" data-label="Front Page Brief" placeholder="Front Page Brief — Civil War & Reconstruction\n\nThe Civil War was caused by... The 13th Amendment... The Herald is wrong because..."></textarea>
       </div>
     </div>
   </div>
@@ -3336,7 +3263,7 @@ function refreshGathered() {
   lines.push('');
   const headline = document.getElementById('brief-headline').value.trim();
   const briefBody = document.getElementById('brief-body').value.trim();
-  lines.push('--- FRONT PAGE BRIEF ---');
+  lines.push('--- Front Page Brief ---');
   lines.push('Headline: ' + (headline || '(blank)'));
   lines.push('Byline: ' + (byname || '(blank)'));
   lines.push('');
@@ -3700,5 +3627,7 @@ window.addEventListener('load',function(){run();setTimeout(run,800);setTimeout(r
 })();
 </script>
 <!-- /OAO-STD-TIPS -->
+<script type="application/json" id="rg-data">{"lesson":"5.14.01","title":"Civil War, Reconstruction & the Amendments","issue":67,"quiet":false,"minWords":25,"keepCase":false,"pWho":"voice","place":"the Front Page Desk at The Republic Gazette","drawerSub":"<b>Evidence</b> is a detail that helps answer today’s question: <i>was the Civil War just a disagreement, or a fight over whether people could be owned?</i>","connector":"Last issue, we said goodbye with our Final Claim. Ms. Avery has called us back: the story didn’t stop in 1850. Today, the war that compromise could not prevent.","storySoFar":"You’re a Junior Editor at The Republic Gazette, a paper that checks before it prints. The Hasty Herald prints fast and checks little. This is the Texas Supplement: six special issues on the American story after 1850.","recordFoot":"(The six ID cards on the Dispatch are example people written for this lesson; their 1860 voting rules are real. The stops on the Desk are facts from the lesson. The picture is a real print: “The First Colored Senator and Representatives,” Currier & Ives, New York, 1872, Library of Congress.)","lens":"Justice means asking who benefits, who suffers, and whether the rules are fair. A just editor tells the whole story, including the painful parts.","stages":[{"tab":"dispatch","t":"Who could vote in 1860?","k":"The Dispatch","why":"Meet six people and guess who could vote before the war."},{"tab":"desk","t":"Slide from 1860 to 1877","k":"The Front Page Desk","why":"Follow the war and Reconstruction one stop at a time, then read a real 1872 picture."},{"tab":"factcheck","t":"Check the claims","k":"The Fact-Check","why":"Test one claim at a time with evidence."},{"tab":"press","t":"Write your Front Page Brief","k":"Go to Press","why":"Tell the true story in your own words, with evidence."}],"steps":[{"t":"Plan your brief"},{"t":"Write your brief"},{"t":"Write your Archive Line"},{"t":"Check, then print"}],"scene1":{"type":"voters","title":"Could they vote in 1860?","year":"1860","nowYear":"Today","people":[{"id":"msman","icon":"⛓️","who":"A man enslaved on a cotton farm","where":"Mississippi","short":"Enslaved man","then":false,"thenT":"He is held as property. Enslaved people can’t vote anywhere."},{"id":"barber","icon":"✂️","who":"A free Black barber, age 40","where":"Boston, Massachusetts","short":"Free Black barber","then":true,"thenT":"Massachusetts let Black men vote, one of only a few states that did."},{"id":"farmer","icon":"🌾","who":"A white farmer, age 30","where":"Texas","short":"White farmer","then":true,"thenT":"He’s a white man over 21, so Texas lets him vote."},{"id":"wife","icon":"🧺","who":"The farmer’s wife","where":"Texas","short":"Farmer’s wife","then":false,"thenT":"No state lets women vote for president in 1860."},{"id":"smith","icon":"⚒️","who":"A free Black blacksmith","where":"Ohio","short":"Free Black blacksmith","then":false,"thenT":"Ohio’s constitution lets only white men vote."},{"id":"teen","icon":"🐎","who":"A 19-year-old ranch hand","where":"Texas","short":"19-year-old","then":false,"thenT":"He’s under 21, the voting age in 1860."}],"noteT":"Example people. Their 1860 voting rules are real.","yesT":"Could vote","noT":"Couldn’t vote","askT":"In 1860?","nowT":"Today, someone like this can vote, as a citizen 18 or older.","flipT":"Flip every card to today →","todoT":"Guess for each card.","doneT":"In 1860: two of six. Today: all six. The Desk shows how it changed, and what got in the way.","q":"The man enslaved in Mississippi couldn’t vote in 1860. What do you think it took to change that?","opts":["A war and new amendments to the Constitution","One new law passed by Mississippi","Nothing; he still couldn’t vote"],"close":"Locked. Now go to the Desk tab (tab 2) to check your answer.","job":{"do":"1. Guess for each card. 2. Read why. 3. Flip to today. 4. Pick an answer and lock it.","why":"The Herald says the war was just a disagreement. These cards show what was at stake: who counted as a person and a citizen.","use":"Your answer opens again at the end of the Desk’s year slider.","words":[["enslaved","held as someone else’s property, forced to work without pay"],["citizen","a full member of a country, with its rights"]]}},"broadsheet":{"tab":"desk","kicker":"The Texas Supplement · Front Page Desk","head":"Just a Disagreement?","deck":"The Herald says North and South just disagreed. Slide through 1860 to 1877 and check.","dateline":"Vol. I · No. 67 · Price: One Penny","ears":["Issue 67 · The Texas Supplement","🖼️ A real print, 1872"],"fold":"Below the fold","place":"THE FRONT PAGE DESK","lede":"Seven stops on a year slider, one real picture from 1872.","evIntro":"Evidence is a detail that helps answer today’s question: was the Civil War just a disagreement, or a fight over whether people could be owned? Tap 🧰 Tools, then 🖍 Highlight, drag across a line in a stop, then ＋ Save as evidence. Save 2.","steps":[{"key":"sun","t":"Slide through the years"},{"key":"picture","t":"Read a real picture from 1872","fold":true},{"key":"word","t":"Crack the word"},{"key":"notebook","t":"Write in your notebook"}]},"explore":{"reading":{"type":"yearslide","title":"1860 to 1877, one stop at a time","keepReading":false,"people":[],"stops":[{"yr":"1860","label":"Lincoln is elected","t":"Abraham Lincoln wins the election for president. He promises to stop slavery from spreading into new western territories. In December, South Carolina votes to leave the United States (secede). Texas votes to leave in February 1861. In all, 11 Southern states leave and form the Confederacy.","who":"In their own written reasons for leaving, states like South Carolina and Texas named slavery. That was the “state’s right” they cared about most."},{"yr":"1861","label":"The war begins","t":"On April 12, 1861, Confederate cannons fire on Fort Sumter, a U.S. fort in Charleston, South Carolina. The Civil War begins: the United States (the Union) against the Confederacy.","who":"The fight over slavery would now be settled by war, not by votes or compromises."},{"yr":"1863","label":"Emancipation and Gettysburg","t":"On January 1, 1863, Lincoln’s Emancipation Proclamation declares enslaved people in the Confederate states free. Freedom comes as Union armies arrive. Nearly 180,000 Black soldiers join the Union army. In July, the Union wins the Battle of Gettysburg, a turning point.","who":"The war became a war to end slavery. Frederick Douglass, who had escaped slavery, urged Black men to join the fight."},{"yr":"1865","label":"The war ends; freedom reaches Texas","t":"In April 1865, General Lee surrenders at Appomattox, Virginia. Days later, Lincoln is killed. On June 19, 1865, Union soldiers in Galveston, Texas, announce that enslaved Texans are free. In December, the 13th Amendment ends slavery in the whole country.","who":"Slavery is over by law. The man enslaved in Mississippi on tab 1 is free, but he still can’t vote.","calm":"Over 600,000 soldiers died in the war. Historians now think it may be about 750,000. It is the deadliest war in American history."},{"yr":"1868","label":"The 14th Amendment","t":"After the war, some Southern states passed Black Codes, laws that limited what Black people could do. The 14th Amendment answers them: everyone born in the United States is a citizen, and states must give everyone “the equal protection of the laws.”","who":"Formerly enslaved people are now citizens. The Freedmen’s Bureau, a government office for freed people, is opening schools across the South."},{"yr":"1870","label":"The 15th Amendment","t":"The 15th Amendment says no citizen can be kept from voting because of race. It protects Black men’s right to vote. Most women still can’t vote; that comes with the 19th Amendment in 1920. The same year, Hiram Revels of Mississippi becomes the first Black U.S. senator.","who":"Now the Mississippi man and the Ohio blacksmith from tab 1 can vote. The farmer’s wife still can’t."},{"yr":"1877","label":"Reconstruction ends","t":"Federal soldiers leave the South, and Reconstruction ends. Over the next years, Southern states pass Jim Crow laws that keep Black and white people apart. Poll taxes (a fee to vote), unfair tests and threats stop most Black men in the South from voting.","who":"On paper, the 15th Amendment still protects the Mississippi man’s vote. In real life, he is stopped. These limits last for nearly 100 years.","calm":"The amendments stayed in the Constitution. The promise was written down, but not yet kept."}],"cols":[{"id":"y1860","who":"1860: Lincoln is elected","short":"1860","icon":"🗳️","lines":["Abraham Lincoln wins the election for president. He promises to stop slavery from spreading into new western territories. In December, South Carolina votes to leave the United States (secede). Texas votes to leave in February 1861. In all, 11 Southern states leave and form the Confederacy.","In their own written reasons for leaving, states like South Carolina and Texas named slavery. That was the “state’s right” they cared about most."]},{"id":"y1863","who":"1863: Emancipation and Gettysburg","short":"1863","icon":"📜","lines":["On January 1, 1863, Lincoln’s Emancipation Proclamation declares enslaved people in the Confederate states free. Freedom comes as Union armies arrive. Nearly 180,000 Black soldiers join the Union army. In July, the Union wins the Battle of Gettysburg, a turning point.","The war became a war to end slavery. Frederick Douglass, who had escaped slavery, urged Black men to join the fight."]},{"id":"y1865","who":"1865: The war ends; freedom reaches Texas","short":"1865","icon":"🕊️","lines":["In April 1865, General Lee surrenders at Appomattox, Virginia. Days later, Lincoln is killed. On June 19, 1865, Union soldiers in Galveston, Texas, announce that enslaved Texans are free. In December, the 13th Amendment ends slavery in the whole country.","Slavery is over by law. The man enslaved in Mississippi on tab 1 is free, but he still can’t vote."]},{"id":"y1868","who":"1868: The 14th Amendment","short":"1868","icon":"⚖️","lines":["After the war, some Southern states passed Black Codes, laws that limited what Black people could do. The 14th Amendment answers them: everyone born in the United States is a citizen, and states must give everyone “the equal protection of the laws.”","Formerly enslaved people are now citizens. The Freedmen’s Bureau, a government office for freed people, is opening schools across the South."]},{"id":"y1870","who":"1870: The 15th Amendment","short":"1870","icon":"🗳️","lines":["The 15th Amendment says no citizen can be kept from voting because of race. It protects Black men’s right to vote. Most women still can’t vote; that comes with the 19th Amendment in 1920. The same year, Hiram Revels of Mississippi becomes the first Black U.S. senator.","Now the Mississippi man and the Ohio blacksmith from tab 1 can vote. The farmer’s wife still can’t."]},{"id":"y1877","who":"1877: Reconstruction ends","short":"1877","icon":"🚧","lines":["Federal soldiers leave the South, and Reconstruction ends. Over the next years, Southern states pass Jim Crow laws that keep Black and white people apart. Poll taxes (a fee to vote), unfair tests and threats stop most Black men in the South from voting.","On paper, the 15th Amendment still protects the Mississippi man’s vote. In real life, he is stopped. These limits last for nearly 100 years."]}],"times":["What happened","What it meant"],"changedT":"What happened:","pushT":"What it meant:","sliderL":"Year","leftT":"Stops left to read: {n}","readWho":"The record, 1860 to 1877","readFrom":"Fact from the lesson","close":"Seven stops: a nation split over slavery, a war, freedom, three amendments, and a promise not yet kept. ","reveal":["The record agrees: a war, then the 13th, 14th and 15th Amendments. But after 1877, he was stopped again.","Mississippi didn’t do it on its own. It took a war and three amendments to the Constitution.","Part true: in 1870 the 15th Amendment protected his vote, and after 1877 he was stopped in real life. Both parts are evidence."],"job":{"do":"1. Read the first stop (1860). 2. Tap ▶ for the next year. 3. Read all seven stops. 4. Save 2 details as evidence.","why":"Following the years in order shows what the war was really about, and what changed after it.","use":"The stops are your evidence for the Front Page Brief.","words":[["secede","to vote to leave the United States"],["Confederacy","the 11 Southern states that left the United States"],["amendment","a change added to the Constitution"],["Reconstruction","rebuilding the South after the war, 1865 to 1877"],["Jim Crow laws","laws that kept Black and white people apart"]]}},"closeups":{"title":"Look closer at the print","who":"Currier & Ives print","when":"1872","where":"New York","from":"Real source from the past: lithograph print, Currier & Ives, New York, 1872 (Library of Congress)","items":[{"img":"close-5-14-01-names","btn":"Read the names","alt":"Close-up of the small printed names under the picture, enlarged: Robert C. De Large and Jefferson H. Long on the first line; U.S. Senator H. R. Revels of Mississippi and Benj. S. Turner of Alabama; Josiah T. Walls of Florida, Joseph H. Rainy and R. Brown Elliot of South Carolina.","cap":"Every man is named, with his state. M.C. means Member of Congress. The printer spelled two names wrong: it’s Rainey and Elliott."},{"img":"close-5-14-01-date","btn":"Read the tiny line","alt":"Close-up of a tiny line of print, enlarged: Entered according to act of Congress in the year 1872 by Currier & Ives in the Office of the Librarian of Congress at Washington.","cap":"It says: “Entered according to act of Congress in the year 1872 by Currier & Ives.” That tells us who made the print and when."}],"close":"Seven real men, named and dated. Now mark it up like an editor.","job":{"do":"1. Tap each button. 2. Read what each close-up shows. 3. Find the year it was made.","why":"The small print tells you who these men are and when the picture was made.","use":"You’ll use the names and the year when you mark up the print next."}},"evidence":{"type":"redpen","title":"Mark up the print","img":"source-5-14-01-civil-war-reconstruction","alt":"A black-and-white print of seven Black men in suits. Five sit in a row of chairs, and two stand behind them. Their names are printed in small letters under the picture, and a large title reads: The First Colored Senator and Representatives, in the 41st and 42nd Congress of the United States.","srcWho":"Currier & Ives print","srcName":"the 1872 print","srcCant":"This print","showsWord":"The print shows ","need":3,"why":{"icon":"🖍️","q":"Why mark it up?","t":"Editors mark pages in colored pencil so their notes stand out. Do the same here."},"lookQ":"Before the editor’s marks appear, look closely. Write one thing you notice about the people in this picture.","spots":[{"x":19,"y":38,"rx":7,"ry":14,"lx":10,"ly":10,"label":"The first Black senator","t":"Hiram Revels of Mississippi became a U.S. senator in 1870. Ten years earlier, Black men in Mississippi could not vote at all."},{"x":51,"y":40,"rx":6,"ry":14,"lx":72,"ly":72,"label":"A congressman from Florida","t":"Josiah Walls of Florida was born into slavery in Virginia. He fought in the Union army, then was elected to Congress."},{"x":52,"y":18,"rx":16,"ry":10,"lx":86,"ly":10,"label":"Seven men, five states","t":"The seven came from Mississippi, Alabama, Florida, Georgia and South Carolina, all states that had left the Union."},{"x":53,"y":86,"rx":34,"ry":4,"lx":22,"ly":72,"label":"The big title","t":"“Colored” was a word used for Black Americans in 1872. Today we say Black or African American. The title says “first”: no Black man had served in Congress before."}],"date":{"x":49,"y":80.5,"w":40,"h":3.5,"year":1872,"shows":1870,"madeT":"printed 1872","text":"Printed under the picture: “Entered according to act of Congress in the year 1872 by Currier & Ives.”","madeBy":"Made by Currier & Ives, a New York print shop","showsWhy":"It shows men who served in Congress from 1870 to 1872, during Reconstruction.","cmp":"Now explain what the date can tell you.","q":"In your own words: what does it mean that this picture was made in 1872, and not in 1860?","check":["say it was made in 1872, during Reconstruction?","say why it couldn’t have happened in 1860?","say what had changed?"],"model":"The print was made in 1872, during Reconstruction. In 1860 most Black men could not vote, and many were enslaved. By 1872, after the war and the new amendments, Black men had been elected to Congress, so the picture shows a big change.","card":"This print was made in 1872, during Reconstruction. It shows Black men serving in Congress, which was impossible in 1860."},"missing":{"q":"What can this print tell us, and what can’t it?","todo":"Tap a card, then tap the box where it belongs.","cats":[{"k":"shown","t":"Shown in the picture","icon":"🖼"},{"k":"notshown","t":"Not shown in this scene","icon":"🚫"},{"k":"cant","t":"Can’t tell from this source alone","icon":"❓"}],"cards":[{"t":"Seven Black men who served in Congress","k":"shown","say":"Yes — all seven are named under the picture.","hint":"Count the men and read the names."},{"t":"The states they came from","k":"shown","say":"Yes — each name has a state beside it.","hint":"Look at the small print under each man."},{"t":"Any woman serving in Congress","k":"notshown","say":"Right. Women could not vote or serve in Congress in 1872.","hint":"Look at every person."},{"t":"Black voters being stopped after 1877","k":"notshown","say":"Right. The print was made in 1872, before Reconstruction ended. It can’t show what came later.","hint":"When was the print made?","calm":true},{"t":"Whether the seven ever sat together like this","k":"cant","say":"Right. Printers often put separate portraits together in one scene. This one picture can’t prove they met.","hint":"Could a printer combine portraits?"},{"t":"How people voted on their laws","k":"cant","say":"Right. For that you need the records of Congress.","hint":"Does a picture count votes?"}]},"followup":{"q":"You can’t tell from this print what happened to Black voters after 1877. Which other source could help?","opts":[{"t":"Another print of the same seven men, made by a different shop in 1872","ok":false,"say":"That has the same problem. It was made before 1877 too."},{"t":"Voting records from Southern states in the 1880s and 1890s","ok":true,"say":"Yes. Records from those years show how many Black men could still vote."},{"t":"The Hasty Herald’s headline","ok":false,"say":"The Herald is the claim you are checking. It cannot be the proof as well."}],"limQ":"Now write it in your own words: what is one thing this print can’t show? (This is called a limitation.)","limPh":"This print can’t show…"},"from":"Real source from the past: “The First Colored Senator and Representatives, in the 41st and 42nd Congress of the United States,” lithograph, Currier & Ives, New York, 1872. Library of Congress.","zoomCap":"“The First Colored Senator and Representatives.” Currier & Ives, New York, 1872. Library of Congress.","close":"One print from 1872: real evidence that Reconstruction changed who could serve. It can’t show what came after.","job":{"do":"1. Write one thing you notice. 2. Tap each red number. 3. Tap 📅 and explain the date. 4. Sort the cards. 5. Write the limitation.","why":"This print shows what the amendments made possible, and when. Check what it can and can’t prove.","use":"Your notes save themselves and help you write your brief.","words":[["limitation","something a source cannot tell you"],["Congress","the part of the national government that makes laws"]]}}},"almanac":{"mini":{"img":false,"k":"fact","title":"Did you know?","who":"General Order No. 3","when":"June 19, 1865","where":"Galveston, Texas","from":"Fact from the lesson","t":"On June 19, 1865, Union General Gordon Granger arrived in Galveston, Texas, and announced General Order No. 3: all enslaved people in Texas were free. That was two and a half years after the Emancipation Proclamation. People in Texas celebrated the day every year as Juneteenth. In 2021, it became a national holiday.","q":"Why do you think freedom reached Texas so late?","cap":"Fact from the lesson"}},"vocab":{"type":"worddesk","title":"The Word Desk: struct","root":"struct","meaning":"build","words":[{"parts":["re","con","struct","ion"],"root":2,"m":"building again; rebuilding the South after the war"},{"parts":["con","struct"],"root":1,"m":"to build something by putting parts together"},{"parts":["de","struct","ion"],"root":1,"m":"the opposite of building: tearing down"}],"factQ":"Discovery:","fact":"struct means build. Reconstruction means building again: the nation had to rebuild after a war that tore it apart.","claim":{"prompt":"Use the word Reconstruction in a sentence about what changed after the war.","starter":"During Reconstruction,","must":"reconstruct","word":"Reconstruction","min":8},"job":{"do":"1. Tap the root struct in each word. 2. Read what each word means. 3. Use Reconstruction in one sentence.","why":"Spotting struct shows that Reconstruction was about building a nation again.","use":"You can use the word in your Front Page Brief."}},"claimIntro":{"title":"Two harder claims","todo":"The Herald printed its claim, and a reader wrote in. For each one: make your call (Supported, Misleading, or Not enough evidence), pick the detail that helps you decide, then explain the connection in your own words."},"claimChecks":[{"id":"disagree","claim":"North and South Disagree! The Civil War was just a disagreement between two regions, nothing deeper.","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"The North and South did disagree, but the evidence shows the fight was about slavery itself."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. They disagreed, but “just a disagreement” hides what it was about: whether millions of people could be owned."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: the 1860 stop and the six ID cards."}],"details":[{"from":"The Herald:","t":"“North and South Disagree!”","ok":false,"say":"That is the claim you are checking, not evidence for it."},{"from":"The Desk:","t":"In their written reasons for leaving, states like South Carolina and Texas named slavery.","ok":true,"say":"Yes — the states that left said themselves that slavery was the reason."},{"from":"The Dispatch:","t":"In 1860, a man in Mississippi was held as property and could not vote.","ok":true,"say":"Yes — the war was about people like him, not a simple difference of opinion."}],"whyQ":"How does it show that?"},{"id":"texas","by":"A reader writes in","claim":"Enslaved people in Texas learned they were free on June 19, 1865, more than two years after the Emancipation Proclamation.","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":true,"say":"Yes. The 1865 stop and the Juneteenth card both show it."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":false,"say":"It doesn’t point anywhere wrong. Read the 1865 stop again."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"The record has this. Read the 1865 stop or the Juneteenth card."}],"details":[{"from":"The Desk:","t":"On June 19, 1865, Union soldiers in Galveston, Texas, announced that enslaved Texans were free.","ok":true,"say":"Yes — that is the day the reader means."},{"from":"The Herald:","t":"“North and South Disagree!”","ok":false,"say":"That is the Herald’s claim, and it’s about something else."},{"from":"The Desk:","t":"The Emancipation Proclamation, January 1, 1863: freedom came as Union armies arrived.","ok":true,"say":"Yes — Union armies did not reach Texas until 1865."}],"whyQ":"How does it show that?"}],"quizMiss":[{"A":"Trade routes weren’t the cause. The fight was over slavery, and whether it could spread west.","C":"France and Britain didn’t fight this war. It was the United States against the Southern states that left."},{"A":"Women didn’t win the vote until the 19th Amendment, in 1920.","B":"The 13th Amendment had nothing to do with banks. It ended slavery."},{"B":"They did fight, from 1861 to 1865. Over 600,000 soldiers died.","C":"They disagreed deeply, about slavery. That’s why 11 states left the Union."}],"planner":{"type":"layout","title":"Plan your Front Page Brief","why":{"icon":"🗞️","q":"Why plan first?","t":"A brief is short. Editors decide the one point it makes, and the two moments that prove it, before they write."},"todo":"1. Pick your angle. 2. Pick two moments from the record. 3. Pick what the Herald leaves out.","head":{"label":"Your angle: what will your brief say?","own":"Or write your own:","choices":[{"t":"Three amendments, one unfinished promise","ok":true,"tip":"The 1865 and 1877 stops carry this.","fit":["y1865","y1877"],"fitTip":"Good fits: 1865 and 1877.","ideas":["Three Amendments, One Unfinished Promise","Written Down, Not Yet Kept"]},{"t":"From freedom to Congress","ok":true,"tip":"The 1863 and 1870 stops, and the 1872 print, carry this.","fit":["y1863","y1870"],"fitTip":"Good fits: 1863 and 1870.","ideas":["From Freedom to Congress","Freed in 1865, Elected by 1870"]},{"t":"Who could vote?","ok":true,"tip":"The 1860 and 1870 stops, and your ID cards, carry this.","fit":["y1860","y1870"],"fitTip":"Good fits: 1860 and 1870.","ideas":["Who Could Vote? 1860 to 1870","The Vote Opens, Then Closes"]}]},"p1Label":"Moment 1 from the record","p2Label":"Moment 2 from the record","cmpHd":"Compare the two moments. These are your notes from the Desk tab.","cmpQ":"What changed between these two moments?","whyLabel":"What the Herald leaves out","factors":["Slavery was the central cause","The amendments changed the Constitution","The promise wasn’t kept after 1877"],"close":"Good plan. Now write it in your own words in the newsroom below.","job":{"do":"1. Pick an angle. 2. Pick two moments. 3. Pick what the Herald leaves out.","why":"A brief needs one clear point, not every fact.","use":"Your plan fills the headline and the first part below."}},"newsroom":{"title":"Your Front Page Brief","todo":"A Front Page Brief is a short news story: 3 to 5 sentences that tell readers what really happened. Write each part in your own words. Attach evidence.","trayFoot":"A line from a stop on the Desk, or a note from the 1872 print, is evidence you can use.","trayEmpty":"Nothing saved yet. On the Desk tab: 🧰 Tools, 🖍 Highlight, then <b>＋ Save as evidence</b>.","evMin":2,"whyMin":6,"corMin":15,"corAsk":"The Herald printed “North and South Disagree!” Write one or two sentences saying what is true instead.","ideas":["Three Amendments, One Unfinished Promise","From Freedom to Congress"],"paras":[{"k":"cmp","t":"Tell the story","short":"What happened (at least 25 words)","kick":"The story","ask":"Tell what caused the war and what changed after it, using your two moments. Use at least one detail from the record.","ph":"The Civil War was about…","rows":5,"min":25,"ev":true,"notes":["journal1","journal2","cardnotes"],"starters":["The Civil War was about","After the war, the 13th, 14th and 15th Amendments"]},{"k":"exp","t":"Why the Herald is wrong","short":"Why it’s more than a disagreement (at least 15 words)","kick":"The reason","ask":"Explain why “just a disagreement” leaves out the most important part.","ph":"The Herald leaves out…","rows":4,"min":15,"ev":true,"notes":["journal3","claims","cardnotes"],"starters":["The Herald leaves out","In 1860,"]}],"job":{"do":"1. Write each part. 2. Tap ＋ Add evidence and say what it proves.","why":"A brief tells the true story and backs it with evidence.","use":"Your brief prints on the front page when you go to press."}},"evHints":{"nudges":[{"after":240,"below":1,"t":"{name,}your drawer is empty. Try a line from one of the stops.","choice":"evnudge1"},{"after":540,"below":2,"t":"{name,}one more? Try the 1877 stop, or a note from the 1872 print.","choice":"evnudge2"}],"check":{"rx":"\\b(slave\\w*|enslav\\w*|free\\w*|emancipat\\w*|lincoln|confedera\\w*|union|secede\\w*|secession|states?|rights?|war|fort sumter|sumter|gettysburg|appomattox|lee|douglass|soldiers?|amendments?|13th|14th|15th|19th|citizens?\\w*|equal\\w*|vote\\w*|voting|black|codes?|jim crow|poll|tax\\w*|reconstruct\\w*|bureau|texas|galveston|juneteenth|revels|walls|congress\\w*|senator|mississippi|print|currier|1860|1861|1863|1865|1868|1870|1872|1877|1920|600,000|750,000|property|owned)\\b","off":"Does this help answer today’s question? Try a line from one of the stops.","herald":"That’s the Herald’s own claim. Save a fact that answers it instead.","direction":"That’s a direction, not evidence. Highlight a line in a stop."},"find":{"cmp":{"t":"Try two stops: one about the war, one about the amendments.","go":[{"l":"The record","tab":"desk","sel":"#rg-bs-sun"},{"l":"The 1872 print","tab":"desk","sel":"#rg-bs-picture"}]},"exp":{"t":"Try the 1860 stop, or the 1877 stop.","go":[{"l":"The record","tab":"desk","sel":"#rg-bs-sun"}]}}},"readyGroups":[{"t":"Finish the Desk and Fact-Check","k":["notebook","fact"]},{"t":"Write your Front Page Brief","k":["head","by","cmp","exp","cor","rev","arch"]},{"t":"Add evidence (at least 2, each with your reason)","k":["ev"]},{"t":"Check your own work","k":["self"]}],"selfIntro":"Before you print, check your own work.","selfCheck":["I said what caused the war.","I said what the amendments changed.","I used at least one detail from the record.","I corrected the Herald’s claim."],"hlCoach":{"title":"Highlight like an editor","tips":[["🟩","Save evidence first.","Drag across a line in a stop, then tap ＋ Save as evidence. It turns green and goes in your drawer."],["🔑","Key words carry the idea.","Mark what changed: freedom, citizens, the vote."],["✂️","Skip the glue words.","Leave the, a, and, of plain — they don’t carry the idea."]],"practice":"Try it on the 1860 stop."},"camera":{"missions":["Snap something near you that shows people having a say: a class vote, a ballot sticker, a sign-up sheet. Say who gets a say there."],"how":"Tap 🧰 Tools at the bottom right, then 📷 Snap, then drag a box around anything. You can put your photo in your evidence drawer.","onPage":false},"flags":{"journal-q1":[{"t":"Names slavery","rx":"slave|enslav|own|property","n":1},{"t":"Says why it was central","rx":"because|spread|territor|economy|cotton|states.? rights|left|secede|named","n":1}],"journal-q2":[{"t":"Names an amendment","rx":"13|14|15|thirteenth|fourteenth|fifteenth","n":1},{"t":"Says what it changed","rx":"end|free|citizen|equal|vote|voting","n":1}],"journal-q3":[{"t":"Names the Herald’s mistake","rx":"disagree|just|nothing deeper|more than","n":1},{"t":"Uses evidence","rx":"slave|enslav|property|1860|own|million|died|600|amendment|vote","n":1}]},"hints":{"journal-q1":["Read the 1860 stop.","What did the states that left say was the reason?","Try: “The main cause was ___. It was central because ___.”"],"journal-q2":["Read the 1865, 1868 and 1870 stops.","What did each amendment change?","Try: “The 13th ___, the 14th ___, and the 15th ___.”"],"journal-q3":["What does the Herald leave out?","Think about the man in Mississippi on tab 1.","Try: “The Herald is wrong because ___.”"]},"texts":{"hello":"Good morning, Junior Editor. It’s Ms. Avery.","toast":"Ms. Avery is calling you back to the newsroom. Tap my picture at the top.","opening":[{"t":"We said goodbye, but the story didn’t stop in 1850. The Gazette is printing a Texas Supplement, and I need you back."},{"t":"The Herald already printed “North and South Disagree!” Start on tab 1: who could vote in 1860?","choice":"start"}],"choices":{"start":{"scene":"open","list":[{"t":"What’s the Texas Supplement?","reply":"Six special issues on the American story after 1850. Today: the Civil War and the years after it."},{"t":"Was it really just a disagreement?","reply":"That’s today’s question. Keep it on your desk, and let the evidence answer it."},{"t":"I’m ready.","end":true,"reply":"Good. Some of today is hard history. Take your time."}]},"evnudge1":{"scene":"desk","list":[{"t":"Show me where.","reply":"Highlight a line in the stop you have open.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’ve got it.","end":true,"reply":"Good."}]},"evnudge2":{"scene":"desk","list":[{"t":"Show me another.","reply":"Try the 1877 stop, or the 1872 print.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’m okay.","end":true,"reply":"All right."}]}},"beats":{"spyLocked":[{"t":"Locked. Now go to the Desk tab (tab 2). Your answer opens at the end.","scene":"dispatch"}],"sunDone":[{"t":"You’ve read every stop. Next: the 1872 print, just below.","scene":"desk"}],"quizDone":[{"t":"Claims checked. Now the Go to Press tab (tab 4). Plan your brief first, then write.","scene":"factcheck"}]}},"voice":[{"at":"dispatch","slot":"v1","label":"Back to the newsroom","script":"Welcome back, Junior Editor. I know we said goodbye, but the story didn't stop in 1850. The Herald says the Civil War was just a disagreement. Start with six people in 1860, and ask who could vote."},{"at":"desk","slot":"v2","label":"A promise not yet kept","script":"You've reached 1877. Three amendments changed the Constitution: freedom, citizenship, and the vote for Black men. Then the soldiers left, and many of those rights were taken away in real life. Write both parts down. That's the honest story."}],"cues":{},"cueWords":{},"audioBudget":{"hold":"Q4 audio hold: scripts only, nothing recorded, 0 credits used","perLesson":1050,"target":998,"rows":[{"clip":"v1-memo-dispatch","allot":275,"chars":197},{"clip":"v2-memo-desk","allot":275,"chars":240},{"clip":"text-open-1","allot":125,"chars":116},{"clip":"text-open-2","allot":125,"chars":94},{"clip":"text-spyLocked","allot":125,"chars":69},{"clip":"text-quizDone","allot":125,"chars":83}],"used":0,"ledgerTotal":39112}}</script>
+<script src="assets/sparkle/rg-sparkle.js"></script>
 </body>
 </html>
