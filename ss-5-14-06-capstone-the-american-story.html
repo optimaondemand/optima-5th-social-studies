@@ -2257,6 +2257,7 @@ html, body {
 </style>
 <!-- OAO-VIDEO-HIDE v1: empty video slots stay hidden; the manifest loader reveals a slot only when a ready video is placed in it -->
 <style>.video-ratio:not(.has-video){display:none !important;}</style>
+<link rel="stylesheet" href="assets/sparkle/rg-sparkle.css">
 </head>
 <body>
 
@@ -2496,163 +2497,58 @@ html, body {
     <div class="masthead-tagline">Honest Reporting · Evidence First · For Every Citizen</div>
   </div>
   <div class="hero-illustration-wrap">
-    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <linearGradient id="deskGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#A67B45"/>
-        </linearGradient>
-        <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FFE5A0" stop-opacity="0.7"/>
-          <stop offset="1" stop-color="#FFE5A0" stop-opacity="0"/>
-        </radialGradient>
-        <linearGradient id="paperGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#FAF0E0"/>
-          <stop offset="1" stop-color="#F0E0C0"/>
-        </linearGradient>
-        <linearGradient id="lensGrad" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stop-color="#B8E5FF" stop-opacity="0.45"/>
-          <stop offset="1" stop-color="#E5F4FF" stop-opacity="0.25"/>
-        </linearGradient>
-        <linearGradient id="bookGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#7B3A2A"/>
-          <stop offset="1" stop-color="#5C2818"/>
-        </linearGradient>
-        <linearGradient id="photoFrameGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#8B5A2E"/>
-        </linearGradient>
-        <pattern id="newsprint" patternUnits="userSpaceOnUse" width="60" height="6">
-          <rect width="60" height="1.5" fill="#1A2138" opacity="0.18"/>
-          <rect y="3" width="50" height="1.2" fill="#1A2138" opacity="0.15"/>
-        </pattern>
-      </defs>
-
-      <!-- Desk surface -->
-      <rect x="0" y="160" width="920" height="100" fill="url(#deskGrad)"/>
-      <line x1="0" y1="180" x2="920" y2="180" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-      <line x1="0" y1="210" x2="920" y2="210" stroke="#8B5A2E" stroke-width="0.5" opacity="0.3"/>
-      <line x1="0" y1="240" x2="920" y2="240" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-
-      <!-- Wall behind desk -->
-      <rect x="0" y="0" width="920" height="160" fill="#F4ECD8"/>
-
-      <!-- Lamp glow -->
-      <circle cx="180" cy="40" r="120" fill="url(#lampGlow)"/>
-
-      <!-- Floating Gazette newsprint pages -->
-      <g transform="translate(720, 30)">
-        <g style="animation: heroDrift1 7s ease-in-out infinite;">
-          <rect x="0" y="0" width="80" height="100" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(8)"/>
-          <rect x="6" y="10" width="68" height="3" fill="#1A2138" opacity="0.6" transform="rotate(8)"/>
-          <rect x="6" y="20" width="68" height="80" fill="url(#newsprint)" transform="rotate(8)"/>
-        </g>
-      </g>
-      <g transform="translate(800, 60)">
-        <g style="animation: heroDrift2 9s ease-in-out infinite 0.5s;">
-          <rect x="0" y="0" width="70" height="90" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(-6)"/>
-          <rect x="6" y="10" width="58" height="3" fill="#1A2138" opacity="0.6" transform="rotate(-6)"/>
-          <rect x="6" y="20" width="58" height="70" fill="url(#newsprint)" transform="rotate(-6)"/>
-        </g>
-      </g>
-
-      <!-- Quill + inkwell -->
-      <g transform="translate(50, 150)">
-        <ellipse cx="0" cy="40" rx="22" ry="6" fill="#5C2818" opacity="0.4"/>
-        <path d="M -18 36 L -22 5 L 22 5 L 18 36 Z" fill="#3D1F12"/>
-        <ellipse cx="0" cy="5" rx="22" ry="6" fill="#1A1F2E"/>
-        <ellipse cx="0" cy="5" rx="14" ry="3" fill="#0E1426"/>
-        <line x1="5" y1="0" x2="55" y2="-80" stroke="#8B5A2E" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 50 -75 Q 60 -82 65 -85 Q 70 -80 60 -70 Q 55 -65 48 -68 Z" fill="#FAF3E0" stroke="#D4C9A8" stroke-width="0.8"/>
-        <path d="M 52 -75 Q 58 -78 62 -80" stroke="#D4A574" stroke-width="0.6" fill="none"/>
-      </g>
-
-      <!-- Source 1: Handwritten letter -->
-      <g transform="translate(180, 70) rotate(-4)">
-        <rect x="0" y="0" width="160" height="180" fill="url(#paperGrad)" stroke="#8B7355" stroke-width="1.5"/>
-        <line x1="12" y1="22" x2="148" y2="22" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="34" x2="135" y2="34" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="46" x2="142" y2="46" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="58" x2="120" y2="58" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="70" x2="145" y2="70" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="82" x2="128" y2="82" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="94" x2="140" y2="94" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="106" x2="115" y2="106" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="118" x2="138" y2="118" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="130" x2="100" y2="130" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <path d="M 90 155 Q 100 150 110 155 T 130 158" stroke="#5C3D24" stroke-width="1.4" fill="none"/>
-        <circle cx="135" cy="155" r="14" fill="none" stroke="#8B2D26" stroke-width="1.5" opacity="0.5"/>
-        <circle cx="135" cy="155" r="9" fill="none" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-        <path d="M 128 155 L 142 155 M 135 148 L 135 162" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-      </g>
-
-      <!-- Source 2: History textbook -->
-      <g transform="translate(360, 90) rotate(3)">
-        <rect x="0" y="0" width="140" height="170" fill="url(#bookGrad)" rx="3"/>
-        <rect x="0" y="0" width="6" height="170" fill="#4A1E10"/>
-        <rect x="20" y="20" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="28" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="35" y="50" width="70" height="50" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <circle cx="70" cy="75" r="14" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <path d="M 60 75 L 80 75 M 70 65 L 70 85" stroke="#D4A574" stroke-width="1" opacity="0.7"/>
-        <rect x="20" y="115" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="123" width="80" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="150" width="60" height="2" fill="#D4A574" opacity="0.5"/>
-      </g>
-
-      <!-- Source 3: Photograph in frame -->
-      <g transform="translate(520, 105) rotate(-2)">
-        <rect x="0" y="0" width="130" height="120" fill="url(#photoFrameGrad)"/>
-        <rect x="8" y="8" width="114" height="104" fill="#3D2A1C"/>
-        <rect x="14" y="14" width="102" height="92" fill="#E8C088"/>
-        <rect x="14" y="14" width="102" height="40" fill="#A8C4D4"/>
-        <circle cx="90" cy="30" r="8" fill="#FAE5A0"/>
-        <path d="M 14 54 L 30 38 L 50 50 L 75 32 L 100 48 L 116 42 L 116 54 Z" fill="#7B5C40"/>
-        <rect x="14" y="54" width="102" height="52" fill="#9D7A50"/>
-        <ellipse cx="30" cy="78" rx="10" ry="14" fill="#5C7A4A"/>
-        <ellipse cx="90" cy="82" rx="11" ry="15" fill="#4A6238"/>
-        <path d="M 0 0 L 18 0 L 0 18 Z" fill="#8B5A2E" opacity="0.4"/>
-      </g>
-
-      <!-- Magnifying lens (floating animation) -->
-      <g transform="translate(440, 60)" style="animation: heroLensFloat 4.5s ease-in-out infinite;">
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#8B5A2E" transform="rotate(35 55 60)"/>
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#5C3D24" opacity="0.5" transform="rotate(35 55 60)"/>
-        <circle cx="40" cy="40" r="38" fill="none" stroke="#B8923E" stroke-width="6"/>
-        <circle cx="40" cy="40" r="38" fill="url(#lensGrad)"/>
-        <ellipse cx="30" cy="30" rx="14" ry="8" fill="#FFFFFF" opacity="0.35"/>
-        <path d="M 12 38 Q 18 22 30 18" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.6"/>
-      </g>
-
-      <!-- Ink sparkles (pulsing animation) -->
-      <g transform="translate(55, 105)" style="animation: heroSparkle 2.5s ease-in-out infinite;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-      <g transform="translate(675, 95)" style="animation: heroSparkle 3.2s ease-in-out infinite 1s;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-
-      <style>
-        @keyframes heroLensFloat {
-          0%, 100% { transform: translate(440px, 60px) rotate(0deg); }
-          50% { transform: translate(445px, 55px) rotate(-3deg); }
-        }
-        @keyframes heroDrift1 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(-4px) rotate(2deg); }
-        }
-        @keyframes heroDrift2 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(3px) rotate(-2deg); }
-        }
-        @keyframes heroSparkle {
-          0%, 100% { opacity: 0.4; transform: scale(1); }
-          50% { opacity: 1; transform: scale(1.4); }
-        }
-      </style>
-    </svg>
+    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="A dark old movie theater: a film projector on the left sends a cone of warm light across the room to a glowing screen on the right, dust drifts in the beam, and the projector's two film reels turn slowly.">
+  <defs>
+    <linearGradient id="pj-room" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#14110D"/><stop offset="1" stop-color="#2A231A"/></linearGradient>
+    <linearGradient id="pj-beam" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#FFE9B0" stop-opacity=".55"/><stop offset="1" stop-color="#FFE9B0" stop-opacity=".08"/></linearGradient>
+    <radialGradient id="pj-screen" cx=".5" cy=".5" r=".7"><stop offset="0" stop-color="#F6EBCF"/><stop offset="1" stop-color="#B9A57C"/></radialGradient>
+    <filter id="pj-soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.5"/></filter>
+  </defs>
+  <style>
+    .pj-reel{animation:pjSpin 6s linear infinite}
+    .pj-r1{transform-origin:118px 92px}.pj-r2{transform-origin:186px 92px}
+    .pj-beam{animation:pjFlick 3s ease-in-out infinite alternate}
+    .pj-dust circle{animation:pjDust 14s linear infinite}
+    .pj-glow{animation:pjFlick 3s ease-in-out infinite alternate}
+    @keyframes pjSpin{to{transform:rotate(360deg)}}
+    @keyframes pjFlick{0%{opacity:.85}40%{opacity:1}55%{opacity:.9}100%{opacity:1}}
+    @keyframes pjDust{from{transform:translate(0,0)}to{transform:translate(60px,-18px)}}
+    @media (prefers-reduced-motion: reduce){.pj-reel,.pj-beam,.pj-dust circle,.pj-glow{animation:none}}
+  </style>
+  <rect width="920" height="260" fill="url(#pj-room)"/>
+  <!-- screen -->
+  <rect x="640" y="40" width="240" height="150" rx="4" fill="#0B0907"/>
+  <rect class="pj-glow" x="648" y="48" width="224" height="134" fill="url(#pj-screen)"/>
+  <path d="M648,48 h224 v134 h-224 z" fill="none" stroke="#5A4A33" stroke-width="2"/>
+  <!-- curtains -->
+  <path d="M620,20 C640,80 630,160 640,220 L600,220 L600,20 Z" fill="#5E1F1A"/>
+  <path d="M900,20 C880,80 890,160 880,220 L920,220 L920,20 Z" fill="#5E1F1A"/>
+  <rect x="600" y="12" width="320" height="14" fill="#7A2A22"/>
+  <!-- beam -->
+  <path class="pj-beam" d="M238,118 L648,50 L648,182 L238,132 Z" fill="url(#pj-beam)" filter="url(#pj-soft)"/>
+  <g class="pj-dust" fill="#FFF3D0" opacity=".7">
+    <circle cx="300" cy="120" r="1.3"/><circle cx="360" cy="110" r="1"/><circle cx="420" cy="128" r="1.4"/><circle cx="480" cy="100" r="1"/><circle cx="520" cy="140" r="1.2"/><circle cx="560" cy="96" r="1"/><circle cx="330" cy="132" r="1"/><circle cx="450" cy="118" r="1.1"/>
+  </g>
+  <!-- seats -->
+  <g fill="#0E0C09">
+    <path d="M300,260 L300,226 Q300,214 314,214 L366,214 Q380,214 380,226 L380,260 Z"/>
+    <path d="M392,260 L392,226 Q392,214 406,214 L458,214 Q472,214 472,226 L472,260 Z"/>
+    <path d="M484,260 L484,226 Q484,214 498,214 L550,214 Q564,214 564,226 L564,260 Z"/>
+    <path d="M576,260 L576,226 Q576,214 590,214 L642,214 Q656,214 656,226 L656,260 Z"/>
+    <path d="M668,260 L668,226 Q668,214 682,214 L734,214 Q748,214 748,226 L748,260 Z"/>
+  </g>
+  <!-- projector -->
+  <g>
+    <rect x="96" y="112" width="130" height="44" rx="6" fill="#3B3328"/>
+    <rect x="226" y="116" width="16" height="18" rx="3" fill="#2A241C"/>
+    <circle cx="244" cy="125" r="6" fill="#FFE9B0" class="pj-glow"/>
+    <rect x="120" y="156" width="14" height="70" fill="#2A241C"/>
+    <rect x="190" y="156" width="14" height="70" fill="#2A241C"/>
+    <rect x="104" y="222" width="120" height="8" rx="3" fill="#2A241C"/>
+    <g class="pj-reel pj-r1"><circle cx="118" cy="92" r="30" fill="#2A241C" stroke="#6E5E45" stroke-width="3"/><g fill="#14110D"><circle cx="118" cy="74" r="7"/><circle cx="134" cy="101" r="7"/><circle cx="102" cy="101" r="7"/></g><circle cx="118" cy="92" r="4" fill="#6E5E45"/></g>
+    <g class="pj-reel pj-r2"><circle cx="186" cy="92" r="26" fill="#2A241C" stroke="#6E5E45" stroke-width="3"/><g fill="#14110D"><circle cx="186" cy="76" r="6"/><circle cx="200" cy="100" r="6"/><circle cx="172" cy="100" r="6"/></g><circle cx="186" cy="92" r="4" fill="#6E5E45"/></g>
+  </g>
+</svg>
   </div>
   <div class="hero-headline-strip serif">Capstone: The American Story — Then to Now</div>
 </div>
@@ -2693,7 +2589,7 @@ html, body {
     <span class="story-block-icon">🗞️</span>
     <span class="story-block-label">Newsroom Status</span>
     <span class="story-block-summary">
-      Vol. 1 · Issue 72 · Circulation ~4,200 · <em>Investigating capstone: the american story — then to now.</em>
+      Vol. 1 · Issue 72 · Readers ~4,200 · <em>Investigating Capstone: The American Story — Then to Now.</em>
     </span>
     <span class="story-block-toggle">▼</span>
   </div>
@@ -2703,29 +2599,28 @@ html, body {
       <span class="ns-row-value"><strong>Vol. 1 · Issue 72</strong> — <em>The Texas Supplement: covering the American story from 1850 to today.</em></span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Circulation</span>
+      <span class="ns-row-label">Readers</span>
       <span class="ns-row-value">
         <span class="circulation-meter"><span class="circulation-number">~4,200</span> <span class="circulation-unit">readers</span></span>
-        — Full circulation. The Gazette is the paper of record.
+        — The Gazette is the paper people trust to keep the true record.
       </span>
     </div>
     <div class="ns-row">
       <span class="ns-row-label">Open Desks</span>
       <span class="ns-row-value">
         <span class="desk-chip">🗞️ Front Page Desk</span>
-        <span class="desk-chip">🔍 Map Room</span>
         <span class="desk-chip">🗺️ Map Room</span>
-        <span class="desk-chip">⚖️ Editorial Board</span>
+        <span class="desk-chip">⚖️ The editors</span>
       </span>
     </div>
     <div class="ns-row">
       <span class="ns-row-label">Editor-in-Chief</span>
-      <span class="ns-row-value"><strong>Ms. Avery</strong> — investigating capstone: the american story — then to now.</span>
+      <span class="ns-row-value"><strong>Ms. Avery</strong> — investigating Capstone: The American Story — Then to Now.</span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Rival Watch</span>
+      <span class="ns-row-label">Rival paper</span>
       <span class="ns-row-value">
-        <span class="threat-meter">📢 The Hasty Herald · Aggressive</span>
+        <span class="threat-meter">📢 The Hasty Herald · pushy</span>
         <span style="margin-left:8px;font-family:'Crimson Text',serif;font-size:14px;color:var(--ink-soft);font-style:italic;">— prints fast, checks little.</span>
       </span>
     </div>
@@ -2749,7 +2644,7 @@ html, body {
 <div class="intro-section" id="introSection">
   <div class="intro-collapsed-bar" onclick="toggleIntro()">
     <div class="intro-collapsed-icon">🗞️</div>
-    <div class="intro-collapsed-text">Today's Dispatch &amp; Beat</div>
+    <div class="intro-collapsed-text">Today's Dispatch &amp; Question</div>
     <div class="intro-collapsed-toggle">▼ Open</div>
   </div>
 
@@ -2768,7 +2663,7 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">📝</div>
         <div>
-          <div class="intro-card-head-label">Today's Beat</div>
+          <div class="intro-card-head-label">Today's Question</div>
           <div class="intro-card-head-title">Junior Editor's Question</div>
         </div>
       </div>
@@ -2781,7 +2676,7 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">🎯</div>
         <div>
-          <div class="intro-card-head-label">Today's Coverage</div>
+          <div class="intro-card-head-label">Today's Goals</div>
           <div class="intro-card-head-title">What You'll Learn</div>
         </div>
       </div>
@@ -2894,7 +2789,7 @@ html, body {
   <div class="desk-header editorial-board">
     <div class="desk-icon-wrap">⚖️</div>
     <div class="desk-meta">
-      <div class="desk-label">Today's Workstation</div>
+      <div class="desk-label">Today's Desk</div>
       <div class="desk-title">Editorial Board</div>
       <div class="desk-subtitle">Where the team weighs perspectives before recommending.</div>
     </div>
@@ -2908,8 +2803,8 @@ html, body {
     <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; margin:16px 0; border-top:4px solid #1A2138;">
       <div style="font-family:'Playfair Display',serif; font-weight:800; color:#1A2138; font-size:15px; margin-bottom:8px;">📋 The Evidence — A Quick Review</div>
       <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-        <p style="margin:0 0 8px;"><strong>Before 1850:</strong> Native peoples built complex civilizations. European explorers brought both trade and devastation. Colonists built communities but relied on enslaved labor. The Revolution created a new kind of government — but only some people were included. The Constitution enshrined rights but allowed slavery. Westward expansion brought opportunity for some and forced removal for others.</p>
-        <p style="margin:0;"><strong>After 1850:</strong> The Civil War ended slavery but left deep scars. The Reconstruction Amendments promised equality but couldn't deliver it alone. Industrialization created wealth and innovation but exploited workers. The World Wars tested the nation's courage and revealed its contradictions. The civil rights movement won landmark victories but the work continues. American geography, symbols, and culture reflect both unity and extraordinary diversity.</p>
+        <p style="margin:0 0 8px;"><strong>Before 1850:</strong> Native peoples built complex civilizations. European explorers brought both trade and terrible harm (disease, war and the loss of land). Colonists built communities but relied on enslaved labor. The Revolution created a new kind of government — but only some people were included. The Constitution wrote rights into law but allowed slavery. Westward expansion brought opportunity for some and forced removal for others.</p>
+        <p style="margin:0;"><strong>After 1850:</strong> The Civil War ended slavery but left deep scars. The Reconstruction Amendments promised equality but couldn't deliver it alone. Industrialization created wealth and new inventions, but many workers were paid little for long, dangerous hours. The World Wars tested the nation's courage and showed where it did not live up to its own ideals. The civil rights movement won major victories but the work continues. American geography, symbols, and culture reflect both unity and extraordinary diversity.</p>
       </div>
     </div>
 
@@ -2936,7 +2831,7 @@ html, body {
     <div class="owl-buddy">
       <div class="owl-icon">🦉⚖️</div>
       <div class="owl-bubble">
-        The Herald says "always getting better." But the Trail of Tears came after the Declaration of Independence. Jim Crow came after the Reconstruction Amendments. Progress isn't a straight line — it's a story of people who fought to bend the arc of history toward justice. An editor with integrity tells that story honestly.
+        The Herald says "always getting better." But the Trail of Tears came after the Declaration of Independence. Jim Crow came after the Reconstruction Amendments. Progress isn't a straight line — it's a story of people who kept fighting for justice. Dr. Martin Luther King Jr. often said that the arc of the moral universe is long, but it bends toward justice. An editor with integrity tells that story honestly.
       </div>
     </div>
 
@@ -2949,6 +2844,11 @@ html, body {
     </div>
   </div>
 
+  <div class="word-desk">
+    <h3>🔎 The Word Desk: <em>gress</em></h3>
+    <p><strong>gress</strong> means <em>step</em>. <strong>Progress</strong> is a step forward (<em>pro</em> means forward). To <strong>regress</strong> is to step back (<em>re</em> means back). A <strong>congress</strong> is a meeting where people step together (<em>con</em> means together).</p>
+    <p>Write one sentence about the American story, using the word <strong>progress</strong>.</p>
+  </div>
   <div class="reflection-block">
     <h3>📓 Editor's Notebook</h3>
     <p style="font-family:'Crimson Text',Georgia,serif;font-size:14px;color:var(--ink-soft);font-style:italic;margin-bottom:10px;">Write a few sentences for each. These notes will help you write your Editorial Board Recommendation on the next tab.</p>
@@ -3000,15 +2900,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>A fact that everyone agrees on</span>
-      </div>
-      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
-        <span class="factcheck-option-letter">B</span>
-        <span>A statement you believe to be true that can be supported with evidence</span>
+        <span>A fact that everyone in your class already agrees is true about history</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
+        <span class="factcheck-option-letter">B</span>
+        <span>A question you want to answer in a report someday, after more reading</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
         <span class="factcheck-option-letter">C</span>
-        <span>A question you want to answer</span>
+        <span>A statement you believe is true and can support with evidence</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q1"></div>
@@ -3021,15 +2921,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
         <span class="factcheck-option-letter">A</span>
-        <span>Because using evidence from just one era might give an incomplete picture of the full story</span>
+        <span>Because evidence from just one era might give an incomplete picture of the full story</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">B</span>
-        <span>Because teachers require at least two examples</span>
+        <span>Because teachers always require at least two examples in every single report you ever write</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because only recent events matter</span>
+        <span>Because only the most recent events in American history really matter to anyone living today</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q2"></div>
@@ -3042,15 +2942,15 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>Because nothing good ever happened in American history</span>
+        <span>Because nothing good ever happened in American history, from the very first colonies all the way up to today</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
         <span class="factcheck-option-letter">B</span>
-        <span>Because American history includes both progress and setbacks — the Trail of Tears came after the Declaration, and Jim Crow came after the Reconstruction Amendments</span>
+        <span>Because history has progress and setbacks: the Trail of Tears followed the Declaration, and Jim Crow followed the Amendments</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because America has stayed exactly the same since 1776</span>
+        <span>Because America has stayed exactly the same since 1776, with no changes at all to its people, its land, its laws or its rights</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q3"></div>
@@ -3108,9 +3008,9 @@ html, body {
       <div class="gazette-article-area">
         <div class="gazette-article-label">★ Editorial Board Recommendation — Junior Editor's Submission ★</div>
         <input class="gazette-headline-input" id="brief-headline" data-label="Headline" placeholder="Write your headline here..." />
-        <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="✏️ Type your name" /></div>
+        <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="Type your name" /></div>
         <div class="gazette-body-guidance"><strong>What goes in an Editorial Board Recommendation:</strong> <span>Write your final editorial (5–7 sentences). State your claim about the American story, support it with evidence from at least two eras (before 1850 and after 1850), and explain your reasoning. Correct the Herald's final claim.</span></div>
-        <textarea class="gazette-body-input" id="brief-body" data-label="Editorial Board Recommendation" placeholder="EDITORIAL BOARD RECOMMENDATION — The American Story\n\nMy claim about the American story is... Evidence from before 1850 shows... Evidence from after 1850 shows... This matters because..."></textarea>
+        <textarea class="gazette-body-input" id="brief-body" data-label="Editorial Board Recommendation" placeholder="Editorial Board Recommendation — The American Story\n\nMy claim about the American story is... Evidence from before 1850 shows... Evidence from after 1850 shows... This matters because..."></textarea>
       </div>
     </div>
   </div>
@@ -3122,6 +3022,8 @@ html, body {
     <div class="archive-line-desc">This is your final Archive Line. In one careful sentence, write what <strong>future citizens</strong> should remember about the entire American story — from ancient peoples to the 21st century.</div>
     <textarea class="archive-line-input" id="archive-line" data-label="Archive Line" placeholder="Future citizens should remember..."></textarea>
   </div>
+
+  <div id="gn-newsreel" class="gn-newsreel" aria-label="The Gazette Newsreel"><noscript>The newsreel studio needs JavaScript.</noscript></div>
 
   <div class="gathered-card">
     <div class="gathered-header">
@@ -3326,7 +3228,7 @@ function refreshGathered() {
   lines.push('');
   const headline = document.getElementById('brief-headline').value.trim();
   const briefBody = document.getElementById('brief-body').value.trim();
-  lines.push('--- EDITORIAL BOARD RECOMMENDATION ---');
+  lines.push('--- Editorial Board Recommendation ---');
   lines.push('Headline: ' + (headline || '(blank)'));
   lines.push('Byline: ' + (byname || '(blank)'));
   lines.push('');
@@ -3690,5 +3592,8 @@ window.addEventListener('load',function(){run();setTimeout(run,800);setTimeout(r
 })();
 </script>
 <!-- /OAO-STD-TIPS -->
+<script type="application/json" id="rg-data">{"lesson":"5.14.06","title":"Capstone: The American Story — Then to Now","issue":72,"quiet":false,"minWords":25,"keepCase":false,"pWho":"voice","place":"the Editorial Board at The Republic Gazette","drawerSub":"<b>Evidence</b> is a detail that helps answer today’s question: <i>has America always been “getting better,” or is its story one of progress and setbacks?</i>","connector":"Last issue, the land, the symbols and the culture. Today, the whole American story, and your final editorial.","storySoFar":"You’re a Junior Editor at The Republic Gazette, a paper that checks before it prints. The Hasty Herald prints fast and checks little. This is the last issue of the Texas Supplement, and the last edition of the year.","recordFoot":"(The Herald’s timeline on the Dispatch is written for this lesson. The setbacks and the weights are facts from this year’s lessons.)","lens":"Integrity means telling the truth even when a simpler story would be easier. An editor with integrity tells both the triumphs and the failures.","stages":[{"tab":"dispatch","t":"Put back what was cut","k":"The Dispatch","why":"The Herald’s line only goes up. See what it cut out."},{"tab":"desk","t":"Weigh the story","k":"The Editorial Board","why":"Weigh eight events: progress, setback, or both?"},{"tab":"factcheck","t":"Check the claims","k":"The Fact-Check","why":"Test one claim at a time with evidence."},{"tab":"press","t":"Write your editorial","k":"Go to Press","why":"Write your claim with evidence, then make your newsreel."}],"steps":[{"t":"Plan your editorial"},{"t":"Write your editorial"},{"t":"Write your Archive Line"},{"t":"Check, then print"}],"scene1":{"type":"clip","title":"What did the Herald cut?","q":"Six setbacks were cut before it went to press.","head":"America: Always Getting Better!","heraldFrom":"— The Hasty Herald, this morning (written for this lesson)","srcLabel":"Fact from the lesson","floorT":"On the cutting-room floor","gapT":"something was cut here","floorDone":"The floor is clear. Every setback is back in the story.","lines":[{"h":"1776: The Declaration says all men are created equal. Better!","gap":"trail"},{"h":"1787: The Constitution sets up a government by the people. Better!","gap":"slav"},{"h":"1865–1870: Three amendments end slavery and promise equal rights. Better!","gap":"jim"},{"h":"1920: Women can vote. Better!","gap":"vote"},{"h":"1941: America fights for freedom in World War II. Better!","gap":"camps"},{"h":"1964–1965: New laws outlaw segregation. Better!","gap":"slow"}],"snips":[{"id":"trail","who":"The Trail of Tears, 1838–1839","t":"Soldiers forced about 16,000 Cherokee west. About 4,000 died.","say":"Back in, after the Declaration.","hint":"Which snippet happened to Native nations in the 1830s?","calm":true},{"id":"slav","who":"The Constitution, 1787","t":"It protected slavery, counting each enslaved person as three-fifths of a person.","say":"Back in. One document, both.","hint":"Which snippet is about the Constitution?","calm":true},{"id":"jim","who":"After 1877","t":"Soldiers left the South. Jim Crow laws kept Black Americans apart and took away new rights.","say":"Back in. Rights taken away.","hint":"Which snippet came after the amendments?","calm":true},{"id":"vote","who":"After 1920","t":"Many Black women in the South were still kept from voting until the 1960s.","say":"Back in. Not every woman yet.","hint":"Which snippet is about voting after 1920?"},{"id":"camps","who":"1942","t":"About 120,000 Japanese Americans, most of them U.S. citizens, were forced into camps.","say":"Back in, during the war.","hint":"Which snippet happened during World War II?","calm":true},{"id":"slow","who":"After the new laws","t":"Change came slowly. Many schools stayed separate for years.","say":"Back in. A step, not the finish.","hint":"Which snippet is about what happened after the laws?"}],"close":"Six gains, six setbacks. The line isn’t straight; it zigzags, and people kept pushing it forward.","seal":{"q":"Your gut call: has America always been getting better?","opts":["Yes, it has always gotten better","Both: real progress and real setbacks","Not sure yet"],"reveal":["That was the Herald’s answer too. The balance shows how many weights landed on Both.","The balance backs you up: progress and setbacks, side by side.","Fair. You’ve weighed the evidence now, so you can decide."]},"sealed":"It opens again at the end of the balance on the Desk tab.","job":{"do":"1. Tap a snippet, then its gap. 2. Put all six back. 3. Seal your gut call.","why":"The Herald’s line only goes up. Putting the setbacks back tests its claim.","use":"Your sealed answer opens again on the Desk tab.","words":[["setback","something that makes things worse or slows progress"]]}},"broadsheet":{"tab":"desk","kicker":"The Final Edition · The Editorial Board","head":"Always Better?","deck":"Eight events, weighed one at a time.","dateline":"Vol. I · No. 72 · Price: One Penny","ears":["Issue 72 · The Final Edition","⚖️ Progress, setback, or both?"],"fold":"Below the fold","place":"THE EDITORIAL BOARD","lede":"One balance, eight weights.","evIntro":"Evidence is a detail that helps answer today’s question: has America always been getting better? Tap 🧰 Tools, then 🖍 Highlight, drag across a line on a weight, then ＋ Save as evidence. Save 2: one from before 1850 and one from after.","steps":[{"key":"sun","t":"Weigh the story"},{"key":"word","t":"Crack the word"},{"key":"notebook","t":"Write in your notebook"}]},"explore":{"reading":{"type":"scale","title":"Progress, setback, or both?","srcLabel":"Fact from the lesson","pans":[{"k":"progress","side":"l","icon":"⬆️","t":"Progress","d":"rights or freedom grew"},{"k":"setback","side":"r","icon":"⬇️","t":"Setback","d":"rights or freedom were taken away"},{"k":"both","side":"tray","icon":"↕️","t":"Both","d":"a step forward for some, a step back for others"}],"times":["What happened","The other side"],"sortQ":"Progress, setback, or both? Tap the weight, then tap where it goes.","deskEmpty":"Tap the button to read the first weight.","readT":"Progress: {l} · Setbacks: {r}","tiltL":"The beam tips toward progress, for now.","tiltR":"The beam tips toward setbacks, for now.","tiltE":"The beam is level. Now look how many weights sit on Both.","cols":[{"id":"const","short":"Constitution + Bill of Rights","who":"The Constitution and Bill of Rights (1787–1791)","icon":"📜","pan":"both","lines":["A government by the people, with written rights.","It also protected slavery."],"say":"Yes. Both sides are true.","hint":"Read both lines. Did it help, hurt, or both?"},{"id":"louis","short":"Louisiana Purchase","who":"The Louisiana Purchase (1803)","icon":"🗺️","pan":"both","lines":["The country nearly doubled in size.","Native nations already lived there and lost most of it."],"say":"Yes. Both sides are true.","hint":"Read both lines. Did it help, hurt, or both?","calm":true},{"id":"amend","short":"13th–15th Amendments","who":"The 13th, 14th and 15th Amendments (1865–1870)","icon":"⚖️","pan":"progress","lines":["Slavery ended; citizenship, equal protection and the vote for Black men.","Won by Black Americans and their allies."],"say":"Yes. A real step forward.","hint":"Read both lines. Did it help, hurt, or both?"},{"id":"jim","short":"Jim Crow laws","who":"Jim Crow laws (after 1877)","icon":"🚫","pan":"setback","lines":["Laws kept Black Americans apart and blocked their votes.","They lasted until the 1960s."],"say":"Yes. A real step back.","hint":"Read both lines. Did it help, hurt, or both?","calm":true},{"id":"ellis","short":"Ellis Island + Chinese Exclusion","who":"Ellis Island and the Chinese Exclusion Act","icon":"🗽","pan":"both","lines":["About 12 million newcomers came through Ellis Island (1892–1954).","In 1882 a law shut out most Chinese workers."],"say":"Yes. Both sides are true.","hint":"Read both lines. Did it help, hurt, or both?"},{"id":"nine","short":"19th Amendment","who":"The 19th Amendment (1920)","icon":"🗳️","pan":"both","lines":["Women won the vote after decades of work.","Many Black women in the South were still kept from voting."],"say":"Yes. Both sides are true.","hint":"Read both lines. Did it help, hurt, or both?"},{"id":"camps","short":"The 1942 camps","who":"The 1942 camps","icon":"⛺","pan":"setback","lines":["About 120,000 Japanese Americans, most of them citizens, were forced into camps.","In 1988 the U.S. apologized and paid survivors."],"say":"Yes. A real step back.","hint":"Read both lines. Did it help, hurt, or both?","calm":true},{"id":"cra","short":"Civil Rights Act","who":"The Civil Rights Act (1964)","icon":"✊","pan":"progress","lines":["It outlawed segregation in public places and unfair treatment at work.","Won by marchers, students and leaders."],"say":"Yes. A real step forward.","hint":"Read both lines. Did it help, hurt, or both?"}],"myths":[{"after":4,"calm":true,"claim":"Setbacks mean America failed!","fact":"The setbacks were real. So were the people who kept pushing, from Black voters after 1865 to the marchers at Selma. They changed the law.","stop":"Hold the presses. A careful paper checks a claim before it prints it. Tap Fact-check it."},{"after":7,"claim":"You can judge the whole story by one era!","fact":"One era shows only part: freedom in the 1860s, rights taken after 1877, won back in law in the 1960s. Use more than one era.","stop":"Hold the presses. A careful paper checks a claim before it prints it. Tap Fact-check it."}],"miniAfter":3,"close":"Two on Progress, two on Setback, four on Both. Your editorial needs a claim, evidence from before and after 1850, and reasoning that connects them.","job":{"do":"1. Read each weight. 2. Put it on Progress, Setback, or Both. 3. Fact-check the Herald when it prints.","why":"The Herald weighed only the good news. Weighing both sides tests its claim.","use":"The weights are evidence for your editorial.","words":[["claim","what you believe, in one sentence"],["evidence","facts that support a claim"],["reasoning","how the evidence proves the claim"],["era","a period of time in history"]]}}},"almanac":{"mini":{"img":false,"k":"fact","title":"Did you know? Douglass on the Fourth of July","who":"Frederick Douglass","when":"July 5, 1852","where":"Rochester, New York","from":"Fact from the lesson","t":"Frederick Douglass, who had escaped slavery, asked what the Fourth of July meant to an enslaved person. He praised the Declaration’s ideals and showed how far the country was from them.","q":"Can you love your country and still tell the truth about it?","cap":"Fact from the lesson"}},"vocab":{"type":"worddesk","title":"The Word Desk: gress","root":"gress","meaning":"step","words":[{"parts":["pro","gress"],"root":1,"m":"a step forward (pro means forward)"},{"parts":["re","gress"],"root":1,"m":"to step back (re means back)"},{"parts":["con","gress"],"root":1,"m":"a meeting where people step together (con means together)"}],"factQ":"Discovery:","fact":"gress means step. Progress is a step forward and regress is a step back. The American story has both.","claim":{"prompt":"Use the word progress in a sentence about the American story.","starter":"The American story","must":"progress","word":"progress","min":8},"job":{"do":"1. Tap the root gress in each word. 2. Read what each word means. 3. Use progress in one sentence.","why":"Spotting gress shows that progress means a step forward, not a straight line.","use":"You can use the word in your editorial."}},"redpencil":{"why":{"icon":"✏️","q":"Why a correction?","t":"Honest papers fix their mistakes. Strike the Herald’s claim, and your correction prints in its place."},"win":"Printed. Your final editorial and correction are on the record, and Issue 72 is filed in the Morgue.","claim":"America: Always Getting Better! Start to finish, the country has only gotten better."},"claimIntro":{"title":"Two harder claims","todo":"The Herald printed its claim, and a reader wrote in. For each one: make your call (Supported, Misleading, or Not enough evidence), pick the detail that helps you decide, then explain the connection in your own words."},"claimChecks":[{"id":"always","claim":"America: Always Getting Better! Start to finish, the country has only gotten better.","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"There was real progress, but “always” and “only” skip the setbacks. Check the cut snippets."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. Real progress happened, but setbacks came after many of the gains."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: the snippets and the balance."}],"details":[{"from":"The Herald:","t":"“America: Always Getting Better!”","ok":false,"say":"That is the claim you are checking, not evidence for it."},{"from":"The Dispatch:","t":"The Trail of Tears (1838) came after the Declaration (1776).","ok":true,"say":"Yes — a setback after a gain."},{"from":"The Dispatch:","t":"Jim Crow laws came after the Reconstruction Amendments.","ok":true,"say":"Yes — rights on paper were taken away in real life."}],"whyQ":"How does it show that?"},{"id":"never","by":"A reader writes in","claim":"Because of setbacks like Jim Crow, America never made real progress.","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"The setbacks were real, but look at the Progress side of the balance."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. The setbacks were real, and so was the progress people fought for."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We have evidence. Check the details below."}],"details":[{"from":"The Desk:","t":"The 13th Amendment ended slavery in 1865.","ok":true,"say":"Yes — real progress."},{"from":"The Desk:","t":"The Civil Rights Act of 1964 outlawed segregation in public places.","ok":true,"say":"Yes — progress won by people who kept pushing."},{"from":"The Desk:","t":"Jim Crow laws lasted until the 1960s.","ok":false,"say":"True, but it’s the setback the reader already named. It doesn’t show progress."}],"whyQ":"How does it show that?"}],"quizMiss":[{"A":"A fact is something you can check. A claim is what you believe and can back up with evidence.","B":"A question is what you ask. A claim is your answer, backed by evidence."},{"B":"It isn’t just a rule. One era can give an incomplete picture of the whole story.","C":"Every era matters. Evidence from more than one era shows the full story."},{"A":"Many good things happened, like the 13th and 19th Amendments.","C":"America changed a lot since 1776, both forward and back."}],"planner":{"type":"layout","title":"Plan your editorial","why":{"icon":"⚖️","q":"Why plan first?","t":"Agree on one claim and its best evidence first."},"todo":"1. Pick your angle. 2. Pick evidence from before and after 1850. 3. Pick what the Herald leaves out.","head":{"label":"Your angle: what will your editorial claim?","own":"Or write your own claim:","choices":[{"t":"Progress and setbacks","ok":true,"tip":"Any two weights carry this.","fit":["const","louis","amend","jim","ellis","nine","camps","cra"],"fitTip":"Good fits: the Constitution (before 1850) and the 13th–15th Amendments (after).","ideas":["Progress and Setbacks","Victories and Unfinished Work"]},{"t":"My own claim","ok":true,"tip":"Write your claim in the box below, then pick evidence from two eras.","fit":["const","louis","amend","jim","ellis","nine","camps","cra"],"fitTip":"Pick one weight from before 1850 and one from after.","ideas":["The Story Isn’t Finished","Promises and Practice"]}]},"p1Label":"Evidence from before 1850","p2Label":"Evidence from after 1850","cmpHd":"Your two weights, from the Desk tab.","cmpQ":"What happened, and what was the other side?","whyLabel":"What the Herald leaves out","factors":["Progress was real","Setbacks were real","People kept pushing","The work isn’t finished"],"close":"Good plan. Now write it in your own words in the newsroom below.","job":{"do":"1. Pick an angle. 2. Pick evidence from two eras. 3. Pick what the Herald leaves out.","why":"An editorial needs one clear claim and evidence from more than one era.","use":"Your plan fills the headline and the first part below."}},"newsroom":{"title":"Your Editorial Board Recommendation","todo":"An editorial is a short opinion piece backed by evidence: 5 to 7 sentences in your own words. Attach evidence.","trayFoot":"A line from a weight or a snippet is evidence you can use.","trayEmpty":"Nothing saved yet. On the Desk tab: 🧰 Tools, 🖍 Highlight, then <b>＋ Save as evidence</b>.","evMin":2,"whyMin":6,"corMin":15,"corAsk":"Write one or two sentences saying what is true instead.","ideas":["Progress and Setbacks","Victories and Unfinished Work"],"paras":[{"k":"cmp","t":"Your claim and evidence","short":"Claim + evidence from two eras (at least 30 words)","kick":"Claim and evidence","ask":"State your claim. Then give evidence from before 1850 and from after 1850.","ph":"The American story is…","rows":6,"min":30,"ev":true,"notes":["journal1","journal2","cardnotes"],"starters":["The American story is","Before 1850,","After 1850,"]},{"k":"exp","t":"Your reasoning","short":"How the evidence proves your claim (at least 15 words)","kick":"Reasoning","ask":"Explain how your evidence proves your claim. Use “because.”","ph":"This shows that…","rows":4,"min":15,"ev":true,"notes":["journal3","claims","cardnotes"],"starters":["This shows that","because"]}],"job":{"do":"1. Write each part. 2. Tap ＋ Add evidence and say what it proves.","why":"An editorial makes a claim and backs it with evidence.","use":"Your editorial prints in the final edition, and your newsreel uses it."}},"evHints":{"nudges":[{"after":240,"below":1,"t":"{name,}your drawer is empty. Try a line on a weight.","choice":"evnudge1"},{"after":540,"below":2,"t":"{name,}one more? Try a weight from a different era.","choice":"evnudge2"}],"check":{"rx":"\\b(declaration|constitution|bill of rights|slaver\\w*|enslav\\w*|three.fifths|trail of tears|cherokee|louisiana|native|nations?|amendments?|13th|14th|15th|19th|citizenship|vote\\w*|voting|jim crow|segregat\\w*|ellis|immigra\\w*|chinese|exclusion|women|camps?|japanese|apolog\\w*|civil rights|marchers?|students?|progress|setbacks?|both|equal\\w*|freedom|rights?|laws?|schools?|douglass|1776|1787|1791|1803|1838|1865|1870|1877|1882|1892|1920|1942|1964|1965|1988)\\b","off":"Does this help answer today’s question? Try a line on a weight.","herald":"That’s the Herald’s own claim. Save a fact that answers it instead.","direction":"That’s a direction, not evidence. Highlight a line on a weight."},"find":{"cmp":{"t":"Try one weight from before 1850 and one from after.","go":[{"l":"The balance","tab":"desk","sel":"#rg-bs-sun"},{"l":"The cut snippets","tab":"dispatch","sel":".rg-clip"}]},"exp":{"t":"Try the Both weights: they show progress and setbacks at once.","go":[{"l":"The balance","tab":"desk","sel":"#rg-bs-sun"}]}}},"readyGroups":[{"t":"Finish the Desk and Fact-Check","k":["notebook","fact"]},{"t":"Write your editorial","k":["head","by","cmp","exp","cor","rev","arch"]},{"t":"Add evidence (at least 2, each with your reason)","k":["ev"]},{"t":"Check your own work","k":["self"]}],"selfIntro":"Before you print, check your own work.","selfCheck":["My claim is one clear sentence.","I used evidence from before and after 1850.","I explained my reasoning with “because.”","I corrected the Herald’s claim."],"hlCoach":{"title":"Highlight like an editor","tips":[["🟩","Save evidence first.","Drag across a line on a weight, then tap ＋ Save as evidence. It turns green and goes in your drawer."],["🔑","Key words carry the idea.","Mark the year and what changed: 1865, slavery ended."],["✂️","Skip the glue words.","Leave the, a, and, of plain — they don’t carry the idea."]],"practice":"Try it on the first weight."},"camera":{"missions":["Snap something near you that shows progress: a ramp, a sign in two languages, a voting sticker. What step forward does it show?"],"how":"Tap 🧰 Tools at the bottom right, then 📷 Snap, then drag a box around anything. You can put your photo in your evidence drawer.","onPage":false},"flags":{"journal-q1":[{"t":"Takes a side about the story","rx":"story|america|history|progress|setback|better|both|promise|courage|fought|ideal","n":1},{"t":"Is one clear sentence","rx":"\\w+[^.?!]{12,}","n":1}],"journal-q2":[{"t":"Evidence from before 1850","rx":"declaration|constitution|bill of rights|1776|1787|1791|1803|1838|trail of tears|cherokee|louisiana|three.fifths|colon|revolution|slaver","n":1},{"t":"Evidence from after 1850","rx":"amendment|13th|14th|15th|19th|1865|1870|1877|1920|1942|1964|jim crow|ellis|camps|civil rights|segregat|vote|women","n":1}],"journal-q3":[{"t":"Names a setback","rx":"trail|jim crow|camps|slaver|segregat|three.fifths|exclusion|setback|taken|forced|kept","n":1},{"t":"Says why “always” is wrong","rx":"not always|always|but|zigzag|setback|both|after|still","n":1}]},"hints":{"journal-q1":["Look at your sealed answer and the balance.","Do you believe “progress and setbacks,” or something else?","Try: “The American story is ___.”"],"journal-q2":["Pick one weight from before 1850 and one from after.","Write a year and what happened.","Try: “Before 1850, ___. After 1850, ___.”"],"journal-q3":["Read the six snippets the Herald cut.","Which came right after a gain?","Try: “The Herald is wrong because ___.”"]},"texts":{"hello":"Good morning, Junior Editor. It’s Ms. Avery.","toast":"Ms. Avery has a final story for you. Tap my picture at the top.","opening":[{"t":"The Herald printed one last headline: “America: Always Getting Better!”"},{"t":"Let’s see what it cut. Start on tab 1 and put the snippets back.","choice":"start"}],"choices":{"start":{"scene":"open","list":[{"t":"What did it cut?","reply":"Six setbacks, each one right after a gain. Put them back and see the real line."},{"t":"Isn’t America better now?","reply":"In many ways, yes. Today’s question is whether it was always a straight line up."},{"t":"I’m ready.","end":true,"reply":"Good. This is our final edition. Take your time."}]},"evnudge1":{"scene":"desk","list":[{"t":"Show me where.","reply":"Highlight a line on the weight you have open.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’ve got it.","end":true,"reply":"Good."}]},"evnudge2":{"scene":"desk","list":[{"t":"Show me another.","reply":"Try a weight from the other side of 1850.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’m okay.","end":true,"reply":"All right."}]}},"beats":{"spyLocked":[{"t":"Sealed. Now go to the Desk tab (tab 2). Your answer opens when the balance is done.","scene":"dispatch"}],"sunDone":[{"t":"All eight weights are on the balance. Next: the Word Desk, then your notebook.","scene":"desk"}],"quizDone":[{"t":"Claims checked. Now Go to Press (tab 4). Write your editorial, then make your newsreel.","scene":"factcheck"}]}},"voice":[{"at":"dispatch","slot":"v1","label":"What the Herald cut","script":"Good morning, Junior Editor. The Herald's line only goes up, because it cut things out. Six setbacks are on the cutting-room floor. Put each one back where it happened, then seal your gut call."},{"at":"desk","slot":"v2","label":"The beam stays level","script":"Weight by weight, look at what you've built: real progress, real setbacks, and a lot that is both. Every step forward had people pushing for it. That's the honest story, and it's yours to tell."}],"cues":{},"cueWords":{},"newsreel":{"title":"The Gazette Newsreel","bug":"THE GAZETTE NEWSREEL","endT":"The Republic Gazette · Final Edition","lead":"Six cards, your pictures, your voice.","job":["Check each card; trim it to 35 words.","Pick a picture, or use your own.","Tap Read it on the air (30 seconds or less).","Tap Make my newsreel, then upload it to Canvas."],"maxWords":35,"minWords":5,"maxRecord":30,"silentSec":5,"cards":[{"k":"claim","t":"My claim","short":"Claim","icon":"📣","ask":"What do you believe about the American story?","hint":"One sentence that takes a side.","check":"claim","pics":["rush","atlas"]},{"k":"before","t":"Evidence before 1850","short":"Before 1850","icon":"📜","ask":"One fact from before 1850.","hint":"Name a year or a person from before 1850.","check":"evidence","pics":["conv","revmap","w1812"]},{"k":"after","t":"Evidence after 1850","short":"After 1850","icon":"📰","ask":"One fact from after 1850.","hint":"Name a year or a person from after 1850.","check":"evidence","pics":["ellis","tusk","rail"]},{"k":"reason","t":"My reasoning","short":"Reasoning","icon":"🔗","ask":"How does your evidence prove your claim?","hint":"Use “because” or “this shows.”","check":"because","pics":["atlas","rush"]},{"k":"herald","t":"Correcting the Herald","short":"Correction","icon":"✏️","ask":"What did the Herald get wrong?","hint":"Say what is true instead.","check":"herald","pics":["atlas","conv"]},{"k":"archive","t":"My Archive Line","short":"Archive Line","icon":"🗄️","ask":"What should future citizens remember?","hint":"One careful sentence.","check":"words","pics":["rush","atlas"]}],"bank":[{"id":"conv","file":"source-5-10-06-constitutional-convention.jpg","cap":"Signing the Constitution, 1787 (painting made in 1940 by Howard Chandler Christy)"},{"id":"revmap","file":"source-5-10-08-revolution-campaign-map.jpg","cap":"Campaigns of the American Revolution, 1775–1781 (map, Shepherd’s Historical Atlas)"},{"id":"w1812","file":"source-5-12-02-war-of-1812-map.jpg","cap":"The War of 1812 (map, National Park Service)"},{"id":"rail","file":"source-5-12-03-american-inventions.png","cap":"A railroad scene by Currier & Ives, 1874"},{"id":"ellis","file":"source-5-14-02-industrialization-immigration.jpg","cap":"Arriving at Ellis Island, 1920 (Library of Congress)"},{"id":"tusk","file":"source-5-14-03-world-wars-depression.jpg","cap":"Tuskegee Airmen, 1940s (U.S. Air Force)"},{"id":"rush","file":"source-5-14-05-geography-symbols-culture.jpg","cap":"Mount Rushmore, 2009 (Carol M. Highsmith, Library of Congress)"},{"id":"atlas","file":"source-5-02-02-physical-features-map.png","cap":"The United States (National Atlas map, U.S. Geological Survey)"}]},"audioBudget":{"hold":"Q4 audio hold: scripts only, nothing recorded, 0 credits used","perLesson":1050,"target":998,"rows":[{"clip":"v1-memo-dispatch","allot":275,"chars":193},{"clip":"v2-memo-desk","allot":275,"chars":193},{"clip":"text-open-1","allot":125,"chars":71},{"clip":"text-open-2","allot":125,"chars":64},{"clip":"text-spyLocked","allot":125,"chars":83},{"clip":"text-quizDone","allot":125,"chars":87}],"used":0,"ledgerTotal":39112}}</script>
+<script src="assets/sparkle/rg-sparkle.js"></script>
+<script src="assets/sparkle/rg-newsreel.js"></script>
 </body>
 </html>

@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 14 Family Guide · America After 1850: The Texas Supplement · The Republic Gazette</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=UnifrakturMaguntia&family=Special+Elite&family=Nunito:wght@400;600;700;800;900&display=swap');
+:root{
+  --navy:#1A2138; --navy2:#0E1426; --ink:#2A3142; --soft:#4A5568;
+  --gold:#B8923E; --gold2:#8B6F2E; --gold-bg:#F6ECD3;
+  --red:#8B2D26; --red2:#B83D2C; --red-bg:#F7E4E0;
+  --green:#5C7A4A; --green-bg:#E8EFE0;
+  --cream:#FAF3E0; --news:#F5F2EC; --edge:#D4C9A8; --paper:#FFFDF8;
+  --head:'Playfair Display',Georgia,serif; --type:'Special Elite','Courier New',monospace;
+  --black:'UnifrakturMaguntia','Playfair Display',Georgia,serif;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:var(--news);color:var(--ink);font-family:"Nunito",system-ui,sans-serif;font-size:18px;line-height:1.6;}
+.wrap{max-width:920px;margin:0 auto;padding:24px 16px 48px;}
+h1,h2,h3{font-family:var(--head);color:var(--navy);margin:0;}
+p{margin:0 0 10px;}
+strong{color:var(--navy);}
+a{color:var(--red);font-weight:800;}
+img{max-width:100%;}
+
+/* masthead */
+.mast{background:var(--cream);border:1px solid var(--edge);border-radius:6px;padding:18px 24px 22px;position:relative;}
+.mast-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--type);font-size:14px;color:var(--soft);border-bottom:1px solid var(--edge);padding-bottom:8px;}
+.brand{display:flex;align-items:center;gap:8px;}
+.brand img{width:30px;height:30px;border-radius:50%;background:#fff;border:1px solid var(--edge);}
+.paper-name{font-family:var(--black);font-weight:400;font-size:52px;line-height:1.05;text-align:center;color:var(--navy2);margin:14px 0 2px;}
+.motto{text-align:center;font-family:var(--type);font-size:14px;letter-spacing:.06em;color:var(--soft);}
+.rule{border:0;border-top:3px double var(--navy);margin:12px 0 0;}
+.mast-body{display:grid;grid-template-columns:1.5fr 1fr;gap:22px;margin-top:16px;align-items:start;}
+.kicker{font-family:var(--type);font-size:15px;color:var(--red);letter-spacing:.04em;}
+.mast h1{font-size:38px;line-height:1.15;margin:4px 0 6px;font-weight:900;}
+.deck{font-size:19px;color:var(--soft);margin-bottom:14px;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{background:#fff;border:1px solid var(--edge);border-radius:4px;padding:4px 11px;font-size:15px;font-weight:800;color:var(--navy);}
+.print-btn{display:inline-block;margin-top:16px;background:var(--navy);color:#fff;border:none;border-radius:4px;padding:9px 18px;font-family:"Nunito",sans-serif;font-weight:800;font-size:16px;cursor:pointer;}
+.print-btn:hover{background:var(--red);}
+.avery{background:#fff;border:1px solid var(--edge);border-top:4px solid var(--gold);border-radius:4px;padding:16px;text-align:center;}
+.avery img{width:116px;height:116px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);display:block;margin:0 auto 8px;}
+.avery b{display:block;font-family:var(--head);font-size:21px;color:var(--navy);}
+.avery .role{font-family:var(--type);font-size:14px;color:var(--red);}
+.avery p{font-size:16px;margin:8px 0 0;color:var(--soft);}
+
+/* cards */
+.card{background:var(--paper);border:1px solid var(--edge);border-radius:6px;padding:22px 24px;margin-top:18px;}
+.card-head{display:flex;align-items:baseline;gap:12px;margin-bottom:12px;flex-wrap:wrap;border-bottom:1px solid var(--edge);padding-bottom:8px;}
+.card-head .ico{font-size:24px;line-height:1;}
+.card-head h2{font-size:26px;font-weight:800;}
+.card-head .tag{margin-left:auto;font-family:var(--type);font-size:14px;color:var(--soft);}
+.small{font-size:16px;color:var(--soft);}
+
+.glance{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px;}
+.box{border-radius:4px;padding:14px 16px;font-size:17px;}
+.box-label{font-family:var(--type);font-size:14px;letter-spacing:.04em;margin-bottom:4px;}
+.b-gold{background:var(--gold-bg);} .b-gold .box-label{color:var(--gold2);}
+.b-green{background:var(--green-bg);} .b-green .box-label{color:#3F5A31;}
+.b-red{background:var(--red-bg);} .b-red .box-label{color:var(--red);}
+.quote{font-family:var(--head);font-style:italic;font-weight:700;font-size:21px;color:var(--navy);border-left:4px solid var(--red);padding:4px 0 4px 16px;margin:16px 0 0;}
+.quote small{display:block;font-family:"Nunito",sans-serif;font-style:normal;font-weight:600;font-size:15px;color:var(--soft);margin-top:4px;}
+.virtues{list-style:none;margin:6px 0 0;padding:0;}
+.virtues li{padding:3px 0;}
+
+/* how-to */
+.howto{background:var(--cream);border:1px solid var(--edge);border-radius:6px;padding:18px 22px;margin-top:18px;}
+.howto h2{font-size:23px;font-weight:800;margin-bottom:10px;}
+.howto ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;}
+.howto li{position:relative;padding-left:32px;font-size:17px;line-height:1.5;}
+.howto li span{position:absolute;left:0;top:0;font-size:20px;}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:4px;}
+.tabs b{font-family:var(--type);font-weight:400;font-size:14px;background:#fff;border:1px solid var(--edge);border-radius:3px;padding:1px 7px;color:var(--navy);}
+
+/* story */
+.story{background:var(--navy);color:#DCE2F0;border:none;}
+.story .card-head{border-bottom-color:rgba(255,255,255,.2);}
+.story h2,.story strong{color:#fff;}
+.story .card-head .tag{color:#C9B37A;}
+.cast{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0;}
+.cast div{background:rgba(255,255,255,.07);border-radius:4px;padding:12px 14px;font-size:16px;}
+.cast b{display:block;font-family:var(--head);font-size:19px;color:#fff;}
+.cast i{font-style:normal;font-family:var(--type);font-size:13px;color:#E4C77E;display:block;margin-bottom:4px;}
+.herald{display:grid;gap:8px;margin-top:10px;}
+.herald div{background:rgba(255,255,255,.07);border-left:4px solid var(--red2);border-radius:3px;padding:8px 12px;font-size:16px;}
+.herald em{font-family:var(--head);font-style:italic;color:#fff;font-size:17px;}
+.herald span{display:block;font-family:var(--type);font-size:13px;color:#C9B37A;}
+
+/* lessons */
+.issue{border:1px solid var(--edge);border-radius:6px;overflow:hidden;margin-top:14px;background:#fff;}
+.issue:first-of-type{margin-top:4px;}
+.issue-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;background:var(--cream);border-bottom:3px double var(--navy);padding:10px 16px;}
+.issue-top .num{font-family:var(--type);font-size:14px;color:var(--red);}
+.issue-top h3{font-size:22px;font-weight:800;}
+.issue-top .virtue{margin-left:auto;font-size:14px;font-weight:800;color:#3F5A31;background:var(--green-bg);border-radius:3px;padding:2px 9px;}
+.issue-body{display:grid;grid-template-columns:1.6fr 1fr;}
+.issue-body > div{padding:14px 16px;}
+.issue-body > div + div{border-left:1px solid var(--edge);background:var(--paper);}
+.lab{font-family:var(--type);font-size:13px;color:var(--soft);display:block;margin-bottom:2px;}
+.claim{font-family:var(--head);font-style:italic;color:var(--red);}
+.steps{margin:8px 0 0;padding-left:22px;font-size:17px;}
+.steps li{margin-bottom:5px;}
+.pill{display:inline-block;font-size:14px;font-weight:800;border-radius:3px;padding:2px 9px;margin:6px 6px 0 0;}
+.p-source{background:var(--gold-bg);color:var(--gold2);}
+.p-word{background:var(--red-bg);color:var(--red);}
+
+/* sources */
+.sources{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.src{border:1px solid var(--edge);border-radius:4px;background:#fff;overflow:hidden;display:flex;flex-direction:column;}
+.src img{display:block;width:100%;height:170px;object-fit:cover;object-position:center top;background:var(--cream);border-bottom:1px solid var(--edge);}
+.src div{padding:10px 12px;font-size:15px;}
+.src b{display:block;font-family:var(--head);font-size:17px;color:var(--navy);line-height:1.3;}
+.src .yr{font-family:var(--type);font-size:13px;color:var(--red);}
+.src q{display:block;font-family:var(--head);font-style:italic;color:var(--navy);margin-top:6px;quotes:"“" "”";}
+.src .cite{display:block;font-size:13px;color:var(--soft);margin-top:6px;}
+
+/* words */
+.words{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;}
+.word{border:1px solid var(--edge);border-radius:4px;padding:10px 14px;background:#fff;}
+.word b{font-family:var(--head);font-size:20px;color:var(--navy);}
+.word .from{font-family:var(--type);font-size:12px;color:var(--soft);margin-left:6px;}
+.word span{display:block;font-size:17px;}
+.roots{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;}
+.roots div{background:var(--red-bg);border-radius:4px;padding:10px 14px;font-size:16px;}
+.roots b{font-family:var(--type);font-weight:400;color:var(--red);font-size:16px;}
+
+/* ask */
+.ask{list-style:none;margin:0;padding:0;counter-reset:q;}
+.ask li{counter-increment:q;position:relative;padding:12px 0 12px 50px;border-bottom:1px dashed var(--edge);}
+.ask li:last-child{border-bottom:none;}
+.ask li::before{content:counter(q);position:absolute;left:0;top:11px;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--head);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:17px;}
+.ask .q{font-weight:800;color:var(--navy);display:block;}
+.ask .listen{font-size:16px;color:var(--soft);}
+
+/* lists */
+.check{list-style:none;margin:0;padding:0;}
+.check li{padding:7px 0 7px 32px;position:relative;}
+.check li::before{content:"✓";position:absolute;left:4px;top:6px;color:var(--green);font-weight:900;font-size:19px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.two > .card{margin-top:18px;}
+
+.next{background:var(--navy);color:#DCE2F0;border:none;}
+.next .card-head{border-bottom-color:rgba(255,255,255,.2);}
+.next h2,.next strong{color:#fff;}
+.next .claim{color:#F0B9AE;}
+.foot{text-align:center;font-size:15px;color:var(--soft);margin-top:26px;}
+.foot .end{font-family:var(--type);letter-spacing:.2em;color:var(--gold2);display:block;margin-bottom:8px;}
+
+@media (max-width:760px){
+  .paper-name{font-size:36px;}
+  .mast{padding:14px 16px 18px;}
+  .mast h1{font-size:30px;}
+  .mast-body,.glance,.howto ul,.cast,.issue-body,.sources,.words,.roots,.two{grid-template-columns:1fr;}
+  .issue-body > div + div{border-left:none;border-top:1px solid var(--edge);}
+  .issue-top .virtue{margin-left:0;}
+  .card{padding:18px 16px;}
+  .card-head .tag{margin-left:0;}
+  .src img{height:200px;}
+}
+@media print{
+  body{background:#fff;font-size:15px;}
+  .wrap{padding:0;}
+  .print-btn{display:none;}
+  .card,.issue,.howto,.src,.word{break-inside:avoid;}
+  .card{margin-top:12px;padding:14px 16px;}
+  .story,.next,.mast,.issue-top{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- MASTHEAD -->
+<header class="mast">
+<div class="mast-top">
+<span class="brand"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy Online">Family Guide · 5th Grade Social Studies</span>
+<span>The Texas Supplement</span>
+</div>
+<div class="paper-name">The Republic Gazette</div>
+<div class="motto">Honest Reporting · Evidence First · For Every Citizen</div>
+<hr class="rule">
+<div class="mast-body">
+<div>
+<div class="kicker">Unit 14 · America After 1850: The Texas Supplement</div>
+<h1>The American Story After 1850</h1>
+<div class="deck">Six special issues carry the story from the Civil War to today, with Texas stories along the way: Juneteenth in Galveston, Texas sharecroppers and immigrants, Dorie Miller of Waco, a Texan president who signed the civil rights laws, and Houston. The unit ends with a final editorial about the whole American story.</div>
+<div class="chips">
+<span class="chip">6 lessons</span>
+<span class="chip">Issues 67 to 72</span>
+<span class="chip">1860 to today</span>
+</div>
+<button class="print-btn" type="button" onclick="window.print()">🖨️ Print this guide</button>
+</div>
+<aside class="avery">
+<img src="images/rg/ms-avery-320.jpg" alt="Ms. Avery, Editor-in-Chief of The Republic Gazette">
+<b>Ms. Avery</b>
+<span class="role">Editor-in-Chief</span>
+<p>Careful, encouraging, and asks questions before answering them. She guides your student through every lesson.</p>
+</aside>
+</div>
+</header>
+
+<!-- HOW THE LESSON PAGES WORK -->
+<section class="howto">
+    <h2>🧭 How the Lesson Pages Work</h2>
+    <ul>
+      <li><span>🗂️</span><strong>Four tabs, in order:</strong><span class="tabs" style="position:static;font-size:inherit;"><b>The Dispatch</b>→<b>The Desk</b>→<b>Fact-Check</b>→<b>Go to Press</b></span>A button at the bottom of each tab moves to the next.</li>
+      <li><span>💬</span><strong>Ms. Avery sends messages.</strong> Your student taps her picture at the top to start. Her messages give tips and ask good questions. Some lessons also have short voice notes from her.</li>
+      <li><span>🖍️</span><strong>Saving evidence.</strong> Tap 🧰 Tools (bottom right), then Highlight, drag across a detail, and tap Save as evidence. It goes into an evidence drawer. Each lesson needs at least two.</li>
+      <li><span>✅</span><strong>Fact-Check has two parts:</strong> three quick questions, then a harder “editor’s call” where your student decides if a claim is Supported, Misleading, or Not enough evidence, and explains why.</li>
+      <li><span>💾</span><strong>Work saves as your student goes</strong>, but only in that browser on that computer. Switching computers or clearing the browser loses it.</li>
+      <li><span>📄</span><strong>Everything lands in one submission.</strong> At the end of Go to Press: Copy, Download a text file, or Print or save as PDF. Use that to <strong>submit in Canvas</strong>.</li>
+      <li><span>🔊</span><strong>Read aloud</strong> at the top reads the page aloud, with a speed control.</li>
+      <li><span>📓</span><strong>Reporter’s Notebook</strong> is a button that prints the notebook, or saves it as a PDF.</li>
+    </ul>
+  </section>
+
+<!-- THE STORY -->
+<section class="card story">
+<div class="card-head"><span class="ico">🗞️</span><h2>In the Republic Gazette</h2><span class="tag">The story in every lesson</span></div>
+<p>Your student is a <strong>Junior Editor</strong> at The Republic Gazette, a newspaper that checks before it prints. Each lesson is a new issue of the paper.</p>
+<div class="cast">
+<div><i>Editor-in-Chief</i><b>Ms. Avery</b>Sends the day’s story, gives tips, and asks good questions.</div>
+<div><i>The rival paper</i><b>The Hasty Herald</b>Prints fast and checks little. Every lesson, it has already printed a claim that’s too simple.</div>
+<div><i>The archive</i><b>The Morgue</b>The newspaper’s archive. Every issue your student publishes gets filed there. (“Morgue” is a real newsroom word for the clippings file.)</div>
+</div>
+<p>Each lesson goes the same way. Your student makes a first guess and locks it, tests the Herald’s rushed claim against real evidence, sees how the guess held up, then writes for the front page and “strikes” the Herald’s claim with a red pencil so an honest correction prints in its place. The Herald’s headlines this unit:</p>
+<div class="herald">
+<div><span>5.14.01 · The Herald printed:</span><em>“North and South Disagree!”</em></div>
+<div><span>5.14.02 · The Herald printed:</span><em>“Factories Mean Progress!”</em></div>
+<div><span>5.14.03 · The Herald printed:</span><em>“America Steps Up and Wins!”</em></div>
+<div><span>5.14.04 · The Herald printed:</span><em>“Civil Rights Fix Everything!”</em></div>
+<div><span>5.14.05 · The Herald printed:</span><em>“America: Same Everywhere!”</em></div>
+<div><span>5.14.06 · The Herald printed:</span><em>“America: Always Getting Better!”</em></div>
+</div>
+</section>
+
+<!-- AT A GLANCE -->
+<section class="card">
+<div class="card-head"><span class="ico">🧭</span><h2>At a Glance</h2></div>
+<p>The Texas Supplement picks up the American story where the year’s earlier units stopped, around 1850, and carries it to today. Each lesson tests one of the Herald’s too-simple headlines against real evidence, and the last lesson asks your student to make one claim about the whole story.</p>
+<div class="glance">
+<div class="box b-gold"><div class="box-label">History skill</div><strong>Progress and setbacks, with evidence.</strong> Your student weighs gains against costs, asks who was left out, reads real photos for what they can and can’t prove, and writes a claim backed by evidence from more than one era.</div>
+<div class="box b-green"><div class="box-label">Virtues</div>
+<ul class="virtues">
+<li><strong>Justice</strong> (5.14.01), <strong>Diligence</strong> (5.14.02), <strong>Courage</strong> (5.14.03 and 5.14.04), <strong>Patriotism</strong> (5.14.05) and <strong>Integrity</strong> (5.14.06).</li>
+</ul>
+</div>
+</div>
+<p class="quote">“Looking across the entire American story, what claim can you make that the evidence actually supports?”<small>Ms. Avery’s question for the final edition, in 5.14.06</small></p>
+</section>
+
+<!-- GOOD TO KNOW -->
+<section class="card">
+<div class="card-head"><span class="ico">🤝</span><h2>Good to Know Ahead of Time</h2><span class="tag">Hard history, told plainly</span></div>
+<p>This unit covers some of the hardest parts of American history. The lessons tell them truthfully, in plain words and a calm tone, with no pictures of suffering.</p>
+<ul class="check">
+<li><strong>Slavery and the Civil War (5.14.01).</strong> The war was fought over slavery above all. Hundreds of thousands of soldiers died. After 1877, Jim Crow laws took away many of the rights the new amendments had promised.</li>
+<li><strong>Who paid for progress (5.14.02).</strong> Children worked long hours in mills and mines, and the Chinese Exclusion Act of 1882 shut out most Chinese workers.</li>
+<li><strong>War and the home front (5.14.03).</strong> In 1942 about 120,000 Japanese Americans, most of them U.S. citizens, were forced into camps. Black soldiers and pilots served in segregated (kept apart) units.</li>
+<li><strong>Civil rights (5.14.04).</strong> Peaceful marchers were beaten in Selma, Alabama, in 1965, which the lesson says in one calm sentence. The lesson also mentions the attacks of September 11, 2001.</li>
+<li><strong>One symbol, many stories (5.14.05).</strong> Mount Rushmore sits in the Black Hills, which an 1868 treaty promised to the Lakota. The U.S. took the land after gold was found; in 1980 the Supreme Court ruled that was wrong.</li>
+</ul>
+<p><strong>How you can help.</strong> It’s okay if some of this feels sad or unfair. Answer questions simply and honestly, and it’s fine to say “I don’t know. Let’s look it up together.” The lessons always show the people who pushed for change, too.</p>
+<p class="small" style="margin-top:10px;"><strong>Written vs. real:</strong> The Hasty Herald’s headlines and a few examples (like the cotton shirt in 5.14.02) were written for these lessons, and the pages say so. The photos are real: Ellis Island in 1920, Tuskegee Airmen in the 1940s, the 1963 March on Washington, and Mount Rushmore.</p>
+</section>
+
+<!-- UNIT TIMELINE -->
+<section class="card">
+<div class="card-head"><span class="ico">🗓️</span><h2>The Unit’s Timeline</h2><span class="tag">Dates your student meets</span></div>
+<ul class="check tl">
+<li><strong>1861–1865</strong> The Civil War</li>
+<li><strong>1865</strong> Juneteenth in Galveston, Texas; the 13th Amendment ends slavery</li>
+<li><strong>1868 · 1870</strong> The 14th and 15th Amendments</li>
+<li><strong>1877</strong> Reconstruction ends; Jim Crow laws spread</li>
+<li><strong>1882</strong> The Chinese Exclusion Act</li>
+<li><strong>1892–1954</strong> About 12 million newcomers come through Ellis Island</li>
+<li><strong>1920</strong> The 19th Amendment: women can vote</li>
+<li><strong>1929–1941</strong> The Great Depression</li>
+<li><strong>1941–1945</strong> World War II; 1942, the camps</li>
+<li><strong>1954</strong> Brown v. Board of Education</li>
+<li><strong>1955–1956</strong> The Montgomery Bus Boycott</li>
+<li><strong>1964 · 1965</strong> The Civil Rights Act and the Voting Rights Act, signed by President Lyndon B. Johnson of Texas</li>
+<li><strong>2008</strong> Barack Obama is elected the first Black president</li>
+<li><strong>2021</strong> Juneteenth becomes a national holiday</li>
+</ul>
+</section>
+
+<!-- LESSON BY LESSON -->
+<section class="card">
+<div class="card-head"><span class="ico">📅</span><h2>Lesson by Lesson</h2></div>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 67 · 5.14.01</span><h3>Civil War, Reconstruction & the Amendments</h3><span class="virtue">Justice</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Was the Civil War just a disagreement between North and South, or did it change who counted as a citizen?</p>
+<ol class="steps">
+<li><strong>Six voters in 1860.</strong> Your student reads six ID cards from 1860 and finds that only two of the six people could vote.</li>
+<li><strong>Slide through 1860 to 1877.</strong> A slider walks through secession, the war, the Emancipation Proclamation, Juneteenth in Galveston, and the 13th, 14th and 15th Amendments, then shows how many of those rights were taken away after 1877.</li>
+</ol>
+<span class="pill p-word">Word root: struct = build (construct, reconstruction, structure)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">The Civil War was fought over slavery above all. The three amendments ended slavery, made formerly enslaved people citizens, and protected the vote for Black men, but after 1877 many of those rights were taken away in real life.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Front Page Brief</strong> correcting the Herald’s “North and South Disagree!”</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 68 · 5.14.02</span><h3>Industrialization, Immigration & Free Enterprise</h3><span class="virtue">Diligence</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Did factories mean progress for everyone, or did some people pay the price?</p>
+<ol class="steps">
+<li><strong>Follow one shirt.</strong> Your student follows a cotton shirt from a Texas field to a store and asks at every stop who did the work and who got the money.</li>
+<li><strong>Weigh gains and costs.</strong> Eight weights go on a balance: gains, costs, or both. A real 1920 photo of people arriving at Ellis Island shows what a photo can and can’t tell us.</li>
+</ol>
+<span class="pill p-word">Word root: fac / fact = make (factory, manufacture, factor)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">Factories, railroads and inventions brought real gains. Workers, including about 1.75 million children in 1900, often worked 10 to 12 hours a day. Millions of immigrants came, through Ellis Island and through Galveston, and in 1882 a law shut out most Chinese workers.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Front Page Brief</strong> correcting the Herald’s “Factories Mean Progress!”</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 69 · 5.14.03</span><h3>World Wars, the Great Depression & the Home Front</h3><span class="virtue">Courage</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Did America just “step up and win,” or did many different Americans hold up the victory, often while being treated unfairly?</p>
+<ol class="steps">
+<li><strong>Find the missing years.</strong> The Herald’s headline jumps from 1917 to 1945. Your student lights up what it skipped: the Great Depression, the Dust Bowl, Pearl Harbor and the camps.</li>
+<li><strong>Build a chain.</strong> Six links hold up the victory, including the Tuskegee Airmen, the 442nd, women in war factories, and Dorie Miller of Waco, Texas.</li>
+</ol>
+<span class="pill p-word">Word root: greg = group (segregate, congregate, gregarious)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">Many Americans served with courage, some while their own country kept them apart or held their families in camps. A real 1940s photo of Tuskegee Airmen teaches what a photo can and can’t prove.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Front Page Brief</strong> correcting the Herald’s “America Steps Up and Wins!”</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 70 · 5.14.04</span><h3>Civil Rights & Modern America</h3><span class="virtue">Courage</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Did the civil rights movement “fix everything,” or was it one chapter in a much longer story?</p>
+<ol class="steps">
+<li><strong>Fill the empty frames.</strong> The Herald’s front page shows only Dr. King. Your student fills five empty frames: Claudette Colvin, Jo Ann Robinson, the Greensboro students, Dolores Huerta, and the crowd at the March on Washington.</li>
+<li><strong>The law said, people answered.</strong> Six cards, one at a time: what an unfair law said, and how people answered it, from women’s right to vote to bus seats, schools, lunch counters, voting, and farmworkers.</li>
+</ol>
+<span class="pill p-word">Word root: equ = equal (equal, equality, equation)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">The movement won major laws in 1964 and 1965 after decades of work by many people. The story kept going: the Cold War, September 11, 2001, and the 2008 election of the first Black president.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Front Page Brief</strong> correcting the Herald’s “Civil Rights Fix Everything!”</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 71 · 5.14.05</span><h3>American Geography, Symbols & Culture</h3><span class="virtue">Patriotism</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Is America really “the same everywhere,” or a nation of different places held together by shared ideals?</p>
+<ol class="steps">
+<li><strong>Pull back from one photo.</strong> The Herald prints one photo of Mount Rushmore and calls it America. A slider pulls back to the whole map.</li>
+<li><strong>Ask three places.</strong> New York, Houston and Phoenix answer the same four questions. Water helped all three grow; their land and traditions differ; on July 4 all three celebrate the same Declaration.</li>
+</ol>
+<span class="pill p-word">Word root: urb = city (urban, suburb, suburban)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">Most big cities grew near water. Shared symbols stand for shared ideals, and one symbol can carry different stories: Mount Rushmore sits in the Black Hills, which an 1868 treaty promised to the Lakota.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">A <strong>Gazette Map Note</strong> correcting the Herald’s “America: Same Everywhere!”</p>
+</div>
+</div>
+</article>
+<article class="issue">
+<div class="issue-top"><span class="num">Issue 72 · 5.14.06</span><h3>Capstone: The American Story — Then to Now</h3><span class="virtue">Integrity</span></div>
+<div class="issue-body">
+<div>
+<span class="lab">The question</span>
+<p>Has America always been “getting better,” or is the American story one of progress and setbacks?</p>
+<ol class="steps">
+<li><strong>Put back what was cut.</strong> The Herald’s timeline only goes up because six setbacks were cut out. Your student puts each one back where it happened.</li>
+<li><strong>Weigh the story, then go on the air.</strong> Eight events from the year go on a balance: progress, setback, or both. After writing the final editorial, your student turns it into a short newsreel with six cards, pictures and their own voice.</li>
+</ol>
+<span class="pill p-word">Word root: gress = step (progress, regress, congress)</span>
+</div>
+<div>
+<span class="lab">What your student learns</span>
+<p class="small" style="color:var(--ink);font-size:16px;">Claim, evidence, reasoning: one clear claim, evidence from before and after 1850, and a “because” that connects them. Progress was real, setbacks were real, and people kept pushing.</p>
+<span class="lab" style="margin-top:8px;">What they write</span>
+<p style="font-size:16px;">An <strong>Editorial Board Recommendation</strong> (5 to 7 sentences) and, if they choose, a <strong>Gazette Newsreel</strong> video.</p>
+</div>
+</div>
+</article>
+</section>
+
+<!-- WORDS TO KNOW -->
+<section class="card">
+<div class="card-head"><span class="ico">🔤</span><h2>Words to Know</h2><span class="tag">Use them at home!</span></div>
+<div class="words">
+<div class="word"><b>amendment</b><span>a change added to the Constitution.</span></div>
+<div class="word"><b>segregation</b><span>keeping people apart by race.</span></div>
+<div class="word"><b>immigrant</b><span>a person who moves to a new country to live.</span></div>
+<div class="word"><b>boycott</b><span>refusing to buy or use something, to push for change.</span></div>
+<div class="word"><b>region</b><span>a part of a country with its own land, weather or ways of life.</span></div>
+<div class="word"><b>claim</b><span>what you believe, in one sentence, backed by evidence.</span></div>
+<div class="word"><b>evidence</b><span>facts that support a claim.</span></div>
+<div class="word"><b>reasoning</b><span>how the evidence proves the claim.</span></div>
+</div>
+<div class="roots">
+<div><b>struct</b>, <b>fac / fact</b>, <b>greg</b>, <b>equ</b>, <b>urb</b> and <b>gress</b>: one word root per lesson, each cracking a word from that lesson.</div>
+</div>
+</section>
+
+<!-- ASK AT HOME -->
+<section class="card">
+<div class="card-head"><span class="ico">💬</span><h2>Ask at Home</h2><span class="tag">Better than “How was school?”</span></div>
+<ol class="ask">
+<li><span class="q">What did the 13th, 14th and 15th Amendments change? What happened after 1877?</span><span class="listen">Listen for freedom, citizenship and the vote, and then rights taken away.</span></li>
+<li><span class="q">Who paid the price when factories grew?</span><span class="listen">Listen for workers, children, and people who were shut out.</span></li>
+<li><span class="q">Who besides Dr. King did the work of the civil rights movement?</span><span class="listen">Listen for names like Claudette Colvin or Jo Ann Robinson, or “thousands of ordinary people.”</span></li>
+<li><span class="q">Has America always been getting better? What’s your evidence?</span><span class="listen">Listen for one example from before 1850 and one from after, and a “because.”</span></li>
+</ol>
+</section>
+
+<!-- HOW LEARNING IS CHECKED -->
+<section class="card">
+<div class="card-head"><span class="ico">✅</span><h2>How Learning Is Checked</h2></div>
+<p>At the end of the unit, your student takes the <strong>Unit 14 Check</strong>, a short quiz of ten questions covering all six lessons: the 15th Amendment, the Chinese Exclusion Act, what a 1920 photo can’t show, the Tuskegee Airmen, which detail supports a claim about the home front, the Montgomery Bus Boycott, a match of four people to what they did, why cities grew near water, why Mount Rushmore means different things to different people, and a setback that came after a step forward. Half the questions ask your student to reason with evidence. The written pieces in each lesson are the main writing tasks.</p>
+</section>
+
+<div class="two">
+<section class="card">
+<div class="card-head"><span class="ico">📬</span><h2>What Gets Turned In</h2></div>
+<ul class="check">
+<li>A <strong>Front Page Brief</strong> (5.14.01 to 5.14.04), a <strong>Gazette Map Note</strong> (5.14.05) and the final <strong>Editorial Board Recommendation</strong> (5.14.06), each with evidence.</li>
+<li>Three short <strong>Editor’s Notebook</strong> answers per lesson, and one careful <strong>Archive Line</strong> per lesson.</li>
+<li>In 5.14.06, your student can also make a short <strong>newsreel video</strong> of their editorial with their own voice. The recording stays on the computer until your student downloads the video and uploads it to Canvas.</li>
+<li>The whole packet is copied, downloaded, or printed and <strong>submitted in Canvas</strong>.</li>
+</ul>
+</section>
+<section class="card">
+<div class="card-head"><span class="ico">🏡</span><h2>Try at Home</h2><span class="tag">5 minutes</span></div>
+<p>Pick one family story from long ago and one from recent years. Ask your student: <strong>Was it a step forward, a step back, or both?</strong> Then: “Because…?”</p>
+</section>
+</div>
+
+<!-- COMING UP -->
+<section class="card next">
+<div class="card-head"><span class="ico">🔭</span><h2>The Final Edition</h2></div>
+<p>Issue 72 is the last issue of The Republic Gazette. Your student has investigated, weighed evidence and corrected the Herald all year long. Ask them to show you their newsreel, or to read you their final Archive Line.</p>
+</section>
+
+<div class="foot">
+<span class="end">— 30 —</span>
+The Republic Gazette · Family Guide to Unit 14 · Optima Academy Online · 5th Grade Social Studies
+</div>
+
+</div>
+</body>
+</html>

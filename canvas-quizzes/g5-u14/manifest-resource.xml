@@ -1,0 +1,8 @@
+<resource identifier="g5u14quiz4b8d2f6a1c9e73d05b2a8f1e" type="imsqti_xmlv1p2/imscc_xmlv1p1/assessment">
+  <file href="g5u14quiz4b8d2f6a1c9e73d05b2a8f1e/assessment_qti.xml"/>
+  <dependency identifierref="g5u14quiz4b8d2f6a1c9e73d05b2a8f1e_meta"/>
+</resource>
+<resource identifier="g5u14quiz4b8d2f6a1c9e73d05b2a8f1e_meta" type="associatedcontent/imscc_xmlv1p1/learning-application-resource" href="g5u14quiz4b8d2f6a1c9e73d05b2a8f1e/assessment_meta.xml">
+  <file href="g5u14quiz4b8d2f6a1c9e73d05b2a8f1e/assessment_meta.xml"/>
+  <file href="non_cc_assessments/g5u14quiz4b8d2f6a1c9e73d05b2a8f1e.xml.qti"/>
+</resource>
