@@ -1,0 +1,256 @@
+{
+ "id": "g5ss-vr-28",
+ "week": 28,
+ "lesson": "5.11.02",
+ "lessonA": "5.11.01",
+ "lessonTitle": "Representative Government and the Constitutional Republic",
+ "title": "Limits on the Majority",
+ "emoji": "⚖️",
+ "pattern": "B",
+ "canvasName": "5.11.02 VR · Limits on the Majority",
+ "details": [
+  "📅 Q4 · Unit 11 Constitution and Constitutional Republic",
+  "📖 Week 28 · goes with Lesson 5.11.02",
+  "📋 SS.5.CG.1.2 · SS.5.CG.1.3 · SS.5.CG.1.4 · SS.5.CG.2.3 · SS.5.CG.2.4 · SS.5.CG.2.5 · SS.5.CG.3.1 · SS.5.CG.3.2 · TEKS 13(A)–(B), 15(A)",
+  "⏱ About 15 minutes"
+ ],
+ "map": "Supreme Court",
+ "mapWord": "Supreme",
+ "badge": {
+  "emoji": "🪪",
+  "name": "Press Pass 28",
+  "line": "Only reporters on assignment earn this one. You went where the story is, and you brought back proof."
+ },
+ "stamp": "Copy Desk · CHECKED",
+ "hook": {
+  "look": "An <b>assignment</b> is a reporter’s job card.",
+  "head": "Assignment 28 · Limits on the Majority",
+  "sub": "The Republic Gazette",
+  "rows": [
+   [
+    "Story",
+    "Majority rule, with limits that protect everyone"
+   ],
+   [
+    "For",
+    "Ms. Avery, Editor-in-Chief"
+   ],
+   [
+    "Reporter",
+    "You, a Junior Editor"
+   ]
+  ],
+  "icon": "🏛️",
+  "alt": "A building with columns",
+  "cap": "Since 1803, the Court has struck down laws that break the Constitution.",
+  "note": "The Herald says the majority can do whatever it wants. Go to the Court and tell me what limits it."
+ },
+ "avery": {
+  "brief": "A republic is not unlimited majority rule. Scout the Supreme Court and send one video, 30 seconds or less.",
+  "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each stop, then copy your story into Canvas."
+ },
+ "vr": {
+  "h3": "Scout the Supreme Court",
+  "look": "A <b>constitutional republic</b> is a democracy with limits: people elect leaders, and the Constitution limits even the majority. This map is the Supreme Court.",
+  "stops": [
+   "The front steps",
+   "The columns",
+   "The doors"
+  ],
+  "say": [
+   "In a constitutional republic, the majority cannot ___.",
+   "One thing that protects a smaller group is ___."
+  ],
+  "steps": [
+   {
+    "where": "🖥️ Before your headset",
+    "title": "Get ready",
+    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+   },
+   {
+    "where": "🥽 In VR",
+    "title": "Go in",
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Supreme</b> in <b>Filter environments</b>. Click <b>Supreme Court</b>, then <b>Begin Solo</b>.</p>"
+   },
+   {
+    "title": "Scout the court",
+    "html": "<p>Move with the <b>thumbstick</b>. Walk up to the court building.</p><p>Stop at these 3 places:</p>@STOPS@"
+   },
+   {
+    "title": "Record your video and send it",
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit the court in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+   },
+   {
+    "where": "✅ After",
+    "title": "Check and leave",
+    "html": "<p>Press the <b>Meta button</b>, then <b>Quit</b>. Check that your video is in Canvas. Not there? See <b>Having trouble in VR?</b></p>"
+   }
+  ],
+  "extra": {
+   "after": 3,
+   "html": "In 1788, James Madison wrote that a republic must guard one part of society against the injustice of the other part."
+  },
+  "full": "One video, 30 seconds or less, showing the court while you say both sentences.",
+  "seconds": 30,
+  "groups": [],
+  "place": []
+ },
+ "studio": {
+  "kicker": "Copy Desk · no headset",
+  "title": "What Protects Them?",
+  "look": "Each story is a problem from our lesson.",
+  "do": "Read the story. Tap what protects the people in it.",
+  "game": {
+   "type": "dilemma",
+   "cols": [
+    "Story",
+    "What protects them"
+   ],
+   "labels": {
+    "meter": "Trust in the republic",
+    "round": "Story"
+   },
+   "rounds": [
+    {
+     "who": "A town vote",
+     "icon": "🗳️",
+     "scene": "51 of 100 people vote to take away the others’ freedom of religion.",
+     "q": "What protects the 49?",
+     "options": [
+      "The Bill of Rights",
+      "The loudest voice",
+      "Nothing",
+      "The Herald"
+     ],
+     "right": 0,
+     "ok": "Yes."
+    },
+    {
+     "who": "A popular law",
+     "icon": "📜",
+     "scene": "A law is popular, but it breaks the Constitution.",
+     "q": "Who can strike it down?",
+     "options": [
+      "The Supreme Court",
+      "The biggest state",
+      "A newspaper",
+      "Nobody"
+     ],
+     "right": 0,
+     "ok": "Yes."
+    },
+    {
+     "who": "A big state",
+     "icon": "🗺️",
+     "scene": "A big state wants all the power.",
+     "q": "Where does every state get an equal voice?",
+     "options": [
+      "The Senate",
+      "The House",
+      "A king’s court",
+      "Nowhere"
+     ],
+     "right": 0,
+     "ok": "Yes."
+    },
+    {
+     "who": "Choosing leaders",
+     "icon": "🙋",
+     "scene": "Citizens want new leaders.",
+     "q": "How do they replace them?",
+     "options": [
+      "Elections",
+      "A rebellion",
+      "Asking a king",
+      "They can’t"
+     ],
+     "right": 0,
+     "ok": "Yes."
+    },
+    {
+     "who": "The vote in 1787",
+     "icon": "📅",
+     "scene": "In 1787, enslaved people and most women could not vote.",
+     "q": "What widened the vote?",
+     "options": [
+      "Amendments",
+      "The Herald",
+      "Shays’ Rebellion",
+      "Nothing ever changed"
+     ],
+     "right": 0,
+     "ok": "Yes."
+    }
+   ],
+   "miss": "Not that one. Which part of the Constitution protects people here?",
+   "done": "Majority rule, with limits that protect everyone."
+  },
+  "notes": {
+   "head": "📍 Scout it in words",
+   "do": "One note per stop: what you’d show there, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The stop’s name doesn’t count as a detail.",
+   "terms": [
+    "constitutional republic",
+    "democracy",
+    "majority",
+    "minority",
+    "representative",
+    "House",
+    "population",
+    "Senate",
+    "elections",
+    "Bill of Rights",
+    "1791",
+    "1803",
+    "struck down",
+    "checks and balances",
+    "Madison",
+    "1788",
+    "tyranny of the majority",
+    "Articles",
+    "amendments",
+    "vote",
+    "Constitution",
+    "rights",
+    "limits",
+    "Supreme Court"
+   ]
+  },
+  "write": {
+   "min": 20,
+   "frames": [
+    {
+     "lead": "Majority rule",
+     "starter": "In a constitutional republic, the majority ..."
+    },
+    {
+     "lead": "Protected rights",
+     "starter": "Rights are protected by ..."
+    }
+   ],
+   "chips": [
+    "constitutional republic",
+    "majority",
+    "minority",
+    "Bill of Rights",
+    "Senate",
+    "elections"
+   ]
+  },
+  "reflect": {
+   "leads": [
+    "Something I noticed",
+    "The hardest part, and why",
+    "What I’ll watch for next time"
+   ],
+   "starters": [
+    "I noticed that ...",
+    "The hardest part was ... because ...",
+    "Next time I will watch for ..."
+   ],
+   "do": "3 sentences, <b>20 or more words</b>. Say why in the second, with “because.”",
+   "min": 20
+  },
+  "copyLabel": "Copy my story",
+  "full": "All 4 checklist items ✓, then your story pasted into Canvas."
+ }
+}
