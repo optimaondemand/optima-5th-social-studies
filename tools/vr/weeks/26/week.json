@@ -1,0 +1,264 @@
+{
+ "id": "g5ss-vr-26",
+ "week": 26,
+ "lesson": "5.10.06",
+ "lessonA": "5.10.05",
+ "lessonTitle": "Articles of Confederation and the Constitutional Convention",
+ "title": "Two Chambers",
+ "emoji": "🏛️",
+ "pattern": "B",
+ "canvasName": "5.10.06 VR · Two Chambers",
+ "details": [
+  "📅 Q4 · Unit 10 Revolution and Birth of a New Nation",
+  "📖 Week 26 · goes with Lesson 5.10.06",
+  "📋 SS.5.A.5.5 · SS.5.A.5.10 · TEKS 3(A)–(B), 14(B)",
+  "⏱ About 15 minutes"
+ ],
+ "map": "United States Capitol",
+ "mapWord": "Capitol",
+ "badge": {
+  "emoji": "🪪",
+  "name": "Press Pass 26",
+  "line": "Only reporters on assignment earn this one. You went where the story is, and you brought back proof."
+ },
+ "stamp": "Copy Desk · CHECKED",
+ "hook": {
+  "look": "An <b>assignment</b> is a reporter’s job card.",
+  "head": "Assignment 26 · Two Chambers",
+  "sub": "The Republic Gazette",
+  "rows": [
+   [
+    "Story",
+    "A weak first plan, and what it taught"
+   ],
+   [
+    "For",
+    "Ms. Avery, Editor-in-Chief"
+   ],
+   [
+    "Reporter",
+    "You, a Junior Editor"
+   ]
+  ],
+  "img": "christy",
+  "alt": "A large painting of men in 1700s clothes gathered to sign a document in a hall",
+  "cap": "Painting by Howard Chandler Christy, 1940. Public domain.",
+  "note": "The Herald says the Articles failed because of careless mistakes. Go see the Congress the Constitution built."
+ },
+ "avery": {
+  "brief": "The Articles were weak on purpose. Scout the Capitol and send me one video, 30 seconds or less, on what changed.",
+  "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each stop, then copy your story into Canvas."
+ },
+ "vr": {
+  "h3": "Scout the Capitol",
+  "look": "The Constitution gave Congress two <b>chambers</b>, or parts: the House and the Senate. This map is the United States Capitol, where Congress meets.",
+  "stops": [
+   "The front steps",
+   "The dome",
+   "One side of the building"
+  ],
+  "say": [
+   "Under the Articles of Confederation, Congress could not ___.",
+   "The Constitution fixed this by ___."
+  ],
+  "steps": [
+   {
+    "where": "🖥️ Before your headset",
+    "title": "Get ready",
+    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+   },
+   {
+    "where": "🥽 In VR",
+    "title": "Go in",
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Capitol</b> in <b>Filter environments</b>. Click <b>United States Capitol</b>, then <b>Begin Solo</b>.</p>"
+   },
+   {
+    "title": "Scout the Capitol",
+    "html": "<p>Move with the <b>thumbstick</b>. Walk up close to the Capitol.</p><p>Stop at these 3 places:</p>@STOPS@"
+   },
+   {
+    "title": "Record your video and send it",
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit the Capitol in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+   },
+   {
+    "where": "✅ After",
+    "title": "Check and leave",
+    "html": "<p>Press the <b>Meta button</b>, then <b>Quit</b>. Check that your video is in Canvas. Not there? See <b>Having trouble in VR?</b></p>"
+   }
+  ],
+  "extra": {
+   "after": 3,
+   "html": "The Great Compromise: the House gives bigger states more seats, and the Senate gives every state two."
+  },
+  "full": "One video, 30 seconds or less, showing the Capitol while you say both sentences.",
+  "seconds": 30,
+  "groups": [],
+  "place": []
+ },
+ "studio": {
+  "kicker": "Copy Desk · no headset",
+  "title": "Spin the Convention",
+  "look": "The wheel has 6 parts of our lesson. Each part has one question.",
+  "do": "Spin. Read the question. Tap the right answer.",
+  "game": {
+   "type": "wheel",
+   "cols": [
+    "Part",
+    "My answer"
+   ],
+   "labels": {
+    "round": "Spin"
+   },
+   "slices": [
+    {
+     "name": "The Articles",
+     "icon": "📜",
+     "q": "Why were the Articles weak?",
+     "right": 0,
+     "options": [
+      "The founders feared a strong central government like Britain’s.",
+      "The founders forgot to finish them.",
+      "The king wrote them.",
+      "They gave Congress too much power."
+     ]
+    },
+    {
+     "name": "Shays’ Rebellion",
+     "icon": "🌾",
+     "q": "What did Shays’ Rebellion show?",
+     "right": 0,
+     "options": [
+      "The government was too weak to keep order.",
+      "Farmers loved the Articles.",
+      "Congress had a strong army.",
+      "Every state agreed."
+     ]
+    },
+    {
+     "name": "Three branches",
+     "icon": "🏛️",
+     "q": "Which branch carries out the laws?",
+     "right": 0,
+     "options": [
+      "Executive",
+      "Legislative",
+      "Judicial",
+      "The states"
+     ]
+    },
+    {
+     "name": "Great Compromise",
+     "icon": "🤝",
+     "q": "What did the Great Compromise make?",
+     "right": 0,
+     "options": [
+      "A House by population and a Senate with two per state",
+      "One vote per state",
+      "A king",
+      "No Congress"
+     ]
+    },
+    {
+     "name": "Three-Fifths",
+     "icon": "⚖️",
+     "q": "Why does our lesson call this deal deeply unjust?",
+     "right": 0,
+     "options": [
+      "Enslaved people could not vote, but their states got extra seats.",
+      "It gave everyone a vote.",
+      "It ended slavery.",
+      "It made taxes fair."
+     ]
+    },
+    {
+     "name": "The Convention",
+     "icon": "🗓️",
+     "q": "Where and when did the Convention meet?",
+     "right": 0,
+     "options": [
+      "Philadelphia, May to September 1787",
+      "Boston, 1770",
+      "Paris, 1778",
+      "New York, 1781"
+     ]
+    }
+   ],
+   "miss": "Not that one. Think back to the lesson.",
+   "done": "Six spins. The founders learned from a weak plan, and some fixes made new injustices."
+  },
+  "notes": {
+   "head": "📍 Scout it in words",
+   "do": "One note per stop: what you’d show there, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The stop’s name doesn’t count as a detail.",
+   "terms": [
+    "Articles of Confederation",
+    "1781",
+    "league of friendship",
+    "tax",
+    "national courts",
+    "executive",
+    "legislative",
+    "judicial",
+    "one vote",
+    "army",
+    "war debts",
+    "regulate trade",
+    "Shays",
+    "1786",
+    "Massachusetts",
+    "Convention",
+    "1787",
+    "Philadelphia",
+    "delegates",
+    "Rhode Island",
+    "branches",
+    "checks and balances",
+    "Great Compromise",
+    "House",
+    "Senate",
+    "Three-Fifths",
+    "1808",
+    "Electoral College",
+    "compromise",
+    "Congress",
+    "Northwest Ordinance"
+   ]
+  },
+  "write": {
+   "min": 20,
+   "frames": [
+    {
+     "lead": "A weakness",
+     "starter": "Under the Articles, Congress could not ..."
+    },
+    {
+     "lead": "A fix",
+     "starter": "The Constitution fixed this by ..."
+    }
+   ],
+   "chips": [
+    "Articles of Confederation",
+    "tax",
+    "Shays’ Rebellion",
+    "three branches",
+    "Great Compromise",
+    "Senate"
+   ]
+  },
+  "reflect": {
+   "leads": [
+    "Something I noticed",
+    "The hardest part, and why",
+    "What I’ll watch for next time"
+   ],
+   "starters": [
+    "I noticed that ...",
+    "The hardest part was ... because ...",
+    "Next time I will watch for ..."
+   ],
+   "do": "3 sentences, <b>20 or more words</b>. Say why in the second, with “because.”",
+   "min": 20
+  },
+  "copyLabel": "Copy my story",
+  "full": "All 4 checklist items ✓, then your story pasted into Canvas."
+ }
+}
