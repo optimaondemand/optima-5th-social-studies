@@ -1,0 +1,279 @@
+{
+ "id": "g5ss-vr-33",
+ "week": 33,
+ "lesson": "5.13.02",
+ "lessonA": "5.13.01",
+ "lessonTitle": "Final Claim: What Shaped the United States?",
+ "title": "The Exhibit Circle",
+ "emoji": "🖼️",
+ "pattern": "A",
+ "canvasName": "5.13.02 VR · The Exhibit Circle",
+ "details": [
+  "📅 Q4 · Unit 13 The American Historian-Citizen Exhibition",
+  "📖 Week 33 · goes with Lesson 5.13.02",
+  "📋 Cumulative · SS.5.A.1.1 · SS.5.G.1.1 · SS.5.CG.2.4 · TEKS 23–26",
+  "⏱ About 15 minutes"
+ ],
+ "map": "Optima Centum Gallery",
+ "mapWord": "Centum",
+ "badge": {
+  "emoji": "🪪",
+  "name": "Press Pass 33",
+  "line": "Only reporters on assignment earn this one. You went where the story is, and you brought back proof."
+ },
+ "stamp": "Copy Desk · CHECKED",
+ "hook": {
+  "look": "An <b>assignment</b> is a reporter’s job card.",
+  "head": "Assignment 33 · The Exhibit Circle",
+  "sub": "The Republic Gazette",
+  "rows": [
+   [
+    "Story",
+    "Many causes, all connected"
+   ],
+   [
+    "For",
+    "Ms. Avery, Editor-in-Chief"
+   ],
+   [
+    "Reporter",
+    "You, a Junior Editor"
+   ]
+  ],
+  "icon": "🖼️",
+  "alt": "A framed picture",
+  "cap": "The American Historian-Citizen Exhibition.",
+  "note": "The Herald says one cause shaped the United States. Build an exhibit that shows many causes, all connected."
+ },
+ "avery": {
+  "brief": "This is the final edition of the exhibit. Build a circle of six big themes from our year, then send one photo.",
+  "desk": "No headset? Work at my Copy Desk. Read the source cards, write a note for each piece, then copy your story into Canvas."
+ },
+ "vr": {
+  "h3": "Build the Exhibit Circle",
+  "look": "An <b>exhibit</b> is a display that makes an argument with evidence. This map is the Optima Centum Gallery, an empty gallery. Each object stands for one big theme of our year.",
+  "groups": [
+   {
+    "title": "Six themes",
+    "models": [
+     {
+      "name": "Compass Rose",
+      "word": "Compass",
+      "icon": "🧭",
+      "alt": "A compass rose",
+      "why": "Exploration and encounter"
+     },
+     {
+      "name": "Quill White",
+      "word": "Quill",
+      "icon": "🪶",
+      "alt": "A feather pen",
+      "why": "Revolution and independence"
+     },
+     {
+      "name": "Optima Domi Scale",
+      "word": "Scale",
+      "icon": "⚖️",
+      "alt": "A balance scale",
+      "why": "Building a constitutional republic"
+     },
+     {
+      "name": "Covered Wagon",
+      "word": "Covered Wagon",
+      "icon": "🛞",
+      "alt": "A covered wagon",
+      "why": "Expansion"
+     },
+     {
+      "name": "Water Wheel",
+      "word": "Water Wheel",
+      "icon": "⚙️",
+      "alt": "A water wheel",
+      "why": "Innovation"
+     },
+     {
+      "name": "Book - Integrity",
+      "word": "Integrity",
+      "icon": "📘",
+      "alt": "A book",
+      "why": "Rights and responsibilities"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "where": "🖥️ Before your headset",
+    "title": "Get ready",
+    "html": "<p>In VR, type each <b>gray word</b> in the <b>Models</b> search box.</p>@MODELS@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+   },
+   {
+    "where": "🥽 In VR",
+    "title": "Go in",
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Centum</b> in <b>Filter environments</b>. Click <b>Optima Centum Gallery</b>, then <b>Begin Solo</b>.</p>"
+   },
+   {
+    "title": "Build the circle",
+    "html": "<p>Put the 6 objects in a circle, in this order: <b>compass rose</b>, <b>quill</b>, <b>scale</b>, <b>wagon</b>, <b>water wheel</b>, <b>book</b>. Leave the middle empty.</p><p>Stand in the middle. Turn to face the object your claim is about.</p>"
+   },
+   {
+    "title": "Take your photo and send it",
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new photo.</div>"
+   },
+   {
+    "where": "✅ After",
+    "title": "Check and leave",
+    "html": "<p>Press the <b>Meta button</b>, then <b>Quit</b>. Check that your photo is in Canvas. Not there? See <b>Having trouble in VR?</b></p>"
+   }
+  ],
+  "extra": {
+   "after": 3,
+   "html": "Walk the circle once. Every theme connects to the others."
+  },
+  "full": "One photo of all 6 objects in a circle, with the middle empty."
+ },
+ "studio": {
+  "kicker": "Copy Desk · no headset",
+  "title": "Fact or Claim?",
+  "look": "A <b>fact</b> can be checked. A <b>claim</b> takes a position and says why.",
+  "do": "Read the card. Tap the best answer.",
+  "game": {
+   "type": "source",
+   "cols": [
+    "Question",
+    "My answer"
+   ],
+   "labels": {
+    "round": "Source card"
+   },
+   "rounds": [
+    {
+     "src": "The Louisiana Purchase happened in 1803.",
+     "cite": "Our lesson, 5.13.01",
+     "q": "Is this a fact or a claim?",
+     "right": 0,
+     "options": [
+      "A fact",
+      "A claim",
+      "A feeling",
+      "A headline"
+     ],
+     "ok": "Yes."
+    },
+    {
+     "src": "The Louisiana Purchase changed the nation because it doubled its size.",
+     "cite": "Our lesson, 5.13.01",
+     "q": "Is this a fact or a claim?",
+     "right": 0,
+     "options": [
+      "A claim",
+      "A fact",
+      "A list",
+      "A question"
+     ],
+     "ok": "Yes."
+    },
+    {
+     "src": "The Trail of Tears",
+     "cite": "Our lesson, 5.13.01",
+     "q": "This is a topic. What turns it into a claim?",
+     "right": 0,
+     "options": [
+      "A position and why",
+      "More dates",
+      "Fewer words",
+      "A favorite fact"
+     ],
+     "ok": "Yes."
+    },
+    {
+     "q": "The Herald says one cause rules them all. What does our lesson say?",
+     "right": 0,
+     "options": [
+      "Many causes shaped the nation",
+      "Only one war mattered",
+      "Only inventions mattered",
+      "Nothing connects"
+     ],
+     "ok": "Yes."
+    }
+   ],
+   "miss": "Not that one. Read the card again.",
+   "done": "You can tell a fact from a claim."
+  },
+  "notes": {
+   "head": "🧩 Build it in words",
+   "do": "One note per model: where it goes, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The model’s name doesn’t count as a detail.",
+   "terms": [
+    "claim",
+    "evidence",
+    "fact",
+    "topic",
+    "position",
+    "exploration",
+    "encounter",
+    "revolution",
+    "independence",
+    "constitutional republic",
+    "expansion",
+    "innovation",
+    "rights",
+    "responsibilities",
+    "Declaration",
+    "Constitution",
+    "Manifest Destiny",
+    "slavery",
+    "Native Americans",
+    "Louisiana Purchase",
+    "1803",
+    "Trail of Tears",
+    "cotton gin",
+    "Bill of Rights",
+    "historian-citizen",
+    "common good",
+    "connections",
+    "exhibit",
+    "Constitutional Convention"
+   ]
+  },
+  "write": {
+   "min": 20,
+   "frames": [
+    {
+     "lead": "Your claim",
+     "starter": "The United States was shaped by ... because ..."
+    },
+    {
+     "lead": "Your evidence",
+     "starter": "One piece of evidence is ..."
+    }
+   ],
+   "chips": [
+    "claim",
+    "evidence",
+    "revolution",
+    "constitutional republic",
+    "expansion",
+    "historian-citizen"
+   ]
+  },
+  "reflect": {
+   "leads": [
+    "Something I noticed",
+    "The hardest part, and why",
+    "What I’ll watch for next time"
+   ],
+   "starters": [
+    "I noticed that ...",
+    "The hardest part was ... because ...",
+    "Next time I will watch for ..."
+   ],
+   "do": "3 sentences, <b>20 or more words</b>. Say why in the second, with “because.”",
+   "min": 20
+  },
+  "copyLabel": "Copy my story",
+  "full": "All 4 checklist items ✓, then your story pasted into Canvas.",
+  "gameCheck": "Source cards done, and the Recheck pile is empty"
+ },
+ "nogame": true
+}
