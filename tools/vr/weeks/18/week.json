@@ -1,0 +1,278 @@
+{
+ "id": "g5ss-vr-18",
+ "week": 18,
+ "lesson": "5.07.08",
+ "lessonA": "5.07.07",
+ "lessonTitle": "Colonial Region Comparison",
+ "title": "A New England Harbor",
+ "emoji": "⚓",
+ "pattern": "B",
+ "canvasName": "5.07.08 VR · A New England Harbor",
+ "details": [
+  "📅 Q3 · Unit 7 Colonial America",
+  "📖 Week 18 · goes with Lesson 5.07.08",
+  "📋 SS.5.A.4.1 · SS.5.A.4.2 · SS.5.A.4.3 · SS.5.AA.1.1 · TEKS 6(A), 9(A), 13(A)–(B)",
+  "⏱ About 15 minutes"
+ ],
+ "map": "Island Town",
+ "mapWord": "Island",
+ "badge": {
+  "emoji": "🪪",
+  "name": "Press Pass 18",
+  "line": "Only reporters on assignment earn this one. You went where the story is, and you brought back proof."
+ },
+ "stamp": "Copy Desk · CHECKED",
+ "hook": {
+  "look": "An <b>assignment</b> is a reporter’s job card.",
+  "head": "Assignment 18 · A New England Harbor",
+  "sub": "The Republic Gazette",
+  "rows": [
+   [
+    "Story",
+    "How one region earned its living"
+   ],
+   [
+    "For",
+    "Ms. Avery, Editor-in-Chief"
+   ],
+   [
+    "Reporter",
+    "You, a Junior Editor"
+   ]
+  ],
+  "img": "mitchell",
+  "alt": "A hand-colored map from 1755 of the Atlantic coast from Maine down to Georgia",
+  "cap": "John Mitchell’s map, London, 1755. Library of Congress.",
+  "note": "The Herald squeezed thirteen colonies into one story. Go scout one region and tell me how it was different."
+ },
+ "avery": {
+  "brief": "Thirteen colonies, three regions. Scout a harbor town like the ones in New England, and send me one video, 30 seconds or less.",
+  "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each stop, then copy your story into Canvas."
+ },
+ "vr": {
+  "h3": "Scout a New England Harbor",
+  "look": "A <b>region</b> is a big area whose places share land, weather and ways of earning a living. This map is Island Town. It is not in New England, but it is a harbor town like New England’s.",
+  "stops": [
+   "The harbor",
+   "The boats",
+   "The main street"
+  ],
+  "say": [
+   "In a New England harbor town, people earned a living by ___.",
+   "New England was different from the Southern Colonies because ___."
+  ],
+  "steps": [
+   {
+    "where": "🖥️ Before your headset",
+    "title": "Get ready",
+    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+   },
+   {
+    "where": "🥽 In VR",
+    "title": "Go in",
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Island</b> in <b>Filter environments</b>. Click <b>Island Town</b>, then <b>Begin Solo</b>.</p>"
+   },
+   {
+    "title": "Scout the harbor",
+    "html": "<p>Move with the <b>thumbstick</b>. Walk to the water. Look at the land and the boats.</p><p>Stop at these 3 places:</p>@STOPS@"
+   },
+   {
+    "title": "Record your video and send it",
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit the harbor in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+   },
+   {
+    "where": "✅ After",
+    "title": "Check and leave",
+    "html": "<p>Press the <b>Meta button</b>, then <b>Quit</b>. Check that your video is in Canvas. Not there? See <b>Having trouble in VR?</b></p>"
+   }
+  ],
+  "extra": {
+   "after": 3,
+   "html": "Look at the ground near the water. New England had rocky soil and cold winters, so many people turned to the sea."
+  },
+  "full": "One video, 30 seconds or less, showing the harbor while you say both sentences.",
+  "seconds": 30,
+  "groups": [],
+  "place": []
+ },
+ "studio": {
+  "kicker": "Copy Desk · no headset",
+  "title": "Which Region?",
+  "look": "Each card is a fact from our lessons. It belongs to one region.",
+  "do": "Tap a card, then tap its region. Then pick the reason.",
+  "game": {
+   "type": "sort",
+   "cols": [
+    "Region",
+    "Facts and reasons"
+   ],
+   "labels": {
+    "step": "Tap a card, then tap its region."
+   },
+   "bins": [
+    {
+     "key": "ne",
+     "name": "New England",
+     "icon": "🐟"
+    },
+    {
+     "key": "mid",
+     "name": "Middle Colonies",
+     "icon": "🌾"
+    },
+    {
+     "key": "so",
+     "name": "Southern Colonies",
+     "icon": "🌱"
+    }
+   ],
+   "cards": [
+    {
+     "name": "Rocky soil, cold winters",
+     "icon": "🪨",
+     "bin": "ne",
+     "ok": "Yes.",
+     "reasons": [
+      "Big farms were hard, so people fished.",
+      "A long growing season.",
+      "Huge wheat crops."
+     ],
+     "reason": 0
+    },
+    {
+     "name": "Town meetings",
+     "icon": "🏛️",
+     "bin": "ne",
+     "ok": "Yes.",
+     "reasons": [
+      "Towns made their own rules.",
+      "Rich planters ruled.",
+      "There were no meetings."
+     ],
+     "reason": 0
+    },
+    {
+     "name": "The breadbasket colonies",
+     "icon": "🍞",
+     "bin": "mid",
+     "ok": "Yes.",
+     "reasons": [
+      "They grew so much wheat.",
+      "They grew rice and indigo.",
+      "They fished the cold sea."
+     ],
+     "reason": 0
+    },
+    {
+     "name": "Religious tolerance",
+     "icon": "🕊️",
+     "bin": "mid",
+     "ok": "Yes.",
+     "reasons": [
+      "William Penn’s Pennsylvania allowed it.",
+      "Everyone joined one church.",
+      "Only planters could worship."
+     ],
+     "reason": 0
+    },
+    {
+     "name": "Tobacco, rice and indigo",
+     "icon": "🌿",
+     "bin": "so",
+     "ok": "Yes.",
+     "reasons": [
+      "Plantations grew these cash crops.",
+      "They grow best in rocky soil.",
+      "They were caught at sea."
+     ],
+     "reason": 0
+    },
+    {
+     "name": "Depended most on slavery",
+     "icon": "⚖️",
+     "bin": "so",
+     "ok": "Yes. Slavery was legal in all 13 colonies, but the South depended on it most.",
+     "reasons": [
+      "Enslaved Africans did most plantation work.",
+      "Slavery was banned there.",
+      "Only New England had slavery."
+     ],
+     "reason": 0
+    }
+   ],
+   "miss": "Not that region. Think about the land, the work and who made the rules.",
+   "done": "Three regions. One could never stand for all thirteen."
+  },
+  "notes": {
+   "head": "📍 Scout it in words",
+   "do": "One note per stop: what you’d show there, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The stop’s name doesn’t count as a detail.",
+   "terms": [
+    "fishing",
+    "shipbuilding",
+    "trade by sea",
+    "rocky soil",
+    "cold winters",
+    "New England",
+    "Massachusetts",
+    "Rhode Island",
+    "town meeting",
+    "church",
+    "small farms",
+    "Middle Colonies",
+    "Southern Colonies",
+    "wheat",
+    "breadbasket",
+    "tobacco",
+    "rice",
+    "indigo",
+    "plantation",
+    "climate",
+    "geography",
+    "region",
+    "Roger Williams",
+    "Harvard",
+    "Philadelphia",
+    "William Penn"
+   ]
+  },
+  "write": {
+   "min": 20,
+   "frames": [
+    {
+     "lead": "Pick a region",
+     "starter": "In the ... region, people earned a living by ..."
+    },
+    {
+     "lead": "Compare",
+     "starter": "That region was different from ... because ..."
+    }
+   ],
+   "chips": [
+    "New England",
+    "Middle Colonies",
+    "Southern Colonies",
+    "fishing",
+    "wheat",
+    "tobacco",
+    "town meetings",
+    "climate"
+   ]
+  },
+  "reflect": {
+   "leads": [
+    "Something I noticed",
+    "The hardest part, and why",
+    "What I’ll watch for next time"
+   ],
+   "starters": [
+    "I noticed that ...",
+    "The hardest part was ... because ...",
+    "Next time I will watch for ..."
+   ],
+   "do": "3 sentences, <b>20 or more words</b>. Say why in the second, with “because.”",
+   "min": 20
+  },
+  "copyLabel": "Copy my story",
+  "full": "All 4 checklist items ✓, then your story pasted into Canvas."
+ }
+}
