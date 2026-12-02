@@ -1,0 +1,248 @@
+{
+ "id": "g5ss-vr-22",
+ "week": 22,
+ "lesson": "5.08.08",
+ "lessonA": "5.08.07",
+ "lessonTitle": "Patriot or Loyalist Evidence Response",
+ "title": "Two Sides of the Street",
+ "emoji": "🧭",
+ "pattern": "B",
+ "canvasName": "5.08.08 VR · Two Sides of the Street",
+ "details": [
+  "📅 Q3 · Unit 8 Road to Revolution",
+  "📖 Week 22 · goes with Lesson 5.08.08",
+  "📋 SS.5.A.5.1 · SS.5.A.5.2 · SS.5.A.5.3 · SS.5.A.5.4 · SS.5.CG.2.1 · TEKS 2(A)–(B), 25(A)",
+  "⏱ About 15 minutes"
+ ],
+ "map": "Snowy Historical City",
+ "mapWord": "Snowy",
+ "badge": {
+  "emoji": "🪪",
+  "name": "Press Pass 22",
+  "line": "Only reporters on assignment earn this one. You went where the story is, and you brought back proof."
+ },
+ "stamp": "Copy Desk · CHECKED",
+ "hook": {
+  "look": "An <b>assignment</b> is a reporter’s job card.",
+  "head": "Assignment 22 · Two Sides of the Street",
+  "sub": "The Republic Gazette",
+  "rows": [
+   [
+    "Story",
+    "Two sides, both with real reasons"
+   ],
+   [
+    "For",
+    "Ms. Avery, Editor-in-Chief"
+   ],
+   [
+    "Reporter",
+    "You, a Junior Editor"
+   ]
+  ],
+  "img": "titlepages",
+  "alt": "Two old title pages side by side, each with lines of large old-style type",
+  "cap": "Two title pages, 1770. John Carter Brown Library (CC BY 4.0).",
+  "note": "Same night in Boston, 1770: two packets, two names for it. The Herald says everyone agreed. Go stand on both sides."
+ },
+ "avery": {
+  "brief": "Both sides had real reasons. Scout a colonial street and send me one video, 30 seconds or less, with both sides in it.",
+  "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each stop, then copy your story into Canvas."
+ },
+ "vr": {
+  "h3": "Scout Both Sides of the Street",
+  "look": "A <b>perspective</b> is how something looks to one person or group. This map is Snowy Historical City. It stands in for a colonial city street like Boston’s.",
+  "stops": [
+   "One side of the street",
+   "The other side of the street",
+   "The middle of the street"
+  ],
+  "say": [
+   "A Patriot could say ___.",
+   "A Loyalist could say ___."
+  ],
+  "steps": [
+   {
+    "where": "🖥️ Before your headset",
+    "title": "Get ready",
+    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+   },
+   {
+    "where": "🥽 In VR",
+    "title": "Go in",
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Snowy</b> in <b>Filter environments</b>. Click <b>Snowy Historical City</b>, then <b>Begin Solo</b>.</p>"
+   },
+   {
+    "title": "Scout the street",
+    "html": "<p>Move with the <b>thumbstick</b>. Walk down one street.</p><p>Stop at these 3 places:</p>@STOPS@"
+   },
+   {
+    "title": "Record your video and send it",
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit the street in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+   },
+   {
+    "where": "✅ After",
+    "title": "Check and leave",
+    "html": "<p>Press the <b>Meta button</b>, then <b>Quit</b>. Check that your video is in Canvas. Not there? See <b>Having trouble in VR?</b></p>"
+   }
+  ],
+  "extra": {
+   "after": 3,
+   "html": "Stand in the middle. About 35 to 40 in every 100 colonists stayed neutral and took neither side."
+  },
+  "full": "One video, 30 seconds or less, showing the street while you say both sentences.",
+  "seconds": 30,
+  "groups": [],
+  "place": []
+ },
+ "studio": {
+  "kicker": "Copy Desk · no headset",
+  "title": "Who Thought What?",
+  "look": "Each card is a kind of colonist from our lesson. Each line is a reason.",
+  "do": "Tap a colonist, then tap the reason that goes with them.",
+  "game": {
+   "type": "match",
+   "cols": [
+    "Colonist",
+    "Reason"
+   ],
+   "labels": {
+    "step": "Tap a colonist, then tap the reason that goes with them.",
+    "left": "Colonist",
+    "right": "Reason"
+   },
+   "pairs": [
+    {
+     "left": {
+      "name": "A Sons of Liberty member",
+      "icon": "🗽",
+      "alt": "A statue"
+     },
+     "right": "Parliament taxed us with no vote.",
+     "ok": "Yes."
+    },
+    {
+     "left": {
+      "name": "A royal official",
+      "icon": "👑",
+      "alt": "A crown"
+     },
+     "right": "I owe loyalty to the Crown.",
+     "ok": "Yes."
+    },
+    {
+     "left": {
+      "name": "A merchant who traded with Britain",
+      "icon": "⚓",
+      "alt": "An anchor"
+     },
+     "right": "I fear war and disorder.",
+     "ok": "Yes."
+    },
+    {
+     "left": {
+      "name": "An enslaved person who joined the British",
+      "icon": "🕊️",
+      "alt": "A dove"
+     },
+     "right": "The British promised me freedom.",
+     "ok": "Yes."
+    },
+    {
+     "left": {
+      "name": "A neutral farmer",
+      "icon": "🌾",
+      "alt": "Wheat"
+     },
+     "right": "I take neither side.",
+     "ok": "Yes."
+    },
+    {
+     "left": {
+      "name": "A signer of the Declaration",
+      "icon": "✍️",
+      "alt": "A hand writing"
+     },
+     "right": "Our rights are worth the risk of treason.",
+     "ok": "Yes."
+    }
+   ],
+   "miss": "Not that reason. Which side would this colonist be on, and why?",
+   "done": "Six colonists, six real reasons. An honest editor reports them all."
+  },
+  "notes": {
+   "head": "📍 Scout it in words",
+   "do": "One note per stop: what you’d show there, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The stop’s name doesn’t count as a detail.",
+   "terms": [
+    "Patriot",
+    "Loyalist",
+    "neutral",
+    "perspective",
+    "Parliament",
+    "Crown",
+    "king",
+    "petition",
+    "treason",
+    "reform",
+    "Declaration",
+    "taxed",
+    "vote",
+    "60,000",
+    "80,000",
+    "royal officials",
+    "merchants",
+    "farmers",
+    "shopkeepers",
+    "freedom",
+    "1770",
+    "title page",
+    "Boston",
+    "Fair Account",
+    "Short Narrative",
+    "risk",
+    "evidence",
+    "loyal",
+    "British Empire"
+   ]
+  },
+  "write": {
+   "min": 20,
+   "frames": [
+    {
+     "lead": "A Patriot’s reason",
+     "starter": "A Patriot wanted independence because ..."
+    },
+    {
+     "lead": "A Loyalist’s reason",
+     "starter": "A Loyalist stayed loyal because ..."
+    }
+   ],
+   "chips": [
+    "Patriot",
+    "Loyalist",
+    "neutral",
+    "Parliament",
+    "the Crown",
+    "treason",
+    "petitions",
+    "perspective"
+   ]
+  },
+  "reflect": {
+   "leads": [
+    "Something I noticed",
+    "The hardest part, and why",
+    "What I’ll watch for next time"
+   ],
+   "starters": [
+    "I noticed that ...",
+    "The hardest part was ... because ...",
+    "Next time I will watch for ..."
+   ],
+   "do": "3 sentences, <b>20 or more words</b>. Say why in the second, with “because.”",
+   "min": 20
+  },
+  "copyLabel": "Copy my story",
+  "full": "All 4 checklist items ✓, then your story pasted into Canvas."
+ }
+}
