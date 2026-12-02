@@ -2257,6 +2257,7 @@ html, body {
 </style>
 <!-- OAO-VIDEO-HIDE v1: empty video slots stay hidden; the manifest loader reveals a slot only when a ready video is placed in it -->
 <style>.video-ratio:not(.has-video){display:none !important;}</style>
+<link rel="stylesheet" href="assets/sparkle/rg-sparkle.css">
 </head>
 <body>
 
@@ -2496,163 +2497,52 @@ html, body {
     <div class="masthead-tagline">Honest Reporting · Evidence First · For Every Citizen</div>
   </div>
   <div class="hero-illustration-wrap">
-    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <linearGradient id="deskGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#A67B45"/>
-        </linearGradient>
-        <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FFE5A0" stop-opacity="0.7"/>
-          <stop offset="1" stop-color="#FFE5A0" stop-opacity="0"/>
-        </radialGradient>
-        <linearGradient id="paperGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#FAF0E0"/>
-          <stop offset="1" stop-color="#F0E0C0"/>
-        </linearGradient>
-        <linearGradient id="lensGrad" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stop-color="#B8E5FF" stop-opacity="0.45"/>
-          <stop offset="1" stop-color="#E5F4FF" stop-opacity="0.25"/>
-        </linearGradient>
-        <linearGradient id="bookGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#7B3A2A"/>
-          <stop offset="1" stop-color="#5C2818"/>
-        </linearGradient>
-        <linearGradient id="photoFrameGrad" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stop-color="#D4A574"/>
-          <stop offset="1" stop-color="#8B5A2E"/>
-        </linearGradient>
-        <pattern id="newsprint" patternUnits="userSpaceOnUse" width="60" height="6">
-          <rect width="60" height="1.5" fill="#1A2138" opacity="0.18"/>
-          <rect y="3" width="50" height="1.2" fill="#1A2138" opacity="0.15"/>
-        </pattern>
-      </defs>
-
-      <!-- Desk surface -->
-      <rect x="0" y="160" width="920" height="100" fill="url(#deskGrad)"/>
-      <line x1="0" y1="180" x2="920" y2="180" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-      <line x1="0" y1="210" x2="920" y2="210" stroke="#8B5A2E" stroke-width="0.5" opacity="0.3"/>
-      <line x1="0" y1="240" x2="920" y2="240" stroke="#8B5A2E" stroke-width="0.5" opacity="0.4"/>
-
-      <!-- Wall behind desk -->
-      <rect x="0" y="0" width="920" height="160" fill="#F4ECD8"/>
-
-      <!-- Lamp glow -->
-      <circle cx="180" cy="40" r="120" fill="url(#lampGlow)"/>
-
-      <!-- Floating Gazette newsprint pages -->
-      <g transform="translate(720, 30)">
-        <g style="animation: heroDrift1 7s ease-in-out infinite;">
-          <rect x="0" y="0" width="80" height="100" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(8)"/>
-          <rect x="6" y="10" width="68" height="3" fill="#1A2138" opacity="0.6" transform="rotate(8)"/>
-          <rect x="6" y="20" width="68" height="80" fill="url(#newsprint)" transform="rotate(8)"/>
-        </g>
-      </g>
-      <g transform="translate(800, 60)">
-        <g style="animation: heroDrift2 9s ease-in-out infinite 0.5s;">
-          <rect x="0" y="0" width="70" height="90" fill="url(#paperGrad)" stroke="#D4C9A8" stroke-width="1" transform="rotate(-6)"/>
-          <rect x="6" y="10" width="58" height="3" fill="#1A2138" opacity="0.6" transform="rotate(-6)"/>
-          <rect x="6" y="20" width="58" height="70" fill="url(#newsprint)" transform="rotate(-6)"/>
-        </g>
-      </g>
-
-      <!-- Quill + inkwell -->
-      <g transform="translate(50, 150)">
-        <ellipse cx="0" cy="40" rx="22" ry="6" fill="#5C2818" opacity="0.4"/>
-        <path d="M -18 36 L -22 5 L 22 5 L 18 36 Z" fill="#3D1F12"/>
-        <ellipse cx="0" cy="5" rx="22" ry="6" fill="#1A1F2E"/>
-        <ellipse cx="0" cy="5" rx="14" ry="3" fill="#0E1426"/>
-        <line x1="5" y1="0" x2="55" y2="-80" stroke="#8B5A2E" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 50 -75 Q 60 -82 65 -85 Q 70 -80 60 -70 Q 55 -65 48 -68 Z" fill="#FAF3E0" stroke="#D4C9A8" stroke-width="0.8"/>
-        <path d="M 52 -75 Q 58 -78 62 -80" stroke="#D4A574" stroke-width="0.6" fill="none"/>
-      </g>
-
-      <!-- Source 1: Handwritten letter -->
-      <g transform="translate(180, 70) rotate(-4)">
-        <rect x="0" y="0" width="160" height="180" fill="url(#paperGrad)" stroke="#8B7355" stroke-width="1.5"/>
-        <line x1="12" y1="22" x2="148" y2="22" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="34" x2="135" y2="34" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="46" x2="142" y2="46" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="58" x2="120" y2="58" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="70" x2="145" y2="70" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="82" x2="128" y2="82" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="94" x2="140" y2="94" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="106" x2="115" y2="106" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="118" x2="138" y2="118" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <line x1="12" y1="130" x2="100" y2="130" stroke="#5C3D24" stroke-width="0.8" opacity="0.6"/>
-        <path d="M 90 155 Q 100 150 110 155 T 130 158" stroke="#5C3D24" stroke-width="1.4" fill="none"/>
-        <circle cx="135" cy="155" r="14" fill="none" stroke="#8B2D26" stroke-width="1.5" opacity="0.5"/>
-        <circle cx="135" cy="155" r="9" fill="none" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-        <path d="M 128 155 L 142 155 M 135 148 L 135 162" stroke="#8B2D26" stroke-width="0.8" opacity="0.4"/>
-      </g>
-
-      <!-- Source 2: History textbook -->
-      <g transform="translate(360, 90) rotate(3)">
-        <rect x="0" y="0" width="140" height="170" fill="url(#bookGrad)" rx="3"/>
-        <rect x="0" y="0" width="6" height="170" fill="#4A1E10"/>
-        <rect x="20" y="20" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="28" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="35" y="50" width="70" height="50" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <circle cx="70" cy="75" r="14" fill="none" stroke="#D4A574" stroke-width="1.5" opacity="0.7"/>
-        <path d="M 60 75 L 80 75 M 70 65 L 70 85" stroke="#D4A574" stroke-width="1" opacity="0.7"/>
-        <rect x="20" y="115" width="100" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="123" width="80" height="2" fill="#D4A574" opacity="0.6"/>
-        <rect x="20" y="150" width="60" height="2" fill="#D4A574" opacity="0.5"/>
-      </g>
-
-      <!-- Source 3: Photograph in frame -->
-      <g transform="translate(520, 105) rotate(-2)">
-        <rect x="0" y="0" width="130" height="120" fill="url(#photoFrameGrad)"/>
-        <rect x="8" y="8" width="114" height="104" fill="#3D2A1C"/>
-        <rect x="14" y="14" width="102" height="92" fill="#E8C088"/>
-        <rect x="14" y="14" width="102" height="40" fill="#A8C4D4"/>
-        <circle cx="90" cy="30" r="8" fill="#FAE5A0"/>
-        <path d="M 14 54 L 30 38 L 50 50 L 75 32 L 100 48 L 116 42 L 116 54 Z" fill="#7B5C40"/>
-        <rect x="14" y="54" width="102" height="52" fill="#9D7A50"/>
-        <ellipse cx="30" cy="78" rx="10" ry="14" fill="#5C7A4A"/>
-        <ellipse cx="90" cy="82" rx="11" ry="15" fill="#4A6238"/>
-        <path d="M 0 0 L 18 0 L 0 18 Z" fill="#8B5A2E" opacity="0.4"/>
-      </g>
-
-      <!-- Magnifying lens (floating animation) -->
-      <g transform="translate(440, 60)" style="animation: heroLensFloat 4.5s ease-in-out infinite;">
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#8B5A2E" transform="rotate(35 55 60)"/>
-        <rect x="55" y="55" width="55" height="10" rx="3" fill="#5C3D24" opacity="0.5" transform="rotate(35 55 60)"/>
-        <circle cx="40" cy="40" r="38" fill="none" stroke="#B8923E" stroke-width="6"/>
-        <circle cx="40" cy="40" r="38" fill="url(#lensGrad)"/>
-        <ellipse cx="30" cy="30" rx="14" ry="8" fill="#FFFFFF" opacity="0.35"/>
-        <path d="M 12 38 Q 18 22 30 18" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.6"/>
-      </g>
-
-      <!-- Ink sparkles (pulsing animation) -->
-      <g transform="translate(55, 105)" style="animation: heroSparkle 2.5s ease-in-out infinite;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-      <g transform="translate(675, 95)" style="animation: heroSparkle 3.2s ease-in-out infinite 1s;">
-        <circle cx="0" cy="0" r="2" fill="#FAE5A0"/>
-        <path d="M 0 -5 L 0 5 M -5 0 L 5 0" stroke="#FAE5A0" stroke-width="0.8" opacity="0.7"/>
-      </g>
-
-      <style>
-        @keyframes heroLensFloat {
-          0%, 100% { transform: translate(440px, 60px) rotate(0deg); }
-          50% { transform: translate(445px, 55px) rotate(-3deg); }
-        }
-        @keyframes heroDrift1 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(-4px) rotate(2deg); }
-        }
-        @keyframes heroDrift2 {
-          0%, 100% { transform: translateY(0) rotate(0deg); }
-          50% { transform: translateY(3px) rotate(-2deg); }
-        }
-        @keyframes heroSparkle {
-          0%, 100% { opacity: 0.4; transform: scale(1); }
-          50% { opacity: 1; transform: scale(1.4); }
-        }
-      </style>
-    </svg>
+    <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Coast to coast at sunrise: a city skyline on a harbor at the left, green hills and flat plains with a winding river in the middle, red desert mesas and saguaro cactus, then tall mountains at the right, as birds cross the morning sky.">
+  <defs>
+    <linearGradient id="cc-sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5E86B8"/><stop offset=".55" stop-color="#E7C3A6"/><stop offset="1" stop-color="#F6D38E"/></linearGradient>
+    <radialGradient id="cc-sun" cx=".5" cy=".78" r=".45"><stop offset="0" stop-color="#FFF0C2" stop-opacity=".95"/><stop offset="1" stop-color="#FFF0C2" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cc-water" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7FA2C8"/><stop offset="1" stop-color="#4E6F96"/></linearGradient>
+    <filter id="cc-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+  <linearGradient id="cc-land" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#A9BD6E"/><stop offset=".45" stop-color="#B4BE72"/><stop offset=".56" stop-color="#D8A472"/><stop offset=".78" stop-color="#D8A472"/><stop offset=".86" stop-color="#8C8F66"/><stop offset="1" stop-color="#7D8A5E"/></linearGradient>
+  </defs>
+  <style>
+    .cc-glow{animation:ccGlow 10s ease-in-out infinite alternate}
+    .cc-cloud{animation:ccCloud 70s linear infinite}
+    .cc-bird{animation:ccBird 40s linear infinite}
+    .cc-river{animation:ccRiver 6s ease-in-out infinite alternate}
+    .sw-win{fill:#FFE7A8;animation:ccWin 5s ease-in-out infinite alternate}
+    @keyframes ccGlow{from{opacity:.6}to{opacity:1}}
+    @keyframes ccCloud{from{transform:translateX(-40px)}to{transform:translateX(160px)}}
+    @keyframes ccBird{from{transform:translateX(-80px)}to{transform:translateX(1000px)}}
+    @keyframes ccRiver{from{opacity:.45}to{opacity:.9}}
+    @keyframes ccWin{from{opacity:.25}to{opacity:.9}}
+    @media (prefers-reduced-motion: reduce){.cc-glow,.cc-cloud,.cc-bird,.cc-river,.sw-win{animation:none}.cc-bird{transform:translateX(520px)}}
+  </style>
+  <rect width="920" height="260" fill="url(#cc-sky)"/>
+  <rect class="cc-glow" width="920" height="260" fill="url(#cc-sun)"/>
+  <circle cx="460" cy="186" r="26" fill="#FFE2A0" opacity=".85"/>
+  <g class="cc-cloud" fill="#FFFFFF" opacity=".55" filter="url(#cc-soft)"><ellipse cx="180" cy="44" rx="70" ry="11"/><ellipse cx="520" cy="34" rx="60" ry="9"/><ellipse cx="760" cy="56" rx="64" ry="10"/></g>
+  <g class="cc-bird" fill="none" stroke="#3F4655" stroke-width="1.6" stroke-linecap="round"><path d="M0,60 q5,-5 10,0 q5,-5 10,0"/><path d="M28,72 q4,-4 8,0 q4,-4 8,0"/><path d="M14,84 q4,-4 8,0 q4,-4 8,0"/></g>
+  <rect x="196" y="194" width="724" height="66" fill="url(#cc-land)"/>
+  <!-- mountains right -->
+  <path d="M760,196 L812,92 L842,140 L872,70 L920,150 L920,196 Z" fill="#6E7A93"/>
+  <path d="M812,92 L824,116 L804,112 Z M872,70 L886,96 L862,92 Z" fill="#F4F1EA"/>
+  <!-- desert mesas -->
+  <path d="M600,196 L612,150 L668,150 L676,170 L720,170 L728,196 Z" fill="#B65F3C"/>
+  <path d="M560,196 L568,176 L600,176 L606,196 Z" fill="#C97A52"/>
+  
+  <g fill="#4E7A4B"><g transform="translate(700,150)"><rect x="-4" y="0" width="8" height="46" rx="4"/><path d="M-4,20.7 h-9 a4,4 0 0 1 -4,-4 v-12 a4,4 0 0 1 8,0 v8 h5 z"/><path d="M4,16.099999999999998 h9 a4,4 0 0 0 4,-4 v-14 a4,4 0 0 0 -8,0 v10 h-5 z"/></g><g transform="translate(742,162)"><rect x="-4" y="0" width="8" height="34" rx="4"/><path d="M-4,15.3 h-9 a4,4 0 0 1 -4,-4 v-12 a4,4 0 0 1 8,0 v8 h5 z"/><path d="M4,11.899999999999999 h9 a4,4 0 0 0 4,-4 v-14 a4,4 0 0 0 -8,0 v10 h-5 z"/></g><g transform="translate(788,144)"><rect x="-4" y="0" width="8" height="52" rx="4"/><path d="M-4,23.400000000000002 h-9 a4,4 0 0 1 -4,-4 v-12 a4,4 0 0 1 8,0 v8 h5 z"/><path d="M4,18.2 h9 a4,4 0 0 0 4,-4 v-14 a4,4 0 0 0 -8,0 v10 h-5 z"/></g><g transform="translate(640,166)"><rect x="-4" y="0" width="8" height="30" rx="4"/><path d="M-4,13.5 h-9 a4,4 0 0 1 -4,-4 v-12 a4,4 0 0 1 8,0 v8 h5 z"/><path d="M4,10.5 h9 a4,4 0 0 0 4,-4 v-14 a4,4 0 0 0 -8,0 v10 h-5 z"/></g></g>
+  <!-- plains + hills -->
+  <path d="M200,196 C250,168 300,176 340,186 C380,176 420,180 470,190 L600,198 L600,200 L200,200 Z" fill="#8DAA62"/>
+  
+  <path class="cc-river" d="M300,260 C330,236 290,222 340,212 C390,202 430,214 470,206 C500,200 530,204 556,198" fill="none" stroke="#7FA2C8" stroke-width="6" stroke-linecap="round"/>
+  <!-- harbor city -->
+  <path d="M0,194 L214,194 C206,220 230,240 206,260 L0,260 Z" fill="url(#cc-water)"/>
+  <g fill="#3E4A63"><rect x="10" y="98" width="23" height="72"/><rect x="36" y="85" width="25" height="85"/><rect x="64" y="63" width="26" height="107"/><rect x="93" y="71" width="14" height="99"/><rect x="110" y="99" width="26" height="71"/><rect x="139" y="124" width="24" height="46"/><rect x="166" y="116" width="16" height="54"/><rect x="185" y="70" width="19" height="100"/><rect x="0" y="170" width="205" height="26"/></g>
+  <rect class="sw-win" x="77" y="128" width="3" height="4" style="animation-delay:2.2s"/><rect class="sw-win" x="160" y="111" width="3" height="4" style="animation-delay:0.1s"/><rect class="sw-win" x="69" y="132" width="3" height="4" style="animation-delay:1.1s"/><rect class="sw-win" x="113" y="100" width="3" height="4" style="animation-delay:3.0s"/><rect class="sw-win" x="32" y="97" width="3" height="4" style="animation-delay:2.5s"/><rect class="sw-win" x="127" y="96" width="3" height="4" style="animation-delay:0.5s"/><rect class="sw-win" x="15" y="106" width="3" height="4" style="animation-delay:3.1s"/><rect class="sw-win" x="56" y="101" width="3" height="4" style="animation-delay:1.2s"/><rect class="sw-win" x="64" y="149" width="3" height="4" style="animation-delay:3.5s"/><rect class="sw-win" x="174" y="106" width="3" height="4" style="animation-delay:0.7s"/><rect class="sw-win" x="190" y="105" width="3" height="4" style="animation-delay:3.9s"/><rect class="sw-win" x="112" y="118" width="3" height="4" style="animation-delay:0.1s"/><rect class="sw-win" x="120" y="101" width="3" height="4" style="animation-delay:3.7s"/><rect class="sw-win" x="81" y="88" width="3" height="4" style="animation-delay:1.3s"/><rect class="sw-win" x="168" y="155" width="3" height="4" style="animation-delay:0.0s"/><rect class="sw-win" x="187" y="123" width="3" height="4" style="animation-delay:0.3s"/><rect class="sw-win" x="104" y="119" width="3" height="4" style="animation-delay:1.9s"/><rect class="sw-win" x="94" y="103" width="3" height="4" style="animation-delay:1.9s"/><rect class="sw-win" x="194" y="102" width="3" height="4" style="animation-delay:0.2s"/><rect class="sw-win" x="19" y="125" width="3" height="4" style="animation-delay:3.4s"/><rect class="sw-win" x="18" y="150" width="3" height="4" style="animation-delay:3.2s"/><rect class="sw-win" x="107" y="128" width="3" height="4" style="animation-delay:2.3s"/><rect class="sw-win" x="16" y="137" width="3" height="4" style="animation-delay:0.2s"/><rect class="sw-win" x="60" y="159" width="3" height="4" style="animation-delay:3.8s"/><rect class="sw-win" x="64" y="95" width="3" height="4" style="animation-delay:3.0s"/><rect class="sw-win" x="132" y="124" width="3" height="4" style="animation-delay:2.0s"/><rect class="sw-win" x="148" y="112" width="3" height="4" style="animation-delay:3.1s"/><rect class="sw-win" x="41" y="155" width="3" height="4" style="animation-delay:3.0s"/><rect class="sw-win" x="108" y="117" width="3" height="4" style="animation-delay:0.1s"/><rect class="sw-win" x="37" y="106" width="3" height="4" style="animation-delay:1.4s"/><rect class="sw-win" x="170" y="126" width="3" height="4" style="animation-delay:3.7s"/><rect class="sw-win" x="101" y="115" width="3" height="4" style="animation-delay:3.7s"/><rect class="sw-win" x="153" y="91" width="3" height="4" style="animation-delay:1.2s"/><rect class="sw-win" x="95" y="119" width="3" height="4" style="animation-delay:0.7s"/><rect class="sw-win" x="34" y="160" width="3" height="4" style="animation-delay:0.6s"/><rect class="sw-win" x="190" y="119" width="3" height="4" style="animation-delay:4.0s"/><rect class="sw-win" x="55" y="86" width="3" height="4" style="animation-delay:0.3s"/><rect class="sw-win" x="167" y="148" width="3" height="4" style="animation-delay:3.7s"/><rect class="sw-win" x="22" y="110" width="3" height="4" style="animation-delay:3.0s"/><rect class="sw-win" x="102" y="112" width="3" height="4" style="animation-delay:1.8s"/>
+  <path class="cc-river" d="M20,216 h50 M90,232 h60 M30,246 h40" stroke="#FFFFFF" stroke-width="1.2" opacity=".6"/>
+  
+</svg>
   </div>
   <div class="hero-headline-strip serif">American Geography, Symbols & Culture</div>
 </div>
@@ -2693,7 +2583,7 @@ html, body {
     <span class="story-block-icon">🗞️</span>
     <span class="story-block-label">Newsroom Status</span>
     <span class="story-block-summary">
-      Vol. 1 · Issue 71 · Circulation ~4,200 · <em>Investigating american geography, symbols & culture.</em>
+      Vol. 1 · Issue 71 · Readers ~4,200 · <em>Investigating American Geography, Symbols & Culture.</em>
     </span>
     <span class="story-block-toggle">▼</span>
   </div>
@@ -2703,29 +2593,28 @@ html, body {
       <span class="ns-row-value"><strong>Vol. 1 · Issue 71</strong> — <em>The Texas Supplement: covering the American story from 1850 to today.</em></span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Circulation</span>
+      <span class="ns-row-label">Readers</span>
       <span class="ns-row-value">
         <span class="circulation-meter"><span class="circulation-number">~4,200</span> <span class="circulation-unit">readers</span></span>
-        — Full circulation. The Gazette is the paper of record.
+        — The Gazette is the paper people trust to keep the true record.
       </span>
     </div>
     <div class="ns-row">
       <span class="ns-row-label">Open Desks</span>
       <span class="ns-row-value">
         <span class="desk-chip">🗞️ Front Page Desk</span>
-        <span class="desk-chip">🔍 Map Room</span>
         <span class="desk-chip">🗺️ Map Room</span>
-        <span class="desk-chip">⚖️ Editorial Board</span>
+        <span class="desk-chip">⚖️ The editors</span>
       </span>
     </div>
     <div class="ns-row">
       <span class="ns-row-label">Editor-in-Chief</span>
-      <span class="ns-row-value"><strong>Ms. Avery</strong> — investigating american geography, symbols & culture.</span>
+      <span class="ns-row-value"><strong>Ms. Avery</strong> — investigating American Geography, Symbols & Culture.</span>
     </div>
     <div class="ns-row">
-      <span class="ns-row-label">Rival Watch</span>
+      <span class="ns-row-label">Rival paper</span>
       <span class="ns-row-value">
-        <span class="threat-meter">📢 The Hasty Herald · Aggressive</span>
+        <span class="threat-meter">📢 The Hasty Herald · pushy</span>
         <span style="margin-left:8px;font-family:'Crimson Text',serif;font-size:14px;color:var(--ink-soft);font-style:italic;">— prints fast, checks little.</span>
       </span>
     </div>
@@ -2749,7 +2638,7 @@ html, body {
 <div class="intro-section" id="introSection">
   <div class="intro-collapsed-bar" onclick="toggleIntro()">
     <div class="intro-collapsed-icon">🗞️</div>
-    <div class="intro-collapsed-text">Today's Dispatch &amp; Beat</div>
+    <div class="intro-collapsed-text">Today's Dispatch &amp; Question</div>
     <div class="intro-collapsed-toggle">▼ Open</div>
   </div>
 
@@ -2768,7 +2657,7 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">📝</div>
         <div>
-          <div class="intro-card-head-label">Today's Beat</div>
+          <div class="intro-card-head-label">Today's Question</div>
           <div class="intro-card-head-title">Junior Editor's Question</div>
         </div>
       </div>
@@ -2781,7 +2670,7 @@ html, body {
       <div class="intro-card-head">
         <div class="intro-card-head-icon">🎯</div>
         <div>
-          <div class="intro-card-head-label">Today's Coverage</div>
+          <div class="intro-card-head-label">Today's Goals</div>
           <div class="intro-card-head-title">What You'll Learn</div>
         </div>
       </div>
@@ -2835,7 +2724,7 @@ html, body {
 
   <div class="virtue-lens">
     <div class="virtue-lens-label">★ Editor's Lens · Patriotism ★</div>
-    <div class="virtue-lens-text">Patriotism means loving your country enough to understand it — including its diversity, its symbols, and its ongoing work. A patriotic editor celebrates what unites us while honestly exploring what makes each region unique.</div>
+    <div class="virtue-lens-text">Patriotism (showing love for your country) means loving your country enough to understand it — including its diversity, its symbols, and its ongoing work. A patriotic editor celebrates what unites us while honestly exploring what makes each region unique.</div>
   </div>
 
   <div class="herald-wrap">
@@ -2849,14 +2738,14 @@ html, body {
       <div class="herald-stamp">Rushed to Print!</div>
     </div>
     <div class="herald-task">
-      <strong>Your job, junior editor:</strong> You'll investigate America's geography, symbols, and culture to discover why 'the same everywhere' couldn't be further from the truth.
+      <strong>Your job, junior editor:</strong> You'll investigate America's geography, symbols, and culture to discover why 'the same everywhere' is far from true.
     </div>
   </div>
 
   <div class="role-callout">
     <div class="role-icon">✒️</div>
     <div class="role-text">
-      <strong>Your role today:</strong> You are a <strong>Junior Editor</strong> on the <strong>Map Room</strong> at The Republic Gazette. You'll examine American cities, settlement patterns, patriotic symbols, and cultural traditions — then write your gazette map note.
+      <strong>Your role today:</strong> You are a <strong>Junior Editor</strong> on the <strong>Map Room</strong> at The Republic Gazette. You'll examine American cities, where people chose to live, patriotic symbols, and cultural traditions — then write your gazette map note.
     </div>
   </div>
 
@@ -2894,7 +2783,7 @@ html, body {
   <div class="desk-header map-room">
     <div class="desk-icon-wrap">🗺️</div>
     <div class="desk-meta">
-      <div class="desk-label">Today's Workstation</div>
+      <div class="desk-label">Today's Desk</div>
       <div class="desk-title">Map Room</div>
       <div class="desk-subtitle">Where map evidence helps explain patterns and choices.</div>
     </div>
@@ -2905,20 +2794,13 @@ html, body {
     <h2>🗺️ America's Geography, Symbols, and Culture</h2>
     <p>The Hasty Herald says America is "just one big country — the same everywhere." But one look at the map tells a different story. Today in the Map Room, you'll discover how geography shaped where Americans live, what symbols unite us, and how our diverse culture makes us who we are.</p>
 
-    <div class="source-image-placeholder" data-image="source-5-14-05-geography-symbols-culture">
-        🖼️ <strong>Image placeholder:</strong> Photograph of a major American landmark or national symbol — the Statue of Liberty, Mount Rushmore, the U.S. Capitol, or an American flag ceremony.<br><br>
-        <strong>Save your image as:</strong>
-        <code>source-5-14-05-geography-symbols-culture.jpg</code>
-      </div>
-      <div class="source-image-caption">
-        <em>Why do nations create symbols — and what do these symbols tell us about American values?</em>
-      </div>
+
 
     <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:16px 0;">
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #4A6FB5;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#4A6FB5; font-size:15px; margin-bottom:8px;">🏙️ Major Cities & Settlement Patterns</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0 0 8px;">The five largest U.S. cities are <strong>New York, Los Angeles, Chicago, Houston,</strong> and <strong>Phoenix</strong>. Notice the pattern: most sit near <strong>waterways, harbors, or coastlines</strong>.</p>
+          <p style="margin:0 0 8px;">The five largest U.S. cities are <strong>New York, Los Angeles, Chicago, Houston,</strong> and <strong>Phoenix</strong>. Notice the pattern: most sit near <strong>waterways, harbors, or coastlines</strong>. Phoenix is the exception that proves the rule: it grew in the desert on canals fed by the Salt River.</p>
           <p style="margin:0 0 8px;"><strong>Metropolitan areas</strong> — cities plus their surrounding suburbs — are where most Americans live today. People settled near water for trade, transportation, and farming; later, railroads and highways shaped where cities grew.</p>
           <p style="margin:0;">Geography didn't just shape the past — it shapes where Americans live right now.</p>
         </div>
@@ -2926,9 +2808,9 @@ html, body {
       <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; border-top:4px solid #B8923E;">
         <div style="font-family:'Playfair Display',serif; font-weight:800; color:#B8923E; font-size:15px; margin-bottom:8px;">🇺🇸 Patriotic Symbols & Landmarks</div>
         <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-          <p style="margin:0 0 8px;">America's symbols represent shared ideals: the <strong>American flag</strong> (unity), the <strong>bald eagle</strong> (strength and freedom), the <strong>Statue of Liberty</strong> ("give me your tired, your poor"), and the <strong>Liberty Bell</strong> (independence).</p>
-          <p style="margin:0 0 8px;">National landmarks include the <strong>Washington Monument, Mount Rushmore, the White House,</strong> and the <strong>Lincoln Memorial</strong>.</p>
-          <p style="margin:0;">We celebrate these ideals through <strong>Independence Day, Veterans Day, Memorial Day,</strong> and other national observances.</p>
+          <p style="margin:0 0 8px;">America's symbols represent shared ideals (big ideas people try to live by): the <strong>American flag</strong> (unity), the <strong>bald eagle</strong> (strength and freedom), the <strong>Statue of Liberty</strong> ("give me your tired, your poor"), and the <strong>Liberty Bell</strong> (independence; in the 1830s, people working to end slavery gave it the name “Liberty Bell”).</p>
+          <p style="margin:0 0 8px;">National landmarks include the <strong>Washington Monument, Mount Rushmore, the White House,</strong> and the <strong>Lincoln Memorial</strong>. Mount Rushmore, carved from 1927 to 1941, shows Washington, Jefferson, Theodore Roosevelt and Lincoln. It sits in the Black Hills, land the 1868 Treaty of Fort Laramie promised to the Lakota. The U.S. took the land after gold was found. In 1980 the Supreme Court ruled the taking was wrong; the Lakota have refused the money and still ask for the land back.</p>
+          <p style="margin:0;">We celebrate these ideals through <strong>Independence Day, Veterans Day, Memorial Day,</strong> and other days we remember together.</p>
         </div>
       </div>
     </div>
@@ -2936,8 +2818,8 @@ html, body {
     <div style="background:var(--paper-cream); border:1.5px solid #C4A672; border-radius:10px; padding:16px; margin:16px 0; border-top:4px solid #5C7A4A;">
       <div style="font-family:'Playfair Display',serif; font-weight:800; color:#5C7A4A; font-size:15px; margin-bottom:8px;">🎵 American Arts, Literature & Culture</div>
       <div style="font-family:'Crimson Text',serif; font-size:14px; line-height:1.6; color:var(--ink);">
-        <p style="margin:0 0 8px;">America's cultural traditions reflect the diversity of its people. <strong>Jazz</strong> — born from African American musical traditions in New Orleans — became one of America's greatest cultural contributions to the world.</p>
-        <p style="margin:0 0 8px;"><strong>Folk music, literature, poetry,</strong> and visual arts tell the stories of every region and every community. From the spirituals of enslaved people to the cowboy songs of the West to the poetry of the Harlem Renaissance, American culture is a tapestry of voices.</p>
+        <p style="margin:0 0 8px;">America's cultural traditions reflect the diversity (many different people and ways of life) of its people. <strong>Jazz</strong> — born from African American musical traditions in New Orleans — became one of America's greatest cultural contributions to the world.</p>
+        <p style="margin:0 0 8px;"><strong>Folk music, literature, poetry,</strong> and visual arts tell the stories of every region and every community. From the spirituals of enslaved people to the cowboy songs of the West (many cowboys were Black or Mexican American vaqueros, many of them in Texas) to the poetry of the Harlem Renaissance, American culture is many voices woven together.</p>
         <p style="margin:0;">This diversity isn't a weakness — it's what makes American culture rich, surprising, and alive.</p>
       </div>
     </div>
@@ -2958,6 +2840,24 @@ html, body {
     </div>
   </div>
 
+  <div class="content-section">
+    <h2>🖼️ A Real Photo of Mount Rushmore</h2>
+    <p>Look closely at this photo. What place is it, and what can it tell you?</p>
+    <div class="source-image-frame">
+  <div class="source-image-placeholder" data-image="source-5-14-05-geography-symbols-culture">
+        🖼️ <strong>Mount Rushmore</strong> (photo by Carol M. Highsmith, 2009): four carved faces in the Black Hills of South Dakota. The photo is loading.
+      </div>
+      <div class="source-image-caption">
+        <em>Why do nations create symbols — and what do these symbols tell us about American values?</em><br>Aerial view of Mount Rushmore, South Dakota. Photo by Carol M. Highsmith, 2009. Carol M. Highsmith’s America, Library of Congress, Prints and Photographs Division.
+      </div>
+    </div>
+  </div>
+
+  <div class="word-desk">
+    <h3>🔎 The Word Desk: <em>urb</em></h3>
+    <p><strong>urb</strong> means <em>city</em>. <strong>Urban</strong> means having to do with a city. A <strong>suburb</strong> is a town just outside a city (<em>sub</em> means near or under), and <strong>suburban</strong> describes life there.</p>
+    <p>Write one sentence about where Americans live, using the word <strong>urban</strong>.</p>
+  </div>
   <div class="reflection-block">
     <h3>📓 Editor's Notebook</h3>
     <p style="font-family:'Crimson Text',Georgia,serif;font-size:14px;color:var(--ink-soft);font-style:italic;margin-bottom:10px;">Write a few sentences for each. These notes will help you write your Gazette Map Note on the next tab.</p>
@@ -3007,17 +2907,17 @@ html, body {
       <span class="factcheck-q-text">Why are most major U.S. cities located near waterways or coastlines?</span>
     </div>
     <div class="factcheck-options">
-      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
+      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>Because water provides trade routes, transportation, and resources that help cities grow</span>
+        <span>Because the government made a law that every single city had to be built right next to water</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
         <span class="factcheck-option-letter">B</span>
-        <span>Because the government required all cities to be built near water</span>
+        <span>Because people did not like living inland, so almost everyone stayed near the coast</span>
       </div>
-      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, false)">
+      <div class="factcheck-option" onclick="checkAnswer('fc-q1', this, true)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because people didn't like living inland</span>
+        <span>Because water provides trade routes, transportation and resources that help cities grow</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q1"></div>
@@ -3030,7 +2930,7 @@ html, body {
     <div class="factcheck-options">
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">A</span>
-        <span>The power of the U.S. military</span>
+        <span>The power of the U.S. military and its many soldiers</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, true)">
         <span class="factcheck-option-letter">B</span>
@@ -3038,7 +2938,7 @@ html, body {
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q2', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>The importance of farming in American history</span>
+        <span>The importance of farming and farmers in American history</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q2"></div>
@@ -3049,17 +2949,17 @@ html, body {
       <span class="factcheck-q-text">Why is the Herald's claim that America is 'the same everywhere' wrong?</span>
     </div>
     <div class="factcheck-options">
-      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
-        <span class="factcheck-option-letter">A</span>
-        <span>Because America has only one city</span>
-      </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, true)">
+        <span class="factcheck-option-letter">A</span>
+        <span>Because geography, culture and traditions vary by region; diversity is one of America’s defining features</span>
+      </div>
+      <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">B</span>
-        <span>Because America's geography, culture, arts, and traditions vary enormously from region to region — diversity is one of the nation's defining features</span>
+        <span>Because America has only one city, and everyone in the whole country lives in that one city</span>
       </div>
       <div class="factcheck-option" onclick="checkAnswer('fc-q3', this, false)">
         <span class="factcheck-option-letter">C</span>
-        <span>Because no one lives in America anymore</span>
+        <span>Because no one lives in America anymore, so there is nothing at all left to compare between any of its many regions</span>
       </div>
     </div>
     <div class="factcheck-feedback" id="fb-q3"></div>
@@ -3117,9 +3017,9 @@ html, body {
       <div class="gazette-article-area">
         <div class="gazette-article-label">★ Gazette Map Note — Junior Editor's Submission ★</div>
         <input class="gazette-headline-input" id="brief-headline" data-label="Headline" placeholder="Write your headline here..." />
-        <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="✏️ Type your name" /></div>
+        <div class="gazette-byline">By a Junior Editor of The Republic Gazette · <input type="text" class="gazette-byline-name-input" id="brief-byline-name" data-label="Student Name (byline)" placeholder="Type your name" /></div>
         <div class="gazette-body-guidance"><strong>What goes in a Gazette Map Note:</strong> <span>Write a map note (3–5 sentences) explaining what U.S. geography, patriotic symbols, and cultural traditions reveal about America. Include at least one city, one symbol, and one cultural tradition. Correct the Herald's claim.</span></div>
-        <textarea class="gazette-body-input" id="brief-body" data-label="Gazette Map Note" placeholder="GAZETTE MAP NOTE — American Geography, Symbols & Culture\n\nMajor cities like... Patriotic symbols such as... American culture includes... The Herald is wrong because..."></textarea>
+        <textarea class="gazette-body-input" id="brief-body" data-label="Gazette Map Note" placeholder="Gazette Map Note — American Geography, Symbols & Culture\n\nMajor cities like... Patriotic symbols such as... American culture includes... The Herald is wrong because..."></textarea>
       </div>
     </div>
   </div>
@@ -3333,7 +3233,7 @@ function refreshGathered() {
   lines.push('');
   const headline = document.getElementById('brief-headline').value.trim();
   const briefBody = document.getElementById('brief-body').value.trim();
-  lines.push('--- GAZETTE MAP NOTE ---');
+  lines.push('--- Gazette Map Note ---');
   lines.push('Headline: ' + (headline || '(blank)'));
   lines.push('Byline: ' + (byname || '(blank)'));
   lines.push('');
@@ -3697,5 +3597,7 @@ window.addEventListener('load',function(){run();setTimeout(run,800);setTimeout(r
 })();
 </script>
 <!-- /OAO-STD-TIPS -->
+<script type="application/json" id="rg-data">{"lesson":"5.14.05","title":"American Geography, Symbols & Culture","issue":71,"quiet":false,"minWords":25,"keepCase":false,"pWho":"voice","place":"the Map Room at The Republic Gazette","drawerSub":"<b>Evidence</b> is a detail that helps answer today’s question: <i>is America “the same everywhere,” or a nation of different places held together by shared ideals?</i>","connector":"Last issue, the long fight for civil rights. Today, we zoom out to the land, the symbols and the culture.","storySoFar":"You’re a Junior Editor at The Republic Gazette, a paper that checks before it prints. The Hasty Herald prints fast and checks little. This is the Texas Supplement: six special issues on the American story after 1850.","recordFoot":"(The Herald’s headline on the Dispatch is written for this lesson. The map stops and the chart answers are facts from the lesson. The photo is real: Mount Rushmore, by Carol M. Highsmith, 2009, Library of Congress. The map is the National Atlas of the United States, U.S. Geological Survey.)","lens":"Patriotism means loving your country enough to understand it: its different places, its symbols, and the work still going on. A patriotic editor celebrates what unites us and tells each place’s story honestly.","stages":[{"tab":"dispatch","t":"Pull back from one photo","k":"The Dispatch","why":"The Herald printed one photo and called it America. See what it leaves out."},{"tab":"desk","t":"Ask three places","k":"The Map Room","why":"Ask New York, Houston and Phoenix the same questions, then read a real photo."},{"tab":"factcheck","t":"Check the claims","k":"The Fact-Check","why":"Test one claim at a time with evidence."},{"tab":"press","t":"Write your Gazette Map Note","k":"Go to Press","why":"Tell readers what the map really shows, with evidence."}],"steps":[{"t":"Plan your map note"},{"t":"Write your map note"},{"t":"Write your Archive Line"},{"t":"Check, then print"}],"scene1":{"type":"zoom","title":"Pull back from one photo","srcLabel":"Fact from the lesson","sayWho":"Pulling back from the Herald’s photo","heraldFrom":"The Hasty Herald’s story, written for this lesson. It is a claim to check, not a fact.","head":"America: Same Everywhere!","heraldLine":"Here’s America in one picture. Seen one place, seen them all.","heraldCap":"America, says the Herald","q":"The Herald’s photo shows one mountain: Mount Rushmore, in South Dakota.","photo":{"img":"source-5-14-05-geography-symbols-culture","alt":"An aerial color photo of Mount Rushmore: four carved faces in a granite cliff above a pile of broken rock, with pine forest and mountains all around.","aspect":1.246},"map":{"img":"source-5-02-02-physical-features-map","alt":"A map of the United States with state names, cities, rivers and highways. Brown shading shows mountains in the West. The Pacific Ocean is on the left, the Atlantic on the right, the Gulf of Mexico at the bottom, and Alaska and Hawaii in small boxes.","aspect":1.305},"pin":[39.4,32.9],"slideT":"Slide to pull back","todoT":"Slide the bar all the way to the right.","steps":[{"at":25,"t":"The Black Hills of South Dakota: pine forests and granite peaks."},{"at":50,"t":"Around them, the flat Great Plains, and the Rocky Mountains to the west."},{"at":75,"t":"The five biggest cities: New York, Los Angeles, Chicago, Houston and Phoenix. Four sit on an ocean, a lake or a bay. Most Americans live in metropolitan areas (cities plus their suburbs)."},{"at":95,"t":"The whole country: two oceans, deserts, mountains and plains, plus Alaska and Hawaii. The red ring is the Herald’s one photo."}],"close":"One photo, one small ring. The rest of the map looks nothing like it.","seal":{"q":"Your gut call: can one photo show all of America?","opts":["Yes, one photo shows America","No: one place can’t show a whole country","Not sure yet"],"reveal":["That was the Herald’s answer too. The chart shows three places answering very differently.","The chart backs you up: three places, different land and traditions, one shared Declaration.","Fair. You’ve asked three places now, so you can decide."]},"sealed":"It opens again at the end of the chart on the Desk tab.","job":{"do":"1. Read the Herald’s headline. 2. Slide the bar all the way right. 3. Seal your gut call.","why":"Seeing how much one photo leaves out sets up today’s question.","use":"Your sealed answer opens again on the Desk tab.","words":[["region","a part of a country with its own land, weather or ways of life"]]}},"broadsheet":{"tab":"desk","kicker":"The Texas Supplement · The Map Room","head":"Same Everywhere?","deck":"Three places, the same four questions, and a real photo.","dateline":"Vol. I · No. 71 · Price: One Penny","ears":["Issue 71 · The Texas Supplement","🖼️ A real photo, 2009"],"fold":"Below the fold","place":"THE MAP ROOM","lede":"Three cities, one chart, one real photo.","evIntro":"Evidence is a detail that helps answer today’s question: is America the same everywhere? Tap 🧰 Tools, then 🖍 Highlight, drag across an answer in the chart, then ＋ Save as evidence. Save 2.","steps":[{"key":"sun","t":"Ask three places"},{"key":"picture","t":"Read a real photo of Mount Rushmore","fold":true},{"key":"word","t":"Crack the word"},{"key":"notebook","t":"Write in your notebook"}]},"explore":{"reading":{"type":"ask","title":"Same four questions. Three places.","srcLabel":"Fact from the lesson","times":["Why did your city grow here?","What is your land like?","Name a tradition that grew near you.","What does July 4 celebrate?"],"askT":"Ask","tapT":"Tap each city to read its answer.","lockedT":"Ask all three cities to go on","pickT":"Pick same or different to go on","mythT":"Fact-check the Herald below to go on","sameT":"The same","diffT":"Different","miniAfter":"trad","cols":[{"id":"nyc","who":"New York City, New York","head":"New York","short":"New York","icon":"🗽","lines":["A deep, sheltered harbor on the Atlantic Ocean. After 1825, the Erie Canal linked it to the Great Lakes.","Islands and rivers along the Atlantic coast.","The Harlem Renaissance of the 1920s: Black poets, writers and musicians, like Langston Hughes.","The Declaration of Independence, adopted July 4, 1776."],"look":["","","",""]},{"id":"hou","who":"Houston, Texas","head":"Houston","short":"Houston","icon":"🤠","lines":["Buffalo Bayou, a slow river that runs to Galveston Bay. In 1914 a ship channel made Houston a big port.","A flat, low coastal plain near the Gulf of Mexico. Hot and wet.","Juneteenth began nearby in Galveston in 1865. Texas cowboy ways came from Mexican vaqueros, and many cowboys were Black.","The Declaration of Independence, adopted July 4, 1776."],"look":["","","",""]},{"id":"phx","who":"Phoenix, Arizona","head":"Phoenix","short":"Phoenix","icon":"🌵","lines":["The Salt River, in the middle of a desert. Farmers dug canals where the Hohokam people had dug canals centuries before.","The Sonoran Desert, ringed by mountains. Very hot and dry.","Basket weaving by the Tohono O’odham and Akimel O’odham, Native nations who have lived in this desert for centuries.","The Declaration of Independence, adopted July 4, 1776."],"look":["","","",""]}],"rows":[{"id":"why","n":1,"short":"Why here","q":"Did water help all three cities grow?","ans":"same","ok":"Right, the same: a harbor, a bayou, a river. Water helped every one.","no":"Look again. Is there water in all three answers?"},{"id":"land","n":2,"short":"The land","q":"Is the land the same?","ans":"diff","ok":"Right, different: a coast, a wet plain, a desert.","no":"Look again. Compare the coast and the desert."},{"id":"trad","n":3,"short":"Traditions","q":"Is the tradition the same?","ans":"diff","ok":"Right, different. Each place grew its own.","no":"Look again. Are the three traditions alike?"},{"id":"july","n":4,"short":"July 4","q":"Is the answer the same?","ans":"same","ok":"Right, the same. All three celebrate one Declaration.","no":"Read the three answers again."}],"myths":[{"after":"trad","claim":"American culture came from just one group.","fact":"Jazz grew from African American music in New Orleans. Spirituals came from enslaved people. Cowboy songs came from Black, white and Mexican American cowboys. American culture is many voices woven together."},{"after":"july","claim":"Different places means a divided country.","fact":"Different land and traditions, one shared Declaration. The motto on the Great Seal says it: E pluribus unum, “out of many, one.”"}],"close":"Water helped all three grow, but their land and traditions are different, and on July 4 all three celebrate the same Declaration. Shared symbols stand for shared ideals (big ideas people try to live by): the flag (unity), the bald eagle (strength and freedom), the Statue of Liberty (welcome; “give me your tired, your poor”) and the Liberty Bell (independence; people working to end slavery named it in the 1830s). Landmarks like the Washington Monument, the White House and the Lincoln Memorial, and days like Independence Day, Memorial Day and Veterans Day, belong to every region.","job":{"do":"1. Tap Ask. 2. Tap each city to read its answer. 3. Pick same or different. 4. Check the Herald’s claims.","why":"The Herald says every place is the same. Asking three places the same questions tests it.","use":"The answers are evidence for your Gazette Map Note.","words":[["region","a part of a country with its own land, weather or ways of life"],["tradition","a way of doing things passed down over time"],["diversity","many different people and ways of life"]]}},"closeups":{"title":"Look closer at the photo","who":"Carol M. Highsmith, photographer","when":"2009 (the carving: 1927–1941)","where":"The Black Hills, near Keystone, South Dakota","from":"Real source from the past: photograph by Carol M. Highsmith, 2009, Library of Congress","items":[{"img":"close-5-14-05-faces","btn":"Look at the faces","alt":"Close-up of four carved granite faces in a cliff, from left to right Washington, Jefferson, Theodore Roosevelt and Lincoln.","cap":"George Washington, Thomas Jefferson, Theodore Roosevelt and Abraham Lincoln. Each face is about 60 feet tall."},{"img":"close-5-14-05-rocks","btn":"Look below the faces","alt":"Close-up of a huge slope of broken gray rock below the carving, with pine trees growing through it.","cap":"Workers blasted about 450,000 tons of rock off the mountain. Much of it still lies in this pile below the faces."}],"close":"Real faces, real rock, a real forest. Now mark it up like an editor.","job":{"do":"1. Tap each button. 2. Read each close-up.","why":"Small details show what a photo can and can’t tell you.","use":"You’ll use them when you mark up the photo next."}},"evidence":{"type":"redpen","title":"Mark up the photo","img":"source-5-14-05-geography-symbols-culture","alt":"An aerial color photo of Mount Rushmore: four carved faces in a granite cliff, a big slope of broken rock below them, pine forest all around, and rocky mountains in the distance.","srcWho":"Carol M. Highsmith","srcName":"the Mount Rushmore photo","srcCant":"This photo","showsWord":"The photo shows ","need":3,"why":{"icon":"🖍️","q":"Why mark it up?","t":"Editors mark pages in colored pencil so their notes stand out. Do the same here."},"lookQ":"Look closely. Write one thing you notice about this place.","spots":[{"x":42,"y":36,"rx":17,"ry":10,"lx":58,"ly":18,"label":"Four carved faces","t":"Carved from 1927 to 1941 to honor four presidents. Millions of people visit every year."},{"x":23,"y":9,"rx":12,"ry":7,"lx":20,"ly":26,"label":"The Black Hills","t":"The Lakota hold these hills sacred. The 1868 Treaty of Fort Laramie promised these hills to the Lakota. The U.S. took them after gold was found.","calm":true},{"x":53,"y":66,"rx":10,"ry":10,"lx":40,"ly":84,"label":"A pile of rock","t":"Rock blasted off the mountain during the carving. It is still there."},{"x":85,"y":73,"rx":8,"ry":10,"lx":72,"ly":84,"label":"Pine forest","t":"From far away, these pines look almost black. That is how the Black Hills got their name; the Lakota name, Paha Sapa, means the same."}],"date":{"tapT":"Now tap the 📅 mark in the sky to see what we know about the date.","x":80,"y":5,"w":16,"h":7,"year":2009,"shows":2009,"yearT":"2009","showsT":"2009","gapT":"the same day","madeT":"photographed in 2009","text":"The Library of Congress dates this photo to 2009. The carving itself is much older: it was made from 1927 to 1941.","madeBy":"Made by Carol M. Highsmith, from the air","showsWhy":"It shows the mountain in 2009, long after the carving was finished.","cmp":"Now explain what that means for this photo.","q":"In your own words: the photo is from 2009, but the carving is from 1927–1941. What can the photo tell us, and what can’t it?","check":["say when the photo was taken?","say what the photo shows?","say what you would need another source for?"],"model":"The photo shows the carving and the Black Hills in 2009. It can’t show how the carving was made in the 1930s, or what the land means to the Lakota.","card":"This photo shows Mount Rushmore in 2009, long after it was carved, but not the story of the land."},"missing":{"q":"What can this photo tell us, and what can’t it?","todo":"Tap a card, then tap the box where it belongs.","cats":[{"k":"shown","t":"Shown in the photo","icon":"🖼"},{"k":"notshown","t":"Not shown in this scene","icon":"🚫"},{"k":"cant","t":"Can’t tell from this source alone","icon":"❓"}],"cards":[{"t":"Four carved faces","k":"shown","say":"Yes. They are in the middle of the cliff.","hint":"Look at the cliff."},{"t":"Pine forest all around","k":"shown","say":"Yes. It covers the hills.","hint":"Look at the edges."},{"t":"Workers carving in the 1930s","k":"notshown","say":"Right. The work was finished long before 2009.","hint":"When was this photo taken?"},{"t":"The visitors’ parking lot","k":"notshown","say":"Right. It’s outside this photo.","hint":"What’s outside the frame?"},{"t":"Who the land was promised to","k":"cant","say":"Right. You need the 1868 treaty for that.","hint":"Is a treaty in the picture?","calm":true},{"t":"What the carving means to each visitor","k":"cant","say":"Right. Different Americans see it differently.","hint":"Can a photo show what people feel?"}]},"followup":{"q":"This photo can’t tell you who the Black Hills were promised to. Which other source could help?","opts":[{"t":"Another photo of the mountain, taken on a sunny day","ok":false,"say":"That has the same problem. A photo can’t show a promise."},{"t":"The 1868 Treaty of Fort Laramie","ok":true,"say":"Yes. The treaty says the Black Hills belong to the Lakota."},{"t":"The Hasty Herald’s headline about America","ok":false,"say":"The Herald is the claim you are checking. It can’t be the proof as well."}],"limQ":"Now write it in your own words: what is one thing this photo can’t show? (This is called a limitation.)","limPh":"This photo can’t show…"},"from":"Real source from the past: Aerial view of Mount Rushmore, South Dakota, photograph by Carol M. Highsmith, 2009, Library of Congress.","zoomCap":"Mount Rushmore and the Black Hills, 2009.","close":"One symbol, many stories. In 1980 the Supreme Court ruled the taking of the Black Hills was wrong. The Lakota have refused the money and still ask for the land back.","job":{"do":"1. Write one thing you notice. 2. Tap each red number. 3. Tap 📅 and explain the date. 4. Sort the cards. 5. Write the limitation.","why":"This photo shows a famous symbol. Check what it can and can’t prove.","use":"Your notes save themselves and help you write your map note.","words":[["limitation","something a source cannot tell you"],["treaty","a written agreement between nations"]]}}},"almanac":{"mini":{"img":false,"k":"fact","title":"Did you know? Juneteenth began in Galveston","who":"Galveston, Texas","when":"June 19, 1865","where":"Galveston, Texas","from":"Fact from the lesson","t":"On June 19, 1865, Union soldiers in Galveston announced that enslaved people in Texas were free, more than two years after the Emancipation Proclamation. In 2021, Juneteenth became a national holiday.","q":"How can a celebration from one place become everyone’s?","cap":"Fact from the lesson"}},"vocab":{"type":"worddesk","title":"The Word Desk: urb","root":"urb","meaning":"city","words":[{"parts":["urb","an"],"root":0,"m":"having to do with a city"},{"parts":["sub","urb"],"root":1,"m":"a town just outside a city (sub means near or under)"},{"parts":["sub","urb","an"],"root":1,"m":"having to do with the towns around a city"}],"factQ":"Discovery:","fact":"urb means city. A metropolitan area is a big city plus its suburbs, and that’s where most Americans live today.","claim":{"prompt":"Use the word urban in a sentence about where Americans live.","starter":"Most Americans","must":"urban","word":"urban","min":8},"job":{"do":"1. Tap the root urb in each word. 2. Read what each word means. 3. Use urban in one sentence.","why":"Spotting urb shows that urban and suburb are both about cities.","use":"You can use the word in your Gazette Map Note."}},"redpencil":{"why":{"icon":"✏️","q":"Why a correction?","t":"Honest papers fix their mistakes. Strike the Herald’s claim, and your correction prints in its place."},"win":"Printed. Your map note and correction are on the record, and Issue 71 is filed in the Morgue.","claim":"America: Same Everywhere! One big country, the same everywhere you go."},"claimIntro":{"title":"Two harder claims","todo":"The Herald printed its claim, and a reader wrote in. For each one: make your call (Supported, Misleading, or Not enough evidence), pick the detail that helps you decide, then explain the connection in your own words."},"claimChecks":[{"id":"same","claim":"America: Same Everywhere! One big country, the same everywhere you go.","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"Americans share some ideals, but “the same everywhere” goes too far. Check the chart."},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. It is one country with shared ideals, but its places, land and traditions are very different."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We do have evidence: the map and the chart."}],"details":[{"from":"The Herald:","t":"“America: Same Everywhere!”","ok":false,"say":"That is the claim you are checking, not evidence for it."},{"from":"The Map Room:","t":"New York sits on an ocean harbor. Phoenix sits in the Sonoran Desert.","ok":true,"say":"Yes — the land is very different."},{"from":"The Map Room:","t":"The Harlem Renaissance grew in New York; Juneteenth began in Galveston.","ok":true,"say":"Yes — different places grew different traditions."}],"whyQ":"How does it show that?"},{"id":"rush","by":"A reader writes in","claim":"Mount Rushmore means the same thing to every American.","verdicts":[{"k":"sup","t":"Supported (the evidence shows it’s true)","ok":false,"say":"Read the red pencil notes on the photo again. Does everyone see it the same way?"},{"k":"mis","t":"Misleading (it starts with something true but points to a wrong idea)","ok":true,"say":"Yes. It is a famous American symbol, but for the Lakota it sits on land that was taken."},{"k":"nee","t":"Not enough evidence (we can’t tell yet)","ok":false,"say":"We have evidence. Check the details below."}],"details":[{"from":"The Map Room:","t":"The 1868 treaty promised the Black Hills to the Lakota. The U.S. took them after gold was found.","ok":true,"say":"Yes — the same place carries a very different story for the Lakota."},{"from":"The Map Room:","t":"In 1980 the Supreme Court ruled the taking was wrong; the Lakota have refused the money.","ok":true,"say":"Yes — the disagreement is still going on."},{"from":"The Map Room:","t":"Workers blasted about 450,000 tons of rock off the mountain.","ok":false,"say":"True, but it doesn’t say what the carving means to people."}],"whyQ":"How does it show that?"}],"quizMiss":[{"A":"No law made cities sit by water. People chose water for trade and travel.","B":"People do live inland, like in Phoenix and Chicago. Water helped cities grow."},{"A":"The statue stands for freedom and welcome, not the military.","C":"The statue stands for freedom and welcoming immigrants, not farming."},{"B":"America has many cities, like New York, Houston and Phoenix.","C":"Hundreds of millions of people live in America."}],"planner":{"type":"layout","title":"Plan your Gazette Map Note","why":{"icon":"🗺️","q":"Why plan first?","t":"Editors pick one point and two facts before they write."},"todo":"1. Pick your angle. 2. Pick two places. 3. Pick what the Herald leaves out.","head":{"label":"Your angle: what will your map note say?","own":"Or write your own:","choices":[{"t":"Why here? Water and cities","ok":true,"tip":"Any two cities carry this.","fit":["nyc","hou","phx"],"fitTip":"Good fits: New York and Phoenix.","ideas":["Why Here? Water Built Our Cities","A Harbor, a Bayou, a River"]},{"t":"One symbol, many stories","ok":true,"tip":"The photo and the July 4 row carry this.","fit":["nyc","hou","phx"],"fitTip":"Good fits: Houston (Juneteenth) and New York.","ideas":["One Symbol, Many Stories","Out of Many, One"]}]},"p1Label":"Place 1","p2Label":"Place 2","cmpHd":"Your two places, from the Desk tab.","cmpQ":"Why did each grow there, and what makes each different?","whyLabel":"What the Herald leaves out","factors":["Water helped cities grow","The land is different","Traditions are different","Shared ideals hold us together"],"close":"Good plan. Now write it in your own words in the newsroom below.","job":{"do":"1. Pick an angle. 2. Pick two places. 3. Pick what the Herald leaves out.","why":"A map note needs one clear point, not every fact.","use":"Your plan fills the headline and the first part below."}},"newsroom":{"title":"Your Gazette Map Note","todo":"A Gazette Map Note is a short report: 3 to 5 sentences in your own words. Include a city, a symbol and a tradition. Attach evidence.","trayFoot":"An answer from the chart, a map stop, or a note from the photo is evidence you can use.","trayEmpty":"Nothing saved yet. On the Desk tab: 🧰 Tools, 🖍 Highlight, then <b>＋ Save as evidence</b>.","evMin":2,"whyMin":6,"corMin":15,"corAsk":"Write one or two sentences saying what is true instead.","ideas":["Out of Many, One","Why Here? Water Built Our Cities"],"paras":[{"k":"cmp","t":"Tell the story","short":"Two places (at least 25 words)","kick":"The story","ask":"Use two places: say why each grew there and one thing that makes it different.","ph":"New York grew…","rows":5,"min":25,"ev":true,"notes":["journal1","journal2","cardnotes"],"starters":["grew near","is different because"]},{"k":"exp","t":"Why the Herald is wrong","short":"What “same everywhere” leaves out (at least 15 words)","kick":"The reason","ask":"Explain what “same everywhere” leaves out. Name one shared symbol or day.","ph":"The Herald leaves out…","rows":4,"min":15,"ev":true,"notes":["journal3","claims","cardnotes"],"starters":["The Herald leaves out","Every region shares"]}],"job":{"do":"1. Write each part. 2. Tap ＋ Add evidence and say what it proves.","why":"A map note tells what the map really shows and backs it with evidence.","use":"Your map note prints when you go to press."}},"evHints":{"nudges":[{"after":240,"below":1,"t":"{name,}your drawer is empty. Try an answer in the chart.","choice":"evnudge1"},{"after":540,"below":2,"t":"{name,}one more? Try another city, or a note from the photo.","choice":"evnudge2"}],"check":{"rx":"\\b(cit(y|ies)|new york|houston|phoenix|chicago|los angeles|harbor|bayou|river|canals?|erie|ocean|atlantic|pacific|gulf|lakes?|bay|port|water\\w*|desert|sonoran|coast\\w*|plains?|mountains?|rock\\w*|metro\\w*|suburbs?|urban|regions?|land|hohokam|tohono|akimel|o.odham|native|lakota|black hills|paha sapa|treaty|1868|1980|gold|rushmore|carv\\w*|faces?|presidents?|washington|jefferson|roosevelt|lincoln|harlem|hughes|juneteenth|galveston|vaqueros?|cowboys?|jazz|spirituals?|baskets?|tradition\\w*|culture|july|declaration|independence|1776|flag|eagle|statue|liberty|bell|symbols?|ideals?|monument|memorial|veterans|pluribus|many|one|same|different|1825|1914|1927|1941|1865|2021|2009)\\b","off":"Does this help answer today’s question? Try an answer in the chart.","herald":"That’s the Herald’s own claim. Save a fact that answers it instead.","direction":"That’s a direction, not evidence. Highlight an answer in the chart."},"find":{"cmp":{"t":"Try two cities’ answers in the chart, or a stop on the map.","go":[{"l":"The chart","tab":"desk","sel":"#rg-bs-sun"},{"l":"The map","tab":"dispatch","sel":".rg-zoom"}]},"exp":{"t":"Try the July 4 row, or a red pencil note on the photo.","go":[{"l":"The chart","tab":"desk","sel":"#rg-bs-sun"},{"l":"The photo","tab":"desk","sel":"#rg-bs-picture"}]}}},"readyGroups":[{"t":"Finish the Desk and Fact-Check","k":["notebook","fact"]},{"t":"Write your Gazette Map Note","k":["head","by","cmp","exp","cor","rev","arch"]},{"t":"Add evidence (at least 2, each with your reason)","k":["ev"]},{"t":"Check your own work","k":["self"]}],"selfIntro":"Before you print, check your own work.","selfCheck":["I named at least two places.","I said why a city grew where it did.","I named a symbol or a tradition.","I corrected the Herald’s claim."],"hlCoach":{"title":"Highlight like an editor","tips":[["🟩","Save evidence first.","Drag across an answer in the chart, then tap ＋ Save as evidence. It turns green and goes in your drawer."],["🔑","Key words carry the idea.","Mark the place and the reason: harbor, desert, Juneteenth."],["✂️","Skip the glue words.","Leave the, a, and, of plain — they don’t carry the idea."]],"practice":"Try it on the first answer."},"camera":{"missions":["Snap a symbol near you: a flag, a state seal, a sign for a holiday. What idea does it stand for?"],"how":"Tap 🧰 Tools at the bottom right, then 📷 Snap, then drag a box around anything. You can put your photo in your evidence drawer.","onPage":false},"flags":{"journal-q1":[{"t":"Names three cities","rx":"(new york|houston|phoenix|chicago|los angeles|l\\.?a\\.?|dallas|san antonio|miami|boston|seattle)[\\s\\S]*(new york|houston|phoenix|chicago|los angeles|l\\.?a\\.?|dallas|san antonio|miami|boston|seattle)[\\s\\S]*(new york|houston|phoenix|chicago|los angeles|l\\.?a\\.?|dallas|san antonio|miami|boston|seattle)","n":1},{"t":"Says why water helps","rx":"trade|ship|boat|travel|transport|port|harbor|farm|drink|goods|move","n":1}],"journal-q2":[{"t":"Names a symbol or landmark","rx":"flag|eagle|statue|liberty|bell|rushmore|monument|white house|memorial|anthem|seal","n":1},{"t":"Says what it stands for","rx":"stand|represent|mean|symbol|freedom|unity|welcome|independ|strength|honor|remember|ideal","n":1}],"journal-q3":[{"t":"Says what’s different","rx":"differ|desert|coast|land|tradition|culture|music|region|city|cities|place|weather|divers","n":1},{"t":"Uses evidence","rx":"\\d|new york|houston|phoenix|harlem|juneteenth|galveston|jazz|desert|harbor|bayou|lakota|vaquer|cowboy","n":1}]},"hints":{"journal-q1":["Read the first row of the chart and the third map stop.","What did water give a growing city?","Try: “___, ___ and ___ are big cities. Water helped because ___.”"],"journal-q2":["Read the close after the chart, or the photo notes.","What big idea does it stand for?","Try: “The ___ stands for ___.”"],"journal-q3":["Compare the land and tradition rows in the chart.","What was different? What was the same?","Try: “The Herald is wrong because ___.”"]},"texts":{"hello":"Good morning, Junior Editor. It’s Ms. Avery.","toast":"Ms. Avery has a new story for you. Tap my picture at the top.","opening":[{"t":"The Herald printed one photo of Mount Rushmore and called it “America.”"},{"t":"Let’s see what one photo leaves out. Start on tab 1 and pull back.","choice":"start"}],"choices":{"start":{"scene":"open","list":[{"t":"What does it leave out?","reply":"Oceans, deserts, big cities, and a lot of people. Slide the bar and see."},{"t":"Isn’t Rushmore American?","reply":"It is a famous American symbol. The question is whether one place can stand for every place."},{"t":"I’m ready.","end":true,"reply":"Good. Pull back slowly and read each stop."}]},"evnudge1":{"scene":"desk","list":[{"t":"Show me where.","reply":"Highlight one city’s answer in the chart.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’ve got it.","end":true,"reply":"Good."}]},"evnudge2":{"scene":"desk","list":[{"t":"Show me another.","reply":"Try another city, or the Mount Rushmore photo.","go":{"tab":"desk","sel":"#rg-bs-sun"}},{"t":"I’m okay.","end":true,"reply":"All right."}]}},"beats":{"spyLocked":[{"t":"Sealed. Now go to the Desk tab (tab 2). Your answer opens when the chart is done.","scene":"dispatch"}],"sunDone":[{"t":"The chart is done. Next: the Mount Rushmore photo, just below.","scene":"desk"}],"quizDone":[{"t":"Claims checked. Now the Go to Press tab (tab 4). Plan your map note first, then write.","scene":"factcheck"}]}},"voice":[{"at":"dispatch","slot":"v1","label":"One photo","script":"Good morning, Junior Editor. The Herald printed one photo and called it America. Before you agree, pull back. Slide slowly, read each stop, and notice what one photo leaves out. Then seal your gut call."},{"at":"desk","slot":"v2","label":"Same and different","script":"Three cities, four questions. Water helped all of them grow, but the land and the traditions are different. Then July Fourth: all three say the same thing. That's the pattern a good map note explains."}],"cues":{},"cueWords":{},"audioBudget":{"hold":"Q4 audio hold: scripts only, nothing recorded, 0 credits used","perLesson":1050,"target":998,"rows":[{"clip":"v1-memo-dispatch","allot":275,"chars":202},{"clip":"v2-memo-desk","allot":275,"chars":200},{"clip":"text-open-1","allot":125,"chars":71},{"clip":"text-open-2","allot":125,"chars":66},{"clip":"text-spyLocked","allot":125,"chars":81},{"clip":"text-quizDone","allot":125,"chars":86}],"used":0,"ledgerTotal":39112}}</script>
+<script src="assets/sparkle/rg-sparkle.js"></script>
 </body>
 </html>
