@@ -1,0 +1,329 @@
+{
+ "id": "g5ss-vr-29",
+ "week": 29,
+ "lesson": "5.11.04",
+ "lessonA": "5.11.03",
+ "lessonTitle": "Bill of Rights and Limits on Government",
+ "title": "The Rights Gallery",
+ "emoji": "🗞️",
+ "pattern": "A",
+ "canvasName": "5.11.04 VR · The Rights Gallery",
+ "details": [
+  "📅 Q4 · Unit 11 Constitution and Constitutional Republic",
+  "📖 Week 29 · goes with Lesson 5.11.04",
+  "📋 SS.5.CG.1.2 · SS.5.CG.1.3 · SS.5.CG.1.4 · SS.5.CG.2.3 · SS.5.CG.2.4 · SS.5.CG.2.5 · SS.5.CG.3.1 · SS.5.CG.3.2 · TEKS 14(B), 15(B)–(C), 19(A)",
+  "⏱ About 15 minutes"
+ ],
+ "map": "Optima Gallery",
+ "mapWord": "Gallery",
+ "badge": {
+  "emoji": "🪪",
+  "name": "Press Pass 29",
+  "line": "Only reporters on assignment earn this one. You went where the story is, and you brought back proof."
+ },
+ "stamp": "Copy Desk · CHECKED",
+ "hook": {
+  "look": "An <b>assignment</b> is a reporter’s job card.",
+  "head": "Assignment 29 · The Rights Gallery",
+  "sub": "The Republic Gazette",
+  "rows": [
+   [
+    "Story",
+    "Rights that limit what government can do"
+   ],
+   [
+    "For",
+    "Ms. Avery, Editor-in-Chief"
+   ],
+   [
+    "Reporter",
+    "You, a Junior Editor"
+   ]
+  ],
+  "icon": "📜",
+  "alt": "A scroll",
+  "cap": "Ten amendments were ratified on December 15, 1791.",
+  "note": "The Herald says rights come with no limits and no responsibility. Build a gallery that shows what the Bill of Rights limits."
+ },
+ "avery": {
+  "brief": "The Bill of Rights limits the government. Build a gallery of 1st Amendment freedoms and the 4th, then send one photo.",
+  "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each piece, then copy your story into Canvas."
+ },
+ "vr": {
+  "h3": "Build the Rights Gallery",
+  "look": "An <b>amendment</b> is a change added to the Constitution. The first ten are the Bill of Rights. This map is the Optima Gallery, an empty gallery.",
+  "groups": [
+   {
+    "title": "One right per object",
+    "models": [
+     {
+      "name": "Folded Newspaper",
+      "word": "Newspaper",
+      "icon": "📰",
+      "alt": "A newspaper",
+      "why": "1st: freedom of the press"
+     },
+     {
+      "name": "Handheld Microphone",
+      "word": "Microphone",
+      "icon": "🎤",
+      "alt": "A microphone",
+      "why": "1st: freedom of speech"
+     },
+     {
+      "name": "Williamsburg - Church Pew",
+      "word": "Pew",
+      "icon": "⛪",
+      "alt": "A church bench",
+      "why": "1st: freedom of religion"
+     },
+     {
+      "name": "Bench",
+      "word": "Bench",
+      "icon": "🪑",
+      "alt": "A bench",
+      "why": "1st: assembling peacefully"
+     },
+     {
+      "name": "Quill White",
+      "word": "Quill",
+      "icon": "🪶",
+      "alt": "A feather pen",
+      "why": "1st: petition"
+     },
+     {
+      "name": "Modern House",
+      "word": "Modern House",
+      "icon": "🏠",
+      "alt": "A house",
+      "why": "4th: no unreasonable searches"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "where": "🖥️ Before your headset",
+    "title": "Get ready",
+    "html": "<p>In VR, type each <b>gray word</b> in the <b>Models</b> search box.</p>@MODELS@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+   },
+   {
+    "where": "🥽 In VR",
+    "title": "Go in",
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Gallery</b> in <b>Filter environments</b>. Click <b>Optima Gallery</b>, then <b>Begin Solo</b>.</p>"
+   },
+   {
+    "title": "Build the gallery",
+    "html": "<p>Make a row: <b>newspaper</b>, <b>microphone</b>, <b>pew</b>, <b>bench</b>, <b>quill</b>. That row is the 1st Amendment. Put the <b>house</b> a little apart, for the 4th.</p>"
+   },
+   {
+    "title": "Take your photo and send it",
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new photo.</div>"
+   },
+   {
+    "where": "✅ After",
+    "title": "Check and leave",
+    "html": "<p>Press the <b>Meta button</b>, then <b>Quit</b>. Check that your photo is in Canvas. Not there? See <b>Having trouble in VR?</b></p>"
+   }
+  ],
+  "extra": {
+   "after": 3,
+   "html": "Walk down the row. The 1st Amendment begins, “Congress shall make no law.” It tells the government what it cannot do."
+  },
+  "full": "One photo of the 1st Amendment row and the house apart from it."
+ },
+ "studio": {
+  "kicker": "Copy Desk · no headset",
+  "title": "Rights Memory Match",
+  "look": "Each picture card stands for a right from our lesson. Each name card names it.",
+  "do": "Flip two cards at a time. Match each picture to its right.",
+  "game": {
+   "type": "memory",
+   "cols": [
+    "Picture",
+    "Right"
+   ],
+   "labels": {
+    "step": "Flip two cards. Match a picture and its right."
+   },
+   "pairs": [
+    {
+     "a": {
+      "icon": "📰",
+      "cap": "Printing the news",
+      "alt": "A newspaper"
+     },
+     "b": "Freedom of the press (1st)",
+     "ok": "A match!"
+    },
+    {
+     "a": {
+      "icon": "⛪",
+      "cap": "Worship as you choose",
+      "alt": "A church"
+     },
+     "b": "Freedom of religion (1st)",
+     "ok": "A match!"
+    },
+    {
+     "a": {
+      "icon": "🏠",
+      "cap": "A warrant to search a home",
+      "alt": "A house"
+     },
+     "b": "No unreasonable searches (4th)",
+     "ok": "A match!"
+    },
+    {
+     "a": {
+      "icon": "✍️",
+      "cap": "Asking government to change",
+      "alt": "A hand writing"
+     },
+     "b": "Petition (1st)",
+     "ok": "A match!"
+    },
+    {
+     "a": {
+      "icon": "📋",
+      "cap": "A list can’t name every right",
+      "alt": "A list"
+     },
+     "b": "Other rights the people keep (9th)",
+     "ok": "A match!"
+    },
+    {
+     "a": {
+      "icon": "🏛️",
+      "cap": "Powers not given to the nation",
+      "alt": "A building"
+     },
+     "b": "Kept by the states or the people (10th)",
+     "ok": "A match!"
+    }
+   ],
+   "layout": [
+    {
+     "p": 0,
+     "s": "a"
+    },
+    {
+     "p": 3,
+     "s": "b"
+    },
+    {
+     "p": 1,
+     "s": "b"
+    },
+    {
+     "p": 4,
+     "s": "a"
+    },
+    {
+     "p": 2,
+     "s": "a"
+    },
+    {
+     "p": 5,
+     "s": "b"
+    },
+    {
+     "p": 0,
+     "s": "b"
+    },
+    {
+     "p": 5,
+     "s": "a"
+    },
+    {
+     "p": 3,
+     "s": "a"
+    },
+    {
+     "p": 1,
+     "s": "a"
+    },
+    {
+     "p": 4,
+     "s": "b"
+    },
+    {
+     "p": 2,
+     "s": "b"
+    }
+   ],
+   "miss": "Not a match. Remember where they were.",
+   "done": "All 6 pairs found."
+  },
+  "notes": {
+   "head": "🧩 Build it in words",
+   "do": "One note per model: where it goes, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The model’s name doesn’t count as a detail.",
+   "terms": [
+    "Bill of Rights",
+    "amendment",
+    "Madison",
+    "1789",
+    "1791",
+    "ratified",
+    "speech",
+    "religion",
+    "press",
+    "assembly",
+    "warrant",
+    "search",
+    "2nd Amendment",
+    "9th",
+    "10th",
+    "states",
+    "limits",
+    "government",
+    "responsibility",
+    "Congress shall make no law",
+    "threats",
+    "lies",
+    "peacefully",
+    "three branches",
+    "Congress",
+    "tyranny",
+    "rights"
+   ]
+  },
+  "write": {
+   "min": 20,
+   "frames": [
+    {
+     "lead": "A limit on government",
+     "starter": "The Bill of Rights protects people by ..."
+    },
+    {
+     "lead": "A responsibility",
+     "starter": "One right comes with the responsibility to ..."
+    }
+   ],
+   "chips": [
+    "Bill of Rights",
+    "amendment",
+    "warrant",
+    "petition",
+    "responsibility",
+    "limits"
+   ]
+  },
+  "reflect": {
+   "leads": [
+    "Something I noticed",
+    "The hardest part, and why",
+    "What I’ll watch for next time"
+   ],
+   "starters": [
+    "I noticed that ...",
+    "The hardest part was ... because ...",
+    "Next time I will watch for ..."
+   ],
+   "do": "3 sentences, <b>20 or more words</b>. Say why in the second, with “because.”",
+   "min": 20
+  },
+  "copyLabel": "Copy my story",
+  "full": "All 4 checklist items ✓, then your story pasted into Canvas."
+ }
+}
