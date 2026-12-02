@@ -1,0 +1,312 @@
+{
+ "id": "g5ss-vr-19",
+ "week": 19,
+ "lesson": "5.08.02",
+ "lessonA": "5.08.01",
+ "lessonTitle": "Parliamentary Acts and Colonial Grievances",
+ "title": "The Tax Table",
+ "emoji": "🧾",
+ "pattern": "A",
+ "canvasName": "5.08.02 VR · The Tax Table",
+ "details": [
+  "📅 Q3 · Unit 8 Road to Revolution",
+  "📖 Week 19 · goes with Lesson 5.08.02",
+  "📋 SS.5.A.5.1 · SS.5.A.5.2 · SS.5.A.5.3 · SS.5.A.5.4 · SS.5.CG.1.1 · SS.5.CG.2.1 · SS.5.CG.2.2 · SS.5.CG.2.6 · TEKS 2(A), 14(A)",
+  "⏱ About 15 minutes"
+ ],
+ "map": "Historical City (Day)",
+ "mapWord": "Historical",
+ "badge": {
+  "emoji": "🪪",
+  "name": "Press Pass 19",
+  "line": "Only reporters on assignment earn this one. You went where the story is, and you brought back proof."
+ },
+ "stamp": "Copy Desk · CHECKED",
+ "hook": {
+  "look": "An <b>assignment</b> is a reporter’s job card.",
+  "head": "Assignment 19 · The Tax Table",
+  "sub": "The Republic Gazette",
+  "rows": [
+   [
+    "Story",
+    "Four acts, and what colonists argued about"
+   ],
+   [
+    "For",
+    "Ms. Avery, Editor-in-Chief"
+   ],
+   [
+    "Reporter",
+    "You, a Junior Editor"
+   ]
+  ],
+  "img": "broadside",
+  "alt": "A printed sheet from 1766 with lines of old-style type",
+  "cap": "A Boston broadside, 1766. Library of Congress.",
+  "note": "The Herald says colonists only disliked paying taxes. Build the four acts, and let the evidence show what they argued about."
+ },
+ "avery": {
+  "brief": "Parliament passed four acts in ten years. Build them in order on a city street, then send me one photo.",
+  "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each piece, then copy your story into Canvas."
+ },
+ "vr": {
+  "h3": "Build the Tax Table",
+  "look": "An <b>act</b> is a law. Parliament, Britain’s lawmakers, passed four acts that taxed the colonies. This map is Historical City. It stands in for a colonial city like Boston.",
+  "groups": [
+   {
+    "title": "One station for each act",
+    "models": [
+     {
+      "name": "Empty Sack",
+      "word": "Empty Sack",
+      "icon": "🍬",
+      "alt": "A cloth sack",
+      "why": "Sugar Act, 1764"
+     },
+     {
+      "name": "Folded Newspaper",
+      "word": "Newspaper",
+      "icon": "📰",
+      "alt": "A folded newspaper",
+      "why": "Stamp Act, 1765"
+     },
+     {
+      "name": "Williamsburg - Playing Card Deck",
+      "word": "Card Deck",
+      "icon": "🃏",
+      "alt": "A deck of cards",
+      "why": "Stamp Act: cards were taxed too"
+     },
+     {
+      "name": "Glass Bottle Content",
+      "word": "Glass Bottle",
+      "icon": "🫙",
+      "alt": "A glass bottle",
+      "why": "Glass: Townshend Acts, 1767"
+     },
+     {
+      "name": "Crate",
+      "word": "Crate",
+      "icon": "📦",
+      "alt": "A wooden crate",
+      "count": 3,
+      "why": "Tea chests: Tea Act, 1773"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "where": "🖥️ Before your headset",
+    "title": "Get ready",
+    "html": "<p>In VR, type each <b>gray word</b> in the <b>Models</b> search box.</p>@MODELS@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+   },
+   {
+    "where": "🥽 In VR",
+    "title": "Go in",
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Historical</b> in <b>Filter environments</b>. Click <b>Historical City (Day)</b>, then <b>Begin Solo</b>.</p>"
+   },
+   {
+    "title": "Build the tax table",
+    "html": "<p>Make a line of 4 stations, oldest on the left. Station 1: the <b>sack</b>. Station 2: the <b>newspaper</b> and the <b>card deck</b>. Station 3: the <b>glass bottle</b>. Station 4: the 3 <b>crates</b>.</p><p>Leave space between the stations, so each act stands alone.</p>"
+   },
+   {
+    "title": "Take your photo and send it",
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new photo.</div>"
+   },
+   {
+    "where": "✅ After",
+    "title": "Check and leave",
+    "html": "<p>Press the <b>Meta button</b>, then <b>Quit</b>. Check that your photo is in Canvas. Not there? See <b>Having trouble in VR?</b></p>"
+   }
+  ],
+  "extra": {
+   "after": 3,
+   "html": "Stand at station 4. In Boston, colonists dumped 342 chests of British tea into the harbor."
+  },
+  "full": "One photo that shows all 4 stations in order, from the sack to the crates."
+ },
+ "studio": {
+  "kicker": "Copy Desk · no headset",
+  "title": "Which Act?",
+  "look": "A <b>timeline</b> shows events in order. Each part is one act.",
+  "do": "Read the card. Tap the act it goes with, or drag the card there.",
+  "game": {
+   "type": "timeline",
+   "cols": [
+    "Act",
+    "Cards"
+   ],
+   "slots": [
+    {
+     "key": "s64",
+     "when": "1764 · Sugar Act"
+    },
+    {
+     "key": "s65",
+     "when": "1765 · Stamp Act"
+    },
+    {
+     "key": "s67",
+     "when": "1767 · Townshend Acts"
+    },
+    {
+     "key": "s73",
+     "when": "1773 · Tea Act"
+    }
+   ],
+   "miss": "Not that act. Read the card again: what was taxed, or what happened?",
+   "done": "Four acts in ten years. Each one pushed colonists to defend their rights.",
+   "cards": [
+    {
+     "name": "Smuggling trials with no colonial jury",
+     "what": "",
+     "clue": "A rule",
+     "slot": "s64",
+     "icon": "⚖️",
+     "alt": "Scales",
+     "ok": "Yes."
+    },
+    {
+     "name": "A tax on sugar and molasses",
+     "what": "",
+     "clue": "A tax",
+     "slot": "s64",
+     "icon": "🍬",
+     "alt": "Candy",
+     "ok": "Yes."
+    },
+    {
+     "name": "A tax stamp on newspapers and cards",
+     "what": "",
+     "clue": "A tax",
+     "slot": "s65",
+     "icon": "📰",
+     "alt": "A newspaper",
+     "ok": "Yes. The first direct tax."
+    },
+    {
+     "name": "Nine colonies send delegates",
+     "what": "",
+     "clue": "A protest",
+     "slot": "s65",
+     "icon": "🤝",
+     "alt": "A handshake",
+     "ok": "Yes. The Stamp Act Congress."
+    },
+    {
+     "name": "A tax on glass, paper, paint and tea",
+     "what": "",
+     "clue": "A tax",
+     "slot": "s67",
+     "icon": "🫙",
+     "alt": "A jar",
+     "ok": "Yes."
+    },
+    {
+     "name": "Spinning bees",
+     "what": "The Daughters of Liberty made cloth.",
+     "clue": "A protest",
+     "slot": "s67",
+     "icon": "🧶",
+     "alt": "Yarn",
+     "ok": "Yes."
+    },
+    {
+     "name": "Only one company may sell tea",
+     "what": "",
+     "clue": "A rule",
+     "slot": "s73",
+     "icon": "🫖",
+     "alt": "A teapot",
+     "ok": "Yes. A monopoly."
+    },
+    {
+     "name": "342 chests in Boston Harbor",
+     "what": "",
+     "clue": "A protest",
+     "slot": "s73",
+     "icon": "📦",
+     "alt": "A box",
+     "ok": "Yes."
+    }
+   ]
+  },
+  "notes": {
+   "head": "🧩 Build it in words",
+   "do": "One note per model: where it goes, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The model’s name doesn’t count as a detail.",
+   "terms": [
+    "Parliament",
+    "Sugar Act",
+    "Stamp Act",
+    "Townshend",
+    "Tea Act",
+    "1764",
+    "1765",
+    "1767",
+    "1773",
+    "sugar",
+    "molasses",
+    "jury",
+    "smuggling",
+    "boycott",
+    "direct tax",
+    "representation",
+    "consent",
+    "Stamp Act Congress",
+    "Daughters of Liberty",
+    "spinning",
+    "East India Company",
+    "monopoly",
+    "Boston Tea Party",
+    "342",
+    "tea",
+    "British subjects",
+    "delegates",
+    "petition",
+    "rights",
+    "paint",
+    "paper"
+   ]
+  },
+  "write": {
+   "min": 20,
+   "frames": [
+    {
+     "lead": "What were they really arguing about?",
+     "starter": "Colonists protested because they had no ..."
+    },
+    {
+     "lead": "Pick one act",
+     "starter": "The ... Act made colonists angry because ..."
+    }
+   ],
+   "chips": [
+    "Parliament",
+    "representation",
+    "consent",
+    "boycott",
+    "Stamp Act",
+    "Tea Act",
+    "rights",
+    "petition"
+   ]
+  },
+  "reflect": {
+   "leads": [
+    "Something I noticed",
+    "The hardest part, and why",
+    "What I’ll watch for next time"
+   ],
+   "starters": [
+    "I noticed that ...",
+    "The hardest part was ... because ...",
+    "Next time I will watch for ..."
+   ],
+   "do": "3 sentences, <b>20 or more words</b>. Say why in the second, with “because.”",
+   "min": 20
+  },
+  "copyLabel": "Copy my story",
+  "full": "All 4 checklist items ✓, then your story pasted into Canvas."
+ }
+}
