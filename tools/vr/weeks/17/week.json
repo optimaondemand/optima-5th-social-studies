@@ -1,0 +1,270 @@
+{
+ "id": "g5ss-vr-17",
+ "week": 17,
+ "lesson": "5.07.06",
+ "lessonA": "5.07.05",
+ "lessonTitle": "Triangular Trade",
+ "title": "The Port Ledger",
+ "emoji": "📒",
+ "pattern": "A",
+ "canvasName": "5.07.06 VR · The Port Ledger",
+ "details": [
+  "📅 Q3 · Unit 7 Colonial America",
+  "📖 Week 17 · goes with Lesson 5.07.06",
+  "📋 SS.5.A.4.1 · SS.5.A.4.5 · SS.5.A.4.6 · SS.5.AA.1.1 · TEKS 9(A), 10(A), 11(B)",
+  "⏱ About 15 minutes"
+ ],
+ "map": "Colonial Williamsburg",
+ "mapWord": "Williamsburg",
+ "badge": {
+  "emoji": "🪪",
+  "name": "Press Pass 17",
+  "line": "Only reporters on assignment earn this one. You went where the story is, and you brought back proof."
+ },
+ "stamp": "Copy Desk · CHECKED",
+ "hook": {
+  "look": "An <b>assignment</b> is a reporter’s job card.",
+  "head": "Assignment 17 · The Port Ledger",
+  "sub": "The Republic Gazette",
+  "rows": [
+   [
+    "Story",
+    "The goods, the money and the harm"
+   ],
+   [
+    "For",
+    "Ms. Avery, Editor-in-Chief"
+   ],
+   [
+    "Reporter",
+    "You, a Junior Editor"
+   ]
+  ],
+  "img": "trademap",
+  "alt": "A modern map of the Atlantic Ocean with arrows between Europe, Africa and the Americas",
+  "cap": "A map of the trade, made in 2025 to teach. Wikimedia Commons (CC0).",
+  "note": "The Hasty Herald printed “Triangular Trade: Just Business!” A ledger can show the money. Can it show the whole truth?"
+ },
+ "avery": {
+  "brief": "Ship clerks kept ledgers of the trade. Build the goods of the first and third legs, and leave the Middle Passage as an empty gap.",
+  "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each piece, then copy your story into Canvas."
+ },
+ "vr": {
+  "h3": "Build the Port Ledger",
+  "look": "A <b>ledger</b> is a book where a clerk wrote down goods and money. This map is Colonial Williamsburg, Virginia. It stands in for a colonial port town like Newport, Rhode Island.",
+  "groups": [
+   {
+    "title": "Goods from the first and third legs",
+    "models": [
+     {
+      "name": "Crate",
+      "word": "Crate",
+      "icon": "📦",
+      "alt": "A wooden crate",
+      "count": 2,
+      "why": "Cloth and tools from Britain"
+     },
+     {
+      "name": "Basket Rum Bottle",
+      "word": "Rum",
+      "icon": "🍾",
+      "alt": "A bottle in a basket",
+      "why": "Rum from New England"
+     },
+     {
+      "name": "Williamsburg - Wooden Barrel",
+      "word": "Wooden Barrel",
+      "icon": "🛢️",
+      "alt": "A wooden barrel",
+      "count": 2,
+      "why": "Molasses"
+     },
+     {
+      "name": "Potato Sack",
+      "word": "Potato Sack",
+      "icon": "🌾",
+      "alt": "A cloth sack",
+      "count": 2,
+      "why": "No sugar sack exists. This stands in for sugar and rice"
+     },
+     {
+      "name": "Gold Coin",
+      "word": "Gold Coin",
+      "icon": "🪙",
+      "alt": "A gold coin",
+      "count": 2,
+      "why": "The profit"
+     },
+     {
+      "name": "Quill Brown",
+      "word": "Quill",
+      "icon": "🪶",
+      "alt": "A feather pen",
+      "why": "The clerk’s ledger"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "where": "🖥️ Before your headset",
+    "title": "Get ready",
+    "html": "<p>In VR, type each <b>gray word</b> in the <b>Models</b> search box.</p>@MODELS@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+   },
+   {
+    "where": "🥽 In VR",
+    "title": "Go in",
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Williamsburg</b> in <b>Filter environments</b>. Click <b>Colonial Williamsburg</b>, then <b>Begin Solo</b>.</p>"
+   },
+   {
+    "title": "Build the ledger",
+    "html": "<p>Make two piles with a wide gap between. Pile 1: <b>crates</b> and <b>rum</b> (to Africa). Pile 2: <b>barrels</b> and <b>sacks</b> (to Europe). Put the <b>coins</b> and <b>quill</b> at the top of the gap.</p><p>Leave the gap empty. It stands for the Middle Passage. We don’t build it: it carried people, not goods.</p>"
+   },
+   {
+    "title": "Take your photo and send it",
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new photo.</div>"
+   },
+   {
+    "where": "✅ After",
+    "title": "Check and leave",
+    "html": "<p>Press the <b>Meta button</b>, then <b>Quit</b>. Check that your photo is in Canvas. Not there? See <b>Having trouble in VR?</b></p>"
+   }
+  ],
+  "extra": {
+   "after": 3,
+   "html": "Stand by the quill. Clerks wrote captured people down as merchandise. An honest editor checks the words."
+  },
+  "full": "One photo that shows both piles, the empty gap, the coins and the quill."
+ },
+ "studio": {
+  "kicker": "Copy Desk · no headset",
+  "title": "Fix the Herald’s Ledger",
+  "look": "Each sentence is from our lesson. One word is missing.",
+  "do": "Tap the word that finishes the sentence, or drag it into the blank.",
+  "game": {
+   "type": "fill",
+   "cols": [
+    "Sentence",
+    "Missing word"
+   ],
+   "sentences": [
+    {
+     "text": "On the first leg, ships carried cloth, metal tools and alcohol to West ___.",
+     "answer": "Africa",
+     "ok": "Yes."
+    },
+    {
+     "text": "The second leg, the ___, forced enslaved Africans across the Atlantic.",
+     "answer": "Middle Passage",
+     "ok": "Yes. It carried people, not goods."
+    },
+    {
+     "text": "On the third leg, crops like sugar and ___ were shipped to Europe.",
+     "answer": "molasses",
+     "ok": "Yes."
+    },
+    {
+     "text": "Historians estimate that about ___ million Africans were forced onto slave ships.",
+     "answer": "12.5",
+     "ok": "Yes."
+    },
+    {
+     "text": "In 1789, Olaudah ___ published his life story to help end the slave trade.",
+     "answer": "Equiano",
+     "ok": "Yes."
+    },
+    {
+     "text": "A ___ is a trader who buys and sells goods to make money.",
+     "answer": "merchant",
+     "ok": "Yes. Merc means trade."
+    }
+   ],
+   "words": [
+    "Africa",
+    "Middle Passage",
+    "molasses",
+    "12.5",
+    "Equiano",
+    "merchant",
+    "Asia",
+    "cotton"
+   ],
+   "miss": "Not that word. Read the whole sentence again.",
+   "done": "The ledger is fixed. It names the money and the harm to people."
+  },
+  "notes": {
+   "head": "🧩 Build it in words",
+   "do": "One note per model: where it goes, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The model’s name doesn’t count as a detail.",
+   "terms": [
+    "cloth",
+    "metal tools",
+    "alcohol",
+    "West Africa",
+    "Africa",
+    "Britain",
+    "Bristol",
+    "Liverpool",
+    "Europe",
+    "Caribbean",
+    "sugar",
+    "molasses",
+    "tobacco",
+    "rice",
+    "indigo",
+    "New England",
+    "Rhode Island",
+    "merchant",
+    "profit",
+    "planter",
+    "Middle Passage",
+    "enslaved",
+    "Equiano",
+    "first leg",
+    "third leg",
+    "triangular",
+    "merchandise",
+    "ledger",
+    "clerk",
+    "Atlantic",
+    "Americas"
+   ]
+  },
+  "write": {
+   "min": 20,
+   "frames": [
+    {
+     "lead": "What did the Herald leave out?",
+     "starter": "The Herald’s headline left out ..."
+    },
+    {
+     "lead": "What should an honest ledger say?",
+     "starter": "An honest editor never calls ..."
+    }
+   ],
+   "chips": [
+    "Middle Passage",
+    "merchant",
+    "profit",
+    "enslaved Africans",
+    "Equiano",
+    "harm"
+   ]
+  },
+  "reflect": {
+   "leads": [
+    "Something I noticed",
+    "The hardest part, and why",
+    "What I’ll watch for next time"
+   ],
+   "starters": [
+    "I noticed that ...",
+    "The hardest part was ... because ...",
+    "Next time I will watch for ..."
+   ],
+   "do": "3 sentences, <b>20 or more words</b>. Say why in the second, with “because.”",
+   "min": 20
+  },
+  "copyLabel": "Copy my story",
+  "full": "All 4 checklist items ✓, then your story pasted into Canvas."
+ }
+}
