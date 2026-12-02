@@ -2616,11 +2616,11 @@ html, body {
    "use": "You can use the word in your Gazette Correction."
   }
  },
- "claimIntro": "The Herald printed two quick claims. Check each one, one at a time: is it Supported, Misleading, or is there Not enough evidence?",
+ "redpencil":{"claim":"Foreign alliances were helpful but not essential."},"claimIntro": "The Herald printed two quick claims. Check each one, one at a time: is it Supported, Misleading, or is there Not enough evidence?",
  "claimChecks": [
   {
    "id": "notessential",
-   "claim": "The Hasty Herald says: “Foreign help was helpful, but not essential.”",
+   "claim":"Foreign help was helpful, but not essential.",
    "verdicts": [
     {
      "k": "sup",
@@ -2665,7 +2665,7 @@ html, body {
   },
   {
    "id": "onlyfrance",
-   "claim": "The Herald says: “If anyone helped, it was only France.”",
+   "claim":"If anyone helped, it was only France.",
    "verdicts": [
     {
      "k": "sup",
@@ -2866,10 +2866,7 @@ html, body {
   }
  },
  "evHints": {
-  "nudges": {
-   "ev1": "evnudge1",
-   "ev2": "evnudge2"
-  },
+  "nudges":[{"after":240,"below":1,"t":"{name,}your drawer is empty. Try a “what it made possible” line from one of the helpers.","choice":"evnudge1"},{"after":540,"below":2,"t":"{name,}one more? Try a line that shows the war could be lost without this help.","choice":"evnudge2"}],
   "check": {
    "rx": "franc|spain|lafayette|steuben|pulaski|kosciuszko|navy|army|allianc|ally|essential|soldier|money|weapon|train|cavalry|engineer|yorktown|saratoga|valley forge|nation|officer|poland|prussia",
    "off": "This looks like directions, not evidence. Try a “what it made possible” line from a helper.",
@@ -3905,6 +3902,17 @@ html, body {
     </div>
   </div>
 
+  <div class="content-section word-desk">
+    <h2>🔤 The Word Desk: <em>lig / ly</em> means &ldquo;to bind&rdquo; or &ldquo;to tie&rdquo;</h2>
+    <p>Many English words come from the Latin <em>ligare</em>, &ldquo;to bind or tie.&rdquo; You can spot it as <strong>lig</strong> or <strong>ly</strong>.</p>
+    <ul>
+      <li><strong>ally</strong> (al + ly): a partner bound to your side</li>
+      <li><strong>alliance</strong> (al + li + ance): nations bound together</li>
+      <li><strong>obligation</strong> (ob + lig + ation): a duty that binds you</li>
+    </ul>
+    <p><strong>Discovery:</strong> An <strong>ally</strong> is bound to your side; an <strong>alliance</strong> binds nations together. Same root, <em>lig / ly</em>. The colonies could not <strong>rely</strong> on winning alone.</p>
+    <p><em>Try it: use the word <strong>ally</strong> or <strong>alliance</strong> in a sentence about the Revolution.</em></p>
+  </div>
   <div class="reflection-block">
     <h3>📓 Editor's Notebook</h3>
     <p style="font-family:'Crimson Text',Georgia,serif;font-size:14px;color:var(--ink-soft);font-style:italic;margin-bottom:10px;">
@@ -3941,17 +3949,6 @@ html, body {
 
 
   <div class="tab-next-btn-wrap">
-  <div class="content-section word-desk">
-    <h2>🔤 The Word Desk: <em>lig / ly</em> means &ldquo;to bind&rdquo; or &ldquo;to tie&rdquo;</h2>
-    <p>Many English words come from the Latin <em>ligare</em>, &ldquo;to bind or tie.&rdquo; You can spot it as <strong>lig</strong> or <strong>ly</strong>.</p>
-    <ul>
-      <li><strong>ally</strong> (al + ly): a partner bound to your side</li>
-      <li><strong>alliance</strong> (al + li + ance): nations bound together</li>
-      <li><strong>obligation</strong> (ob + lig + ation): a duty that binds you</li>
-    </ul>
-    <p><strong>Discovery:</strong> An <strong>ally</strong> is bound to your side; an <strong>alliance</strong> binds nations together. Same root, <em>lig / ly</em>. The colonies could not <strong>rely</strong> on winning alone.</p>
-    <p><em>Try it: use the word <strong>ally</strong> or <strong>alliance</strong> in a sentence about the Revolution.</em></p>
-  </div>
 
     <button class="tab-next-btn" onclick="switchTab('factcheck')">Continue to ✏️ Fact-Check →</button>
   </div>
@@ -4367,7 +4364,7 @@ function refreshGathered() {
   // Front Page Brief
   const headline = document.getElementById('brief-headline').value.trim();
   const briefBody = document.getElementById('brief-body').value.trim();
-  lines.push('--- FRONT PAGE BRIEF ---');
+  lines.push('--- GAZETTE CORRECTION ---');
   lines.push('Headline: ' + (headline || '(blank)'));
   lines.push('Byline: ' + (byname || '(blank)'));
   lines.push('');

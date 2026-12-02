@@ -2582,11 +2582,11 @@ html, body {
    "use": "You can use the word in your Front Page Brief."
   }
  },
- "claimIntro": "The Herald printed two quick claims. Check each one, one at a time: is it Supported, Misleading, or is there Not enough evidence?",
+ "redpencil":{"claim":"The American Revolution ended simply because the Continental Army grew stronger over time. Better soldiers meant better results, and that's all there is to it."},"claimIntro": "The Herald printed two quick claims. Check each one, one at a time: is it Supported, Misleading, or is there Not enough evidence?",
  "claimChecks": [
   {
    "id": "yorktownover",
-   "claim": "The Hasty Herald says: “The war was over the moment Yorktown was won in 1781.”",
+   "claim":"The war was over the moment Yorktown was won in 1781.",
    "verdicts": [
     {
      "k": "sup",
@@ -2631,7 +2631,7 @@ html, body {
   },
   {
    "id": "onereason",
-   "claim": "The Herald says: “The war ended for one simple reason — a stronger army.”",
+   "claim":"The war ended for one simple reason — a stronger army.",
    "verdicts": [
     {
      "k": "sup",
@@ -2832,10 +2832,7 @@ html, body {
   }
  },
  "evHints": {
-  "nudges": {
-   "ev1": "evnudge1",
-   "ev2": "evnudge2"
-  },
+  "nudges":[{"after":240,"below":1,"t":"{name,}your drawer is empty. Try a “what it led to” line from one of the chains.","choice":"evnudge1"},{"after":540,"below":2,"t":"{name,}one more? Try the Treaty of Paris or the two years after Yorktown.","choice":"evnudge2"}],
   "check": {
    "rx": "cost|expens|debt|taxpay|money|yorktown|navy|surrender|parliament|vote|treaty|paris|1781|1782|1783|peace|talks|negotiat|independen|factor|economic|military|politic|britain",
    "off": "This looks like directions, not evidence. Try a “what it led to” line from one of the links.",
@@ -3864,6 +3861,18 @@ html, body {
     </div>
   </div>
 
+  <div class="content-section word-desk">
+    <h2>🔤 The Word Desk: <em>fin</em> means &ldquo;end&rdquo; or &ldquo;boundary&rdquo;</h2>
+    <p>Many English words come from the Latin <em>finis</em>, &ldquo;end or boundary.&rdquo; You can spot it as <strong>fin</strong>.</p>
+    <ul>
+      <li><strong>final</strong> (fin + al): at the very end; last</li>
+      <li><strong>finish</strong> (fin + ish): to bring to an end</li>
+      <li><strong>finale</strong> (fin + ale): the ending of a show or event</li>
+      <li><strong>infinite</strong> (in + fin + ite): having no end</li>
+    </ul>
+    <p><strong>Discovery:</strong> Yorktown wasn&rsquo;t the <strong>finale</strong>. The Treaty of Paris in 1783 was the <strong>final</strong> act that brought the war to an end. Same root, <em>fin</em>.</p>
+    <p><em>Try it: use the word <strong>final</strong> or <strong>finish</strong> in a sentence about the end of the war.</em></p>
+  </div>
   <div class="reflection-block">
     <h3>📓 Editor's Notebook</h3>
     <p style="font-family:'Crimson Text',Georgia,serif;font-size:14px;color:var(--ink-soft);font-style:italic;margin-bottom:10px;">
@@ -3900,18 +3909,6 @@ html, body {
 
 
   <div class="tab-next-btn-wrap">
-  <div class="content-section word-desk">
-    <h2>🔤 The Word Desk: <em>fin</em> means &ldquo;end&rdquo; or &ldquo;boundary&rdquo;</h2>
-    <p>Many English words come from the Latin <em>finis</em>, &ldquo;end or boundary.&rdquo; You can spot it as <strong>fin</strong>.</p>
-    <ul>
-      <li><strong>final</strong> (fin + al): at the very end; last</li>
-      <li><strong>finish</strong> (fin + ish): to bring to an end</li>
-      <li><strong>finale</strong> (fin + ale): the ending of a show or event</li>
-      <li><strong>infinite</strong> (in + fin + ite): having no end</li>
-    </ul>
-    <p><strong>Discovery:</strong> Yorktown wasn&rsquo;t the <strong>finale</strong>. The Treaty of Paris in 1783 was the <strong>final</strong> act that brought the war to an end. Same root, <em>fin</em>.</p>
-    <p><em>Try it: use the word <strong>final</strong> or <strong>finish</strong> in a sentence about the end of the war.</em></p>
-  </div>
 
     <button class="tab-next-btn" onclick="switchTab('factcheck')">Continue to ✏️ Fact-Check →</button>
   </div>
