@@ -1,0 +1,231 @@
+{
+ "id": "g5ss-vr-20",
+ "week": 20,
+ "lesson": "5.08.04",
+ "lessonA": "5.08.03",
+ "lessonTitle": "Declaration of Independence: Unalienable Rights",
+ "title": "Where the Argument Was Made",
+ "emoji": "📜",
+ "pattern": "B",
+ "canvasName": "5.08.04 VR · Where the Argument Was Made",
+ "details": [
+  "📅 Q3 · Unit 8 Road to Revolution",
+  "📖 Week 20 · goes with Lesson 5.08.04",
+  "📋 SS.5.A.5.1 · SS.5.A.5.2 · SS.5.A.5.3 · SS.5.A.5.4 · SS.5.A.5.5 · SS.5.A.5.6 · SS.5.CG.1.1 · SS.5.CG.2.1 · SS.5.CG.2.2 · SS.5.CG.2.6 · TEKS 2(A)–(C), 14(A)",
+  "⏱ About 15 minutes"
+ ],
+ "map": "Philadelphia Independence Hall",
+ "mapWord": "Independence",
+ "badge": {
+  "emoji": "🪪",
+  "name": "Press Pass 20",
+  "line": "Only reporters on assignment earn this one. You went where the story is, and you brought back proof."
+ },
+ "stamp": "Copy Desk · CHECKED",
+ "hook": {
+  "look": "An <b>assignment</b> is a reporter’s job card.",
+  "head": "Assignment 20 · Where the Argument Was Made",
+  "sub": "The Republic Gazette",
+  "rows": [
+   [
+    "Story",
+    "An argument that changed what people believed"
+   ],
+   [
+    "For",
+    "Ms. Avery, Editor-in-Chief"
+   ],
+   [
+    "Reporter",
+    "You, a Junior Editor"
+   ]
+  ],
+  "img": "goddard",
+  "alt": "A printed sheet of the Declaration of Independence with a list of names at the bottom",
+  "cap": "The Declaration, printed by Mary Katharine Goddard, 1777. Library of Congress.",
+  "note": "The Herald calls the Declaration just a list of complaints. Go where it was approved, and tell me what it argued."
+ },
+ "avery": {
+  "brief": "The Declaration is an argument with parts. Scout Independence Hall and say 2 sentences in one video, 30 seconds or less.",
+  "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each stop, then copy your story into Canvas."
+ },
+ "vr": {
+  "h3": "Scout Independence Hall",
+  "look": "<b>Unalienable rights</b> are rights no government can take away. The Declaration of Independence was approved in Philadelphia in 1776. This map is Independence Hall in Philadelphia.",
+  "stops": [
+   "The front of the hall",
+   "The tallest part of the building",
+   "A doorway"
+  ],
+  "say": [
+   "The Declaration says all people have unalienable rights, like ___.",
+   "In 1776, those words did not yet include ___."
+  ],
+  "steps": [
+   {
+    "where": "🖥️ Before your headset",
+    "title": "Get ready",
+    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+   },
+   {
+    "where": "🥽 In VR",
+    "title": "Go in",
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Independence</b> in <b>Filter environments</b>. Click <b>Philadelphia Independence Hall</b>, then <b>Begin Solo</b>.</p>"
+   },
+   {
+    "title": "Scout the hall",
+    "html": "<p>Move with the <b>thumbstick</b>. Walk all the way around the hall.</p><p>Stop at these 3 places:</p>@STOPS@"
+   },
+   {
+    "title": "Record your video and send it",
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit the hall in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+   },
+   {
+    "where": "✅ After",
+    "title": "Check and leave",
+    "html": "<p>Press the <b>Meta button</b>, then <b>Quit</b>. Check that your video is in Canvas. Not there? See <b>Having trouble in VR?</b></p>"
+   }
+  ],
+  "extra": {
+   "after": 3,
+   "html": "Turn slowly in a circle. The delegates were chosen by their colonies, where mostly white men who owned land could vote."
+  },
+  "full": "One video, 30 seconds or less, showing the hall while you say both sentences.",
+  "seconds": 30,
+  "groups": [],
+  "place": []
+ },
+ "studio": {
+  "kicker": "Copy Desk · no headset",
+  "title": "Put the Story in Order",
+  "look": "Each card is one event from our lesson. They happened in a certain order.",
+  "do": "Tap the event that comes next. A run with a wrong tap has to be done again, clean.",
+  "game": {
+   "type": "order",
+   "cols": [
+    "Order",
+    "Event"
+   ],
+   "steps": [
+    {
+     "name": "Fighting at Lexington and Concord",
+     "icon": "🏞️",
+     "ok": "Yes. Fighting began in 1775.",
+     "hint": "What happened before Congress wrote anything?"
+    },
+    {
+     "name": "Congress picks five writers",
+     "icon": "👥",
+     "ok": "Yes. Jefferson, Adams, Franklin, Sherman and Livingston.",
+     "hint": "Who had to be chosen before a draft?"
+    },
+    {
+     "name": "Jefferson writes the first draft",
+     "icon": "✍️",
+     "ok": "Yes. Jefferson wrote the first draft.",
+     "hint": "A draft comes before any cuts."
+    },
+    {
+     "name": "Congress cuts about a quarter",
+     "icon": "✂️",
+     "ok": "Yes. Congress cut about a quarter of it.",
+     "hint": "Cuts come after a draft and before approval."
+    },
+    {
+     "name": "The Declaration is approved",
+     "icon": "📜",
+     "ok": "Yes. July 4, 1776.",
+     "hint": "Approval came on July 4, 1776."
+    },
+    {
+     "name": "Goddard prints a signed copy",
+     "icon": "🖨️",
+     "ok": "Yes. Mary Katharine Goddard printed it in January 1777.",
+     "hint": "The printed copy says January 1777."
+    },
+    {
+     "name": "France signs an alliance",
+     "icon": "🤝",
+     "ok": "Yes. After Saratoga, France joined in 1778.",
+     "hint": "France joined after Saratoga."
+    }
+   ],
+   "miss": "Not next. Think about what had to happen first.",
+   "done": "Clean run! The war had begun before the words were written, and the words opened the door to help."
+  },
+  "notes": {
+   "head": "📍 Scout it in words",
+   "do": "One note per stop: what you’d show there, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The stop’s name doesn’t count as a detail.",
+   "terms": [
+    "unalienable",
+    "rights",
+    "Life",
+    "Liberty",
+    "pursuit of Happiness",
+    "consent of the governed",
+    "grievances",
+    "King George",
+    "Jefferson",
+    "John Adams",
+    "Franklin",
+    "Philadelphia",
+    "July 4",
+    "1776",
+    "independence",
+    "petitions",
+    "social contract",
+    "taxes",
+    "Abigail Adams",
+    "Remember the Ladies",
+    "enslaved",
+    "women",
+    "Native",
+    "self-evident",
+    "created equal",
+    "Goddard",
+    "Saratoga",
+    "France",
+    "delegates"
+   ]
+  },
+  "write": {
+   "min": 20,
+   "frames": [
+    {
+     "lead": "What did it argue?",
+     "starter": "The Declaration argued that governments exist to ..."
+    },
+    {
+     "lead": "Who was left out?",
+     "starter": "In 1776, the words did not give equal rights to ..."
+    }
+   ],
+   "chips": [
+    "unalienable rights",
+    "consent of the governed",
+    "grievances",
+    "Jefferson",
+    "July 4, 1776",
+    "enslaved people",
+    "women",
+    "Native peoples"
+   ]
+  },
+  "reflect": {
+   "leads": [
+    "Something I noticed",
+    "The hardest part, and why",
+    "What I’ll watch for next time"
+   ],
+   "starters": [
+    "I noticed that ...",
+    "The hardest part was ... because ...",
+    "Next time I will watch for ..."
+   ],
+   "do": "3 sentences, <b>20 or more words</b>. Say why in the second, with “because.”",
+   "min": 20
+  },
+  "copyLabel": "Copy my story",
+  "full": "All 4 checklist items ✓, then your story pasted into Canvas."
+ }
+}
