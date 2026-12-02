@@ -1,0 +1,251 @@
+{
+ "id": "g5ss-vr-36",
+ "week": 36,
+ "lesson": "5.14.06",
+ "lessonA": "5.14.05",
+ "lessonTitle": "Capstone: The American Story, Then to Now",
+ "title": "Present Your Final Editorial",
+ "emoji": "🎙️",
+ "pattern": "B",
+ "canvasName": "5.14.06 VR · Present Your Final Editorial",
+ "details": [
+  "📅 Q4 · Unit 14 America After 1850: The Texas Supplement",
+  "📖 Week 36 · goes with Lesson 5.14.06",
+  "📋 TEKS 23(A)–(B), 24(A)–(B), 25(A), 26(A)–(B)",
+  "⏱ About 15 minutes"
+ ],
+ "map": "Optima News",
+ "mapWord": "News",
+ "badge": {
+  "emoji": "🪪",
+  "name": "Press Pass 36",
+  "line": "Only reporters on assignment earn this one. You went where the story is, and you brought back proof."
+ },
+ "stamp": "Copy Desk · CHECKED",
+ "hook": {
+  "look": "An <b>assignment</b> is a reporter’s job card.",
+  "head": "Assignment 36 · Present Your Final Editorial",
+  "sub": "The Republic Gazette",
+  "rows": [
+   [
+    "Story",
+    "Your final claim about the American story"
+   ],
+   [
+    "For",
+    "Ms. Avery, Editor-in-Chief"
+   ],
+   [
+    "Reporter",
+    "You, a Junior Editor"
+   ]
+  ],
+  "img": "rushmore",
+  "alt": "An aerial photo of Mount Rushmore, a mountain carved with four large faces",
+  "cap": "Mount Rushmore, photo by Carol M. Highsmith, 2009. Library of Congress.",
+  "note": "This is the final edition. The Herald says America is always getting better. Present your own claim, with evidence."
+ },
+ "avery": {
+  "brief": "This is your final presentation. Scout the newsroom and present your claim in one video, 30 seconds or less.",
+  "desk": "No headset? Work at my Copy Desk. Read the source cards, write a note for each stop, then copy your story into Canvas."
+ },
+ "vr": {
+  "h3": "Present in the Newsroom",
+  "look": "An <b>editorial</b> is an article that makes a claim and backs it with evidence. This is your final presentation. This map is Optima News, a newsroom.",
+  "stops": [
+   "The front desk",
+   "The biggest screen or wall",
+   "A quiet corner"
+  ],
+  "say": [
+   "My claim is that the American story ___.",
+   "One piece of evidence is ___."
+  ],
+  "steps": [
+   {
+    "where": "🖥️ Before your headset",
+    "title": "Get ready",
+    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+   },
+   {
+    "where": "🥽 In VR",
+    "title": "Go in",
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>News</b> in <b>Filter environments</b>. Click <b>Optima News</b>, then <b>Begin Solo</b>.</p>"
+   },
+   {
+    "title": "Pick your spot",
+    "html": "<p>Move with the <b>thumbstick</b>. Walk the newsroom and pick the spot where you will present.</p><p>Stop at these 3 places:</p>@STOPS@"
+   },
+   {
+    "title": "Record your video and send it",
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit the newsroom in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+   },
+   {
+    "where": "✅ After",
+    "title": "Check and leave",
+    "html": "<p>Press the <b>Meta button</b>, then <b>Quit</b>. Check that your video is in Canvas. Not there? See <b>Having trouble in VR?</b></p>"
+   }
+  ],
+  "extra": {
+   "after": 3,
+   "html": "Say your claim out loud once before you record it. Claim, evidence, reasoning: the plan from the start of the year."
+  },
+  "full": "One video, 30 seconds or less, in the newsroom, saying your claim and one piece of evidence.",
+  "seconds": 30,
+  "groups": [],
+  "place": []
+ },
+ "studio": {
+  "kicker": "Copy Desk · no headset",
+  "title": "Claim, Evidence, Reasoning",
+  "look": "<b>CER</b> means claim, evidence and reasoning. Each card is from our lesson.",
+  "do": "Read the card. Tap the best answer.",
+  "game": {
+   "type": "source",
+   "cols": [
+    "Question",
+    "My answer"
+   ],
+   "labels": {
+    "round": "Source card"
+   },
+   "rounds": [
+    {
+     "src": "The American story is one of both progress and setbacks.",
+     "cite": "Our lesson, 5.14.06",
+     "q": "Which part of CER is this?",
+     "right": 0,
+     "options": [
+      "Claim",
+      "Evidence",
+      "Reasoning",
+      "A citation"
+     ],
+     "ok": "Yes."
+    },
+    {
+     "src": "The Trail of Tears came after the Declaration of Independence.",
+     "q": "How could this line help a claim?",
+     "right": 0,
+     "options": [
+      "As evidence",
+      "As a claim",
+      "As a headline",
+      "It can’t help"
+     ],
+     "ok": "Yes."
+    },
+    {
+     "q": "Which pair is from two different eras?",
+     "right": 0,
+     "options": [
+      "The Revolution and civil rights",
+      "Two facts from one week",
+      "Two Herald headlines",
+      "One fact said twice"
+     ],
+     "ok": "Yes."
+    },
+    {
+     "q": "What does reasoning do?",
+     "right": 0,
+     "options": [
+      "Connects evidence to the claim",
+      "Lists more dates",
+      "Repeats the claim",
+      "Picks a side, no proof"
+     ],
+     "ok": "Yes."
+    },
+    {
+     "src": "Jim Crow came after the Reconstruction Amendments.",
+     "q": "What does this show about “Always Getting Better”?",
+     "right": 0,
+     "options": [
+      "Progress was not a straight line",
+      "The headline was right",
+      "Nothing changed",
+      "The amendments never happened"
+     ],
+     "ok": "Yes."
+    }
+   ],
+   "miss": "Not that one. Read the card again.",
+   "done": "Claim, evidence, reasoning. You’re ready to present."
+  },
+  "notes": {
+   "head": "📍 Scout it in words",
+   "do": "One note per stop: what you’d show there, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The stop’s name doesn’t count as a detail.",
+   "terms": [
+    "progress",
+    "setbacks",
+    "unfinished work",
+    "claim",
+    "evidence",
+    "reasoning",
+    "Native peoples",
+    "explorers",
+    "colonists",
+    "Revolution",
+    "Constitution",
+    "slavery",
+    "westward expansion",
+    "forced removal",
+    "Civil War",
+    "Reconstruction",
+    "amendments",
+    "Jim Crow",
+    "industrialization",
+    "World Wars",
+    "civil rights",
+    "geography",
+    "symbols",
+    "culture",
+    "diversity",
+    "Mount Rushmore",
+    "Trail of Tears",
+    "Declaration of Independence",
+    "justice"
+   ]
+  },
+  "write": {
+   "min": 20,
+   "frames": [
+    {
+     "lead": "Claim",
+     "starter": "My claim is that the American story ..."
+    },
+    {
+     "lead": "Evidence",
+     "starter": "One piece of evidence is ..."
+    }
+   ],
+   "chips": [
+    "progress",
+    "setbacks",
+    "unfinished work",
+    "Reconstruction",
+    "Jim Crow",
+    "civil rights"
+   ]
+  },
+  "reflect": {
+   "leads": [
+    "Something I noticed",
+    "The hardest part, and why",
+    "What I’ll watch for next time"
+   ],
+   "starters": [
+    "I noticed that ...",
+    "The hardest part was ... because ...",
+    "Next time I will watch for ..."
+   ],
+   "do": "3 sentences, <b>20 or more words</b>. Say why in the second, with “because.”",
+   "min": 20
+  },
+  "copyLabel": "Copy my story",
+  "full": "All 4 checklist items ✓, then your story pasted into Canvas.",
+  "gameCheck": "Source cards done, and the Recheck pile is empty"
+ },
+ "nogame": true
+}
