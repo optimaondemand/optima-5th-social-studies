@@ -1,0 +1,278 @@
+{
+ "id": "g5ss-vr-35",
+ "week": 35,
+ "lesson": "5.14.04",
+ "lessonA": "5.14.03",
+ "lessonTitle": "Civil Rights & Modern America",
+ "title": "The Path Is Still Open",
+ "emoji": "✊",
+ "pattern": "A",
+ "canvasName": "5.14.04 VR · The Path Is Still Open",
+ "details": [
+  "📅 Q4 · Unit 14 America After 1850: The Texas Supplement",
+  "📖 Week 35 · goes with Lesson 5.14.04",
+  "📋 TEKS 5(A)–(B), 17(C), 18(A)",
+  "⏱ About 15 minutes"
+ ],
+ "map": "Maycomb",
+ "mapWord": "Maycomb",
+ "badge": {
+  "emoji": "🪪",
+  "name": "Press Pass 35",
+  "line": "Only reporters on assignment earn this one. You went where the story is, and you brought back proof."
+ },
+ "stamp": "Copy Desk · CHECKED",
+ "hook": {
+  "look": "An <b>assignment</b> is a reporter’s job card.",
+  "head": "Assignment 35 · The Path Is Still Open",
+  "sub": "The Republic Gazette",
+  "rows": [
+   [
+    "Story",
+    "Big steps, and work that continues"
+   ],
+   [
+    "For",
+    "Ms. Avery, Editor-in-Chief"
+   ],
+   [
+    "Reporter",
+    "You, a Junior Editor"
+   ]
+  ],
+  "img": "march",
+  "alt": "A black-and-white photo of marchers filling a street, holding signs",
+  "cap": "The March on Washington, August 28, 1963. U.S. National Archives.",
+  "note": "The Herald says the civil rights movement fixed everything. Build the path, and leave the end open."
+ },
+ "avery": {
+  "brief": "Courage, speeches and new laws were big steps, not the end. Build a path through town, then send one photo.",
+  "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each piece, then copy your story into Canvas."
+ },
+ "vr": {
+  "h3": "Build the Path Through Town",
+  "look": "<b>Jim Crow laws</b> kept people apart by race. This map is Maycomb, a small Southern town from the 1930s. It stands in for a town like Montgomery, Alabama.",
+  "groups": [
+   {
+    "title": "Four stops on the path",
+    "models": [
+     {
+      "name": "School Bus",
+      "word": "School Bus",
+      "icon": "🚌",
+      "alt": "A bus",
+      "why": "No city bus exists. This stands in for a Montgomery bus"
+     },
+     {
+      "name": "Book - Courage",
+      "word": "Courage",
+      "icon": "📘",
+      "alt": "A book",
+      "why": "Rosa Parks’s choice, 1955"
+     },
+     {
+      "name": "Handheld Microphone",
+      "word": "Microphone",
+      "icon": "🎤",
+      "alt": "A microphone",
+      "why": "The 1963 “I Have a Dream” speech"
+     },
+     {
+      "name": "Quill White",
+      "word": "Quill",
+      "icon": "🪶",
+      "alt": "A feather pen",
+      "why": "The laws of 1964 and 1965"
+     },
+     {
+      "name": "Wheat Stage 4",
+      "word": "Wheat",
+      "icon": "🌾",
+      "alt": "Wheat",
+      "count": 2,
+      "why": "Farmworkers who organized"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "where": "🖥️ Before your headset",
+    "title": "Get ready",
+    "html": "<p>In VR, type each <b>gray word</b> in the <b>Models</b> search box.</p>@MODELS@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+   },
+   {
+    "where": "🥽 In VR",
+    "title": "Go in",
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Maycomb</b> in <b>Filter environments</b>. Click <b>Maycomb</b>, then <b>Begin Solo</b>.</p>"
+   },
+   {
+    "title": "Build the path",
+    "html": "<p>Make a path with 4 stops, in order. 1: the <b>bus</b> with the <b>Courage</b> book. 2: the <b>microphone</b>. 3: the <b>quill</b>. 4: the 2 <b>wheat</b> plants.</p><p>Leave the end of the path open. The work continues.</p>"
+   },
+   {
+    "title": "Take your photo and send it",
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new photo.</div>"
+   },
+   {
+    "where": "✅ After",
+    "title": "Check and leave",
+    "html": "<p>Press the <b>Meta button</b>, then <b>Quit</b>. Check that your photo is in Canvas. Not there? See <b>Having trouble in VR?</b></p>"
+   }
+  ],
+  "extra": {
+   "after": 3,
+   "html": "Walk the path. The 19th Amendment came in 1920. The struggle for equal rights did not begin or end with one movement."
+  },
+  "full": "One photo of the 4 stops in order, with the end of the path open."
+ },
+ "studio": {
+  "kicker": "Copy Desk · no headset",
+  "title": "Peek and Name It",
+  "look": "A real photo hides under 9 tiles. The photos come from our two lessons.",
+  "do": "Tap a tile to peek. Answer as soon as you know.",
+  "game": {
+   "type": "reveal",
+   "cols": [
+    "Answer",
+    "What it was"
+   ],
+   "labels": {
+    "round": "Photo"
+   },
+   "rounds": [
+    {
+     "img": "pennant",
+     "alt": "A long pennant held up in a crowd, with white letters about jobs and freedom",
+     "q": "What event is this pennant from?",
+     "right": 0,
+     "kind": "a pennant",
+     "options": [
+      "The March on Washington, 1963",
+      "The Montgomery Bus Boycott, 1955",
+      "A farmworkers’ strike",
+      "The 19th Amendment, 1920"
+     ],
+     "ok": "Yes."
+    },
+    {
+     "img": "leaders",
+     "alt": "Three smiling men in suits at the front of a crowd",
+     "q": "The National Archives names a man here who planned the march. Who?",
+     "right": 0,
+     "kind": "leaders in front",
+     "options": [
+      "A. Philip Randolph",
+      "Cesar Chavez",
+      "Ronald Reagan",
+      "Susan B. Anthony"
+     ],
+     "ok": "Yes."
+    },
+    {
+     "img": "gear",
+     "alt": "A pilot in a leather flight cap, goggles and a parachute harness",
+     "q": "These pilots are from our World Wars lesson. Who were they?",
+     "right": 0,
+     "kind": "a photo of pilots",
+     "options": [
+      "The Tuskegee Airmen",
+      "Civil War soldiers",
+      "Farmworkers",
+      "Members of Congress"
+     ],
+     "ok": "Yes."
+    },
+    {
+     "img": "knobby",
+     "alt": "The nose of a plane with a name painted on it",
+     "q": "Pilots named their planes. How can a name help historians?",
+     "right": 0,
+     "kind": "a plane’s name",
+     "options": [
+      "It can match a photo to a pilot’s records",
+      "It shows the plane’s speed",
+      "It proves the war ended",
+      "It tells the weather"
+     ],
+     "ok": "Yes."
+    }
+   ],
+   "miss": "Not that one. Peek at another tile.",
+   "done": "Four photos, four real records. Sources prove the story, one step at a time."
+  },
+  "notes": {
+   "head": "🧩 Build it in words",
+   "do": "One note per model: where it goes, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The model’s name doesn’t count as a detail.",
+   "terms": [
+    "Jim Crow",
+    "segregation",
+    "Rosa Parks",
+    "NAACP",
+    "1955",
+    "Montgomery",
+    "boycott",
+    "Martin Luther King",
+    "nonviolent",
+    "1963",
+    "I Have a Dream",
+    "Civil Rights Act",
+    "1964",
+    "Voting Rights Act",
+    "1965",
+    "discrimination",
+    "Susan B. Anthony",
+    "19th Amendment",
+    "1920",
+    "Cesar Chavez",
+    "Dolores Huerta",
+    "United Farm Workers",
+    "farmworkers",
+    "Cold War",
+    "Obama",
+    "2008",
+    "Tuskegee",
+    "New Deal",
+    "Great Depression",
+    "equality"
+   ]
+  },
+  "write": {
+   "min": 20,
+   "frames": [
+    {
+     "lead": "A step forward",
+     "starter": "One big step forward was ..."
+    },
+    {
+     "lead": "Unfinished work",
+     "starter": "The work was not finished because ..."
+    }
+   ],
+   "chips": [
+    "Jim Crow",
+    "segregation",
+    "nonviolent",
+    "Civil Rights Act",
+    "Voting Rights Act",
+    "boycott"
+   ]
+  },
+  "reflect": {
+   "leads": [
+    "Something I noticed",
+    "The hardest part, and why",
+    "What I’ll watch for next time"
+   ],
+   "starters": [
+    "I noticed that ...",
+    "The hardest part was ... because ...",
+    "Next time I will watch for ..."
+   ],
+   "do": "3 sentences, <b>20 or more words</b>. Say why in the second, with “because.”",
+   "min": 20
+  },
+  "copyLabel": "Copy my story",
+  "full": "All 4 checklist items ✓, then your story pasted into Canvas."
+ }
+}
