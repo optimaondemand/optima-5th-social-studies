@@ -1,0 +1,305 @@
+{
+ "id": "g5ss-vr-24",
+ "week": 24,
+ "lesson": "5.10.02",
+ "lessonA": "5.10.01",
+ "lessonTitle": "Foreign Alliances and Individuals",
+ "title": "Help From Across the Ocean",
+ "emoji": "🤝",
+ "pattern": "B",
+ "canvasName": "5.10.02 VR · Help From Across the Ocean",
+ "details": [
+  "📅 Q3 · Unit 10 Revolution and Birth of a New Nation",
+  "📖 Week 24 · goes with Lesson 5.10.02",
+  "📋 SS.5.A.5.5 · SS.5.A.5.6 · SS.5.A.5.7 · SS.5.A.5.8 · SS.5.A.5.9 · SS.5.A.5.10",
+  "⏱ About 15 minutes"
+ ],
+ "map": "City of Paris",
+ "mapWord": "Paris",
+ "badge": {
+  "emoji": "🪪",
+  "name": "Press Pass 24",
+  "line": "Only reporters on assignment earn this one. You went where the story is, and you brought back proof."
+ },
+ "stamp": "Copy Desk · CHECKED",
+ "hook": {
+  "look": "An <b>assignment</b> is a reporter’s job card.",
+  "head": "Assignment 24 · Help From Across the Ocean",
+  "sub": "The Republic Gazette",
+  "rows": [
+   [
+    "Story",
+    "Was foreign help essential?"
+   ],
+   [
+    "For",
+    "Ms. Avery, Editor-in-Chief"
+   ],
+   [
+    "Reporter",
+    "You, a Junior Editor"
+   ]
+  ],
+  "icon": "🤝",
+  "alt": "Two hands shaking",
+  "cap": "France allied with the colonies after Saratoga, 1777.",
+  "note": "The Herald says foreign help was helpful but not essential. Go to France and bring back what they sent."
+ },
+ "avery": {
+  "brief": "Other nations sent money, soldiers, ships and skills. Scout Paris and send me one video, 30 seconds or less.",
+  "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each stop, then copy your story into Canvas."
+ },
+ "vr": {
+  "h3": "Scout Paris, the Ally’s Capital",
+  "look": "An <b>ally</b> is a country on your side. After the American win at Saratoga in 1777, France became an ally. This map shows Paris, the capital city of France.",
+  "stops": [
+   "A wide street",
+   "The biggest building you can see",
+   "An open square or a bridge"
+  ],
+  "say": [
+   "France helped the Americans by sending ___.",
+   "Without help from other nations, ___."
+  ],
+  "steps": [
+   {
+    "where": "🖥️ Before your headset",
+    "title": "Get ready",
+    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+   },
+   {
+    "where": "🥽 In VR",
+    "title": "Go in",
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Paris</b> in <b>Filter environments</b>. Click <b>City of Paris</b>, then <b>Begin Solo</b>.</p>"
+   },
+   {
+    "title": "Scout the city",
+    "html": "<p>Move with the <b>thumbstick</b>. Walk through the city.</p><p>Stop at these 3 places:</p>@STOPS@"
+   },
+   {
+    "title": "Record your video and send it",
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit the city in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+   },
+   {
+    "where": "✅ After",
+    "title": "Check and leave",
+    "html": "<p>Press the <b>Meta button</b>, then <b>Quit</b>. Check that your video is in Canvas. Not there? See <b>Having trouble in VR?</b></p>"
+   }
+  ],
+  "extra": {
+   "after": 3,
+   "html": "Lafayette was 19 when he crossed the Atlantic to serve in the Continental Army without pay."
+  },
+  "full": "One video, 30 seconds or less, showing the city while you say both sentences.",
+  "seconds": 30,
+  "groups": [],
+  "place": []
+ },
+ "studio": {
+  "kicker": "Copy Desk · no headset",
+  "title": "Where Did the Help Go?",
+  "look": "Each card is help from another nation, from our lesson. When you get it right, an arrow shows where it went.",
+  "do": "Read the card. Tap the place the help went to.",
+  "game": {
+   "type": "route",
+   "cols": [
+    "Help",
+    "Route"
+   ],
+   "places": [
+    {
+     "key": "fr",
+     "name": "France",
+     "icon": "🏰",
+     "x": 80,
+     "y": 12
+    },
+    {
+     "key": "es",
+     "name": "Spain",
+     "icon": "🏰",
+     "x": 76,
+     "y": 40
+    },
+    {
+     "key": "pr",
+     "name": "Prussia",
+     "icon": "🏰",
+     "x": 90,
+     "y": 26
+    },
+    {
+     "key": "pl",
+     "name": "Poland",
+     "icon": "🏰",
+     "x": 90,
+     "y": 58
+    },
+    {
+     "key": "sa",
+     "name": "Saratoga",
+     "icon": "📍",
+     "x": 34,
+     "y": 8
+    },
+    {
+     "key": "vf",
+     "name": "Valley Forge",
+     "icon": "📍",
+     "x": 24,
+     "y": 22
+    },
+    {
+     "key": "yo",
+     "name": "Yorktown",
+     "icon": "📍",
+     "x": 34,
+     "y": 38
+    },
+    {
+     "key": "sv",
+     "name": "Savannah",
+     "icon": "📍",
+     "x": 22,
+     "y": 54
+    },
+    {
+     "key": "gu",
+     "name": "Gulf of Mexico",
+     "icon": "🌊",
+     "x": 9,
+     "y": 40
+    }
+   ],
+   "cargo": [
+    {
+     "name": "The French navy",
+     "what": "Blocked British ships at Yorktown.",
+     "from": "fr",
+     "to": "yo",
+     "icon": "⛵",
+     "ok": "Yes. The fleet made the final victory possible."
+    },
+    {
+     "name": "Baron von Steuben",
+     "what": "Trained the army in drill and discipline in 1778.",
+     "from": "pr",
+     "to": "vf",
+     "icon": "🥁",
+     "ok": "Yes. He drilled the army at Valley Forge."
+    },
+    {
+     "name": "Bernardo de Gálvez",
+     "what": "Spain’s governor of Louisiana captured British outposts.",
+     "from": "es",
+     "to": "gu",
+     "icon": "🗺️",
+     "ok": "Yes. Spain fought along the Gulf and the Mississippi."
+    },
+    {
+     "name": "Thaddeus Kosciuszko",
+     "what": "An engineer who designed the defenses.",
+     "from": "pl",
+     "to": "sa",
+     "icon": "🧱",
+     "ok": "Yes. He designed defenses at Saratoga and West Point."
+    },
+    {
+     "name": "Casimir Pulaski",
+     "what": "Trained soldiers who fought on horseback.",
+     "from": "pl",
+     "to": "sv",
+     "icon": "🐎",
+     "ok": "Yes. He gave his life at Savannah in 1779."
+    },
+    {
+     "name": "Lafayette",
+     "what": "Volunteered at 19 and commanded troops.",
+     "from": "fr",
+     "to": "yo",
+     "icon": "🎖️",
+     "ok": "Yes. He commanded troops at Yorktown."
+    }
+   ],
+   "miss": "Not there. Read where this help was used.",
+   "done": "Six arrows across the ocean. Independence was not won alone."
+  },
+  "notes": {
+   "head": "📍 Scout it in words",
+   "do": "One note per stop: what you’d show there, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The stop’s name doesn’t count as a detail.",
+   "terms": [
+    "France",
+    "Spain",
+    "Saratoga",
+    "1777",
+    "navy",
+    "money",
+    "soldiers",
+    "weapons",
+    "Yorktown",
+    "Gálvez",
+    "Galvez",
+    "Louisiana",
+    "Mississippi",
+    "Gulf of Mexico",
+    "Lafayette",
+    "19",
+    "von Steuben",
+    "Valley Forge",
+    "Prussia",
+    "drill",
+    "Pulaski",
+    "cavalry",
+    "Kosciuszko",
+    "Poland",
+    "West Point",
+    "fortifications",
+    "ally",
+    "alliance",
+    "diplomat",
+    "essential",
+    "nobleman",
+    "Franklin"
+   ]
+  },
+  "write": {
+   "min": 20,
+   "frames": [
+    {
+     "lead": "Helpful or essential?",
+     "starter": "Foreign help was essential because ..."
+    },
+    {
+     "lead": "One person",
+     "starter": "One person from another nation who helped was ..."
+    }
+   ],
+   "chips": [
+    "France",
+    "Spain",
+    "Lafayette",
+    "von Steuben",
+    "navy",
+    "Yorktown",
+    "Valley Forge",
+    "ally"
+   ]
+  },
+  "reflect": {
+   "leads": [
+    "Something I noticed",
+    "The hardest part, and why",
+    "What I’ll watch for next time"
+   ],
+   "starters": [
+    "I noticed that ...",
+    "The hardest part was ... because ...",
+    "Next time I will watch for ..."
+   ],
+   "do": "3 sentences, <b>20 or more words</b>. Say why in the second, with “because.”",
+   "min": 20
+  },
+  "copyLabel": "Copy my story",
+  "full": "All 4 checklist items ✓, then your story pasted into Canvas."
+ }
+}
