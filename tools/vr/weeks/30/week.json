@@ -1,0 +1,233 @@
+{
+ "id": "g5ss-vr-30",
+ "week": 30,
+ "lesson": "5.11.06",
+ "lessonA": "5.11.05",
+ "lessonTitle": "Rights, Human Dignity, and the Holocaust Definition",
+ "title": "A Quiet Reading Room",
+ "emoji": "📚",
+ "pattern": "B",
+ "canvasName": "5.11.06 VR · A Quiet Reading Room",
+ "details": [
+  "📅 Q4 · Unit 11 Constitution and Constitutional Republic",
+  "📖 Week 30 · goes with Lesson 5.11.06",
+  "📋 SS.5.CG.1.2 · SS.5.CG.1.3 · SS.5.CG.1.4 · SS.5.CG.2.3 · SS.5.CG.2.4 · SS.5.CG.2.5 · SS.5.CG.3.1 · SS.5.CG.3.2 · SS.5.HE.1.1 · TEKS 19(A)",
+  "⏱ About 15 minutes"
+ ],
+ "map": "National Library",
+ "mapWord": "Library",
+ "badge": {
+  "emoji": "🪪",
+  "name": "Press Pass 30",
+  "line": "Only reporters on assignment earn this one. You went where the story is, and you brought back proof."
+ },
+ "stamp": "Copy Desk · CHECKED",
+ "hook": {
+  "look": "An <b>assignment</b> is a reporter’s job card.",
+  "head": "Assignment 30 · A Quiet Reading Room",
+  "sub": "The Republic Gazette",
+  "rows": [
+   [
+    "Story",
+    "Human dignity, and why citizens protect it"
+   ],
+   [
+    "For",
+    "Ms. Avery, Editor-in-Chief"
+   ],
+   [
+    "Reporter",
+    "You, a Junior Editor"
+   ]
+  ],
+  "icon": "📚",
+  "alt": "A stack of books",
+  "cap": "A serious lesson, handled with care.",
+  "note": "This is the hardest question in the unit. Take your time. If it feels heavy, it’s okay to pause and talk with your teacher or a family member."
+ },
+ "avery": {
+  "brief": "This week is serious. Scout a quiet library and say 2 careful sentences in one video, 30 seconds or less.",
+  "desk": "No headset? Work at my Copy Desk. Read the source cards, write a note for each stop, then copy your story into Canvas."
+ },
+ "vr": {
+  "h3": "Scout a Quiet Library",
+  "look": "<b>Human dignity</b> means every person has worth just for being human. This page stays calm: a quiet library and careful words from the lesson.",
+  "stops": [
+   "The bookshelves",
+   "A reading table or quiet corner",
+   "The doorway"
+  ],
+  "say": [
+   "Human dignity means ___.",
+   "The Bill of Rights protects dignity by ___."
+  ],
+  "steps": [
+   {
+    "where": "🖥️ Before your headset",
+    "title": "Get ready",
+    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+   },
+   {
+    "where": "🥽 In VR",
+    "title": "Go in",
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Library</b> in <b>Filter environments</b>. Click <b>National Library</b>, then <b>Begin Solo</b>.</p>"
+   },
+   {
+    "title": "Walk the library",
+    "html": "<p>Move with the <b>thumbstick</b>. Walk slowly through the library.</p><p>Stop at these 3 places:</p>@STOPS@"
+   },
+   {
+    "title": "Record your video and send it",
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit the shelves in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+   },
+   {
+    "where": "✅ After",
+    "title": "Check and leave",
+    "html": "<p>Press the <b>Meta button</b>, then <b>Quit</b>. Check that your video is in Canvas. Not there? See <b>Having trouble in VR?</b></p>"
+   }
+  ],
+  "extra": {
+   "after": 3,
+   "html": "Stand quietly by the shelves for a moment. An honest editor treats serious topics with respect."
+  },
+  "full": "One video, 30 seconds or less, showing the library while you say both sentences.",
+  "seconds": 30,
+  "groups": [],
+  "place": []
+ },
+ "studio": {
+  "kicker": "Copy Desk · no headset",
+  "title": "Careful Words",
+  "look": "These cards use calm lines from our lesson.",
+  "do": "Read the line. Tap the best answer.",
+  "game": {
+   "type": "source",
+   "cols": [
+    "Question",
+    "My answer"
+   ],
+   "labels": {
+    "round": "Source card"
+   },
+   "rounds": [
+    {
+     "src": "Human dignity means that every person has inherent worth.",
+     "cite": "Our lesson, 5.11.06",
+     "q": "What does inherent worth mean?",
+     "right": 0,
+     "options": [
+      "Worth you have because you are human",
+      "Worth you earn by winning",
+      "Worth a government gives",
+      "Worth that depends on where you are from"
+     ],
+     "ok": "Yes."
+    },
+    {
+     "src": "“all men are created equal”",
+     "cite": "Declaration of Independence, 1776",
+     "q": "What does our lesson say about these words in 1776?",
+     "right": 0,
+     "options": [
+      "They did not yet protect everyone",
+      "They protected everyone at once",
+      "They were about taxes",
+      "They were written in 1935"
+     ],
+     "ok": "Yes."
+    },
+    {
+     "src": "It began with words: propaganda that denied Jewish people’s dignity and worth.",
+     "q": "What is propaganda?",
+     "right": 0,
+     "options": [
+      "Messages spread to make people believe something, often lies",
+      "A peace treaty",
+      "A vote",
+      "A checked news report"
+     ],
+     "ok": "Yes."
+    },
+    {
+     "src": "Those protections only work if citizens understand why they exist.",
+     "q": "What is a citizen’s job, by this line?",
+     "right": 0,
+     "options": [
+      "Understand and protect dignity",
+      "Stay quiet",
+      "Let the government decide",
+      "Print fast, check little"
+     ],
+     "ok": "Yes."
+    }
+   ],
+   "miss": "Not that one. Read the line again, slowly.",
+   "done": "Careful reading, careful words."
+  },
+  "notes": {
+   "head": "📍 Scout it in words",
+   "do": "One note per stop: what you’d show there, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The stop’s name doesn’t count as a detail.",
+   "terms": [
+    "dignity",
+    "inherent worth",
+    "principle",
+    "respect",
+    "created equal",
+    "Declaration",
+    "Constitution",
+    "Bill of Rights",
+    "rights",
+    "citizens",
+    "citizenship",
+    "propaganda",
+    "government",
+    "limits",
+    "protect",
+    "worth",
+    "federalism",
+    "national",
+    "every person",
+    "equal"
+   ]
+  },
+  "write": {
+   "min": 20,
+   "frames": [
+    {
+     "lead": "What dignity means",
+     "starter": "Human dignity means ..."
+    },
+    {
+     "lead": "Why protect it",
+     "starter": "Citizens protect dignity by ..."
+    }
+   ],
+   "chips": [
+    "human dignity",
+    "inherent worth",
+    "principle",
+    "Bill of Rights",
+    "rights",
+    "respect"
+   ]
+  },
+  "reflect": {
+   "leads": [
+    "Something I noticed",
+    "The hardest part, and why",
+    "What I’ll watch for next time"
+   ],
+   "starters": [
+    "I noticed that ...",
+    "The hardest part was ... because ...",
+    "Next time I will watch for ..."
+   ],
+   "do": "3 sentences, <b>20 or more words</b>. Say why in the second, with “because.”",
+   "min": 20
+  },
+  "copyLabel": "Copy my story",
+  "full": "All 4 checklist items ✓, then your story pasted into Canvas.",
+  "gameCheck": "Source cards done, and the Recheck pile is empty"
+ },
+ "nogame": true
+}
