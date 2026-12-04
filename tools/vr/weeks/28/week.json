@@ -50,13 +50,8 @@
   "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each stop, then copy your story into Canvas."
  },
  "vr": {
-  "h3": "Scout the Supreme Court",
-  "look": "A <b>constitutional republic</b> is a democracy with limits: people elect leaders, and the Constitution limits even the majority. This map is the Supreme Court.",
-  "stops": [
-   "The front steps",
-   "The columns",
-   "The doors"
-  ],
+  "h3": "Build Limits on the Majority",
+  "look": "A <b>constitutional republic</b> is a democracy with limits: people elect leaders, and the Constitution limits even the majority. This map is the Supreme Court. Your build shows a big group, a small group and what stands between them.",
   "say": [
    "In a constitutional republic, the majority cannot ___.",
    "One thing that protects a smaller group is ___."
@@ -65,7 +60,7 @@
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+    "html": "<p>In VR, type each <b>gray word</b> in the <b>Models</b> search box.</p>@MODELS@<p>In your video, say these 2 sentences about your build:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@"
    },
    {
     "where": "🥽 In VR",
@@ -73,12 +68,12 @@
     "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Supreme</b> in <b>Filter environments</b>. Click <b>Supreme Court</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the court",
-    "html": "<p>Move with the <b>thumbstick</b>. Walk up to the court building.</p><p>Stop at these 3 places:</p>@STOPS@"
+    "title": "Build it",
+    "html": "<p>On the court steps, put the 5 <b>small chairs</b> on one side and the 2 <b>wooden chairs</b> on the other.</p><p>Put the stone <b>tablet</b> between the two groups. Put the <b>scale</b> right behind the tablet.</p>"
    },
    {
     "title": "Record your video and send it",
-    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit the court in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Record video</b>, say your 2 sentences while you point at the models, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
    },
    {
     "where": "✅ After",
@@ -90,9 +85,50 @@
    "after": 3,
    "html": "In 1788, James Madison wrote that a republic must guard one part of society against the injustice of the other part."
   },
-  "full": "One video, 30 seconds or less, showing the court while you say both sentences.",
+  "full": "One video, 30 seconds or less. It shows your whole build (9 models) while you say both sentences about what limits the majority.",
   "seconds": 30,
-  "groups": [],
+  "groups": [
+   {
+    "title": "The people (7 pieces)",
+    "models": [
+     {
+      "name": "Small Chair",
+      "word": "Small Chair",
+      "icon": "🪑",
+      "alt": "Small Chair",
+      "why": "The majority, the bigger group",
+      "count": 5
+     },
+     {
+      "name": "Williamsburg - Simple Wooden Chair",
+      "word": "Wooden Chair",
+      "icon": "🪑",
+      "alt": "Williamsburg - Simple Wooden Chair",
+      "why": "The minority, the smaller group",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "title": "The limits (2 pieces)",
+    "models": [
+     {
+      "name": "Athenian Stone Tablet 1",
+      "word": "Stone Tablet",
+      "icon": "🪨",
+      "alt": "Athenian Stone Tablet 1",
+      "why": "The Constitution and the Bill of Rights: rules even the majority must follow"
+     },
+     {
+      "name": "Optima Domi Scale",
+      "word": "Scale",
+      "icon": "⚖️",
+      "alt": "Optima Domi Scale",
+      "why": "The courts, which can strike down laws that break the Constitution"
+     }
+    ]
+   }
+  ],
   "place": []
  },
  "studio": {
@@ -118,12 +154,13 @@
      "q": "What protects the 49?",
      "options": [
       "The Bill of Rights",
-      "The loudest voice",
-      "Nothing",
-      "The Herald"
+      "A new majority vote",
+      "The president’s order",
+      "The biggest state"
      ],
      "right": 0,
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "The Bill of Rights, added in 1791, protects individual freedoms."
     },
     {
      "who": "A popular law",
@@ -132,12 +169,13 @@
      "q": "Who can strike it down?",
      "options": [
       "The Supreme Court",
+      "The House of Representatives",
       "The biggest state",
-      "A newspaper",
-      "Nobody"
+      "The president"
      ],
      "right": 0,
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "struck down (canceled) laws that break the Constitution"
     },
     {
      "who": "A big state",
@@ -147,11 +185,12 @@
      "options": [
       "The Senate",
       "The House",
-      "A king’s court",
-      "Nowhere"
+      "The Supreme Court",
+      "The Electoral College"
      ],
      "right": 0,
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "The Senate gives every state equal representation."
     },
     {
      "who": "Choosing leaders",
@@ -160,12 +199,13 @@
      "q": "How do they replace them?",
      "options": [
       "Elections",
-      "A rebellion",
-      "Asking a king",
-      "They can’t"
+      "A rebellion, like Shays’",
+      "A Supreme Court order",
+      "Waiting for the leader to quit"
      ],
      "right": 0,
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "Elections allow citizens to choose (and replace) their leaders."
     },
     {
      "who": "The vote in 1787",
@@ -174,20 +214,21 @@
      "q": "What widened the vote?",
      "options": [
       "Amendments",
-      "The Herald",
       "Shays’ Rebellion",
-      "Nothing ever changed"
+      "The Three-Fifths Compromise",
+      "The Electoral College"
      ],
      "right": 0,
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "Amendments widened that over time."
     }
    ],
    "miss": "Not that one. Which part of the Constitution protects people here?",
    "done": "Majority rule, with limits that protect everyone."
   },
   "notes": {
-   "head": "📍 Scout it in words",
-   "do": "One note per stop: what you’d show there, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The stop’s name doesn’t count as a detail.",
+   "head": "🧩 Build it in words",
+   "do": "One note per model: where it goes, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The model’s name doesn’t count as a detail.",
    "terms": [
     "constitutional republic",
     "democracy",

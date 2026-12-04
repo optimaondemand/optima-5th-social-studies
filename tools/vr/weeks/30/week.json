@@ -93,7 +93,9 @@
   "full": "One video, 30 seconds or less, showing the library while you say both sentences.",
   "seconds": 30,
   "groups": [],
-  "place": []
+  "place": [],
+  "walk": true,
+  "walkWhy": "The Holocaust and human dignity lesson. The VR stays a quiet walk on purpose: no build, no game."
  },
  "studio": {
   "kicker": "Copy Desk · no headset",
@@ -121,7 +123,8 @@
       "Worth a government gives",
       "Worth that depends on where you are from"
      ],
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "every person has inherent worth"
     },
     {
      "src": "“all men are created equal”",
@@ -130,11 +133,12 @@
      "right": 0,
      "options": [
       "They did not yet protect everyone",
-      "They protected everyone at once",
-      "They were about taxes",
-      "They were written in 1935"
+      "They already protected everyone",
+      "They were only about taxes",
+      "They gave new rights to the king"
      ],
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "In 1776, those words did not protect everyone"
     },
     {
      "src": "It began with words: propaganda that denied Jewish people’s dignity and worth.",
@@ -142,11 +146,12 @@
      "right": 0,
      "options": [
       "Messages spread to make people believe something, often lies",
-      "A peace treaty",
-      "A vote",
-      "A checked news report"
+      "A law that protects rights",
+      "A checked news report",
+      "A written request to a leader"
      ],
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "messages spread to make people believe something, often lies"
     },
     {
      "src": "Those protections only work if citizens understand why they exist.",
@@ -154,11 +159,12 @@
      "right": 0,
      "options": [
       "Understand and protect dignity",
-      "Stay quiet",
+      "Leave it to the courts alone",
       "Let the government decide",
-      "Print fast, check little"
+      "Trust every message you hear"
      ],
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "those protections only work if citizens understand why they exist"
     }
    ],
    "miss": "Not that one. Read the line again, slowly.",

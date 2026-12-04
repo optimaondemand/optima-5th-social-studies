@@ -50,13 +50,8 @@
   "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each stop, then copy your story into Canvas."
  },
  "vr": {
-  "h3": "Scout a New England Harbor",
-  "look": "A <b>region</b> is a big area whose places share land, weather and ways of earning a living. This map is Island Town. It is not in New England, but it is a harbor town like New England’s.",
-  "stops": [
-   "The harbor",
-   "The boats",
-   "The main street"
-  ],
+  "h3": "Build the Three Regions",
+  "look": "A <b>region</b> is a big area whose places share land, weather and ways of earning a living. This harbor town stands in for a colonial port. Your build puts the three colonial regions side by side.",
   "say": [
    "In a New England harbor town, people earned a living by ___.",
    "New England was different from the Southern Colonies because ___."
@@ -65,7 +60,7 @@
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+    "html": "<p>In VR, type each <b>gray word</b> in the <b>Models</b> search box.</p>@MODELS@<p>In your video, say these 2 sentences about your build:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@"
    },
    {
     "where": "🥽 In VR",
@@ -73,12 +68,12 @@
     "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Island</b> in <b>Filter environments</b>. Click <b>Island Town</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the harbor",
-    "html": "<p>Move with the <b>thumbstick</b>. Walk to the water. Look at the land and the boats.</p><p>Stop at these 3 places:</p>@STOPS@"
+    "title": "Build it",
+    "html": "<p>Make three groups along the water, with space between them.</p><p>New England: the <b>sailboat</b> and the <b>net</b>. Middle Colonies: 2 <b>wheat</b> plants and the <b>flour sack</b>. Southern Colonies: 2 <b>barrels</b>.</p>"
    },
    {
     "title": "Record your video and send it",
-    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit the harbor in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Record video</b>, say your 2 sentences while you point at the models, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
    },
    {
     "where": "✅ After",
@@ -88,11 +83,64 @@
   ],
   "extra": {
    "after": 3,
-   "html": "Look at the ground near the water. New England had rocky soil and cold winters, so many people turned to the sea."
+   "html": "Put New England at one end and the South at the other, the way the colonies sat on the map."
   },
-  "full": "One video, 30 seconds or less, showing the harbor while you say both sentences.",
+  "full": "One video, 30 seconds or less. It shows your whole build (7 models) while you say both sentences about two regions.",
   "seconds": 30,
-  "groups": [],
+  "groups": [
+   {
+    "title": "New England (2 pieces)",
+    "models": [
+     {
+      "name": "Olympic Sailboat",
+      "word": "Sailboat",
+      "icon": "⛵",
+      "alt": "Olympic Sailboat",
+      "why": "New England: shipbuilding and trade by sea"
+     },
+     {
+      "name": "Fishing Net",
+      "word": "Net",
+      "icon": "🎣",
+      "alt": "Fishing Net",
+      "why": "New England: fishing towns on a rocky, cold coast"
+     }
+    ]
+   },
+   {
+    "title": "Middle Colonies (3 pieces)",
+    "models": [
+     {
+      "name": "Wheat Stage 4",
+      "word": "Wheat",
+      "icon": "🌾",
+      "alt": "Wheat Stage 4",
+      "why": "Middle Colonies: wheat farms, the breadbasket",
+      "count": 2
+     },
+     {
+      "name": "Flour Sack",
+      "word": "Flour Sack",
+      "icon": "🧺",
+      "alt": "Flour Sack",
+      "why": "Middle Colonies: flour mills and busy ports like Philadelphia"
+     }
+    ]
+   },
+   {
+    "title": "Southern Colonies (2 pieces)",
+    "models": [
+     {
+      "name": "Williamsburg - Wooden Barrel",
+      "word": "Wooden Barrel",
+      "icon": "🛢️",
+      "alt": "Williamsburg - Wooden Barrel",
+      "why": "Southern Colonies: barrels of tobacco and rice, grown mostly by enslaved Africans",
+      "count": 2
+     }
+    ]
+   }
+  ],
   "place": []
  },
  "studio": {
@@ -152,7 +200,7 @@
      "reason": 0
     },
     {
-     "name": "The breadbasket colonies",
+     "name": "The breadbasket",
      "icon": "🍞",
      "bin": "mid",
      "ok": "Yes.",
@@ -204,8 +252,8 @@
    "done": "Three regions. One could never stand for all thirteen."
   },
   "notes": {
-   "head": "📍 Scout it in words",
-   "do": "One note per stop: what you’d show there, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The stop’s name doesn’t count as a detail.",
+   "head": "🧩 Build it in words",
+   "do": "One note per model: where it goes, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The model’s name doesn’t count as a detail.",
    "terms": [
     "fishing",
     "shipbuilding",

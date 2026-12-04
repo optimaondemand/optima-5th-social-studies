@@ -133,7 +133,7 @@
    "after": 3,
    "html": "Stand by the dollar bill. Soldiers were often paid in paper money that had lost almost all its value."
   },
-  "full": "One photo of the whole supply line, with the dollar bill at the end."
+  "full": "One photo of the whole supply line, with the dollar bill at the end (9 models)."
  },
  "studio": {
   "kicker": "Copy Desk · no headset",
@@ -170,7 +170,8 @@
      ],
      "odd": 3,
      "ok": "Yes.",
-     "why": "The fleet came at Yorktown, 1781."
+     "why": "The fleet came at Yorktown, 1781.",
+     "ksrc": "Soldiers lacked food, clothing, shoes, and shelter."
     },
     {
      "q": "Three were hardships for civilians. Which was not?",
@@ -189,13 +190,14 @@
        "icon": "💔"
       },
       {
-       "name": "Paid on time in gold",
+       "name": "Congress gave refugees new homes",
        "icon": "🪙"
       }
      ],
      "odd": 3,
      "ok": "Yes.",
-     "why": "Not a hardship."
+     "why": "refugees lost their homes, and Congress could not even pay its soldiers.",
+     "ksrc": "Farms were destroyed, towns were burned, and families were divided"
     },
     {
      "q": "Three made the army stronger after Valley Forge. Which did not?",
@@ -220,7 +222,8 @@
      ],
      "odd": 3,
      "ok": "Yes.",
-     "why": "It made things harder."
+     "why": "It made things harder.",
+     "ksrc": "who drilled them through that winter"
     },
     {
      "q": "Three helped end the war (Lesson A). Which did not?",
@@ -239,13 +242,14 @@
        "icon": "😩"
       },
       {
-       "name": "The Herald’s headline",
+       "name": "The Valley Forge winter",
        "icon": "📢"
       }
      ],
      "odd": 3,
      "ok": "Yes.",
-     "why": "Not a cause."
+     "why": "Valley Forge was a hard winter in 1777 to 78, years before the war ended.",
+     "ksrc": "British taxpayers grew tired of paying for a war thousands of miles away"
     },
     {
      "q": "Three are true about liberty after the war. Which is not?",
@@ -270,7 +274,8 @@
      ],
      "odd": 3,
      "ok": "Yes.",
-     "why": "Not true."
+     "why": "Not true.",
+     "ksrc": "did not extend equally"
     }
    ],
    "miss": "Not that one. Which card doesn’t share what the other three share?",

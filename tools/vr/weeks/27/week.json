@@ -50,46 +50,47 @@
   "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each piece, then copy your story into Canvas."
  },
  "vr": {
-  "h3": "Build the Map Room",
-  "look": "A <b>campaign map</b> shows an army’s moves toward one goal. This map is the National Library. It stands in for the Gazette’s Map Room.",
+  "h3": "Build the Campaign Map",
+  "look": "A <b>campaign</b> is a set of battles with one goal. The fighting started in the North and moved South. Your build is a campaign map on a library table.",
   "groups": [
    {
-    "title": "The Map Room",
+    "title": "The map (6 pieces)",
     "models": [
      {
       "name": "Williamsburg - Wooden Table",
       "word": "Wooden Table",
       "icon": "🟫",
-      "alt": "A table",
-      "why": "The map table"
+      "alt": "Williamsburg - Wooden Table",
+      "why": "The map table: north at one end, south at the other"
      },
      {
-      "name": "Relief Globe",
-      "word": "Relief Globe",
-      "icon": "🌎",
-      "alt": "A globe",
-      "why": "Geography: coasts, rivers, mountains"
+      "name": "Cannon",
+      "word": "Cannon",
+      "icon": "💣",
+      "alt": "Cannon",
+      "why": "Early battles in the North, 1775 to 1777"
      },
      {
-      "name": "Compass Rose",
-      "word": "Compass",
-      "icon": "🧭",
-      "alt": "A compass rose",
-      "why": "Where are the armies going?"
+      "name": "Optima Domi Tent",
+      "word": "Tent",
+      "icon": "⛺",
+      "alt": "Optima Domi Tent",
+      "why": "The Valley Forge winter camp, 1777 to 1778"
      },
      {
-      "name": "Analog Clock",
-      "word": "Clock",
-      "icon": "🕰️",
-      "alt": "A clock",
-      "why": "When does the action shift?"
+      "name": "Lumber 1",
+      "word": "Lumber",
+      "icon": "🪵",
+      "alt": "Lumber 1",
+      "why": "The path the fighting took, from North to South",
+      "count": 2
      },
      {
-      "name": "Antique Telescope",
-      "word": "Telescope",
-      "icon": "🔭",
-      "alt": "A telescope",
-      "why": "Why does the pattern change?"
+      "name": "The Mayflower",
+      "word": "Mayflower",
+      "icon": "⛵",
+      "alt": "The Mayflower",
+      "why": "Stands for the French fleet trapping the British at Yorktown, 1781"
      }
     ]
    }
@@ -107,7 +108,7 @@
    },
    {
     "title": "Build the Map Room",
-    "html": "<p>Put the <b>table</b> in the middle and the <b>globe</b> on it. Around the table, put the <b>compass rose</b>, the <b>clock</b> and the <b>telescope</b>, one on each side.</p>"
+    "html": "<p>Pick one end of the <b>table</b> to be north. Put the <b>cannon</b> there, then the <b>tent</b> a little south of it.</p><p>Lay the 2 <b>lumber</b> pieces from the tent toward the south end, like a path. Put the <b>ship</b> at the south end: Yorktown.</p>"
    },
    {
     "title": "Take your photo and send it",
@@ -123,7 +124,7 @@
    "after": 3,
    "html": "Stand by the telescope. At Yorktown, the French navy blocked the British fleet, so water routes mattered as much as land."
   },
-  "full": "One photo of the table, the globe, and the compass rose, clock and telescope around it."
+  "full": "One photo of the whole campaign map, from the cannon to the ship (6 models)."
  },
  "studio": {
   "kicker": "Copy Desk · no headset",
@@ -203,7 +204,7 @@
     }
    ],
    "miss": "Not that region. Find the place on the map in your mind: north or south?",
-   "done": "The fighting moved from the North to the South. The map shows why, not just where."
+   "done": "The map shows why the war ended where it did, not just where the armies went."
   },
   "notes": {
    "head": "🧩 Build it in words",

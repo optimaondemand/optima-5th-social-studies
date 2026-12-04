@@ -31,15 +31,25 @@ if W['map'] not in maps: F('map not in vr-assets.csv: ' + W['map'])
 if W['mapWord'].lower() not in W['map'].lower(): F('mapWord must be part of the map name')
 pat = W.get('pattern', 'A')
 ms = [m for g in W['vr'].get('groups', []) for m in g['models']]
-if pat == 'A':
-    if not 4 <= len(ms) <= 6: F('Pattern A: 4 to 6 model kinds (has %d)' % len(ms))
-    if sum(m.get('count', 1) for m in ms) > 10: F('Pattern A: 10 pieces or fewer')
+# Builds show the idea (Porter, 3 Dec 2026): 3 to 8 kinds, 24 pieces at most (warn above 20), text pieces a label only (3 at most),
+# every model has a "why". Pattern B may build in its place map (then the video explains the build); a few deliberate weeks only walk.
+TEXT_PIECE = re.compile(r'^(Number |Numbered |Capital Letter|Lowercase Letter|Greek Letter|Spanish Numbers|Book - (Community|Courage|Excellence|Integrity|Joy)|Label - |Percent Symbol|Radical Symbol|Prime Symbol|Pi symbol)'
+                        r'|Sign( \(|$)|Greater Than|Less Than|\(Math Symbol\)|Whiteboard', re.I)
+if ms or pat == 'A':
+    kinds, pieces = len(ms), sum(m.get('count', 1) for m in ms)
+    if not 3 <= kinds <= 8: F('the build needs 3 to 8 kinds of models (has %d)' % kinds)
+    if pieces > 24: F('24 pieces or fewer (has %d)' % pieces)
+    elif pieces > 20: Wn('%d pieces: check the build still fits in about 15 minutes' % pieces)
+    tp = sum(m.get('count', 1) for m in ms if TEXT_PIECE.search(m['name']))
+    if tp > 3: F('text pieces are a label only: 3 at most (has %d)' % tp)
     for m in ms:
         if m['name'] not in models: F('model not in vr-assets.csv: ' + m['name'])
         if not m.get('word'): F('model without a search word: ' + m['name'])
+        if not m.get('why'): F('model without a "why" (what it stands for): ' + m['name'])
         if BANNED_MODELS.search(m['name']): F('costume/caricature model may not stand for a people: ' + m['name'])
-elif pat == 'B':
-    if ms: F('Pattern B places no models')
+    if '@MODELS@' not in json.dumps(W['vr']['steps']): F('step 1 must show the models (@MODELS@)')
+    if not re.search(r'\d', W['vr']['full']): F('VR "Done when" needs a model count students can check: ' + W['vr']['full'])
+if pat == 'B':
     if len(W['vr'].get('say', [])) != 2: F('Pattern B: exactly 2 sentences to say in the video')
     if W['vr'].get('seconds', 30) > 30: F('Pattern B: the video is 30 seconds or less')
     t = json.dumps(W['vr']['steps'])
@@ -47,9 +57,11 @@ elif pat == 'B':
     if re.search(r'Take photo', t): F('Pattern B: one video only, no photo')
     if '@SAY@' not in t or '@TIMER@' not in t: F('Pattern B: Step 1 needs @SAY@ and the @TIMER@ practice')
     if re.search(r'\bfind (the|a|an) ', t, re.I): F('never "find" one object on a map')
-    if not 3 <= len(W['vr'].get('stops', [])) <= 5: F('Pattern B: 3 to 5 scout stops (the Copy Desk writes a note for each)')
-    if '@STOPS@' not in t: F('Pattern B: the scout step must list the stops (@STOPS@)')
-else:
+    if not ms:
+        if not W['vr'].get('walk'): F('Pattern B without a build must be marked "walk": true (a deliberate walk week) and say why in walkWhy')
+        if not 3 <= len(W['vr'].get('stops', [])) <= 5: F('Pattern B walk: 3 to 5 scout stops (the Copy Desk writes a note for each)')
+        if '@STOPS@' not in t: F('Pattern B walk: the scout step must list the stops (@STOPS@)')
+elif pat != 'A':
     F('pattern must be A or B')
 if re.search(r'(and|then) (upload|download) .*PDF', json.dumps(W['vr']), re.I): F('VR path turns in ONE thing (no PDF on the VR path)')
 
@@ -88,7 +100,7 @@ if len(S['write']['frames']) != 2: F('Copy Desk needs exactly 2 sentence frames'
 # notes: one per build piece / scout stop; the detail check ignores words already in the model or stop names
 NS = S.get('notes') or {}
 if not NS: F('Copy Desk needs notes (build it in words)')
-items = W['vr'].get('stops', []) if pat == 'B' else [m['name'] for m in ms]
+items = W['vr'].get('stops', []) if (pat == 'B' and not ms) else [m['name'] for m in ms]
 namew = set(w for x in items for w in re.findall(r"[a-z0-9’']+", x.lower()))
 terms = NS.get('terms', [])
 def isname(w):
@@ -229,6 +241,91 @@ elif t == 'panel':
 elif t == 'wheel':
     for x in G['slices']: four(len(x['options']), 'wheel ' + x['name'])
 
+# ---------- give-aways, throwaway choices, answer-key sources, leaks (Porter, 3 Dec 2026) ----------
+import glob as _glob
+REPO = os.path.abspath(os.path.join(KIT, '..', '..'))
+STOP = set('the a an and or of to in on for is are was were be it its this that with from as at by you your they their them he she his her we our i my me '
+           'what which who why how when where not but if so than then there these those one two each do does did can will has have had into out up very '
+           'yes no all some any more most many much'.split())
+def _stems(s):
+    out = set()
+    for w in re.findall(r"[a-z0-9]+", s.lower().replace('’', "'")):
+        if w in STOP or len(w) <= 2: continue
+        for suf in ('ies', 'es', 's', 'ing', 'ed'):
+            if len(w) > len(suf) + 3 and w.endswith(suf): w = w[:-len(suf)]; break
+        out.add(w)
+    return out
+def _plain(s):
+    s = re.sub(r'(?s)<script.*?</script>|<style.*?</style>|<svg.*?</svg>', ' ', s)
+    return html.unescape(re.sub(r'<[^>]+>', '\n', s))
+def _lesson(code):
+    u, l = code.split('.')[1:]
+    fs = _glob.glob(os.path.join(REPO, 'ss-5-%s[._-]%s-*.html' % (u, l)))
+    return open(fs[0], encoding='utf-8').read() if fs else ''
+LT = ' '.join(re.sub(r'\s+', ' ', _plain(_lesson(c))) for c in (W['lesson'], W.get('lessonA')) if c).lower().replace('’', "'")
+pool = []
+for c in (W['lesson'], W.get('lessonA')):
+    if not c: continue
+    s = _lesson(c); i = s.find('id="panel-factcheck"')
+    if i >= 0:
+        j = s.find('You did it!', i)
+        pool += [x.strip() for x in _plain(s[i:j if j > i else i + 20000]).split('\n') if len(x.split()) >= 4]
+qf = [x for x in _glob.glob(os.path.join(REPO, 'assessment-g5-u%02d-*.html' % int(W['lesson'].split('.')[1]))) if 'answer-key' not in x]
+if qf:
+    L = [x.strip() for x in _plain(open(qf[0], encoding='utf-8').read()).split('\n') if x.strip()]
+    i = next((k for k, x in enumerate(L) if x.startswith('Part 1')), 0)
+    j = next((k for k, x in enumerate(L) if 'Rubric' in x), len(L))
+    pool += [re.sub(r'^[A-D]\)\s*', '', x) for x in L[i:j] if len(x.split()) >= 4]
+def _strs(o, out, skip=('img', 'alt', 'key', 'icon', 'type', 'id', 'src', 'ksrc', 'cite', 'x', 'y', 'slot', 'bin', 'region', 'from', 'to', 'kind', 'month', 'pass', 'layout', 'show', 'order', 'cols', 'labels', 'right', 'odd', 'good')):
+    if isinstance(o, str): out.append(o)
+    elif isinstance(o, dict):
+        for k, v in o.items():
+            if k not in skip: _strs(v, out, skip)
+    elif isinstance(o, list):
+        for v in o: _strs(v, out, skip)
+    return out
+# leak: one page string carries most of one Fact-Check or quiz item (3+ shared words = 60% of the item and half the page string)
+for it in _strs(G, []):
+    a = _stems(it)
+    if len(a) < 4: continue
+    for p in pool:
+        b = _stems(p)
+        if len(b) >= 4 and len(a & b) >= 3 and len(a & b) / len(b) >= 0.6 and len(a & b) / len(a) >= 0.5:
+            F('leak: "%s" reuses a Fact-Check or quiz item: "%s"' % (it[:70], p[:90])); break
+# give-aways: the same word on both sides of a pair
+def _give(a, b, what):
+    c = {w for w in _stems(a) & _stems(b) if not w.isdigit() or len(w) > 2}
+    if c: F('%s: the same word on both sides gives the answer away (%s): %s / %s' % (what, ', '.join(sorted(c)), a[:50], b[:50]))
+if t == 'match':
+    for p in G['pairs']: _give(p['left']['name'], p['right'], 'match pair')
+elif t == 'sort':
+    bk = {b['key']: b['name'] for b in G['bins']}
+    for c in G['cards']: _give(c['name'] + ' ' + c.get('what', ''), bk.get(c['bin'], ''), 'sort card')
+elif t == 'route':
+    pk = {p['key']: p['name'] for p in G['places']}
+    for c in G['cargo']: _give(c['name'] + ' ' + c.get('what', ''), pk.get(c['to'], ''), 'route cargo')
+elif t == 'memory':
+    for p in G['pairs']: _give(p['a'].get('cap', ''), p['b'], 'memory pair')
+# throwaway choices: a wrong choice must be a real Grade 5 mistake, not filler
+THROW = re.compile(r'^(nothing|nobody|no one|nowhere|none|a king|the herald|the loudest voice|they can.?t|it can.?t help|nothing (ever )?changed|nothing connects|fewer words|more dates|tea tastes bad|britain is mean|maybe, maybe not|it tells the weather|someone said so.*|it just feels unfair\.?)\.?$', re.I)
+def _choices():
+    out = []
+    for r in G.get('rounds', []):
+        o = r.get('options') or [i.get('name') for i in r.get('items', []) if isinstance(i, dict)]
+        if o: out.append((r, o))
+    for p in G.get('parts', []): out.append((p, [c['text'] for c in p['choices']]))
+    for s in G.get('slices', []): out.append((s, s['options']))
+    return out
+for r, o in _choices():
+    for x in o:
+        if THROW.match(x.strip()): F('throwaway choice (use a real Grade 5 mistake): "%s"' % x)
+# answer keys are checked, not guessed: every multiple-choice key stores the lesson line that supports it ("ksrc")
+if t in ('source', 'dilemma', 'odd', 'reveal', 'panel', 'wheel'):
+    for r, o in _choices():
+        k = r.get('ksrc')
+        if not k: F('%s: the key needs "ksrc", a line copied from the lesson: %s' % (t, (r.get('q') or r.get('name') or '?')[:60]))
+        elif k.lower().replace('’', "'") not in LT: F('%s: ksrc is not on the lesson page: %s' % (t, k[:80]))
+
 # images + credits + alt text
 imgs = set()
 def walk(o):
@@ -276,8 +373,8 @@ if len(sys.argv) > 2:
     gw = sum(len(re.findall(r"[A-Za-z0-9’']+", x)) for x in strs(G))
     print('reading words (G3 measure): top %d + On Assignment %d = %d; top + Copy Desk %d (+ game cards %d) = %d; Ms. Avery bubbles +%d' % (top, vr, top + vr, st, gw, top + st + gw, bubw))
     for name, n in (('On Assignment', top + vr), ('Copy Desk', top + st + gw)):
-        if n > 520: F('%s reading load %d words (limit ~450)' % (name, n))
-        elif n > 450: Wn('%s reading load %d words (aim <= 450)' % (name, n))
+        if n >= 650: F('%s reading load %d words (Grade 5: under 650)' % (name, n))
+        elif n > 580: Wn('%s reading load %d words (limit: under 650)' % (name, n))
 
 for m in warns: print('warn:', m)
 for m in fails: print('FAIL:', m)

@@ -97,6 +97,13 @@
       "icon": "📘",
       "alt": "A book",
       "why": "Rights and responsibilities"
+     },
+     {
+      "name": "Olympic Podium",
+      "word": "Podium",
+      "icon": "🏅",
+      "alt": "Olympic Podium",
+      "why": "Your claim, in the middle, connected to every era"
      }
     ]
    }
@@ -114,7 +121,7 @@
    },
    {
     "title": "Build the circle",
-    "html": "<p>Put the 6 objects in a circle, in this order: <b>compass rose</b>, <b>quill</b>, <b>scale</b>, <b>wagon</b>, <b>water wheel</b>, <b>book</b>. Leave the middle empty.</p><p>Stand in the middle. Turn to face the object your claim is about.</p>"
+    "html": "<p>Put the 6 objects in a circle, in this order: <b>compass rose</b>, <b>quill</b>, <b>scale</b>, <b>wagon</b>, <b>water wheel</b>, <b>book</b>.</p><p>Put the <b>podium</b> in the middle of the circle: your claim.</p>"
    },
    {
     "title": "Take your photo and send it",
@@ -130,7 +137,7 @@
    "after": 3,
    "html": "Walk the circle once. Every theme connects to the others."
   },
-  "full": "One photo of all 6 objects in a circle, with the middle empty."
+  "full": "One photo of all 6 objects in a circle, with the podium in the middle (7 models)."
  },
  "studio": {
   "kicker": "Copy Desk · no headset",
@@ -158,7 +165,8 @@
       "A feeling",
       "A headline"
      ],
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "A fact is something that can be verified"
     },
     {
      "src": "The Louisiana Purchase changed the nation because it doubled its size.",
@@ -171,7 +179,8 @@
       "A list",
       "A question"
      ],
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "A claim is an argument supported by evidence"
     },
     {
      "src": "The Trail of Tears",
@@ -180,22 +189,24 @@
      "right": 0,
      "options": [
       "A position and why",
-      "More dates",
-      "Fewer words",
+      "A longer title",
+      "A list of dates",
       "A favorite fact"
      ],
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "A claim is an argument supported by evidence"
     },
     {
-     "q": "The Herald says one cause rules them all. What does our lesson say?",
+     "q": "What is wrong with a one-cause headline?",
      "right": 0,
      "options": [
       "Many causes shaped the nation",
-      "Only one war mattered",
-      "Only inventions mattered",
-      "Nothing connects"
+      "Only wars shaped the nation",
+      "Only inventions shaped the nation",
+      "Only presidents shaped the nation"
      ],
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "shaped by many causes, many people, and many choices"
     }
    ],
    "miss": "Not that one. Read the card again.",

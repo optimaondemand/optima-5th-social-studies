@@ -4,7 +4,7 @@ Ported 2 Dec 2026 from the G4 SS kit (optima-4th-social-studies/tools/vr, "Field
 
 Theme: **On Assignment** (VR). Ms. Avery, the Editor-in-Chief, sends the student, a Junior Editor, out on assignment. The student sends back ONE thing to Canvas. Badge = **Press Pass W**.
 No headset: **Copy Desk**. The student types everything on the page: a game, a note for every build piece or scout stop, 2 checked sentences and a 3-sentence reflection. The **Copy my story** button gathers it all (Canvas assignment name at the top) for Canvas **Text Entry**. Stamp = **Copy Desk · CHECKED**. No video and no PDF on this path.
-Pattern A = build with 4-6 model kinds (10 pieces or fewer), ONE photo. Pattern B = scout a map with 3 stops, ONE video (30 s or less, 2 spoken sentences). Weeks alternate strictly (17 A, 18 B, ...).
+Pattern A = build, ONE photo. Pattern B = build in a place map, ONE video (30 s or less, 2 spoken sentences) explaining the build; only weeks marked `"walk": true` (30, 36) walk without a build. Weeks alternate strictly (17 A, 18 B, ...).
 
 **Text only.** oao-audio-budget: G5 VR pages have no audio. week.json has no `voice`; check_vr fails if a voice line or audio file appears.
 
@@ -40,3 +40,16 @@ python3 tools/vr/file_week.py WW        # from the repo root: vr-WW.html (repo m
 - Commit with explicit paths (`git commit -- <paths>`). Never `git add tools/vr` wholesale.
 
 Copy Desk game per week (no repeats): 17 fill, 18 sort, 19 timeline, 20 order, 21 clue, 22 match, 23 panel, 24 route, 25 odd, 26 wheel, 27 regionmap, 28 dilemma, 29 memory, 31 checks, 32 calendar, 34 trade, 35 reveal. Weeks 30, 33, 36: source cards (no game).
+
+## Builds show the idea (Porter, 3 Dec 2026)
+"It doesn't have to be all model builds, just make sure it isn't dumb." Every week but the two deliberate walk weeks builds something that shows that
+day's lesson; a scout walk past generic spots ("the front steps", "a doorway") is not allowed any more.
+- check_vr.py: 3 to 8 kinds of models, 24 pieces at most (warn above 20), text pieces 3 at most (number/letter models, math signs incl. Dollar Sign,
+  Label models, Whiteboards, the virtue books), a `why` on every model, a model count in "Done when". A Pattern B week with no build must be marked
+  `"walk": true` with a `walkWhy` (30: the Holocaust/dignity lesson stays quiet; 36: the final presentation). On a build week the Copy Desk note is per model.
+- Copy Desk choices are real Grade 5 mistakes: the checker fails filler choices ("Nothing", "Nobody", "A king", "The Herald"...), same-word give-aways
+  in match/sort/route/memory, and any game string that reuses a lesson Fact-Check Room item or a unit-quiz item (3+ shared words = 60% of that item
+  and half the string). Every key in source, dilemma, odd, reveal, panel and wheel stores `ksrc`, a line copied from the Lesson A or B page; the checker
+  fails if it is not on the page.
+- Reading load: under 650 words per path (warn above 580), measured as before.
+- Titles and Canvas names never change: they are already in Canvas.

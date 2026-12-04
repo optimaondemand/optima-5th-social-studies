@@ -86,6 +86,7 @@ def build(week_path, out_path, repo=False):
         mb.append('</div></div>')
     models_html = ''.join(mb)
     B_ = W.get('pattern', 'A') == 'B'
+    WALK = B_ and not W['vr'].get('groups')   # a deliberate walk week (no build); other Pattern B weeks build, then explain on video
     stops_html = '<ol class="vr-sayl">' + ''.join('<li><b>%d</b>%s</li>' % (i + 1, E(x)) for i, x in enumerate(W['vr'].get('stops', []))) + '</ol>'
     place_html = ''.join('<div class="vr-place-card"><img src="%s" alt="%s" loading="lazy"><div>%s<small>%s</small></div></div>'
                          % (img(p['img']), E(p['alt']), p['html'], E(p['cap'])) for p in W['vr'].get('place', []))
@@ -128,7 +129,7 @@ def build(week_path, out_path, repo=False):
 
     # ---------- VR pane ----------
     B = W['badge']
-    job = W['vr'].get('job') or (['Scout the place in VR', 'Record your video', 'Send it to Canvas'] if B_ else ['Build it in VR', 'Take one photo', 'Send it to Canvas'])
+    job = W['vr'].get('job') or (['Scout the place in VR', 'Record your video', 'Send it to Canvas'] if WALK else ['Build it in VR', 'Record your video', 'Send it to Canvas'] if B_ else ['Build it in VR', 'Take one photo', 'Send it to Canvas'])
     vr = ('<section class="vr-pane on" id="vr-loc" aria-label="On Assignment">'
           '<div class="wl-card"><div class="vr-kick">%s · about 10 minutes</div><h3 class="vr-h3">%s</h3>'
           '<div class="wl-look"><b>👀 What am I looking at?</b> %s</div>'
@@ -139,7 +140,7 @@ def build(week_path, out_path, repo=False):
           '<label class="vr-done"><input type="checkbox" id="vr-sent"> %s</label>'
           '<div class="vr-badge" id="vr-badge" role="status"><span class="em">%s</span><div><b>%s: done!</b>%s</div></div>'
           '%s</div></section>'
-          % ('On Assignment %s · scout it' % wk if B_ else 'On Assignment %s · build it' % wk, E(W['vr']['h3']), W['vr']['look'], E(job[0]), E(job[1]), E(job[2]), n, ''.join(steps), E(W['vr']['full']),
+          % ('On Assignment %s · scout it' % wk if WALK else 'On Assignment %s · build it' % wk, E(W['vr']['h3']), W['vr']['look'], E(job[0]), E(job[1]), E(job[2]), n, ''.join(steps), E(W['vr']['full']),
              'Video sent!' if B_ else 'Photo sent!', B['emoji'], E(B['name']), E(B['line']), help_drawer(W, help_img, B_)))
 
     # ---------- Copy Desk pane (no headset): game, notes, 2 sentences, reflection, checklist, Copy button ----------
@@ -148,7 +149,7 @@ def build(week_path, out_path, repo=False):
     def lights(attr, i):
         return '<div class="vr-lights" %s="%d" aria-live="polite"></div>' % (attr, i)
     # notes: one per build piece (Pattern A) or scout stop (Pattern B). Names only, never what they stand for.
-    if B_:
+    if WALK:
         note_items = list(W['vr']['stops'])
         note_shown = note_items
     else:
@@ -156,7 +157,7 @@ def build(week_path, out_path, repo=False):
         note_shown = [m['name'] + ((' × %d' % m['count']) if m.get('count', 1) > 1 else '') for g in W['vr']['groups'] for m in g['models']]
     NS = S['notes']
     notes = ''.join('<div class="vr-note-i">%s %s</div><textarea data-n="%d" aria-label="Note for %s" placeholder="%s"></textarea>%s'
-                    % ('📍' if B_ else '🧩', E(x), i, E(x), E(NS.get('placeholder', 'What I’d show here, and what it stands for, because ...' if B_ else 'Where it goes, and what it stands for, because ...')), lights('data-n', i))
+                    % ('📍' if WALK else '🧩', E(x), i, E(x), E(NS.get('placeholder', 'What I’d show here, and what it stands for, because ...' if WALK else 'Where it goes, and what it stands for, because ...')), lights('data-n', i))
                     for i, x in enumerate(note_shown))
     wframes = ''.join('<div class="vr-lead">%s</div><textarea data-w="%d" aria-label="%s" placeholder="%s"></textarea>%s'
                       % (E(f['lead']), i, E(f['lead']), E(f['starter']), lights('data-s', i)) for i, f in enumerate(wr['frames']))

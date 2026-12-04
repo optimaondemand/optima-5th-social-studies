@@ -50,13 +50,8 @@
   "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each stop, then copy your story into Canvas."
  },
  "vr": {
-  "h3": "Scout Independence Hall",
-  "look": "<b>Unalienable rights</b> are rights no government can take away. The Declaration of Independence was approved in Philadelphia in 1776. This map is Independence Hall in Philadelphia.",
-  "stops": [
-   "The front of the hall",
-   "The tallest part of the building",
-   "A doorway"
-  ],
+  "h3": "Build the Declaration’s Argument",
+  "look": "The Declaration of Independence is an argument with parts, like a case in court. This map is Independence Hall in Philadelphia, where it was approved in 1776. Your build lays out the parts.",
   "say": [
    "The Declaration says all people have unalienable rights, like ___.",
    "In 1776, those words did not yet include ___."
@@ -65,7 +60,7 @@
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+    "html": "<p>In VR, type each <b>gray word</b> in the <b>Models</b> search box.</p>@MODELS@<p>In your video, say these 2 sentences about your build:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@"
    },
    {
     "where": "🥽 In VR",
@@ -73,12 +68,12 @@
     "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Independence</b> in <b>Filter environments</b>. Click <b>Philadelphia Independence Hall</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the hall",
-    "html": "<p>Move with the <b>thumbstick</b>. Walk all the way around the hall.</p><p>Stop at these 3 places:</p>@STOPS@"
+    "title": "Build it",
+    "html": "<p>In front of the hall, make a row: the <b>scale</b>, the 2 <b>papers</b>, the <b>quill</b>, then the <b>newspaper</b>.</p><p>Set the <b>chair</b> a little apart from the row, and leave it empty.</p>"
    },
    {
     "title": "Record your video and send it",
-    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit the hall in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Record video</b>, say your 2 sentences while you point at the models, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
    },
    {
     "where": "✅ After",
@@ -90,9 +85,56 @@
    "after": 3,
    "html": "Turn slowly in a circle. The delegates were chosen by their colonies, where mostly white men who owned land could vote."
   },
-  "full": "One video, 30 seconds or less, showing the hall while you say both sentences.",
+  "full": "One video, 30 seconds or less. It shows your whole build (6 models) while you say both sentences about what the Declaration promised and who it left out.",
   "seconds": 30,
-  "groups": [],
+  "groups": [
+   {
+    "title": "The argument (5 pieces)",
+    "models": [
+     {
+      "name": "Optima Domi Scale",
+      "word": "Scale",
+      "icon": "⚖️",
+      "alt": "Optima Domi Scale",
+      "why": "Part 1: all people are created equal, with rights no government can take away"
+     },
+     {
+      "name": "School Supplies: Paper",
+      "word": "Paper",
+      "icon": "📄",
+      "alt": "School Supplies: Paper",
+      "why": "Part 2: the list of grievances against King George III",
+      "count": 2
+     },
+     {
+      "name": "Quill White",
+      "word": "Quill",
+      "icon": "🪶",
+      "alt": "Quill White",
+      "why": "Part 3: the peace petitions the king would not listen to"
+     },
+     {
+      "name": "Folded Newspaper",
+      "word": "Newspaper",
+      "icon": "📰",
+      "alt": "Folded Newspaper",
+      "why": "Part 4: independence announced to the world"
+     }
+    ]
+   },
+   {
+    "title": "Who was left out (1 piece)",
+    "models": [
+     {
+      "name": "Williamsburg - Simple Wooden Chair",
+      "word": "Wooden Chair",
+      "icon": "🪑",
+      "alt": "Williamsburg - Simple Wooden Chair",
+      "why": "An empty seat: enslaved people, women and Native peoples the words did not yet include"
+     }
+    ]
+   }
+  ],
   "place": []
  },
  "studio": {
@@ -154,8 +196,8 @@
    "done": "Clean run! The war had begun before the words were written, and the words opened the door to help."
   },
   "notes": {
-   "head": "📍 Scout it in words",
-   "do": "One note per stop: what you’d show there, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The stop’s name doesn’t count as a detail.",
+   "head": "🧩 Build it in words",
+   "do": "One note per model: where it goes, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The model’s name doesn’t count as a detail.",
    "terms": [
     "unalienable",
     "rights",

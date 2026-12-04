@@ -168,7 +168,7 @@
     {
      "a": {
       "icon": "🏠",
-      "cap": "A warrant to search a home",
+      "cap": "Police need a judge’s okay to enter a home",
       "alt": "A house"
      },
      "b": "No unreasonable searches (4th)",
@@ -186,7 +186,7 @@
     {
      "a": {
       "icon": "📋",
-      "cap": "A list can’t name every right",
+      "cap": "Not every freedom could be written down",
       "alt": "A list"
      },
      "b": "Other rights the people keep (9th)",

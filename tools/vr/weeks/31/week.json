@@ -124,7 +124,7 @@
    "after": 3,
    "html": "Stand by the ship. The Battle of New Orleans came after the peace treaty was signed, because news crossed the ocean by ship."
   },
-  "full": "One photo of the ship and crates, the compass rose, the White House and the water wheel."
+  "full": "One photo of the ship and crates, the compass rose, the White House and the water wheel (6 models)."
  },
  "studio": {
   "kicker": "Copy Desk · no headset",
@@ -161,7 +161,7 @@
    "things": [
     {
      "name": "Impressment",
-     "what": "British ships forced American sailors into their navy.",
+     "what": "Americans at sea were seized to serve on another nation’s warships.",
      "icon": "⛵",
      "pass": [
       "c"

@@ -50,13 +50,8 @@
   "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each stop, then copy your story into Canvas."
  },
  "vr": {
-  "h3": "Scout the Capitol",
-  "look": "The Constitution gave Congress two <b>chambers</b>, or parts: the House and the Senate. This map is the United States Capitol, where Congress meets.",
-  "stops": [
-   "The front steps",
-   "The dome",
-   "One side of the building"
-  ],
+  "h3": "Build the Great Compromise",
+  "look": "The Constitution gave Congress two <b>chambers</b>, or parts: the House and the Senate. This map is the United States Capitol. Your build shows the weak old plan and the deal that made the new one.",
   "say": [
    "Under the Articles of Confederation, Congress could not ___.",
    "The Constitution fixed this by ___."
@@ -65,7 +60,7 @@
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+    "html": "<p>In VR, type each <b>gray word</b> in the <b>Models</b> search box.</p>@MODELS@<p>In your video, say these 2 sentences about your build:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@"
    },
    {
     "where": "🥽 In VR",
@@ -73,12 +68,12 @@
     "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Capitol</b> in <b>Filter environments</b>. Click <b>United States Capitol</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the Capitol",
-    "html": "<p>Move with the <b>thumbstick</b>. Walk up close to the Capitol.</p><p>Stop at these 3 places:</p>@STOPS@"
+    "title": "Build it",
+    "html": "<p>On the Capitol steps, tip the <b>barrel</b> over at one side: the Articles. Put the stone <b>tablet</b> in the middle.</p><p>On one side of the tablet, make the House: 4 <b>small chairs</b> for a big state and 2 for a small state. On the other side, make the Senate: 2 <b>wooden chairs</b> for each state.</p>"
    },
    {
     "title": "Record your video and send it",
-    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit the Capitol in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Record video</b>, say your 2 sentences while you point at the models, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
    },
    {
     "where": "✅ After",
@@ -90,9 +85,50 @@
    "after": 3,
    "html": "The Great Compromise: the House gives bigger states more seats, and the Senate gives every state two."
   },
-  "full": "One video, 30 seconds or less, showing the Capitol while you say both sentences.",
+  "full": "One video, 30 seconds or less. It shows your whole build (12 models) while you say both sentences about the old plan and the new one.",
   "seconds": 30,
-  "groups": [],
+  "groups": [
+   {
+    "title": "The old plan (1 piece)",
+    "models": [
+     {
+      "name": "Empty Barrel Lying",
+      "word": "Barrel",
+      "icon": "🛢️",
+      "alt": "Empty Barrel Lying",
+      "why": "The Articles: Congress could not tax, so the treasury was empty"
+     }
+    ]
+   },
+   {
+    "title": "The new plan (11 pieces)",
+    "models": [
+     {
+      "name": "Athenian Stone Tablet 1",
+      "word": "Stone Tablet",
+      "icon": "🪨",
+      "alt": "Athenian Stone Tablet 1",
+      "why": "The Constitution, 1787: a stronger plan"
+     },
+     {
+      "name": "Small Chair",
+      "word": "Small Chair",
+      "icon": "🪑",
+      "alt": "Small Chair",
+      "why": "The House: a big state gets 4 seats, a small state gets 2",
+      "count": 6
+     },
+     {
+      "name": "Williamsburg - Simple Wooden Chair",
+      "word": "Wooden Chair",
+      "icon": "🪑",
+      "alt": "Williamsburg - Simple Wooden Chair",
+      "why": "The Senate: every state gets 2 seats",
+      "count": 4
+     }
+    ]
+   }
+  ],
   "place": []
  },
  "studio": {
@@ -115,10 +151,11 @@
      "icon": "📜",
      "q": "Why were the Articles weak?",
      "right": 0,
+     "ksrc": "weak on purpose",
      "options": [
       "The founders feared a strong central government like Britain’s.",
-      "The founders forgot to finish them.",
-      "The king wrote them.",
+      "The founders ran out of time to finish them.",
+      "Britain wrote them for the colonies.",
       "They gave Congress too much power."
      ]
     },
@@ -127,11 +164,12 @@
      "icon": "🌾",
      "q": "What did Shays’ Rebellion show?",
      "right": 0,
+     "ksrc": "showed the government was too weak to keep order",
      "options": [
       "The government was too weak to keep order.",
-      "Farmers loved the Articles.",
-      "Congress had a strong army.",
-      "Every state agreed."
+      "Farmers wanted the Articles kept the same.",
+      "Congress had a strong army to stop it.",
+      "Every state agreed on taxes."
      ]
     },
     {
@@ -139,11 +177,12 @@
      "icon": "🏛️",
      "q": "Which branch carries out the laws?",
      "right": 0,
+     "ksrc": "one to carry them out (executive)",
      "options": [
       "Executive",
       "Legislative",
       "Judicial",
-      "The states"
+      "Congress"
      ]
     },
     {
@@ -151,11 +190,12 @@
      "icon": "🤝",
      "q": "What did the Great Compromise make?",
      "right": 0,
+     "ksrc": "where every state gets two",
      "options": [
       "A House by population and a Senate with two per state",
-      "One vote per state",
-      "A king",
-      "No Congress"
+      "One vote per state, like the Articles",
+      "A House only, chosen by population",
+      "A Senate only, with two per state"
      ]
     },
     {
@@ -163,11 +203,12 @@
      "icon": "⚖️",
      "q": "Why does our lesson call this deal deeply unjust?",
      "right": 0,
+     "ksrc": "the extra seats went to the states that held them in slavery",
      "options": [
       "Enslaved people could not vote, but their states got extra seats.",
-      "It gave everyone a vote.",
-      "It ended slavery.",
-      "It made taxes fair."
+      "It let enslaved people vote.",
+      "It ended slavery in 1787.",
+      "It counted every person the same."
      ]
     },
     {
@@ -175,10 +216,11 @@
      "icon": "🗓️",
      "q": "Where and when did the Convention meet?",
      "right": 0,
+     "ksrc": "When and where: Philadelphia",
      "options": [
       "Philadelphia, May to September 1787",
+      "Philadelphia, July 1776",
       "Boston, 1770",
-      "Paris, 1778",
       "New York, 1781"
      ]
     }
@@ -187,8 +229,8 @@
    "done": "Six spins. The founders learned from a weak plan, and some fixes made new injustices."
   },
   "notes": {
-   "head": "📍 Scout it in words",
-   "do": "One note per stop: what you’d show there, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The stop’s name doesn’t count as a detail.",
+   "head": "🧩 Build it in words",
+   "do": "One note per model: where it goes, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The model’s name doesn’t count as a detail.",
    "terms": [
     "Articles of Confederation",
     "1781",

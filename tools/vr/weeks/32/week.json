@@ -50,13 +50,8 @@
   "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each stop, then copy your story into Canvas."
  },
  "vr": {
-  "h3": "Scout a Trail Town",
-  "look": "<b>Manifest Destiny</b> was the belief that the United States was meant to spread to the Pacific. The West was not empty. This map is Western Town. It stands in for a town on the trails west.",
-  "stops": [
-   "The main street",
-   "The edge of town",
-   "The road out of town"
-  ],
+  "h3": "Build the Trail and the Cost",
+  "look": "<b>Manifest Destiny</b> was the belief that the United States was meant to spread to the Pacific. The West was not empty. This map stands in for a town on the trails west. Your build shows the trail and what it cost others.",
   "say": [
    "Settlers saw the West as ___.",
    "But the West was not empty: ___."
@@ -65,7 +60,7 @@
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+    "html": "<p>In VR, type each <b>gray word</b> in the <b>Models</b> search box.</p>@MODELS@<p>In your video, say these 2 sentences about your build:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@"
    },
    {
     "where": "🥽 In VR",
@@ -73,12 +68,12 @@
     "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a> (see <b>Having trouble in VR?</b>).</div><p>Open <b>On-Demand</b>. Click <b>Explore</b>. Type <b>Western</b> in <b>Filter environments</b>. Click <b>Western Town</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the town",
-    "html": "<p>Move with the <b>thumbstick</b>. Walk the main street to the edge of town.</p><p>Stop at these 3 places:</p>@STOPS@"
+    "title": "Build it",
+    "html": "<p>On the road out of town, put the <b>wagon</b>, then the <b>water barrel</b> and the <b>medical bag</b> behind it.</p><p>Across the road, in front of the wagon, put the <b>barbed wire</b>. Beside the wire, put the <b>newspaper</b> and the <b>scale</b>.</p>"
    },
    {
     "title": "Record your video and send it",
-    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit the street in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+    "html": "<p>Open your menu: <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Record video</b>, say your 2 sentences while you point at the models, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
    },
    {
     "where": "✅ After",
@@ -90,9 +85,62 @@
    "after": 3,
    "html": "Look down the road out of town. The Oregon Trail stretched about 2,000 miles from Missouri to Oregon."
   },
-  "full": "One video, 30 seconds or less, showing the town while you say both sentences.",
+  "full": "One video, 30 seconds or less. It shows your whole build (6 models) while you say both sentences about the trail and its cost.",
   "seconds": 30,
-  "groups": [],
+  "groups": [
+   {
+    "title": "The trail west (3 pieces)",
+    "models": [
+     {
+      "name": "Covered Wagon",
+      "word": "Covered Wagon",
+      "icon": "🛞",
+      "alt": "Covered Wagon",
+      "why": "Families on the Oregon Trail, about 2,000 miles"
+     },
+     {
+      "name": "Water Barrel",
+      "word": "Water Barrel",
+      "icon": "🛢️",
+      "alt": "Water Barrel",
+      "why": "Dangerous river crossings and harsh weather"
+     },
+     {
+      "name": "Medical Bag",
+      "word": "Medical Bag",
+      "icon": "🧳",
+      "alt": "Medical Bag",
+      "why": "Disease on the trail"
+     }
+    ]
+   },
+   {
+    "title": "The cost and the response (3 pieces)",
+    "models": [
+     {
+      "name": "Barbed Wire",
+      "word": "Barbed Wire",
+      "icon": "🚧",
+      "alt": "Barbed Wire",
+      "why": "Indian Removal: Native nations forced off their homelands"
+     },
+     {
+      "name": "Folded Newspaper",
+      "word": "Newspaper",
+      "icon": "📰",
+      "alt": "Folded Newspaper",
+      "why": "The Cherokee Phoenix, a Cherokee newspaper (1828)"
+     },
+     {
+      "name": "Optima Domi Scale",
+      "word": "Scale",
+      "icon": "⚖️",
+      "alt": "Optima Domi Scale",
+      "why": "Worcester v. Georgia (1832): the Court sided with the Cherokee, and was ignored"
+     }
+    ]
+   }
+  ],
   "place": []
  },
  "studio": {
@@ -234,8 +282,8 @@
    "done": "Four kinds of stories, all in the same years."
   },
   "notes": {
-   "head": "📍 Scout it in words",
-   "do": "One note per stop: what you’d show there, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The stop’s name doesn’t count as a detail.",
+   "head": "🧩 Build it in words",
+   "do": "One note per model: where it goes, and what it stands for. Use <b>10 or more words</b>, a lesson detail, and “because” or “stands for.” The model’s name doesn’t count as a detail.",
    "terms": [
     "Manifest Destiny",
     "1845",

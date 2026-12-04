@@ -153,7 +153,8 @@
       "A farmworkers’ strike",
       "The 19th Amendment, 1920"
      ],
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "The March on Washington for Jobs and Freedom, August 28, 1963"
     },
     {
      "img": "leaders",
@@ -164,10 +165,11 @@
      "options": [
       "A. Philip Randolph",
       "Cesar Chavez",
-      "Ronald Reagan",
+      "Thurgood Marshall",
       "Susan B. Anthony"
      ],
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "A. Philip Randolph and Walter P. Reuther lead the marchers"
     },
     {
      "img": "gear",
@@ -181,21 +183,23 @@
       "Farmworkers",
       "Members of Congress"
      ],
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "Tuskegee Airmen (Black pilots who served with distinction despite segregation)"
     },
     {
      "img": "knobby",
      "alt": "The nose of a plane with a name painted on it",
-     "q": "Pilots named their planes. How can a name help historians?",
+     "q": "Why does our lesson call the Tuskegee Airmen courageous?",
      "right": 0,
      "kind": "a plane’s name",
      "options": [
-      "It can match a photo to a pilot’s records",
-      "It shows the plane’s speed",
-      "It proves the war ended",
-      "It tells the weather"
+      "They served with distinction despite segregation",
+      "They were the first pilots ever",
+      "They flew in the Civil War",
+      "They wrote the 19th Amendment"
      ],
-     "ok": "Yes."
+     "ok": "Yes.",
+     "ksrc": "served with distinction despite segregation"
     }
    ],
    "miss": "Not that one. Peek at another tile.",
