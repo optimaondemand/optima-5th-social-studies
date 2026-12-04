@@ -356,7 +356,7 @@ if len(sys.argv) > 2:
     s = re.sub(r'(?s)<details class="vr-help".*?</details>', '', s)
     bubw = len(re.findall(r"[A-Za-z0-9’']+", html.unescape(re.sub(r'<[^>]+>', ' ', ' '.join(re.findall(r'(?s)<div class="bub">(.*?)</div>', s))))))
     s = re.sub(r'(?s)<div class="bub">.*?</div>', '', s)
-    s = re.sub(r'(?s)<style.*?</style>|<script.*?</script>|<footer.*?</footer>|<textarea.*?</textarea>|<span class="vr-word">.*?</span>|<div class="vr-video".*?</video></div></div>|<div class="vr-badge".*?</div></div>|<div class="wl-details".*?</div>', '', s)
+    s = re.sub(r'(?s)<div id="optima-read-aloud">.*?<!-- END OPTIMA READ-ALOUD PLAYER -->|<style.*?</style>|<script.*?</script>|<footer.*?</footer>|<textarea.*?</textarea>|<span class="vr-word">.*?</span>|<div class="vr-video".*?</video></div></div>|<div class="vr-badge".*?</div></div>|<div class="wl-details".*?</div>', '', s)
     def wc(x): return len(re.findall(r"[A-Za-z0-9’']+", html.unescape(re.sub(r'<[^>]+>', ' ', x))))
     a = s.find('<section class="vr-pane on"'); b = s.find('<section class="vr-pane" id="vr-studio"')
     stu = s[b:]
