@@ -46,7 +46,7 @@
   "note": "The Herald says a campaign map only shows where armies went. Build a Map Room that asks where, when and why."
  },
  "avery": {
-  "brief": "Historians read maps with three questions. Build a Map Room with one object for each, then send one photo.",
+  "brief": "Historians ask where, when and why. Build the war on a map table, from the North to Yorktown in the South, then send one photo.",
   "desk": "No headset? Work at my Copy Desk. Play the game, write a note for each piece, then copy your story into Canvas."
  },
  "vr": {
@@ -122,7 +122,7 @@
   ],
   "extra": {
    "after": 3,
-   "html": "Stand by the telescope. At Yorktown, the French navy blocked the British fleet, so water routes mattered as much as land."
+   "html": "Stand by the ship. At Yorktown, the French navy blocked the British fleet, so water routes mattered as much as land."
   },
   "full": "One photo of the whole campaign map, from the cannon to the ship (6 models)."
  },
